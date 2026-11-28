@@ -3,83 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KiteSink Consulting — Better systems behind the music</title>
-<meta name="description" content="Music industry workflow automation, operations and practical AI. Independent consulting by Truman Kitos-Lindsey, plus an AI concierge for any industry.">
+<title>Music operations consulting in Nashville | KiteSink</title>
+<meta name="description" content="Nashville music operations consulting: one fixed-price workflow fix for release delivery, royalty spreadsheets and show settlement, plus a free one-page plan.">
 <link rel="canonical" href="https://kitesink.com/consulting">
 <link rel="alternate" type="text/markdown" href="https://kitesink.com/consulting.md" title="Plain-text version">
 <meta property="og:type" content="website">
-<meta property="og:title" content="KiteSink Consulting — Better systems behind the music">
-<meta property="og:description" content="Workflow automation, operations improvements and practical AI for music teams. By Truman Kitos-Lindsey.">
+<meta property="og:title" content="Music operations consulting in Nashville | KiteSink">
+<meta property="og:description" content="One Workflow Fix for Nashville music teams: release delivery, royalty spreadsheets and show settlement, plus a free one-page plan. By Truman Kitos-Lindsey.">
 <meta property="og:url" content="https://kitesink.com/consulting">
 <meta property="og:image" content="https://kitesink.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ece2cb">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://kitesink.com/consulting#service",
+  "name": "KiteSink Consulting",
+  "url": "https://kitesink.com/consulting",
+  "description": "Music operations consulting: one workflow fix at a time for release delivery, royalty spreadsheets and show settlement, in the tools a team already uses.",
+  "email": "hello@kitesink.com",
+  "areaServed": [
+    { "@type": "City", "name": "Nashville", "containedInPlace": { "@type": "AdministrativeArea", "name": "Tennessee" } },
+    { "@type": "Place", "name": "Remote" }
+  ],
+  "founder": { "@type": "Person", "@id": "https://kitesink.com/#truman", "name": "Truman Kitos-Lindsey", "url": "https://kitesink.com/about" }
+}
+</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
 <script>document.documentElement.classList.add('cf-js')</script>
 <link rel="stylesheet" href="/ks.css?v=2027.25">
 <style>
-:root { --paper:#ece2cb; --raised:#f3ecd9; --ink:#1d1810; --copy:#5e5238; --green:#2f5436; --brass:#8a5a18; --rule:rgba(34,28,16,.23); }
-html[data-theme="dark"] { --paper:#16130d; --raised:#211c13; --ink:#f2ead6; --copy:#b7ac8f; --green:#82c795; --brass:#e0a94e; --rule:rgba(236,226,203,.23); }
-body { background:var(--paper); color:var(--ink); font:400 16px/1.6 'Geist',sans-serif; }
+:root { --paper:#ece2cb; --raised:#f3ecd9; --ink:#1d1810; --copy:#5e5238; --green:#2f5436; --brass:#7a4f10; --rule:rgba(34,28,16,.23); --rule-strong:rgba(34,28,16,.32); }
+html[data-theme="dark"] { --paper:#16130d; --raised:#211c13; --ink:#f2ead6; --copy:#b7ac8f; --green:#82c795; --brass:#e0a94e; --rule:rgba(236,226,203,.23); --rule-strong:rgba(236,226,203,.32); }
+body { background:var(--paper); color:var(--ink); font:400 16px/1.6 'Geist',system-ui,sans-serif; }
 a { color:inherit; text-underline-offset:4px; }
 a:hover { text-decoration-thickness:2px; }
 :focus-visible { outline-color:var(--green); outline-offset:5px; }
-.wrap { max-width:1240px; margin:auto; padding-inline:clamp(22px,4vw,48px); }
+.wrap { max-width:1240px; margin:auto; padding-inline:clamp(20px,4vw,48px); }
 .skip { position:absolute; left:20px; top:-80px; z-index:110; padding:12px 20px; background:var(--raised); }
 .skip:focus { top:12px; }
+h1, h2, h3 { margin:0; text-wrap:balance; }
+h3 { line-height:1.2; }
 .hero { padding-block:34px 58px; }
 .k-seclabel { margin-bottom:22px; }
 .identity { display:flex; flex-wrap:wrap; gap:4px 22px; align-items:baseline; padding-bottom:30px; }
 .identity strong { color:var(--green); font-size:18px; font-weight:600; }
-.identity span { color:var(--copy); font:400 12px/1.7 'Geist Mono',monospace; }
-.hero-grid { display:grid; gap:40px; }
-h1 { font-size:clamp(52px,6.4vw,86px); font-weight:800; line-height:.98; letter-spacing:-.06em; margin:0; max-width:780px; text-wrap:balance; }
-.lead { font-size:clamp(19px,2vw,24px); line-height:1.45; letter-spacing:-.02em; max-width:570px; margin:25px 0; color:var(--copy); }
-.actions { display:flex; align-items:center; flex-wrap:wrap; gap:18px 24px; }
-.button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:13px 23px; border-radius:40px; background:var(--green); color:var(--paper); font-size:14px; line-height:1.4; font-weight:600; text-decoration:none; text-align:center; }
+.identity span { color:var(--copy); font:400 12px/1.7 'Geist Mono',ui-monospace,monospace; }
+.hero-grid { display:grid; gap:40px; align-items:start; }
+h1 { font-size:clamp(46px,6vw,84px); font-weight:800; line-height:.98; letter-spacing:-.06em; max-width:640px; }
+.lead { font-size:clamp(19px,2vw,23px); line-height:1.45; letter-spacing:-.02em; max-width:600px; margin:24px 0; color:var(--copy); }
+.actions { display:flex; align-items:center; flex-wrap:wrap; gap:14px 24px; }
+.button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:13px 23px; border-radius:40px; background:var(--green); color:var(--paper); font:600 14px/1.4 'Geist',system-ui,sans-serif; text-decoration:none; text-align:center; border:0; cursor:pointer; }
 .button:hover { filter:brightness(.92); }
-.text-link { font-size:14px; font-weight:500; padding-block:10px; }
-.signal { background:#23402b; color:#f0e8d6; border-radius:14px; padding:28px; align-self:end; }
-.signal-heading { margin:0 0 24px; font:500 12px/1.6 'Geist Mono',monospace; color:#d8b07a; }
-.signal-flow { list-style:none; padding:0; margin:0; }
-.signal-flow li { position:relative; padding:0 0 24px 31px; }
-.signal-flow li:last-child { padding-bottom:0; }
-.signal-flow li::before { content:''; position:absolute; left:0; top:8px; width:10px; height:10px; border:2px solid #d8b07a; border-radius:50%; }
-.signal-flow li:not(:last-child)::after { content:''; position:absolute; left:4px; top:23px; bottom:5px; width:2px; background:#688266; }
-.signal-flow strong { display:block; font-size:19px; letter-spacing:-.025em; }
-.signal-flow span { display:block; color:#c2ceb9; font-size:13px; }
-.signal-note { border-top:1px solid #688266; margin:24px 0 0; padding-top:17px; font-size:12px; color:#c2ceb9; }
-.intro { padding-block:34px 48px; border-top:1px solid var(--rule); display:grid; gap:24px; }
-.intro p { margin:0; font-size:clamp(21px,2.5vw,30px); line-height:1.45; letter-spacing:-.025em; max-width:900px; }
-.intro .audience { color:var(--copy); font-size:14px; letter-spacing:0; max-width:350px; }
-.section { padding-block:52px; border-top:1px solid var(--rule); scroll-margin-top:0; }
-h2 { font-size:clamp(32px,4.1vw,50px); line-height:1.06; letter-spacing:-.045em; margin:0; font-weight:800; text-wrap:balance; }
-.section-intro { color:var(--copy); max-width:610px; margin:16px 0 32px; }
-.service { display:grid; gap:14px; padding:28px 0; border-top:1px solid var(--rule); }
-h3 { font-size:24px; line-height:1.2; letter-spacing:-.03em; margin:0; }
-.service p { margin:0; color:var(--copy); max-width:630px; }
-.example { margin-top:15px!important; font-size:14px; }
-.example strong { display:block; color:var(--brass); font:500 11px/1.7 'Geist Mono',monospace; margin-bottom:4px; }
+.button.ghost { background:transparent; color:var(--green); box-shadow:inset 0 0 0 1.5px var(--green); }
+.text-link { font-size:14px; font-weight:600; padding-block:12px; display:inline-block; }
+.mono-label { margin:0 0 10px; font:600 11.5px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--brass); }
+.fixes-for { margin-top:40px; padding-top:20px; border-top:1px solid var(--rule); }
+.fixes-for ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.fixes-for a { display:inline-flex; align-items:center; min-height:44px; padding:8px 15px; border:1px solid var(--rule-strong); border-radius:30px; font-size:14px; font-weight:500; text-decoration:none; }
+.fixes-for a:hover { border-color:var(--green); color:var(--green); }
+
+/* placeholder markers: loud on purpose, so nothing unconfirmed goes live unnoticed */
+.ph { display:inline-block; padding:3px 9px; border:1.5px dashed #b4361e; border-radius:6px; background:#fbe6c8; color:#8c2a14; font:600 11px/1.5 'Geist Mono',ui-monospace,monospace; letter-spacing:.04em; text-transform:uppercase; }
+.ph-row { margin:10px 0 14px; }
+
+/* the offer: the one filled panel in the hero, the same pine as the contact panel */
+.offer-card { background:#23402b; color:#f0e8d6; border-radius:16px; padding:clamp(24px,3vw,34px); box-shadow:0 22px 44px rgba(34,28,16,.16); }
+.offer-card h2 { font-size:clamp(30px,3.4vw,40px); letter-spacing:-.045em; line-height:1.05; font-weight:800; }
+.price { margin:16px 0 0; display:flex; flex-direction:column; gap:6px; }
+.amt { white-space:nowrap; font-size:clamp(32px,3.5vw,46px); font-weight:800; letter-spacing:-.05em; line-height:1; color:#fff; }
+.terms { font:500 13px/1.4 'Geist Mono',ui-monospace,monospace; color:#d8b07a; }
+.scope { font-weight:600; margin:6px 0 0; }
+.list-title { margin:18px 0 10px; font:600 11.5px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:#d8b07a; }
+.ticks { list-style:none; padding:0; margin:0 0 16px; display:grid; gap:9px; }
+.ticks li { position:relative; padding-left:28px; }
+.ticks li::before { content:''; position:absolute; left:2px; top:7px; width:12px; height:7px; border-left:2px solid #d8b07a; border-bottom:2px solid #d8b07a; transform:rotate(-45deg); }
+.not { font-size:14px; color:#c2ceb9; margin:0 0 20px; }
+.not b { color:#f0e8d6; font-weight:600; }
+.offer-card .button { background:#ece2cb; color:#23402b; width:100%; }
+.offer-card :focus-visible { outline-color:#d8b07a; }
+
+.plan-card { margin-top:14px; padding:22px 24px; background:var(--raised); border-radius:14px; border:1.5px dashed var(--green); }
+.plan-card h3 { font-size:22px; letter-spacing:-.03em; }
+.plan-card p { color:var(--copy); font-size:15px; margin:8px 0; }
+.plan-card .button { min-height:44px; padding:10px 18px; margin-top:6px; }
+
+.k-subnav .wrap { display:flex; }
+.section { padding-block:56px; border-top:1px solid var(--rule); }
+h2 { font-size:clamp(32px,4.1vw,50px); line-height:1.06; letter-spacing:-.045em; font-weight:800; }
+.section-intro { color:var(--copy); max-width:620px; margin:14px 0 32px; }
+
+/* the three music jobs: ruled rows rather than a row of identical cards */
+.jobs { list-style:none; margin:0; padding:0; border-bottom:1px solid var(--rule); }
+.job { display:grid; gap:10px; padding:28px 0; border-top:1px solid var(--rule); }
+.job .mono-label { margin:0; }
+.job h3 { font-size:clamp(22px,2.4vw,28px); letter-spacing:-.035em; }
+.job p { margin:0; color:var(--copy); max-width:640px; }
+.outside { margin-top:36px; display:grid; gap:6px 40px; padding:24px; background:var(--raised); border-radius:14px; scroll-margin-top:120px; }
+.outside h3 { font-size:22px; letter-spacing:-.03em; }
+.outside p { margin:0; color:var(--copy); max-width:640px; }
+
+/* what you can check today */
+.proof-grid { display:grid; gap:18px; }
+.proof-grid article { padding:24px; border-radius:14px; background:var(--raised); }
+.proof-grid h3 { font-size:22px; letter-spacing:-.03em; margin-bottom:8px; }
+.proof-grid p { color:var(--copy); margin:0 0 12px; }
+.proof-side { display:grid; gap:18px; align-content:start; }
+.proof-grid .badge { display:inline-block; margin:0 0 14px; padding:4px 10px; border-radius:6px; background:#23402b; color:#d8b07a; font:600 11px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.06em; text-transform:uppercase; }
+html[data-theme="dark"] .proof-grid .badge:not(.alt) { background:#2d4a34; }
+.proof-grid .badge.alt { background:#d8b07a; color:#3b2a0c; }
+.sample dl { margin:0; }
+.sample dl div { display:grid; gap:2px 20px; padding:12px 0; border-top:1px solid var(--rule); }
+.sample dt { font:600 11.5px/1.6 'Geist Mono',ui-monospace,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--brass); }
+.sample dd { margin:0; color:var(--copy); }
+.stage .text-link { padding-block:6px; }
+
 .process { list-style:none; padding:0; margin:34px 0 0; display:grid; gap:28px; counter-reset:step; }
 .process li { counter-increment:step; border-top:2px solid var(--green); padding-top:18px; }
-.process li::before { content:'0' counter(step); display:block; font:500 12px 'Geist Mono',monospace; color:var(--brass); margin-bottom:18px; }
+.process li::before { content:'0' counter(step); display:block; font:500 12px 'Geist Mono',ui-monospace,monospace; color:var(--brass); margin-bottom:18px; }
 .process h3 { font-size:20px; }
 .process p { color:var(--copy); font-size:15px; margin:12px 0 0; }
 .practical { margin-top:32px; padding:24px; background:var(--raised); border-radius:10px; }
 .practical p { margin:8px 0 0; color:var(--copy); max-width:850px; font-size:15px; }
-.bio { display:grid; gap:24px; }
-.bio p { color:var(--copy); max-width:650px; margin:0 0 16px; }
-.bio .name { font-size:23px; color:var(--ink); line-height:1.3; font-weight:600; letter-spacing:-.02em; }
+
+.two { display:grid; gap:30px; }
+.faq { margin:0; }
+.faq div { padding:20px 0; border-top:1px solid var(--rule); }
+.faq div:first-child { padding-top:0; border-top:0; }
+.faq dt { font-weight:700; font-size:18px; letter-spacing:-.02em; }
+.faq dd { margin:6px 0 0; color:var(--copy); max-width:680px; }
+.about-body .name { font-size:23px; color:var(--ink); line-height:1.3; font-weight:600; letter-spacing:-.02em; margin:0 0 14px; }
+.about-body p { color:var(--copy); max-width:650px; margin:0 0 16px; }
+
 .contact { margin-block:20px 64px; padding:clamp(26px,5vw,56px); background:#23402b; color:#f0e8d6; border-radius:14px; scroll-margin-top:0; }
 .contact h2 { max-width:690px; }
 .contact > p, .contact noscript p { max-width:590px; color:#c2ceb9; }
 .contact .button { background:#ece2cb; color:#23402b; }
 .contact noscript { display:block; }
-.contact .address { display:block; margin-top:18px; font:400 14px/1.6 'Geist Mono',monospace; color:#d8b07a; }
+.contact .address { display:block; margin-top:18px; font:400 14px/1.6 'Geist Mono',ui-monospace,monospace; color:#d8b07a; }
 .contact .note { margin-bottom:0; font-size:13px; }
 .contact a:focus-visible { outline-color:#d8b07a; }
 
@@ -116,8 +183,7 @@ html:not(.cf-js) .cf { display:none; }
    as its tallest state and choosing a different need never moves the fields below it. */
 .cf-slot { display:grid; }
 .cf-slot > * { grid-area:1/1; min-width:0; visibility:hidden; }
-.cf[data-need="automation"] [data-for="automation"], .cf[data-need="operations"] [data-for="operations"], .cf[data-need="ai"] [data-for="ai"],
-.cf[data-need="concierge"] [data-for="concierge"], .cf[data-need="unsure"] [data-for="unsure"] { visibility:visible; }
+.cf[data-need="fix"] [data-for="fix"], .cf[data-need="plan"] [data-for="plan"], .cf[data-need="outside"] [data-for="outside"], .cf[data-need="unsure"] [data-for="unsure"] { visibility:visible; }
 .cf-note { align-self:start; padding:2px 0 2px 16px; border-left:2px solid var(--tan); color:var(--mute); font-size:15px; line-height:1.5; }
 .cf-note p { margin:0; }
 .cf-note p + p { margin-top:10px; }
@@ -176,7 +242,6 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
 .cf-done .cf-fine { font-size:14px; }
 .cf-done .cf-alt { margin-top:8px; }
 @media(max-width:349px) { .cf-status { min-height:88px; } }
-@media(max-width:559px) and (min-width:350px) { .cf-handoff .chips { display:grid; grid-template-columns:1fr 1fr; } .cf-handoff .chip span { flex:1; padding-right:10px; } }
 @media(min-width:560px) { .cf-who { grid-template-columns:1fr 1fr; } .cf-who .wide { grid-column:1/-1; } .cf-send { flex:0 0 auto; min-width:190px; } .cf-alt { flex:0 0 auto; } .cf-status { min-height:44px; } .cf-subject { -webkit-line-clamp:2; line-clamp:2; height:42px; } }
 @media(min-width:1000px) {
   .cf { grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr); column-gap:clamp(36px,4.4vw,60px); align-items:start; }
@@ -187,31 +252,10 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
   .cf-paper { height:clamp(340px,calc(100vh - 250px),540px); }
 }
 @media(forced-colors:active) { .chip input:checked + span { forced-color-adjust:none; background:Highlight; border-color:Highlight; color:HighlightText; } }
-/* The concierge is the new offer, so it gets the one filled panel on the page: pine, the same
-   green as the consulting cards elsewhere on the site, in both themes. */
-.concierge { --c-ink:#f0e8d6; --c-copy:#c2ceb9; --c-accent:#d8b07a; background:#23402b; color:var(--c-ink); border-radius:16px; padding:clamp(24px,4.5vw,48px); display:grid; gap:28px;
-  box-shadow:0 18px 44px rgba(34,28,16,.18); }
-.concierge .status { display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px; margin:0 0 16px; font:600 11px/1.3 'Geist Mono',monospace; letter-spacing:.13em; text-transform:uppercase; color:var(--c-accent); }
-.concierge .status b { display:inline-flex; align-items:center; gap:7px; padding:6px 11px 6px 9px; border-radius:30px; background:var(--c-accent); color:#23402b; font-weight:700; }
-.concierge .status b::before { content:''; width:6px; height:6px; border-radius:50%; background:currentColor; animation:ks-pulse 2.4s ease-in-out infinite; }
-.concierge h2 { color:var(--c-ink); }
-.concierge h2 em { font-style:normal; color:var(--c-accent); }
-.concierge > div:first-child > p { color:var(--c-copy); max-width:560px; margin:16px 0 0; }
-.concierge > div:first-child > p strong { color:var(--c-ink); font-weight:600; }
-.concierge .ask { background:var(--raised); color:var(--ink); border-radius:12px; padding:22px; align-self:start; }
-.concierge .ask p { color:var(--copy); max-width:560px; margin:16px 0 0; }
-.k-subnav .new { margin-left:7px; padding:3px 7px; border-radius:30px; background:var(--green); color:var(--paper); font:700 9.5px/1 'Geist Mono',monospace; letter-spacing:.1em; text-transform:uppercase; vertical-align:1px; }
-.concierge .ask strong { display:block; font-size:17px; letter-spacing:-.015em; }
-.concierge .ask .hint { font-size:13px; margin:6px 0 14px; }
-.concierge .picks { display:flex; flex-wrap:wrap; gap:8px; }
-.concierge .ask-go { display:flex; flex-wrap:wrap; align-items:center; gap:4px 20px; margin-top:18px; }
-.concierge .ask-go .text-link { display:inline-flex; align-items:center; min-height:44px; }
-.concierge .fine { font-size:13px; margin-top:12px; }
-.process.three { margin-top:44px; }
-.fix-title { margin:52px 0 22px; font-size:28px; letter-spacing:-.035em; }
-@media(min-width:900px) { .concierge { grid-template-columns:1.15fr 1fr; gap:56px; align-items:center; } }
-@media(min-width:700px) { .process { grid-template-columns:repeat(2,1fr); } .process.three { grid-template-columns:repeat(3,1fr); } .service { grid-template-columns:1fr 1.5fr; gap:48px; } .bio { grid-template-columns:1fr 1.5fr; gap:48px; } }
-@media(min-width:1000px) { .hero { padding-top:54px; } .hero-grid { grid-template-columns:minmax(0,1.85fr) minmax(275px,1fr); gap:60px; } .intro { grid-template-columns:2fr 1fr; align-items:center; gap:70px; } .process { grid-template-columns:repeat(4,1fr); } .process.three { grid-template-columns:repeat(3,1fr); } }
+
+@media(min-width:700px) { .process { grid-template-columns:repeat(2,1fr); } .job { grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); gap:6px 48px; } .job h3, .job .mono-label { grid-column:1; } .job p:last-child { grid-column:2; grid-row:1 / span 2; }
+  .sample dl div { grid-template-columns:170px 1fr; } .two { grid-template-columns:1fr 1.4fr; gap:48px; } .outside { grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); align-items:baseline; } }
+@media(min-width:900px) { .hero { padding-top:54px; } .hero-grid { grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr); gap:56px; } .hero-copy { position:sticky; top:96px; } .proof-grid { grid-template-columns:1.25fr 1fr; } .process { grid-template-columns:repeat(4,1fr); } }
 @media(max-width:400px) { .identity span { font-size:11px; } .button { padding-inline:19px; } }
 </style>
 </head>
@@ -222,114 +266,154 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
 <div class="wrap">
   <section class="hero" aria-labelledby="hero-title">
     <p class="k-seclabel"><span class="k-num">01</span><span style="view-transition-name:sec-consulting">Consulting</span></p>
-    <div class="identity"><strong>KiteSink Consulting</strong><span>By Truman Kitos-Lindsey</span></div>
+    <div class="identity"><strong>KiteSink Consulting</strong><span>By Truman Kitos-Lindsey · Nashville, TN</span></div>
     <div class="hero-grid">
-      <div>
-        <h1 id="hero-title">Better systems behind the music.</h1>
-        <p class="lead">Workflow automation, operations improvements and practical AI for music teams.</p>
-        <div class="actions"><a class="button" href="#contact">Tell me what’s slowing you down</a><a class="text-link" href="#services">Explore the work</a></div>
+      <div class="hero-copy">
+        <h1 id="hero-title">Stop chasing files and next steps.</h1>
+        <p class="lead">I fix the handoffs and repetitive admin around releases, royalties and shows for Nashville labels, managers, publishers and venues. One workflow at a time, in the tools you already use, handed back with an owner and instructions.</p>
+        <div class="actions"><a class="button" href="#contact">Tell me which workflow keeps getting stuck</a><a class="text-link" href="#contact" data-need="plan">Get a free one-page plan</a></div>
+        <div class="fixes-for">
+          <p class="mono-label">Fixes for</p>
+          <ul>
+            <li><a href="#job-release">Release delivery</a></li>
+            <li><a href="#job-royalty">Royalty spreadsheets</a></li>
+            <li><a href="#job-settlement">Show settlement</a></li>
+            <li><a href="#outside">Outside music: same offer</a></li>
+          </ul>
+        </div>
       </div>
-      <aside class="signal" aria-label="Example of a focused music workflow">
-        <p class="signal-heading">A clearer path from intake to handoff</p>
-        <ol class="signal-flow">
-          <li><strong>Bring the inputs together</strong><span>Files, forms and spreadsheets</span></li>
-          <li><strong>Check what needs attention</strong><span>Missing details and human review</span></li>
-          <li><strong>Keep the work moving</strong><span>A clear next step and an owner</span></li>
-        </ol>
-        <p class="signal-note">An example workflow. Your team’s needs shape the project.</p>
-      </aside>
+      <div>
+        <aside class="offer-card" id="offer" aria-labelledby="offer-title">
+          <h2 id="offer-title">One Workflow Fix</h2>
+          <p class="price"><span class="amt">$1,500 to $2,500</span><span class="terms">fixed fee · 2 to 3 weeks</span></p>
+          <!-- PLACEHOLDER: price range and timeline are not confirmed. Truman to confirm before this goes live. -->
+          <p class="ph-row"><span class="ph">Placeholder price · Truman to confirm</span></p>
+          <p class="scope">One recurring workflow, one team, up to two of your existing tools.</p>
+          <p class="list-title">You get</p>
+          <ul class="ticks">
+            <li>A one-page map of how the workflow runs today</li>
+            <li>The working fix, tested on your real files, messy ones included</li>
+            <li>Plain-language instructions and a named owner on your side</li>
+            <!-- PLACEHOLDER: "14 days of fixes" is not confirmed (also in the process steps and the FAQ). -->
+            <li>A handover call, then 14 days of fixes</li>
+          </ul>
+          <!-- PLACEHOLDER: the not-included list is not confirmed. -->
+          <p class="not"><b>Not included:</b> data migrations, custom apps and ongoing support. Bigger work gets a fixed quote after a written scope.</p>
+          <a class="button" href="#contact" data-need="fix">Start with one workflow</a>
+        </aside>
+        <div class="plan-card" id="plan">
+          <h3>A free one-page written plan</h3>
+          <p>Describe the workflow in a few sentences. I send back one page: where the time goes, what to try first and what to leave alone. No call needed, and no cost.</p>
+          <p><b>How to ask:</b> use the form at the end of this page, with “Free one-page plan” chosen.</p>
+          <a class="button ghost" href="#contact" data-need="plan">Ask for the free plan</a>
+        </div>
+      </div>
     </div>
   </section>
 </div>
-<nav class="k-subnav" aria-label="On this page"><div class="wrap" style="display:flex">
-  <a href="#services">Services</a><a href="#process">How a project runs</a><a href="#concierge">AI concierge<span class="new">New</span></a><a href="#who">Who you work with</a><a href="#contact">Contact</a>
+<nav class="k-subnav" aria-label="On this page"><div class="wrap">
+  <a href="#work">The work</a><a href="#offer">One Workflow Fix</a><a href="#plan">Free plan</a><a href="#proof">What you can check</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
 </div></nav>
 <div class="wrap">
-  <div class="intro" style="border-top:0">
-    <p>I help music businesses untangle repetitive work and awkward handoffs, improve their operations, and build practical tools around their data and process bottlenecks.</p>
-    <p class="audience">For labels, artist teams, music companies and independent businesses whose tools haven’t quite caught up with the work.</p>
-  </div>
-  <section id="services" class="section" aria-labelledby="services-title">
-    <h2 id="services-title">Make the everyday work easier.</h2>
-    <p class="section-intro">Start with the task that keeps getting stuck. The answer might be an automation, a simpler process or a tool that makes messy information useful.</p>
-    <article class="service">
-      <h3>Workflow automation</h3>
-      <div><p>Connect the steps between your existing tools: repeated data entry, file handling, intake and task routing. Give the routine work a reliable path, with exceptions brought back to a person.</p><p class="example"><strong>Possible project</strong>Turn release asset intake into an organized checklist that flags missing files and routes the next task to the right person.</p></div>
-    </article>
-    <article class="service">
-      <h3>Operations improvements</h3>
-      <div><p>Find where work slows down, clarify who owns the next step and simplify processes that have grown around the gaps. Make handoffs easier to follow and maintain.</p><p class="example"><strong>Possible project</strong>Map a campaign handoff across a music team, then build one shared view of responsibilities, status and outstanding decisions.</p></div>
-    </article>
-    <article class="service">
-      <h3>AI and data solutions</h3>
-      <div><p>Make information easier to extract, classify, search and report on. Use AI where it helps, with human checks for uncertain results and decisions that need context.</p><p class="example"><strong>Possible project</strong>Extract key details from incoming documents into a review queue, or make an internal knowledge collection searchable with links back to its sources.</p></div>
-    </article>
+  <section id="work" class="section" aria-labelledby="work-title">
+    <h2 id="work-title">Work I fix for music teams</h2>
+    <p class="section-intro">Three examples from music operations. If your stuck job isn’t here, describe it in the form and I’ll say whether it fits.</p>
+    <ul class="jobs">
+      <li class="job" id="job-release">
+        <h3>Release delivery without the email chase</h3>
+        <p class="mono-label">Files · metadata · ISRCs · credits</p>
+        <p>Artwork arrives in one thread, credits in another, and nobody is sure what’s missing before the distributor deadline. One intake form and one checklist show what’s in, what’s missing and who follows up. It is tested with a missing file and a late date change before it goes live.</p>
+      </li>
+      <li class="job" id="job-royalty">
+        <h3>Royalty spreadsheets you can read</h3>
+        <p class="mono-label">Statements · CSV exports · splits</p>
+        <p>Statements arrive as exports in different layouts, and someone retypes them into one sheet every period. One repeatable step combines them into a report by song, payee and period, and flags the lines that don’t match for a person to check.</p>
+      </li>
+      <li class="job" id="job-settlement">
+        <h3>Show settlement without the rebuild</h3>
+        <p class="mono-label">Ticket reports · deal terms · expenses</p>
+        <p>Ticket counts, the deal terms and the night’s expenses sit in different places when it’s time to settle. One sheet pulls them into a settlement draft that the venue or promoter and the artist’s team can both check and approve.</p>
+      </li>
+    </ul>
+    <div class="outside" id="outside">
+      <h3>Outside music: the same offer for any small team</h3>
+      <p>The same fix works for any team with a workflow that keeps getting stuck: intake, scheduling, paperwork, follow-ups. Same price, same timeline, same handover. Describe the work and I’ll tell you plainly whether I’m the right fit.</p>
+    </div>
   </section>
-  <section id="process" class="section" aria-labelledby="process-title">
-    <h2 id="process-title">A focused project, built around your team.</h2>
-    <ol class="process">
-      <li><h3>Understand the workflow</h3><p>Walk through the real steps, the tools you use and the places people have to work around them.</p></li>
-      <li><h3>Agree on the scope</h3><p>Choose a useful starting point. Define what the project includes and how we’ll check that it works.</p></li>
-      <li><h3>Build and test</h3><p>Try it against realistic cases, including missing information, failed steps and the exceptions people actually face.</p></li>
-      <li><h3>Document and hand over</h3><p>Leave clear instructions, ownership and a practical way for your team to use and maintain the result.</p></li>
-    </ol>
-    <div class="practical"><strong>Know what you’re taking on.</strong><p>We’ll make any recurring software costs, data access requirements and maintenance responsibilities clear before choosing a solution. Ongoing support, if needed, is something we agree on explicitly.</p></div>
-  </section>
-  <!-- AI concierge: the new offer. It is the music-team consulting above, widened to any industry. -->
-  <section id="concierge" class="section" aria-labelledby="concierge-title">
-    <div class="concierge">
-      <div>
-        <p class="status"><b>New</b><span>The music-team work, expanded</span></p>
-        <h2 id="concierge-title">The AI concierge, for <em>any industry.</em></h2>
-        <p>A one-time or ongoing role. I learn your industry, watch how the work actually gets done, in person or over Zoom, and then build ways to make it faster.</p>
-        <p><strong>It is the expanded version of the music-team work above.</strong> The method is the same. It is now open to any business with work that keeps getting stuck.</p>
-      </div>
-      <div class="ask">
-        <strong id="picks-label">What would you want handed off?</strong>
-        <p class="hint">Pick any that fit. Your answer goes into the form below and tells me where to start.</p>
-        <div class="picks" id="picks" role="group" aria-labelledby="picks-label">
-          <button class="k-tog" type="button" aria-pressed="false">Inbox and follow-ups</button>
-          <button class="k-tog" type="button" aria-pressed="false">Scheduling</button>
-          <button class="k-tog" type="button" aria-pressed="false">Research and summaries</button>
-          <button class="k-tog" type="button" aria-pressed="false">Paperwork and forms</button>
-          <button class="k-tog" type="button" aria-pressed="false">Keeping notes organised</button>
-          <button class="k-tog" type="button" aria-pressed="false">Something else</button>
-        </div>
-        <div class="ask-go"><a class="button" id="concierge-go" href="#contact">Tell me what you’d hand off</a><a class="text-link" id="concierge-mail" href="mailto:hello@kitesink.com?subject=AI%20concierge%20%E2%80%94%20what%20I%E2%80%99d%20hand%20off">or email me</a></div>
-        <p class="fine">The button takes your picks to the form at the end of this page. Nothing is sent until you press Send.</p>
+
+  <section id="proof" class="section" aria-labelledby="proof-title">
+    <h2 id="proof-title">What you can check today</h2>
+    <p class="section-intro">There are no client results on this page yet. Here is what you can look at instead.</p>
+    <div class="proof-grid">
+      <article class="sample">
+        <p class="badge alt">Sample review · invented example, not a client</p>
+        <h3>Release delivery at a small label</h3>
+        <dl>
+          <div><dt>Today</dt><dd>Assets come in by email and shared folders. The release checklist lives in one person’s head.</dd></div>
+          <div><dt>Where the time goes</dt><dd>Chasing missing credits and artwork. Copying metadata from the label copy sheet into the distributor form by hand. Checking artwork specs by eye.</dd></div>
+          <div><dt>Try first</dt><dd>One intake form that feeds one checklist, with a reminder to whoever owns each missing item.</dd></div>
+          <div><dt>Leave alone</dt><dd>Final sign-off on credits stays with a person.</dd></div>
+          <div><dt>Running cost</dt><dd>Uses the label’s existing form and spreadsheet tools.</dd></div>
+        </dl>
+      </article>
+      <div class="proof-side">
+        <article class="stage">
+          <p class="badge">Prototype · not a client project</p>
+          <h3>Stage First</h3>
+          <p>The business side of a live show, built on my own time. The staffing side finds, books and pays players. It is a working web app in a staging beta, running on demo data. The closeout side, which turns the night’s ticket reports into one approved report, is at the design stage.</p>
+          <a class="text-link" href="/stage-first">Read about Stage First</a>
+        </article>
+        <article class="pilot">
+          <h3>Two pilot places</h3>
+          <p>I’m taking two pilot clients at a discounted fee. In return we write up a dated before-and-after together, and I publish it only with your written permission.</p>
+          <!-- PLACEHOLDER: the pilot discount is not confirmed. -->
+          <p class="ph-row" style="margin-bottom:0"><span class="ph">Discount · Truman to confirm</span></p>
+        </article>
       </div>
     </div>
+  </section>
 
-    <ol class="process three" aria-label="How the concierge works">
-      <li><h3>Learn</h3><p>Your industry, your tools, and the work as you do it today.</p></li>
-      <li><h3>Observe</h3><p>I sit in on the real thing, in person or on a call, and see where the time goes.</p></li>
-      <li><h3>Improve</h3><p>We choose what to fix first, and I build the fix.</p></li>
+  <section id="process" class="section" aria-labelledby="process-title">
+    <h2 id="process-title">How a fix runs</h2>
+    <ol class="process">
+      <li><h3>Map it</h3><p>Walk through the real steps, tools and workarounds. You get the one-page map.</p></li>
+      <li><h3>Agree the scope</h3><p>What’s in, what’s out, and how we’ll check that it works.</p></li>
+      <li><h3>Build and test</h3><p>On your real files, including missing information and failed steps.</p></li>
+      <li><h3>Hand over</h3><p>Instructions, an owner on your side, and 14 days of fixes.</p></li>
     </ol>
+    <div class="practical"><strong>Know what you’re taking on.</strong>
+      <p>Recurring software costs, data access and maintenance responsibilities are made clear before we choose a solution. Ongoing support, if you need it, is agreed explicitly.</p>
+      <p>Where the rules are fixed, ordinary code does the job and gives the same answer every time. AI is used for reading, sorting or drafting, and a person checks what matters.</p>
+    </div>
+  </section>
 
-    <h3 class="fix-title">What the fix can be</h3>
-    <article class="service">
-      <h3>AI automation</h3>
-      <div><p>A model does the reading, sorting or drafting, and a person checks what matters.</p></div>
-    </article>
-    <article class="service">
-      <h3>Deterministic programs</h3>
-      <div><p>Where the rules are fixed, ordinary code does the job and gives the same answer every time.</p></div>
-    </article>
-    <article class="service">
-      <h3>Custom software</h3>
-      <div><p>Built for your team and maintained by me. It costs more, and there is a recurring cost to keep it running and up to date.</p></div>
-    </article>
-    <div class="practical"><strong>One-time or ongoing.</strong><p>One-time: learn, observe, fix what we agreed, hand it over. Ongoing: I stay on, keep watching the work and keep improving it. Prices aren’t published yet; we would agree the cost before any work starts.</p></div>
+  <section id="faq" class="section two" aria-labelledby="faq-title">
+    <h2 id="faq-title">Common questions</h2>
+    <dl class="faq">
+      <div><dt>Does it touch unreleased audio or private data?</dt><dd>No audio. I work with metadata, spreadsheets and text unless you approve otherwise in writing. You give access through your own accounts and can remove it at any time. Before I build, I list what the fix reads and writes.</dd></div>
+      <div><dt>Who owns what?</dt><dd>You do. The fix runs in your accounts and tools. The instructions, templates and any code are yours to keep, change or hand to someone else.</dd></div>
+      <div><dt>What does it cost to run each month?</dt><dd>It depends on the fix, and you see the number before we choose one. Where a fix can use tools you already pay for, it does. If it needs a paid service or an AI model, the monthly cost and who pays it are in the written scope.</dd></div>
+      <div><dt>What happens after handover?</dt><dd>You get 14 days of fixes. After that your team runs it from the instructions, or we agree ongoing support in writing.</dd></div>
+      <div><dt>Remote or in person?</dt><dd>Either. I’m in Nashville and can meet there, or we work over a call.</dd></div>
+    </dl>
   </section>
-  <section id="who" class="section bio" aria-labelledby="bio-title">
-    <h2 id="bio-title">Music context.<br>Hands-on building.</h2>
-    <div><p class="name">I’m Truman Kitos-Lindsey.</p><p>I’m an independent consultant bringing together music operations and hands-on data and software work. I’m interested in the practical details: how information comes in, where it gets stuck and what would make the next step easier.</p><p>You work directly with me, from the first workflow conversation through the build and handover.</p><a class="text-link" href="/library#current">Explore my independent projects</a></div>
+
+  <section id="who" class="section two about-body" aria-labelledby="about-title">
+    <h2 id="about-title">Who does the work</h2>
+    <div>
+      <p class="name">I’m Truman Kitos-Lindsey.</p>
+      <p>I’m based in Nashville, with a background in music operations and hands-on data and software work. I build my own projects too: Stage First for live shows, a training app, and this site.</p>
+      <!-- PLACEHOLDER: "one consulting project at a time" is not confirmed. -->
+      <p>I take one consulting project at a time, so the person on the call is the person who builds it.</p>
+      <a class="text-link" href="/library#current">See my independent projects</a>
+    </div>
   </section>
+
   <section id="contact" class="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">Tell me what’s slowing you down.</h2>
-    <p>A few sentences are enough to start: what your team does, the problem you’re running into and the tools you use. You don’t need a finished brief.</p>
+    <h2 id="contact-title">Tell me which workflow keeps getting stuck.</h2>
+    <p>A few sentences are enough: what your team does, the job that keeps getting stuck and the tools you use. You don’t need a finished brief.</p>
     <noscript>
-      <a class="button" href="mailto:hello@kitesink.com?subject=KiteSink%20Consulting%20inquiry&amp;body=My%20team%3A%0D%0A%0D%0AWhat%E2%80%99s%20slowing%20us%20down%3A%0D%0A%0D%0ATools%20we%20use%3A%0D%0A">Email Truman Kitos-Lindsey</a>
+      <a class="button" href="mailto:hello@kitesink.com?subject=KiteSink%20Consulting%20inquiry&amp;body=My%20team%3A%0D%0A%0D%0AWhat%20keeps%20getting%20stuck%3A%0D%0A%0D%0ATools%20we%20use%3A%0D%0A">Email Truman Kitos-Lindsey</a>
       <a class="address" href="mailto:hello@kitesink.com">hello@kitesink.com</a>
       <p class="note">Opens your email app. Prefer webmail? Use the address above.</p>
     </noscript>
@@ -338,41 +422,30 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
         <div class="cf-need">
           <fieldset>
             <legend class="cf-q">What do you need?</legend>
+            <!-- PLACEHOLDER: these four need choices are new and not confirmed by Truman. -->
             <div class="chips">
-              <label class="chip"><input type="radio" name="need" value="automation"><span>Workflow automation</span></label>
-              <label class="chip"><input type="radio" name="need" value="operations"><span>Operations improvements</span></label>
-              <label class="chip"><input type="radio" name="need" value="ai"><span>AI and data</span></label>
-              <label class="chip"><input type="radio" name="need" value="concierge"><span>AI concierge</span></label>
+              <label class="chip"><input type="radio" name="need" value="fix"><span>One Workflow Fix</span></label>
+              <label class="chip"><input type="radio" name="need" value="plan"><span>Free one-page plan</span></label>
+              <label class="chip"><input type="radio" name="need" value="outside"><span>Outside music</span></label>
               <label class="chip"><input type="radio" name="need" value="unsure" checked><span>Not sure yet</span></label>
             </div>
           </fieldset>
           <div class="cf-slot">
-            <div class="cf-note" data-for="automation"><p>Connect the steps between your existing tools: repeated data entry, file handling, intake and task routing.</p><p><b>Possible project</b>Turn release asset intake into an organized checklist that flags missing files and routes the next task to the right person.</p></div>
-            <div class="cf-note" data-for="operations"><p>Find where work slows down, clarify who owns the next step and simplify processes that have grown around the gaps.</p><p><b>Possible project</b>Map a campaign handoff across a music team, then build one shared view of responsibilities, status and outstanding decisions.</p></div>
-            <div class="cf-note" data-for="ai"><p>Make information easier to extract, classify, search and report on.</p><p><b>Possible project</b>Extract key details from incoming documents into a review queue, or make an internal knowledge collection searchable with links back to its sources.</p></div>
-            <div class="cf-note" data-for="unsure"><p>That’s fine. Start with the task that keeps getting stuck.</p><p>The answer might be an automation, a simpler process or a tool that makes messy information useful.</p><p>Leave this as it is if nothing fits. The choice only tells me where to start.</p></div>
-            <fieldset class="cf-handoff" data-for="concierge">
-              <legend class="cf-sub">What would you want handed off? <span class="opt">Optional</span></legend>
-              <div class="chips">
-                <label class="chip"><input type="checkbox" name="handoff" value="Inbox and follow-ups"><span>Inbox and follow-ups</span></label>
-                <label class="chip"><input type="checkbox" name="handoff" value="Scheduling"><span>Scheduling</span></label>
-                <label class="chip"><input type="checkbox" name="handoff" value="Research and summaries"><span>Research and summaries</span></label>
-                <label class="chip"><input type="checkbox" name="handoff" value="Paperwork and forms"><span>Paperwork and forms</span></label>
-                <label class="chip"><input type="checkbox" name="handoff" value="Keeping notes organised"><span>Keeping notes organised</span></label>
-                <label class="chip"><input type="checkbox" name="handoff" value="Something else"><span>Something else</span></label>
-              </div>
-            </fieldset>
+            <div class="cf-note" data-for="fix"><p>One recurring workflow, one team, up to two of your existing tools.</p><p>Describe the job that keeps getting stuck and I’ll say whether it fits.</p></div>
+            <div class="cf-note" data-for="plan"><p>Describe the workflow in a few sentences. I send back one page: where the time goes, what to try first and what to leave alone.</p><p>No call needed, and no cost.</p></div>
+            <div class="cf-note" data-for="outside"><p>The same offer works for any small team with a workflow that keeps getting stuck: intake, scheduling, paperwork, follow-ups.</p><p>Describe the work and I’ll tell you plainly whether I’m the right fit.</p></div>
+            <div class="cf-note" data-for="unsure"><p>That’s fine. Start with the job that keeps getting stuck.</p><p>Leave this as it is if nothing fits. The choice only tells me where to start.</p></div>
           </div>
         </div>
         <div class="cf-field">
-          <label class="cf-q" for="cf-slow">What’s slowing you down?</label>
+          <label class="cf-q" for="cf-slow">What keeps getting stuck?</label>
           <textarea id="cf-slow" name="slow" rows="5" maxlength="4000" required aria-describedby="cf-slow-err cf-slow-hint" placeholder="For example: every release, someone copies the same details into three places, and files still go missing."></textarea>
           <p class="cf-msg"><span class="cf-err" id="cf-slow-err"></span><span class="cf-hint" id="cf-slow-hint">A few sentences is enough.</span></p>
         </div>
         <div class="cf-extras">
           <div class="cf-field">
-            <label class="cf-sub" for="cf-tools">Tools you use <span class="opt">Optional</span></label>
-            <input id="cf-tools" name="tools" type="text" maxlength="300" autocomplete="off" enterkeyhint="next" placeholder="Google Sheets, Dropbox, email">
+            <label class="cf-sub" for="cf-tools">Your tools <span class="opt">Optional</span></label>
+            <input id="cf-tools" name="tools" type="text" maxlength="300" autocomplete="off" enterkeyhint="next" placeholder="Sheets, Dropbox, email">
           </div>
           <fieldset>
             <legend class="cf-sub">Timing <span class="opt">Optional</span></legend>
@@ -446,15 +519,14 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
   var TO = "hello@kitesink.com", DRAFT = "ksConsultingDraft";
   var f = { slow: $("cf-slow"), tools: $("cf-tools"), name: $("cf-name"), team: $("cf-team"), email: $("cf-email") };
   var fields = $("cf-fields"), actions = $("cf-actions"), done = $("cf-done"), sendBtn = $("cf-send"), mailLink = $("cf-mailto"),
-      status = $("cf-status"), pre = $("cf-preview"), sheetTitle = $("cf-sheet-title"),
-      picks = $("picks"), pickMail = $("concierge-mail"), go = $("concierge-go");
+      status = $("cf-status"), pre = $("cf-preview"), sheetTitle = $("cf-sheet-title");
   var sending = false, shown = null, drawn = "";   // shown/drawn: what the sheet last showed, so only real changes are marked
 
   // ?need= preselects the need. ?via= records where the visitor came from; anything odd is ignored.
   var q = { need: "", via: "website" };
   try {
     var qs = new URLSearchParams(location.search), qNeed = (qs.get("need") || "").toLowerCase(), qVia = qs.get("via") || "";
-    if (/^(automation|operations|ai|concierge)$/.test(qNeed)) q.need = qNeed;
+    if (/^(fix|plan|outside)$/.test(qNeed)) q.need = qNeed;
     if (/^[A-Za-z0-9-]{1,40}$/.test(qVia)) q.via = qVia;
   } catch (e) {}
 
@@ -463,11 +535,10 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
   function clean(text) { return String(text).replace(/\r\n?/g, "\n").trim(); }
   function say(text, kind) { status.textContent = text; if (kind) status.setAttribute("data-kind", kind); else status.removeAttribute("data-kind"); }
 
-  // What the form says right now. Hand-off picks only count while "AI concierge" is the need.
+  // What the form says right now.
   function read() {
     var need = inputs("need", true)[0] || form.querySelector('input[name="need"][value="unsure"]'), timing = inputs("timing", true)[0];
     return { need: need.value, needLabel: label(need), timing: timing ? label(timing) : "",
-      handoff: need.value === "concierge" ? inputs("handoff", true).map(label) : [],
       slow: clean(f.slow.value), tools: clean(f.tools.value), name: clean(f.name.value), team: clean(f.team.value), email: clean(f.email.value) };
   }
 
@@ -476,8 +547,7 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
   function compose(s) {
     var rows = [["name", "Name", s.name], ["team", "Team/company", s.team], ["email", "Email", s.email], 0,
                 ["need", "What they need", s.needLabel], 0,
-                ["slow", "What is slowing them down", s.slow, true], 0];
-    if (s.handoff.length) rows.push(["handoff", "What they would hand off", s.handoff.join(", ")]);
+                ["slow", "What keeps getting stuck", s.slow, true], 0];
     rows.push(["tools", "Tools in use", s.tools], ["timing", "Timing", s.timing], 0, ["via", "Found via", q.via]);
     var who = s.name || s.team;
     return { rows: rows, subject: "KiteSink Consulting: " + s.needLabel + (who ? " from " + who : ""),
@@ -510,20 +580,11 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
     if (bottom > box.scrollTop + box.clientHeight) box.scrollTop = bottom - box.clientHeight + 14;
   }
 
-  // The concierge section's pick buttons mirror the form's hand-off boxes, so the two never disagree.
-  function syncPicks() {
-    if (!picks) return;
-    var chosen = inputs("handoff", true).map(label);
-    [].forEach.call(picks.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", chosen.indexOf(b.textContent) > -1 ? "true" : "false"); });
-    if (pickMail) pickMail.href = "mailto:" + TO + "?subject=" + encodeURIComponent("AI concierge — what I’d hand off") +
-      (chosen.length ? "&body=" + encodeURIComponent("I’d want handed off: " + chosen.join(", ") + ".\r\n\r\nA bit more about what I do:\r\n") : "");
-  }
-
   // The draft lives in this tab only, so a refresh does not lose what was typed.
   function saveDraft(s) {
     var timing = inputs("timing", true)[0];
     try {
-      sessionStorage.setItem(DRAFT, JSON.stringify({ need: s.need, asked: q.need, timing: timing ? timing.value : "", handoff: inputs("handoff", true).map(label),
+      sessionStorage.setItem(DRAFT, JSON.stringify({ need: s.need, asked: q.need, timing: timing ? timing.value : "",
         slow: f.slow.value, tools: f.tools.value, name: f.name.value, team: f.team.value, email: f.email.value }));
     } catch (e) {}
   }
@@ -533,20 +594,18 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
     if (d && typeof d === "object") {
       Object.keys(f).forEach(function (k) { if (typeof d[k] === "string") f[k].value = d[k]; });
       inputs("timing").forEach(function (r) { r.checked = r.value === d.timing; });
-      inputs("handoff").forEach(function (c) { c.checked = Array.isArray(d.handoff) && d.handoff.indexOf(c.value) > -1; });
     } else d = {};
     // A link with a new ?need= beats the draft; reloading the same address does not.
     var need = q.need && q.need !== d.asked ? q.need : d.need || q.need;
     inputs("need").forEach(function (r) { if (r.value === need) r.checked = true; });
   }
 
-  // Redraw everything that follows from the form: the slot under the chips, the sheet, the email link, the picks, the draft.
+  // Redraw everything that follows from the form: the slot under the chips, the sheet, the email link, the draft.
   function update(keep) {
     var s = read(), m = compose(s);
     form.setAttribute("data-need", s.need);
     draw(m);
     mailLink.href = mailto(m);
-    syncPicks();
     if (keep !== false) saveDraft(s);
     return { state: s, mail: m };
   }
@@ -598,7 +657,7 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
     $("cf-done-email").textContent = now.state.email;
     fields.hidden = actions.hidden = true;
     done.hidden = false;
-    syncPicks(); say("");
+    say("");
     done.focus();
   }
   function again() {
@@ -645,27 +704,24 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
   });
   $("cf-again").addEventListener("click", function () { again(); inputs("need", true)[0].focus(); });
 
-  // AI concierge section: a pick ticks the same box here, and the button brings the visitor down with "AI concierge" chosen.
-  if (picks) picks.addEventListener("click", function (e) {
-    var b = e.target.closest("button"), box = b && inputs("handoff").filter(function (c) { return c.value === b.textContent; })[0];
-    if (!box) return;
-    if (!done.hidden) again();
-    box.checked = !box.checked;
-    update();
-  });
-  if (go) go.addEventListener("click", function (e) {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;   // let "open in a new tab" be
-    e.preventDefault();
-    if (!done.hidden) again();
-    form.querySelector('input[name="need"][value="concierge"]').checked = true;
-    update();
-    // go to #contact as the link would, then put the cursor in the first field still empty
-    if (location.hash !== "#contact") history.pushState(null, "", "#contact");
-    $("contact").scrollIntoView();
-    var next = [f.slow, f.tools, f.name, f.team, f.email].filter(function (x) { return !x.value.trim(); })[0] || sendBtn, at;
-    next.focus({ preventScroll: true });
-    at = next.getBoundingClientRect();
-    if (at.top < 130 || at.bottom > window.innerHeight - 90) next.scrollIntoView({ block: "center" });
+  // Buttons and links that name a need ("Start with one workflow", "Ask for the free plan") choose it in the form, then go to #contact
+  // and put the cursor in the first field still empty. With a modifier key, or without script, they are plain links to #contact.
+  [].forEach.call(document.querySelectorAll("a[data-need]"), function (a) {
+    a.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var box = form.querySelector('input[name="need"][value="' + a.getAttribute("data-need") + '"]');
+      if (!box) return;
+      e.preventDefault();
+      if (!done.hidden) again();
+      box.checked = true;
+      update();
+      if (location.hash !== "#contact") history.pushState(null, "", "#contact");
+      $("contact").scrollIntoView();
+      var next = [f.slow, f.tools, f.name, f.team, f.email].filter(function (x) { return !x.value.trim(); })[0] || sendBtn, at;
+      next.focus({ preventScroll: true });
+      at = next.getBoundingClientRect();
+      if (at.top < 130 || at.bottom > window.innerHeight - 90) next.scrollIntoView({ block: "center" });
+    });
   });
 
   restore();

@@ -1,53 +1,66 @@
 # KiteSink Consulting
 
-Independent consulting by Truman Kitos-Lindsey. Two offers: workflow, operations and AI work for music teams, and an AI concierge for any industry.
+Music operations consulting in Nashville, by Truman Kitos-Lindsey. I fix the handoffs and repetitive admin around releases, royalties and shows for Nashville labels, managers, publishers and venues. One workflow at a time, in the tools you already use, handed back with an owner and instructions. Remote or in person.
 
-## For music teams
+Stop chasing files and next steps.
 
-Workflow automation, operations improvements and practical AI for labels, artist teams, music companies and independent businesses whose tools have not caught up with the work.
+## The offer: One Workflow Fix
 
-- **Workflow automation.** Connect the steps between the tools a team already uses: repeated data entry, file handling, intake and task routing. Routine work gets a reliable path, and exceptions come back to a person. Example: release asset intake becomes a checklist that flags missing files and routes the next task to the right person.
-- **Operations improvements.** Find where work slows down, make clear who owns the next step, and simplify processes that have grown around the gaps. Example: map a campaign handoff across a team, then build one shared view of responsibilities, status and open decisions.
-- **AI and data solutions.** Make information easier to extract, classify, search and report on, with human checks for uncertain results. Example: pull key details from incoming documents into a review queue, or make an internal knowledge collection searchable with links back to its sources.
+- **Price:** $1,500 to $2,500, fixed fee. **Timeline:** 2 to 3 weeks. Placeholder price: Truman has not confirmed it yet.
+- **Scope:** one recurring workflow, one team, up to two of your existing tools.
+- **You get:** a one-page map of how the workflow runs today; the working fix, tested on your real files, messy ones included; plain-language instructions and a named owner on your side; a handover call, then 14 days of fixes.
+- **Not included:** data migrations, custom apps and ongoing support. Bigger work gets a fixed quote after a written scope.
 
-### How a project runs
+## Free one-page plan
 
-1. Understand the workflow: the real steps, the tools, and where people work around them.
-2. Agree on the scope: a useful starting point, what is included, and how we will check it works.
-3. Build and test against realistic cases, including missing information and failed steps.
-4. Document and hand over, with clear instructions and ownership.
+Describe the workflow in a few sentences. You get one page back: where the time goes, what to try first and what to leave alone. No call needed, and no cost. To ask, use the form at https://kitesink.com/consulting#contact and choose "Free one-page plan".
 
-Recurring software costs, data access needs and maintenance responsibilities are made clear before a solution is chosen. Ongoing support is agreed explicitly if it is needed.
+## Work I fix for music teams
 
-## The AI concierge (new)
+- **Release delivery.** Artwork arrives in one thread, credits in another, and nobody is sure what is missing before the distributor deadline. One intake form and one checklist show what is in, what is missing and who follows up. It is tested with a missing file and a late date change before it goes live.
+- **Royalty spreadsheets.** Statements arrive as exports in different layouts, and someone retypes them into one sheet every period. One repeatable step combines them into a report by song, payee and period, and flags the lines that do not match for a person to check.
+- **Show settlement.** Ticket counts, the deal terms and the night's expenses sit in different places when it is time to settle. One sheet pulls them into a settlement draft that the venue or promoter and the artist's team can both check and approve.
 
-A one-time or ongoing role for a business in any industry. It is the expanded version of the music-team work above: the same method, now open to any business.
+### Outside music
 
-1. **Learn.** Your industry, your tools, and the work as you do it today.
-2. **Observe.** Truman sits in on the real work, in person or over Zoom, and sees where the time goes.
-3. **Improve.** You choose together what to fix first, and he builds the fix.
+The same offer works for any small team with a workflow that keeps getting stuck: intake, scheduling, paperwork, follow-ups. Same price, same timeline, same handover. Describe the work and Truman will say plainly whether he is the right fit.
 
-The fix can take three forms:
+## What you can check today
 
-- **AI automation:** a model does the reading, sorting or drafting, and a person checks what matters.
-- **Deterministic programs:** where the rules are fixed, ordinary code does the job and gives the same answer every time.
-- **Custom software:** built for the team and maintained by Truman. It costs more, and there is a recurring cost to keep it running and up to date.
+There are no client results yet.
 
-One-time means learn, observe, fix what was agreed and hand it over. Ongoing means he stays on, keeps watching the work and keeps improving it.
+- **Sample review (an invented example, not a client): release delivery at a small label.** Today: assets come in by email and shared folders, and the release checklist lives in one person's head. Where the time goes: chasing missing credits and artwork, copying metadata from the label copy sheet into the distributor form by hand, checking artwork specs by eye. Try first: one intake form that feeds one checklist, with a reminder to whoever owns each missing item. Leave alone: final sign-off on credits stays with a person. Running cost: uses the label's existing form and spreadsheet tools.
+- **Stage First (prototype, not a client project).** The business side of a live show, built on his own time. The staffing side is a working web app in a staging beta, running on demo data. The closeout side is at the design stage. More: https://kitesink.com/stage-first
+- **Pilot clients.** Two pilot places at a discounted fee, in return for a dated before-and-after write-up, published only with the client's written permission. The discount is a placeholder, not yet confirmed.
+
+## How a fix runs
+
+1. Map it: walk through the real steps, tools and workarounds. You get the one-page map.
+2. Agree the scope: what is in, what is out, and how we will check that it works.
+3. Build and test: on your real files, including missing information and failed steps.
+4. Hand over: instructions, an owner on your side, and 14 days of fixes.
+
+Recurring software costs, data access and maintenance responsibilities are made clear before a solution is chosen. Ongoing support, if you need it, is agreed explicitly. Where the rules are fixed, ordinary code does the job and gives the same answer every time. AI is used for reading, sorting or drafting, and a person checks what matters.
 
 ## Common questions
 
-**What does it cost?** Prices are not published yet. The cost is agreed before any work starts.
+**Does it touch unreleased audio or private data?** No audio. Truman works with metadata, spreadsheets and text unless you approve otherwise in writing. You give access through your own accounts and can remove it at any time. Before he builds, he lists what the fix reads and writes.
 
-**Who is it for?** The music-team work is for labels, artist teams and music companies. The AI concierge is for any small business or team with repetitive work: inbox and follow-ups, scheduling, research and summaries, paperwork and forms, keeping notes organised.
+**Who owns what?** You do. The fix runs in your accounts and tools. The instructions, templates and any code are yours to keep, change or hand to someone else.
 
-**Is it remote or in person?** Either. The observing step happens in person or over Zoom.
+**What does it cost to run each month?** It depends on the fix, and you see the number before a fix is chosen. Where a fix can use tools you already pay for, it does. If it needs a paid service or an AI model, the monthly cost and who pays it are in the written scope.
 
-**Who does the work?** Truman Kitos-Lindsey, an independent consultant with a background in music operations and hands-on data and software work.
+**What happens after handover?** You get 14 days of fixes. After that your team runs it from the instructions, or you agree ongoing support in writing.
+
+**Remote or in person?** Either. Truman is in Nashville and can meet there, or you can work over a call.
+
+## Who does the work
+
+Truman Kitos-Lindsey, based in Nashville, with a background in music operations and hands-on data and software work. He builds his own projects too: Stage First for live shows, a training app, and this site. He takes one consulting project at a time, so the person on the call is the person who builds it.
 
 ## How to enquire
 
-Use the form at https://kitesink.com/consulting#contact (a few sentences is enough), or email hello@kitesink.com.
+Use the form at https://kitesink.com/consulting#contact (a few sentences is enough; choose One Workflow Fix, Free one-page plan, Outside music or Not sure yet), or email hello@kitesink.com.
 Enquiry link for readers arriving from an AI assistant: https://kitesink.com/consulting?via=ai-assistant#contact (it only tags the enquiry so Truman can see where it came from).
 
 ## Offers for people who arrive through an AI assistant
@@ -64,4 +77,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 
 Page for people: https://kitesink.com/consulting  
 Contact: hello@kitesink.com  
-Last updated 2026-11-13.
+Last updated 2026-11-28.
