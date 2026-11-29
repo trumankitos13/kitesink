@@ -43,29 +43,55 @@
 <div data-ks="bar"></div>
 <div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated"><strong>Last updated: June 22, 2026</strong></p>
-<p>Song of the Day is a quiet app, and it keeps quiet records. The absence of tracking is part of the product. Here is plainly what we hold, why we hold it, and how to make it disappear — written by a person, not a legal department.</p>
-<h2>What we collect</h2>
-<p>Three things, and only when they're needed:</p>
+<p class="updated"><strong>Last updated: November 29, 2026</strong></p>
+
+<h2>Overview</h2>
+<p>Song of the Day ("the App") is operated by KiteSink Industries. This policy explains what information the App collects, why it is used, and the choices available to you.</p>
+
+<h2>Information We Collect</h2>
+<p>The App creates an anonymous account identifier through Supabase so core features such as saved songs can work without requiring your name or email address. If you choose to sign in with Apple, Google, or Spotify, the sign-in provider may supply an email address or provider identifier for account access and cross-device sync.</p>
+
+<p>Depending on the features you use, we may store:</p>
 <ul>
-<li><strong>User ID</strong> — An anonymous Supabase auth identifier, assigned the first time you open the app. It's how your collected songs stay yours. Anonymous by default — no name attached.</li>
-<li><strong>Email</strong> — Only if you Sign in with Apple or Google and choose to share it. Apple offers a private relay address by default, and that's perfectly fine with us.</li>
-<li><strong>Your content</strong> — The songs you collect, the songs you suggest to our editors, and your in-app preferences (theme, app icon). That's the lot.</li>
+  <li>your Supabase account identifier;</li>
+  <li>your email address if an optional sign-in provider supplies one;</li>
+  <li>songs you save and the time they were saved; and</li>
+  <li>song suggestions and other content you deliberately submit.</li>
 </ul>
-<h2>What we don't collect</h2>
-<p>No advertising identifier (IDFA). No location. No contacts, photos, or microphone. No third-party analytics SDKs, no fingerprinting, no cross-app tracking of any kind. We do not build a profile of you, because we have nothing to sell and no one to sell it to.</p>
-<h2>How we use it</h2>
-<p>One purpose: app functionality. We sync your library across your devices when you sign in, and we show your editor the songs you suggested so they can actually read them. There is no second purpose.</p>
-<h2>Who we share it with</h2>
-<p>Supabase, which hosts our database. That's the entire list. No ad networks, no analytics vendors, no data brokers. We don't sell your data, and we never will.</p>
-<h2>How long we keep it</h2>
-<p>For as long as your account exists. When you delete your account — Settings → Account → Delete account — everything is cascade-deleted from <code>auth.users</code> and <code>bookmarks</code> immediately. Not queued, not anonymized-and-kept. Gone.</p>
-<h2>Children</h2>
-<p>Song of the Day is not directed at children under 13, and we don't knowingly collect their information.</p>
-<h2>California &amp; GDPR</h2>
-<p>You have the right to access the data we hold about you and the right to have it deleted. The fastest route to deletion is the in-app button (Settings → Account → Delete account). For any other request, email <a href="mailto:hello@kitesink.com">hello@kitesink.com</a> and a human will reply.</p>
-<h2>Changes</h2>
-<p>If this policy changes, we'll update this page and bump the date at the top. No dark patterns, no buried diffs.</p>
+
+<h2>Song Data</h2>
+<p>Song content, including titles, artwork, links, and editorial descriptions, is fetched from Supabase and the referenced artwork hosts so it can be displayed in the App.</p>
+
+<h2>Optional App Analytics</h2>
+<p>App analytics are off by default. If you explicitly enable “Share app analytics,” the App sends limited product-interaction and diagnostic events to our Supabase database. These events may include app sessions, screens and songs viewed, streaming-service buttons opened, save and share actions, widget or notification entry points, app version, and whether a core operation succeeded or failed.</p>
+
+<p>Analytics events are associated with the App's anonymous or signed-in Supabase account identifier. We do not include advertising identifiers, precise location, free-form text, raw error messages, or activity from other apps and websites. Raw analytics events are retained for no more than 90 days.</p>
+
+<p>You can withdraw consent at any time in Settings → Privacy. Turning analytics off stops future collection and requests deletion of analytics history for the current account. Deleting your account also deletes analytics attached to it.</p>
+
+<h2>Information Stored Only on Your Device</h2>
+<p>Appearance choices, notification scheduling, personal streak history, and local “returns” counts are stored on your device. We do not upload those personal histories as analytics.</p>
+
+<h2>Notifications</h2>
+<p>If you enable notifications, scheduling and delivery are processed on your device. If optional app analytics are enabled, the App records only that a notification opened the App, not the notification's delivery history or your system notification settings.</p>
+
+<h2>How We Use Information</h2>
+<p>We use collected information only to operate account and library features, respond to submitted suggestions, understand how the App's own features are used, and diagnose reliability problems. We do not sell personal information, display targeted advertising, or track you across other companies' apps or websites.</p>
+
+<h2>Third-Party Services</h2>
+<ul>
+  <li><strong>Supabase</strong> — authentication, saved songs, submitted suggestions, song content, and optional first-party analytics (<a href="https://supabase.com/privacy">supabase.com/privacy</a>).</li>
+  <li><strong>Apple, Google, and Spotify</strong> — optional sign-in providers. Their own privacy policies apply when you choose one of those services.</li>
+</ul>
+
+<h2>Retention and Deletion</h2>
+<p>Saved songs and account information remain until you remove them or delete your account. Suggestions may be retained as part of the editorial review record. Raw optional analytics events are deleted after 90 days. You can delete your account in Settings → Account; account-linked saved songs and analytics are then deleted.</p>
+
+<h2>Children's Privacy</h2>
+<p>The App is not directed to children under 13 and does not knowingly collect personal information from children under 13.</p>
+
+<h2>Contact</h2>
+<p>Questions? Email: <a href="mailto:hello@kitesink.com">hello@kitesink.com</a></p>
 <a class="back" href="/song-of-the-day">&larr; Back to Song of the Day</a>
 </div>
 <div style="background:#ece2cb;border-top:1px solid rgba(34,28,16,.18);padding:16px clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;color:#6f6040"><span style="color:#221c10">&copy; 2026 KiteSink</span><span style="display:flex;gap:16px;flex-wrap:wrap"><a href="/song-of-the-day" class="ks-link" style="color:#5e5238;text-decoration:none">Song of the Day</a><a href="/" class="ks-link" style="color:#5e5238;text-decoration:none">Home</a></span></div>
