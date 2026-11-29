@@ -1,6 +1,6 @@
 # KiteSink
 
-> The one-person workshop of Truman Kitos-Lindsey: consulting (including an AI concierge service), fitness tools and a sourced training and nutrition reference, music projects and a sourced music rights and royalties reference, and a game. Each link below is a plain-text version of a page on kitesink.com.
+> The one-person workshop of Truman Kitos-Lindsey: music operations consulting in Nashville, fitness tools and a sourced training and nutrition reference, music projects and a sourced music rights and royalties reference, and a game. Each link below is a plain-text version of a page on kitesink.com.
 
 ## Start here
 
@@ -9,7 +9,7 @@
 
 ## Consulting
 
-- [KiteSink Consulting and the AI concierge](https://kitesink.com/consulting.md): services, how a project runs, what the concierge does, how to enquire
+- [KiteSink Consulting](https://kitesink.com/consulting.md): Nashville music operations consulting, the One Workflow Fix offer, the free one-page plan, how a fix runs, how to enquire
 
 ## Fitness
 

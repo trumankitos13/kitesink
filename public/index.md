@@ -4,7 +4,7 @@ KiteSink is the one-person workshop of Truman Kitos-Lindsey. He makes tools for 
 
 ## The five sections
 
-- [Consulting](https://kitesink.com/consulting.md): workflow automation, operations improvements and practical AI for music teams, and an AI concierge service for any industry.
+- [Consulting](https://kitesink.com/consulting.md): Nashville music operations consulting: One Workflow Fix for release delivery, royalty spreadsheets and show settlement, and a free one-page plan.
 - [Fitness](https://kitesink.com/fitness.md): Vantix (a periodization app), five free calculators, and a sourced field guide to training, eating and health, with a page for each area.
 - [Music](https://kitesink.com/music.md): Song of the Day (a daily music app), Stage First (the business side of a live show; its staffing app has been called Backline) and the Album Listening Club.
 - Library (https://kitesink.com/library): every page on the site in one searchable index, including Campground Tycoon, a game whose demo plays in the browser.
@@ -15,7 +15,7 @@ KiteSink is the one-person workshop of Truman Kitos-Lindsey. He makes tools for 
 | Project | What it is | Status |
 |---|---|---|
 | [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress, target 31 December 2026 |
-| [AI concierge](https://kitesink.com/consulting.md) | A one-time or ongoing consulting role | New, taking enquiries |
+| [One Workflow Fix](https://kitesink.com/consulting.md) | Music operations consulting in Nashville, fixed fee | Taking enquiries; price to be confirmed |
 | Song of the Day | One curated song a day, with the story behind it (iOS) | Coming soon |
 | Stage First | The business side of a live show: staffing and closeout | Staffing app in staging beta; closeout at design stage |
 | [Album Listening Club](https://kitesink.com/listening-club.md) | Three albums, one quiet afternoon, once a month | First session Saturday 30 January 2027 |

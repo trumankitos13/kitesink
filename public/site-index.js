@@ -34,7 +34,7 @@ window.KS_SHELVES = [
 window.KS_INDEX = [
   /* ---------- the five sections ---------- */
   { t: "Consulting", h: "/consulting", s: "consulting", k: "Section", shelf: "current", now: true,
-    d: "Workflow automation, operations and practical AI for music teams.", w: "hire services kitesink consulting business" },
+    d: "Music operations consulting in Nashville: one workflow fix, fixed fee, plus a free one-page plan.", w: "hire services kitesink consulting business nashville workflow automation operations music labels" },
   { t: "Fitness", h: "/fitness", s: "fitness", k: "Section", shelf: "current", now: true,
     d: "Vantix, thirteen free calculators, and a sourced field guide to search or read by area.", w: "training nutrition lifting gym health powerlifting hypertrophy diet" },
   { t: "Music", h: "/music", s: "music", k: "Section", shelf: "current", now: true,
@@ -45,14 +45,16 @@ window.KS_INDEX = [
     d: "Who's behind KiteSink and how to reach me.", w: "truman bio contact" },
 
   /* ---------- consulting ---------- */
-  { t: "Consulting services", h: "/consulting#services", s: "consulting", k: "Page", shelf: "current",
-    d: "Workflow automation · operations improvements · AI and data solutions.", w: "automation operations ai data music labels artist teams" },
-  { t: "How a project runs", h: "/consulting#process", s: "consulting", k: "Page", shelf: "current",
-    d: "Understand the workflow, agree the scope, build and test, hand over.", w: "process steps scope" },
-  { t: "AI concierge", h: "/consulting#concierge", s: "consulting", k: "Project", shelf: "current", now: true, status: "New", wip: true,
-    d: "I learn your industry, observe the work, and automate what slows it down.", w: "assistant automation workflow observe zoom custom software deterministic ongoing one-time" },
+  { t: "Work I fix for music teams", h: "/consulting#work", s: "consulting", k: "Page", shelf: "current",
+    d: "Release delivery, royalty spreadsheets and show settlement.", w: "release delivery royalty spreadsheets show settlement music labels artist teams automation" },
+  { t: "One Workflow Fix", h: "/consulting#offer", s: "consulting", k: "Project", shelf: "current", now: true,
+    d: "One recurring workflow fixed in 2 to 3 weeks, for a fixed fee.", w: "offer price fixed fee workflow nashville hire" },
+  { t: "Free one-page plan", h: "/consulting#plan", s: "consulting", k: "Page", shelf: "current",
+    d: "Describe a workflow, get one page back: where the time goes and what to try first.", w: "free plan written one page" },
+  { t: "How a fix runs", h: "/consulting#process", s: "consulting", k: "Page", shelf: "current",
+    d: "Map it, agree the scope, build and test, hand over.", w: "process steps scope handover" },
   { t: "Start a conversation", h: "/consulting#contact", s: "consulting", k: "Page", shelf: "current",
-    d: "Tell me what's slowing you down — a few sentences is enough.", w: "contact email hire inquiry" },
+    d: "Tell me which workflow keeps getting stuck. A few sentences is enough.", w: "contact email hire inquiry" },
 
   /* ---------- fitness ---------- */
   { t: "Vantix", h: "/vantix", s: "fitness", k: "Project", shelf: "current", now: true, status: "In progress", wip: true,

@@ -1,6 +1,6 @@
 # About Truman Kitos-Lindsey and KiteSink
 
-Truman Kitos-Lindsey builds apps, games and tools as one person. KiteSink is the workshop where all of it lives: a daily music app, an isometric tycoon game, a fitness app for serious lifters, and a consulting practice.
+Truman Kitos-Lindsey builds apps, games and tools as one person. KiteSink is the workshop where all of it lives: a daily music app, an isometric tycoon game, a fitness app for serious lifters, and a consulting practice. He is based in Nashville.
 
 ## In his words
 
@@ -17,7 +17,7 @@ He spent his twenties splitting time between a squat rack, a record shelf and a 
 
 ## What he makes
 
-- Consulting and an AI concierge service: [https://kitesink.com/consulting.md](https://kitesink.com/consulting.md)
+- Music operations consulting in Nashville and remotely, with a free one-page plan: [https://kitesink.com/consulting.md](https://kitesink.com/consulting.md)
 - Vantix, five free fitness calculators and a sourced field guide: [https://kitesink.com/fitness.md](https://kitesink.com/fitness.md)
 - Song of the Day, Stage First and the Album Listening Club: [https://kitesink.com/music.md](https://kitesink.com/music.md)
 - Campground Tycoon and everything else: https://kitesink.com/library
