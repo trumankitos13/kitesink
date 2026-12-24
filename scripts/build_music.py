@@ -1474,7 +1474,7 @@ def calculator_html(lib, rates):
     years = "".join(f'<option value="{r["year"]}">{r["year"]}</option>' for r in rows)
     form = (
         '<form class="rc-form" hidden><div class="rc-in">'
-        f'<label class="k-field" for="rc-year"><span class="k-label">Year</span><select class="k-select" id="rc-year" name="year">{years}</select></label>'
+        f'<label class="k-field" for="rc-year"><span class="k-label">Year</span><select class="k-select" id="rc-year" name="year" autocomplete="off">{years}</select></label>'
         '<fieldset class="k-field rc-time"><legend class="k-label">Playing time</legend><div class="rc-pair">'
         '<span class="rc-unit"><input class="k-input" id="rc-min" name="min" type="number" inputmode="numeric" min="0" max="999" step="1" value="3" aria-label="Playing time, minutes"><span aria-hidden="true">min</span></span>'
         '<span class="rc-unit"><input class="k-input" id="rc-sec" name="sec" type="number" inputmode="numeric" min="0" max="59" step="1" value="30" aria-label="Playing time, seconds"><span aria-hidden="true">sec</span></span>'
