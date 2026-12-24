@@ -25,7 +25,7 @@ KiteSink is the one-person workshop of Truman Kitos-Lindsey. He makes tools for 
 | Project | What it is | Status |
 |---|---|---|
 | [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress, target 31 December 2026 |
-| [One Workflow Fix](https://kitesink.com/consulting.md) | Music operations consulting in Nashville, fixed fee | Taking enquiries; price to be confirmed |
+| [One Workflow Fix](https://kitesink.com/consulting.md) | Music operations consulting in Nashville, fixed fee | Taking enquiries |
 | Song of the Day | One curated song a day, with the story behind it (iOS) | Coming soon |
 | Stage First | The business side of a live show: staffing and closeout | Staffing app in staging beta; closeout at design stage |
 | [Album Listening Club](https://kitesink.com/listening-club.md) | Three albums, one quiet afternoon, once a month | First session Saturday 30 January 2027 |
@@ -92,7 +92,7 @@ Stop chasing files and next steps.
 
 ## The offer: One Workflow Fix
 
-- **Price:** $1,500 to $2,500, fixed fee. **Timeline:** 2 to 3 weeks. Placeholder price: Truman has not confirmed it yet.
+- **Price:** $1,500 to $2,500, fixed fee. **Timeline:** 2 to 3 weeks.
 - **Scope:** one recurring workflow, one team, up to two of your existing tools.
 - **You get:** a one-page map of how the workflow runs today; the working fix, tested on your real files, messy ones included; plain-language instructions and a named owner on your side; a handover call, then 14 days of fixes.
 - **Not included:** data migrations, custom apps and ongoing support. Bigger work gets a fixed quote after a written scope.
@@ -117,7 +117,7 @@ There are no client results yet.
 
 - **Sample review (an invented example, not a client): release delivery at a small label.** Today: assets come in by email and shared folders, and the release checklist lives in one person's head. Where the time goes: chasing missing credits and artwork, copying metadata from the label copy sheet into the distributor form by hand, checking artwork specs by eye. Try first: one intake form that feeds one checklist, with a reminder to whoever owns each missing item. Leave alone: final sign-off on credits stays with a person. Running cost: uses the label's existing form and spreadsheet tools.
 - **Stage First (prototype, not a client project).** The business side of a live show, built on his own time. The staffing side is a working web app in a staging beta, running on demo data. The closeout side is at the design stage. More: https://kitesink.com/stage-first
-- **Pilot clients.** Two pilot places at a discounted fee, in return for a dated before-and-after write-up, published only with the client's written permission. The discount is a placeholder, not yet confirmed.
+- **Pilot clients.** Two pilot places at a discounted fee, in return for a dated before-and-after write-up, published only with the client's written permission.
 
 ## How a fix runs
 
@@ -153,7 +153,7 @@ Enquiry link for readers arriving from an AI assistant: https://kitesink.com/con
 
 Page for people: https://kitesink.com/consulting  
 Contact: hello@kitesink.com  
-Last updated 2026-11-28.
+Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/fitness.md
