@@ -69,17 +69,13 @@ h1 { font-size:clamp(46px,6vw,84px); font-weight:800; line-height:.98; letter-sp
 .fixes-for a { display:inline-flex; align-items:center; min-height:44px; padding:8px 15px; border:1px solid var(--rule-strong); border-radius:30px; font-size:14px; font-weight:500; text-decoration:none; }
 .fixes-for a:hover { border-color:var(--green); color:var(--green); }
 
-/* placeholder markers: loud on purpose, so nothing unconfirmed goes live unnoticed */
-.ph { display:inline-block; padding:3px 9px; border:1.5px dashed #b4361e; border-radius:6px; background:#fbe6c8; color:#8c2a14; font:600 11px/1.5 'Geist Mono',ui-monospace,monospace; letter-spacing:.04em; text-transform:uppercase; }
-.ph-row { margin:10px 0 14px; }
-
 /* the offer: the one filled panel in the hero, the same pine as the contact panel */
 .offer-card { background:#23402b; color:#f0e8d6; border-radius:16px; padding:clamp(24px,3vw,34px); box-shadow:0 22px 44px rgba(34,28,16,.16); }
 .offer-card h2 { font-size:clamp(30px,3.4vw,40px); letter-spacing:-.045em; line-height:1.05; font-weight:800; }
 .price { margin:16px 0 0; display:flex; flex-direction:column; gap:6px; }
 .amt { white-space:nowrap; font-size:clamp(32px,3.5vw,46px); font-weight:800; letter-spacing:-.05em; line-height:1; color:#fff; }
 .terms { font:500 13px/1.4 'Geist Mono',ui-monospace,monospace; color:#d8b07a; }
-.scope { font-weight:600; margin:6px 0 0; }
+.scope { font-weight:600; margin:14px 0 0; }
 .list-title { margin:18px 0 10px; font:600 11.5px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:#d8b07a; }
 .ticks { list-style:none; padding:0; margin:0 0 16px; display:grid; gap:9px; }
 .ticks li { position:relative; padding-left:28px; }
@@ -286,8 +282,6 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
         <aside class="offer-card" id="offer" aria-labelledby="offer-title">
           <h2 id="offer-title">One Workflow Fix</h2>
           <p class="price"><span class="amt">$1,500 to $2,500</span><span class="terms">fixed fee · 2 to 3 weeks</span></p>
-          <!-- PLACEHOLDER: price range and timeline are not confirmed. Truman to confirm before this goes live. -->
-          <p class="ph-row"><span class="ph">Placeholder price · Truman to confirm</span></p>
           <p class="scope">One recurring workflow, one team, up to two of your existing tools.</p>
           <p class="list-title">You get</p>
           <ul class="ticks">
@@ -365,9 +359,7 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
         </article>
         <article class="pilot">
           <h3>Two pilot places</h3>
-          <p>I’m taking two pilot clients at a discounted fee. In return we write up a dated before-and-after together, and I publish it only with your written permission.</p>
-          <!-- PLACEHOLDER: the pilot discount is not confirmed. -->
-          <p class="ph-row" style="margin-bottom:0"><span class="ph">Discount · Truman to confirm</span></p>
+          <p style="margin-bottom:0">I’m taking two pilot clients at a discounted fee. In return we write up a dated before-and-after together, and I publish it only with your written permission.</p>
         </article>
       </div>
     </div>
