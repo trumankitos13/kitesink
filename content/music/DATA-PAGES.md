@@ -92,14 +92,21 @@ Tools and portals worth linking, grouped. The build publishes only rows with
   "streaming_revenue_percent": [
     {"year": 2026, "percent": 15.3, "sources": ["cfr-385-21"]}
   ],
-  "ringtone_cents": {"value": 24, "sources": ["cfr-385-11"]},
-  "as_of": "2026-11-20",
+  "ringtone_cents": {"value": 24, "first_year": 2023, "last_year": 2027, "sources": ["cfr-385-11"]},
+  "as_of": "2026-12-24",
   "sources": { }
 }
 ```
 
 - `physical`: one row per year of Phonorecords IV that a primary source states (the CFR text
   or the Federal Register notice for that year). Leave a year out rather than guess it.
+  Add the new year's row when its notice is published and keep the old ones.
+- The calculator opens on the current year by the visitor's own device date, so the page changes
+  over on 1 January without a build. When the file has no row for that year it opens on the
+  latest one and says so. Text that works without a script names the last two years, each with
+  its own figure.
+- `ringtone_cents` needs `first_year` and `last_year`, the years the rate is set for; the build
+  stops without them.
 - The calculator computes, for physical copies and permanent downloads: per copy =
   the larger of `per_work_cents` and `per_minute_cents` x minutes of playing time rounded up
   to the next whole minute; total = per copy x copies. The streaming figure is shown only as a

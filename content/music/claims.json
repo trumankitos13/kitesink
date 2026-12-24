@@ -136,7 +136,7 @@
     {
       "id": "claim-131-cents-streaming",
       "type": "claim",
-      "title": "Is 13.1 cents the streaming mechanical rate?",
+      "title": "Is 13.1 cents (2026) or 13.6 cents (2027) the streaming mechanical rate?",
       "domain": "mechanicals-mlc",
       "tags": [
         "mechanicals",
@@ -156,16 +156,17 @@
       "confidence": "law",
       "sources": [
         "cfr-385-11",
+        "fr-2026-24124",
         "fr-2025-21695",
         "cfr-385-21"
       ],
-      "take": "No. 13.1 cents is the 2026 US rate per work for physical copies and permanent downloads. Streaming mechanicals come from a formula, not that figure.",
-      "body": "37 CFR 385.11 sets the 2026 rate for physical copies and permanent downloads as 13.1 cents per work, or, if larger, 2.52 cents for each minute or part of one. The Judges' 2026 cost-of-living notice applies those adjusted figures from 1 January to 31 December 2026. Streaming falls under 385.21 and has no fixed per-play amount. A 2027 figure is not given here.",
+      "take": "No. Those are the US rates per work for physical copies and permanent downloads, in 2026 and in 2027. Streaming mechanicals come from a formula, not either figure.",
+      "body": "For physical copies and permanent downloads, 37 CFR 385.11 sets a rate per work or, if larger, a rate for each minute or part of one. From 1 January to 31 December 2026 those are 13.1 cents and 2.52 cents. From 1 January to 31 December 2027 they are 13.6 cents and 2.62 cents. The Judges publish the new pair in a cost-of-living notice each year. Streaming falls under 385.21 and has no fixed per-play amount.",
       "do": [
-        "Use the 13.1 cent rate only for copies and downloads in 2026"
+        "Use 13.1 cents only for copies and downloads in 2026, and 13.6 cents only for those in 2027"
       ],
-      "basis": "37 CFR 385.11(a)(1) and 385.21; Federal Register notice of 1 December 2025, as of November 2026.",
-      "as_of": "2026-11-20"
+      "basis": "37 CFR 385.11(a)(1) and 385.21; Federal Register notices of 1 December 2025 (2026 rates) and 27 November 2026 (2027 rates), as of December 2026.",
+      "as_of": "2026-12-24"
     },
     {
       "id": "claim-publisher-share-unclaimed",
@@ -482,21 +483,21 @@
       "type": "regulation",
       "publisher": "Copyright Royalty Board",
       "title": "37 CFR 385.11: Royalty rates (Subpart B, physical phonorecords, permanent downloads, ringtones)",
-      "url": "https://www.law.cornell.edu/cfr/text/37/385.11",
+      "url": "https://www.ecfr.gov/current/title-37/section-385.11",
       "jurisdiction": "US",
-      "retrieved": "2026-11-19",
-      "support": "(a)(1) 2026 rate 13.1 cents or 2.52 cents per minute, whichever is larger; (a)(2) annual CPI-U adjustment; (b) ringtone 24 cents; (c) bundles.",
-      "edition": "Mirror of the eCFR text; the eCFR page itself is script-driven and could not be read automatically"
+      "retrieved": "2026-12-24",
+      "support": "(a)(1) 2027 rate 13.6 cents or 2.62 cents per minute, whichever is larger; (a)(2) annual CPI-U adjustment; (b) ringtone 24 cents; (c) bundles. Last amended 91 FR 76638, 27 Nov 2026.",
+      "edition": "eCFR, title 37 up to date as of 22 December 2026"
     },
     "cfr-385-21": {
       "type": "regulation",
       "publisher": "Copyright Royalty Board",
       "title": "37 CFR 385.21: Royalty rates and calculations (Subpart C, interactive streaming and limited downloads)",
-      "url": "https://www.law.cornell.edu/cfr/text/37/385.21",
+      "url": "https://www.ecfr.gov/current/title-37/section-385.21",
       "jurisdiction": "US",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-24",
       "support": "Four-step calculation in (b); Table 1 revenue percentages by year; Table 2 TCC prongs by offering; (c) overtime adjustment for tracks over five minutes.",
-      "edition": "Mirror of the eCFR text"
+      "edition": "eCFR, title 37 up to date as of 22 December 2026"
     },
     "circ-50": {
       "type": "government",
@@ -526,6 +527,17 @@
       "support": "Adjusted 2026 rates 13.1 cents per work and 2.52 cents per minute; CPI-U 324.800 against base 298.012; applies 1 January to 31 December 2026.",
       "date": "2025-12-01",
       "edition": "90 FR 55044, Docket 25-CRB-0012-PR COLA (2026)"
+    },
+    "fr-2026-24124": {
+      "type": "regulation",
+      "publisher": "Copyright Royalty Board",
+      "title": "Cost of Living Adjustment to Royalty Rates and Terms for Making and Distributing Phonorecords",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm",
+      "jurisdiction": "US",
+      "retrieved": "2026-12-24",
+      "support": "Adjusted 2027 rates 13.6 cents per work and 2.62 cents per minute; CPI-U 337.511 against base 298.012; applies 1 January to 31 December 2027.",
+      "date": "2026-11-27",
+      "edition": "91 FR 76638, Docket 26-CRB-0009 COLA PR (2027)"
     },
     "irs-w8ben": {
       "type": "government",

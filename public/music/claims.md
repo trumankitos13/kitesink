@@ -116,19 +116,19 @@ What this rests on: 37 CFR 385.21(b), Subpart C, as retrieved 19 November 2026.
 
 - Read the offering and period on your statement before comparing per-stream figures
 
-Topics: Mechanicals, Royalties · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Topics: Mechanicals, Royalties · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
-### Is 13.1 cents the streaming mechanical rate?
+### Is 13.1 cents (2026) or 13.6 cents (2027) the streaming mechanical rate?
 
-**Verdict: Not supported.** No. 13.1 cents is the 2026 US rate per work for physical copies and permanent downloads. Streaming mechanicals come from a formula, not that figure.
+**Verdict: Not supported.** No. Those are the US rates per work for physical copies and permanent downloads, in 2026 and in 2027. Streaming mechanicals come from a formula, not either figure.
 
-37 CFR 385.11 sets the 2026 rate for physical copies and permanent downloads as 13.1 cents per work, or, if larger, 2.52 cents for each minute or part of one. The Judges' 2026 cost-of-living notice applies those adjusted figures from 1 January to 31 December 2026. Streaming falls under 385.21 and has no fixed per-play amount. A 2027 figure is not given here.
+For physical copies and permanent downloads, 37 CFR 385.11 sets a rate per work or, if larger, a rate for each minute or part of one. From 1 January to 31 December 2026 those are 13.1 cents and 2.52 cents. From 1 January to 31 December 2027 they are 13.6 cents and 2.62 cents. The Judges publish the new pair in a cost-of-living notice each year. Streaming falls under 385.21 and has no fixed per-play amount.
 
-What this rests on: 37 CFR 385.11(a)(1) and 385.21; Federal Register notice of 1 December 2025, as of November 2026.
+What this rests on: 37 CFR 385.11(a)(1) and 385.21; Federal Register notices of 1 December 2025 (2026 rates) and 27 November 2026 (2027 rates), as of December 2026.
 
-- Use the 13.1 cent rate only for copies and downloads in 2026
+- Use 13.1 cents only for copies and downloads in 2026, and 13.6 cents only for those in 2027
 
-Topics: Mechanicals, Myths · Beginner · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Topics: Mechanicals, Myths · Beginner · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
 ### Must publishers pay songwriters a share of unclaimed MLC money they receive?
 
@@ -196,4 +196,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 Source page: https://kitesink.com/music/claims  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.

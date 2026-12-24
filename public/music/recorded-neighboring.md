@@ -23,7 +23,7 @@ Section 114(g)(2) gives the dividing of statutory licence receipts to a nonprofi
 
 - Expect statutory licence money from SoundExchange, not from the service.
 
-SoundExchange and payments · Beginner · Sourced (official) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [SoundExchange n.d.-a](https://www.soundexchange.com/digital-performance-royalties/)
+SoundExchange and payments · Beginner · Sourced (official) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [SoundExchange n.d.-a](https://www.soundexchange.com/digital-performance-royalties/)
 
 ### A "featuring" credit splits the featured share equally, and each artist signs a letter
 
@@ -66,15 +66,15 @@ The Office says the schedule stands in place of the usual registration requireme
 
 Older recordings · Advanced · Sourced (official) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [U.S. Copyright Office n.d.-g](https://www.copyright.gov/music-modernization/pre1972-soundrecordings/)
 
-### Web VI: no final rule for section 380.10 webcasters found as of 20 November 2026
+### Web VI: no final rule for section 380.10 webcasters found as of 24 December 2026
 
-**Four Web VI final rules for 2026 to 2030 were published on 10 March 2026. None for the webcasters in 37 CFR 380.10 was found as of 20 November 2026.**
+**No final Web VI rule for the webcasters in 37 CFR 380.10 was found as of 24 December 2026. A 7 December 2026 notice carries their earlier rates on, adjusted, for 2026 and 2027.**
 
-Web V set rates for 2021 to 2025. The four Web VI rules cover noncommercial educational webcasters, Educational Media Foundation, commercial broadcasters and certain public radio stations; the CRB announced a rule for new subscription services at the same time. On 20 November 2026 the Federal Register, the CRB announcements page and the eCFR showed no final Web VI rule for commercial or noncommercial webcasters, and section 380.10 still printed 2025 rates. The last related CRB notice found set supplemental closing arguments for 13 February 2026.
+Four Web VI rules of 10 March 2026 cover other services, commercial broadcasters among them. For section 380.10, the 7 December 2026 notice sets commercial webcasters' rates per performance. For 2026: $0.0032 subscription, $0.0026 nonsubscription. For 2027: $0.0034 and $0.0027. Noncommercial webcasters pay $1,000 a year per channel or station, plus $0.0026 (2026) or $0.0027 (2027) per performance above 159,140 listening hours a month. These are Web V rates adjusted for inflation; the law keeps them in force until successor rates are set.
 
 - Before quoting a webcaster rate, check docket 23-CRB-0012-WR at the CRB and the current eCFR.
 
-Rates and status · Advanced · Sourced (official) · For: artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [Copyright Royalty Board n.d.](https://www.crb.gov/announcements/), [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [CRJLC 2021](https://www.govinfo.gov/content/pkg/FR-2021-10-27/html/2021-20621.htm), [CRBCLIICFR n.d.](https://www.law.cornell.edu/cfr/text/37/380.10)
+Rates and status · Advanced · Sourced (official) · For: artists, publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2026c](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm), [Copyright Royalty Board n.d.-a](https://www.ecfr.gov/current/title-37/section-380.10), [Copyright Royalty Board n.d.-b](https://www.crb.gov/announcements/), [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [CRJLC 2021](https://www.govinfo.gov/content/pkg/FR-2021-10-27/html/2021-20621.htm)
 
 ### Rome and the WPPT provide a payment right for broadcast use that countries may limit
 
@@ -159,17 +159,17 @@ Section 106(6) gives recordings a performance right only for digital audio trans
 
 - Count a station's stream as a digital service when you trace recording income.
 
-Statutory and direct licences · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-b](https://www.law.cornell.edu/uscode/text/17/106), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm)
+Statutory and direct licences · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-b](https://www.law.cornell.edu/uscode/text/17/106), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm)
 
 ### Mistake: reading a per-performance rate as what an artist is paid
 
-**A rate such as $0.0028 is what a service owes for one performance. The collective then divides it between owners, featured artists and the non-featured funds.**
+**A rate such as $0.0029 (commercial broadcasters, 2027) is what a service owes for one performance. The collective then divides it between owners, featured artists and other funds.**
 
 The rule counts each time any part of a recording is played to a listener, leaving out incidental uses and plays licensed directly from the owner. It credits 5 percent of payments to ephemeral copies and 95 percent to section 114. After reasonable costs under section 114(g)(3), section 114(g)(2) gives 50 percent to the owner, 45 percent to featured artists and 2.5 percent to each non-featured fund.
 
 - Work out an artist share from the statutory split, not from the headline rate.
 
-Rates and status · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114)
+Rates and status · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114)
 
 ### Mistake: sending a full album, remaster or non-exclusive track as a Content ID reference
 
@@ -185,8 +185,11 @@ YouTube Content ID · Intermediate · Sourced (official) · For: artists, publis
 
 | Number | What it is | As of | Where | Grade | Sources |
 |---|---|---|---|---|---|
-| 0.0028 dollars per performance, commercial broadcasters, 2026 | Commercial broadcasters' nonsubscription streaming rate per performance, 2026: Web VI rate for a commercial broadcaster's nonsubscription streams in 2026, ephemeral copies included. It rises $0.0001 a year to $0.0032 in 2030. | 20 November 2026 | US | Sourced (law) | [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm) |
-| 0.0025 dollars per performance, commercial webcasters, 2025 | Commercial webcasters' nonsubscription rate per performance, 2025: The 2025 nonsubscription rate in 37 CFR 380.10; subscription services paid $0.0032. The section showed no 2026 rate on 18 November 2026. | 20 November 2026 | US | Sourced (law) | [CRBCLIICFR n.d.](https://www.law.cornell.edu/cfr/text/37/380.10) |
+| 0.0028 dollars per performance, commercial broadcasters, 2026 | Commercial broadcasters' nonsubscription streaming rate per performance, 2026: Web VI rate for a commercial broadcaster's nonsubscription streams in 2026, ephemeral copies included. It rises $0.0001 a year to $0.0032 in 2030. | 20 November 2026 | US | Sourced (law) | [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm) |
+| 0.0029 dollars per performance, commercial broadcasters, 2027 | Commercial broadcasters' nonsubscription streaming rate per performance, 2027: Web VI rate for a commercial broadcaster's nonsubscription streams in 2027, ephemeral copies included. It was $0.0028 in 2026 and reaches $0.0032 in 2030. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm) |
+| 0.0025 dollars per performance, commercial webcasters, 2025 | Commercial webcasters' nonsubscription rate per performance, 2025: The 2025 nonsubscription rate for commercial webcasters; subscription services paid $0.0032. It applied from 1 January to 31 December 2025. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2024b](https://www.govinfo.gov/content/pkg/FR-2024-12-06/html/2024-27834.htm) |
+| 0.0026 dollars per performance, commercial webcasters, 2026 | Commercial webcasters' nonsubscription rate per performance, 2026: The nonsubscription rate 37 CFR 380.10 sets for the year 2026; subscription services pay $0.0032. It is an adjusted Web V rate, not a Web VI one. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026c](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm), [Copyright Royalty Board n.d.-a](https://www.ecfr.gov/current/title-37/section-380.10) |
+| 0.0027 dollars per performance, commercial webcasters, 2027 | Commercial webcasters' nonsubscription rate per performance, 2027: The nonsubscription rate 37 CFR 380.10 sets for the year 2027; subscription services pay $0.0034. It is an adjusted Web V rate, not a Web VI one. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026c](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm), [Copyright Royalty Board n.d.-a](https://www.ecfr.gov/current/title-37/section-380.10) |
 
 ## How long federal remedies run for pre-1972 recordings
 
@@ -261,4 +264,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 Source page: https://kitesink.com/music/recorded-neighboring  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
