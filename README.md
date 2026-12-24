@@ -276,7 +276,7 @@ so nothing depends on an external runtime anymore.
 - **Campground screenshots** — ✅ added in `public/site_assets/` with modern formats and PNG fallbacks.
 - **Vantix `.co` vs `.com`** — ✅ fixed; the Home work-card now reads `vantix.kitesink.com`.
 - **Blog posts** — entries live in `public/blog/posts.js`; per-post pages under `public/blog/`
-  (copy `_template.html`). Full steps in `docs/ADDING-A-BLOG-POST.md`.
+  (copy `content/blog/_template.html`). Full steps in `docs/ADDING-A-BLOG-POST.md`.
 - **Listening club** — relaunched for 2027: the inaugural session is Sat 30 Jan 2027, the last Saturday of
   January, and the last Saturday of every month after that. One session in January.
   The Spotify playlist embed is still a placeholder.

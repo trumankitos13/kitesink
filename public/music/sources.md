@@ -1,6 +1,6 @@
 # Music sources and grading: KiteSink
 
-Where the KiteSink music field guide comes from: how entries are graded and all 169 sources it cites.
+Where the KiteSink music field guide comes from: how entries are graded and all 168 sources it cites.
 
 ## How the entries are graded
 
@@ -17,7 +17,7 @@ Each entry records one of four grades. Pages show two labels: Sourced and Direct
 
 Articles and trade press are credited where they are the source of a point. An entry that rests on them alone is graded Directional. Every entry is written in this guide's own words.
 
-## All 169 sources, A to Z
+## All 168 sources, A to Z
 
 - United States Congress (Cornell LII copy of the U.S. Code) (n.d.). *17 U.S.C. 115: Scope of exclusive rights in nondramatic musical works, compulsory license for making and distributing phonorecords*. Title 17, section 115, as shown by LII. US. https://www.law.cornell.edu/uscode/text/17/115 (Statute, retrieved 19 November 2026, cited 23×)
 - U.S. Copyright Office (n.d.). *37 CFR 210.32: Musical works database usability, interoperability, and usage restrictions*. Mirror of the eCFR text. US. https://www.law.cornell.edu/cfr/text/37/210.32 (Regulation, retrieved 19 November 2026, cited 1×)
@@ -78,11 +78,11 @@ Articles and trade press are credited where they are the source of a point. An e
 - GEMA (n.d.). *Become a GEMA member now: All infos*. Germany. https://www.gema.de/en/music-creators/become-a-member (Collecting body, retrieved 20 November 2026, cited 2×)
 - GEMA (n.d.). *By when do I have to submit a work notification?*. Germany. https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/by-when-do-i-have-to-submit-a-work-notification (Collecting body, retrieved 20 November 2026, cited 1×)
 - GEMA (n.d.). *GEMA: For composers, lyricists and music publishers*. Germany. https://www.gema.de/en/ (Collecting body, retrieved 20 November 2026, cited 1×)
-- GEMA (n.d.). *How do I register works whose creators are from various countries?*. Germany. https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries (Collecting body, retrieved 20 November 2026, cited 5×)
-- GEMA (n.d.). *How you can register your works at GEMA*. Germany. https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/how-register-works (Collecting body, retrieved 20 November 2026, cited 1×)
+- GEMA (n.d.). *How are AR and VR shares registered for authors and publishers?*. Germany. https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-ar-and-vr-shares (Collecting body, retrieved 24 December 2026, cited 1×)
+- GEMA (n.d.). *How do I register works whose creators are from various countries? (GEMA page, archived copy of 14 August 2026)*. Germany. https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries (Collecting body, retrieved 24 December 2026, cited 5×)
 - GEMA (n.d.). *This is how GEMA distributes your money*. Germany. https://www.gema.de/en/about-gema/how-gema-distributes-your-money (Collecting body, retrieved 20 November 2026, cited 1×)
 - GEMA (n.d.). *Two components, one goal: music creators shall receive fair shares through effective AI licensing*. Germany. https://www.gema.de/en/w/generative-ai-licensing-model (Collecting body, retrieved 20 November 2026, cited 1×)
-- GEMA (n.d.). *What is an ISWC? Why does my work not have an ISWC?*. Germany. https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc (Collecting body, retrieved 20 November 2026, cited 1×)
+- GEMA (n.d.). *What is an ISWC? Why does my work not have an ISWC? (GEMA page, archived copy of 9 August 2026)*. Germany. https://web.archive.org/web/20260809190459/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc (Collecting body, retrieved 24 December 2026, cited 1×)
 - GEMA (n.d.). *Why do I have to confirm during the work declaration process that my work was not created exclusively by AI?*. Germany. https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/confirm-work-not-created-exclusively-by-ai (Collecting body, retrieved 20 November 2026, cited 2×)
 - Global Music Rights (n.d.). *Global Music Rights | ABOUT*. US. https://globalmusicrights.com/about (Collecting body, retrieved 20 November 2026, cited 3×)
 - Global Music Rights (n.d.). *Global Music Rights | FAQ*. US. https://globalmusicrights.com/FAQ (Collecting body, retrieved 20 November 2026, cited 3×)
@@ -130,10 +130,9 @@ Articles and trade press are credited where they are the source of a point. An e
 - SOCAN (2026). *SOCAN announces collaboration with Musical AI to advance music creator attribution, remuneration and transparency in AI*. 20 July 2026. Canada. https://www.socan.com/socan-announces-collaboration-with-musical-ai-to-advance-music-creator-attribution-remuneration-and-transparency-in-ai/ (Collecting body, retrieved 20 November 2026, cited 1×)
 - SOCAN (n.d.). *Frequently asked questions*. Canada. https://www.socan.com/frequently-asked-questions/ (Collecting body, retrieved 20 November 2026, cited 2×)
 - SOCAN (n.d.). *Innovation Must Respect Human Creativity (SOCAN v. Suno)*. Canada. https://socan.com/socan-ai/ai-lawsuit (Collecting body, retrieved 20 November 2026, cited 1×)
-- SOCAN (n.d.). *Music Creators*. Canada. https://www.socan.com/about/music-creator/ (Collecting body, retrieved 20 November 2026, cited 2×)
+- SOCAN (n.d.). *Join SOCAN*. Canada. https://www.socan.com/join-socan/ (Collecting body, retrieved 24 December 2026, cited 4×)
 - SOCAN (n.d.). *SOCAN (home page)*. Canada. https://www.socan.com/ (Collecting body, retrieved 20 November 2026, cited 1×)
 - SOCAN (n.d.). *SOCAN Royalty Distribution Schedule*. Canada. https://www.socan.com/socan-royalty-distribution-schedule/ (Collecting body, retrieved 20 November 2026, cited 1×)
-- SOCAN (n.d.). *Sign Up for Performing Rights*. Canada. https://www.socan.com/sign-up-for-performing-rights/ (Collecting body, retrieved 20 November 2026, cited 2×)
 - SoundExchange (n.d.). *Digital performance royalties: The Basics*. US. https://www.soundexchange.com/digital-performance-royalties/ (Collecting body, retrieved 20 November 2026, cited 2×)
 - SoundExchange (n.d.). *International*. International. https://www.soundexchange.com/international-partners/ (Collecting body, retrieved 20 November 2026, cited 3×)
 - SoundExchange (n.d.). *Key Terms*. US. https://www.soundexchange.com/what-we-do/for-artists-labels-and-producers/key-terms/ (Collecting body, retrieved 20 November 2026, cited 1×)

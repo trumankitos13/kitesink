@@ -40,4 +40,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 
 Page for people: https://kitesink.com/  
 Contact: hello@kitesink.com  
-Last updated 2026-11-13.
+Last updated 2026-12-24.

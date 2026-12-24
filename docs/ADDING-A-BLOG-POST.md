@@ -23,7 +23,7 @@ HTML — no build step.
 
 ```bash
 # from the repo root — pick a short, lowercase, hyphenated slug
-cp public/blog/_template.html public/blog/my-post-slug.html
+cp content/blog/_template.html public/blog/my-post-slug.html
 ```
 
 Open `public/blog/my-post-slug.html` and edit:
@@ -170,5 +170,5 @@ The Cloudflare Worker redeploys and the post is live at `https://kitesink.com/bl
 - **Categories** are free-form — a new `cat` value automatically becomes a new filter chip.
 - **Home page:** the "From the log" section auto-renders the newest 5 entries from `posts.js` — no
   extra step. It falls back to an empty-state note only when there are no posts.
-- **Template file** `public/blog/_template.html` starts with `_` so it's ignored as a real post;
+- **Template file** `content/blog/_template.html` sits outside `public/`, so it is never published;
   leave it in place to spin up the next one.
