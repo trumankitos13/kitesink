@@ -611,7 +611,7 @@ def md_index(meta, numbers, counts, pages):
             "The 1RM calculator also takes how hard the set was (reps in reserve or RPE), and the meet attempt planner finds an IPF weight class. "
             "A shared My numbers panel holds weight, height, age, body fat, best lifts and heart rates once for every tool, in the browser only.", "",
             "## Vantix", "",
-            "Vantix is a periodization app for lifters. Its free core (v1.0) is in progress, with a target of 31 December 2026. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. "
+            "Vantix is a periodization app for lifters. Its free core (v1.0) is in progress. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. "
             f"Details and the waiting list: {SITE}/vantix", "",
             "## How sources are handled", "",
             "Every entry names the sources it rests on, and each source was checked against its record. "

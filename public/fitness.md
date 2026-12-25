@@ -51,7 +51,7 @@ The 1RM calculator also takes how hard the set was (reps in reserve or RPE), and
 
 ## Vantix
 
-Vantix is a periodization app for lifters. Its free core (v1.0) is in progress, with a target of 31 December 2026. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
+Vantix is a periodization app for lifters. Its free core (v1.0) is in progress. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
 
 ## How sources are handled
 
