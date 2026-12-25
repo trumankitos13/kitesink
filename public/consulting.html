@@ -37,7 +37,7 @@
 
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
 <script>document.documentElement.classList.add('cf-js')</script>
-<link rel="stylesheet" href="/ks.css?v=2027.26">
+<link rel="stylesheet" href="/ks.css?v=2027.28">
 <style>
 :root { --paper:#ece2cb; --raised:#f3ecd9; --ink:#1d1810; --copy:#5e5238; --green:#2f5436; --brass:#7a4f10; --rule:rgba(34,28,16,.23); --rule-strong:rgba(34,28,16,.32); }
 html[data-theme="dark"] { --paper:#16130d; --raised:#211c13; --ink:#f2ead6; --copy:#b7ac8f; --green:#82c795; --brass:#e0a94e; --rule:rgba(236,226,203,.23); --rule-strong:rgba(236,226,203,.32); }
@@ -256,6 +256,9 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
 </style>
 </head>
 <body class="ks-paper">
+<!-- nojs:menu, written by the build -->
+<noscript><style>[data-ks]:empty{display:none}.ks-nojs{display:flex;flex-wrap:wrap;gap:4px 8px;padding:8px 14px;background:#ece2cb;border-bottom:1px solid #c9bda0;font:600 14px/1.4 system-ui,sans-serif}.ks-nojs a{color:#23402b;padding:6px 8px;text-decoration:underline}</style><nav class="ks-nojs" aria-label="Site"><a href="/">Home</a><a href="/consulting">Consulting</a><a href="/fitness">Fitness</a><a href="/music">Music</a><a href="/library">Library</a><a href="/about">About</a></nav></noscript>
+<!-- /nojs:menu -->
 <a class="skip" href="#main">Skip to content</a>
 <div data-ks="header" data-active="consulting"></div>
 <main id="main">
@@ -499,7 +502,7 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
 </div>
 </main>
 <div data-ks="footer" data-active="consulting"></div>
-<script src="/ks.js?v=2027.26" defer></script>
+<script src="/ks.js?v=2027.28" defer></script>
 <script>
 // Enquiry form (#contact). One message, built in one place and handed off three ways:
 // Send (Web3Forms, through ksSubmitForm in /ks.js), the visitor's own email app, or the clipboard.

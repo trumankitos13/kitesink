@@ -58,6 +58,11 @@ html[data-theme="dark"] body.ks-paper::after {
 html[data-theme="dark"] :focus-visible { outline-color: #82c795; }
 
 /* ---------- 2. tokens ---------- */
+/* Arial sized to Geist's width, so headings wrap the same before and after the web font arrives.
+   Text widths below are in em, not ch: the two fonts draw very different zeros, so a ch width moves when the web font arrives. */
+@font-face { font-family: 'Geist Fallback'; font-weight: 100 500; size-adjust: 104%; src: local('Arial'), local('ArialMT'); }
+@font-face { font-family: 'Geist Fallback'; font-weight: 600 700; size-adjust: 104.4%; src: local('Arial Bold'), local('Arial-BoldMT'); }
+@font-face { font-family: 'Geist Fallback'; font-weight: 750 900; size-adjust: 105.2%; src: local('Arial Bold'), local('Arial-BoldMT'); }
 :root {
   --k-paper: #ece2cb;  --k-raised: #f3ecd9;  --k-sunk: #e2d7bb;
   --k-ink: #1d1810;    --k-copy: #5e5238;    --k-mute: #645636;   /* AA on paper, raised, tinted and under the frosted header */
@@ -71,7 +76,7 @@ html[data-theme="dark"] :focus-visible { outline-color: #82c795; }
   --k-tint: rgba(34,28,16,.06);
   --k-shadow: 0 14px 30px rgba(34,28,16,.09);
   --k-shadow-lift: 0 22px 44px rgba(34,28,16,.14);
-  --k-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-sans: 'Geist', 'Geist Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --k-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --k-gutter: clamp(20px, 4vw, 40px);
   --k-max: 1240px;
@@ -332,8 +337,8 @@ body.k2 ::selection { background: var(--k-green-fill); color: var(--k-on-green);
 .k-h1 em, .k-h2 em { font-style: normal; color: var(--k-green); }   /* emphasis is colour: Geist ships no italic, so a slant would be faked */
 .k-h2 { font: 800 clamp(32px, 6vw, 58px)/1 var(--k-sans); letter-spacing: -.045em; color: var(--k-ink); text-wrap: balance; }
 .k-h3 { font: 700 clamp(20px, 2.6vw, 25px)/1.18 var(--k-sans); letter-spacing: -.028em; color: var(--k-ink); text-wrap: balance; }
-.k-lead { font: 400 clamp(17px, 2.1vw, 21px)/1.5 var(--k-sans); letter-spacing: -.012em; color: var(--k-copy); max-width: 56ch; text-wrap: pretty; }
-.k-copy { color: var(--k-copy); max-width: 62ch; text-wrap: pretty; }
+.k-lead { font: 400 clamp(17px, 2.1vw, 21px)/1.5 var(--k-sans); letter-spacing: -.012em; color: var(--k-copy); max-width: 37.128em; text-wrap: pretty; }
+.k-copy { color: var(--k-copy); max-width: 41.106em; text-wrap: pretty; }
 .k-small { font-size: 14px; line-height: 1.55; color: var(--k-copy); }
 .k-label { font: 600 10.5px/1.4 var(--k-mono); text-transform: uppercase; letter-spacing: .14em; color: var(--k-mute); }
 .k-num { font: 500 12px/1 var(--k-mono); color: var(--k-brass); letter-spacing: .04em; }
@@ -502,7 +507,7 @@ body.k2 [hidden] { display: none !important; }
 
 /* hub hero: section label + statement + lead */
 .k-hero { padding-block: clamp(30px, 5vw, 60px) clamp(34px, 5vw, 56px); }
-.k-hero .k-h1 { font-size: clamp(40px, 7.4vw, 88px); margin-top: 16px; max-width: 16ch; }
+.k-hero .k-h1 { font-size: clamp(40px, 7.4vw, 88px); margin-top: 16px; max-width: 11.248em; }
 .k-hero .k-lead { margin-top: clamp(16px, 2.2vw, 24px); }
 .k-seclabel { display: inline-flex; align-items: center; gap: 10px; font: 600 12px/1 var(--k-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--k-green); }
 .k-seclabel .k-num { letter-spacing: .04em; }

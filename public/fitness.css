@@ -11,7 +11,7 @@
    ==================================================================== */
 
 /* ---------- part 1: the lists ---------- */
-.hero-note { margin-top: 22px; padding: 14px 16px; border-left: 3px solid var(--k-brass-fill); background: var(--k-tint); border-radius: 0 10px 10px 0; max-width: 64ch; font-size: 14.5px; line-height: 1.55; color: var(--k-copy); }
+.hero-note { margin-top: 22px; padding: 14px 16px; border-left: 3px solid var(--k-brass-fill); background: var(--k-tint); border-radius: 0 10px 10px 0; max-width: 42.432em; font-size: 14.5px; line-height: 1.55; color: var(--k-copy); }
 .cite { font: 500 11.5px/1.5 var(--k-mono); color: var(--k-mute); white-space: normal; }
 .cite a { color: inherit; text-decoration: underline; text-decoration-color: var(--k-rule-strong); text-underline-offset: 2px; }
 .cite a:hover { color: var(--k-green); text-decoration-color: currentColor; }
@@ -247,11 +247,11 @@
 /* An id the one-page /fitness had, kept as an empty anchor on the page that replaced that
    part of it, so an old link (/fitness#glossary) lands in the right place. */
 .fr-was { display: block; height: 0; scroll-margin-top: 110px; }
-.fr-note { max-width: 68ch; margin-bottom: 18px; }
+.fr-note { max-width: 45.084em; margin-bottom: 18px; }
 
 /* hero: tighter than the hub's, with a breadcrumb above and the page's sections below */
 .fr-hero.k-hero { padding-block: clamp(10px, 2.4vw, 28px) clamp(26px, 3.6vw, 42px); }
-.fr-hero .k-h1 { font-size: clamp(34px, 6.2vw, 68px); max-width: 20ch; margin-top: 4px; }
+.fr-hero .k-h1 { font-size: clamp(34px, 6.2vw, 68px); max-width: 14.06em; margin-top: 4px; }
 .fr-hero .hero-note { margin-top: 18px; }
 .fr-crumb ol { display: flex; flex-wrap: wrap; align-items: center; margin: 0; padding: 0; list-style: none; }
 .fr-crumb li { display: inline-flex; align-items: center; min-height: 44px; }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the files that help AI agents find their way around kitesink.com.
+"""Write the files that help AI agents, and readers without scripts, find their way around kitesink.com.
 
 1. public/.well-known/agent-skills/index.json: the Agent Skills discovery index (RFC v0.2.0,
    https://github.com/cloudflare/agent-skills-discovery-rfc). One entry per
@@ -10,8 +10,10 @@
    twins come from TWINS in scripts/check_site.py.
 3. worker/asset-headers.js: the rules of public/_headers as data. Cloudflare does not apply
    _headers to responses from a Worker, so worker/ai-twins.js applies these itself.
+4. The pages: the lists on /library, /blog and /games (scripts/render_lists.js) and the menu shown
+   with scripts off (scripts/nojs.py). Needs node.
 
-    python3 scripts/build_agent_files.py            # write all three
+    python3 scripts/build_agent_files.py            # write all of them
     python3 scripts/build_agent_files.py --check    # exit 1 if any is out of date
 """
 from __future__ import annotations
@@ -19,6 +21,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -33,6 +36,7 @@ END = "# END generated Link headers"
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from check_site import TWINS  # noqa: E402  (the one list of pages and their twins)
+import nojs  # noqa: E402
 
 
 def frontmatter(text: str, label: str) -> dict[str, str]:
@@ -119,9 +123,36 @@ def worker_headers(headers_text: str) -> str:
             f"export const RULES = {rules};\n")
 
 
+def list_pages() -> dict[Path, str]:
+    """/library, /blog and /games with their lists in the HTML, drawn by each page's own script."""
+    drawn = json.loads(subprocess.run(["node", str(ROOT / "scripts" / "render_lists.js")], check=True, capture_output=True, encoding="utf-8").stdout)
+    pages = {}
+    for name, parts in drawn.items():
+        path = PUBLIC / f"{name}.html"
+        text = path.read_text(encoding="utf-8")
+        for key, html in parts.items():
+            text, found = re.subn(rf"(<!-- list:{key} -->).*?(<!-- /list:{key} -->)", lambda m: m[1] + html + m[2], text, flags=re.S)
+            if found != 1:
+                raise SystemExit(f"public/{name}.html: needs one list:{key} marker pair, found {found}")
+        pages[path] = text
+    return pages
+
+
+def html_pages() -> dict[Path, str]:
+    """Every page, with the lists filled in and the scripts-off menu. The pages that build_fitness.py and
+    build_music.py write get the menu from them, so here it changes nothing."""
+    pages = list_pages()
+    for path in sorted(PUBLIC.rglob("*.html")):
+        if path.name.startswith("_") or path.parent.name == "campground-tycoon" or path.stem == "campground-tycoon":
+            continue  # Campground Tycoon draws its own menu in the HTML
+        pages[path] = nojs.add(pages.get(path) or path.read_text(encoding="utf-8"))
+    return pages
+
+
 def outputs() -> dict[Path, str]:
     headers = headers_file()
     return {
+        **html_pages(),
         SKILLS / "index.json": skills_index(),
         HEADERS: headers,
         WORKER_HEADERS: worker_headers(headers),

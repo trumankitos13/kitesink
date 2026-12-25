@@ -53,17 +53,23 @@
   window.addEventListener("pageswap", function (e) { if (e.viewTransition && root.classList.contains("fwd")) e.viewTransition.skipTransition(); });
 })();
 </script>
-<link rel="stylesheet" href="/ks.css?v=2027.26">
+<link rel="stylesheet" href="/ks.css?v=2027.28">
 <style>
   .hero-note { margin-top: clamp(20px, 3vw, 30px); max-width: 72ch; font: 500 11.5px/1.6 var(--k-mono); color: var(--k-mute); }
 
   /* ---------- hero: the goal picker, the bar, the week ----------
      On a phone: the words and the picker, then the card, then the search. On a wide screen:
-     the words, the picker and the search on the left, the card on the right. The picker and
-     the card are hidden in the HTML and shown by /fitness.js, like the search box. */
+     the words, the picker and the search on the left, the card on the right. The picker,
+     the card and the search box are in the HTML, so nothing moves when /fitness.js fills them; with scripts
+     off a noscript style hides them. */
   .fx { display: grid; gap: clamp(24px, 3.4vw, 52px); grid-template-areas: "copy" "rig" "find"; }
   .fx > * { min-width: 0; }
   .fx-copy { grid-area: copy; } .fx-rig { grid-area: rig; } .fx-find { grid-area: find; }
+  /* the card holds its room before /fitness.js fills it, so nothing under it jumps */
+  .fx-rig { min-height: 630px; }
+  @media (min-width: 700px) { .fx-rig { min-height: 690px; } }
+  @media (min-width: 900px) { .fx-rig { min-height: 730px; } }
+  @media (min-width: 980px) { .fx-rig { min-height: 620px; } }
   .fx-find .hub-find { margin-top: 0; }
   .fx-find .hero-note { margin-top: 22px; }
   /* the headline's last words follow the goal: they slide up and out, the new ones up and in */
@@ -566,6 +572,7 @@
   .wu li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid rgba(240,232,214,.14); color: #f0e8d6; }
   .wu li span:last-child { color: #c2ceb9; }
 </style>
+<noscript><style>.fx-pick,.fx-rig,.hub-find{display:none !important}</style></noscript>
 </head>
 <body class="ks-paper k2">
 <a class="k-skip" href="#main">Skip to content</a>
@@ -579,8 +586,8 @@
         <p class="k-seclabel"><span class="k-num">02</span><span style="view-transition-name:sec-fitness">Fitness</span></p>
         <h1 class="k-h1" id="page-title">Tools &amp; notes for people who <em class="fx-word"><span id="fx-word">lift.</span></em></h1>
         <p class="k-lead">{{tools:N}} free calculators and a sourced field guide, with Vantix, the flagship, on the way. Everything runs in your browser.</p>
-        <!-- The goal picker and its card are shown by /fitness.js, which reads #fx-data (scripts/build_fitness.py writes it from content/fitness/hero.json). Without scripts the cards below do the job. -->
-        <div class="fx-pick" id="fx-pick" hidden>
+        <!-- The goal picker and its card are filled by /fitness.js, which reads #fx-data (scripts/build_fitness.py writes it from content/fitness/hero.json). Without scripts the cards below do the job. -->
+        <div class="fx-pick" id="fx-pick">
           <p class="k-label" id="fx-pick-l">What are you after?</p>
           <div class="fx-goals" id="fx-goals" role="group" aria-labelledby="fx-pick-l">
             {{hero:goals}}
@@ -592,7 +599,7 @@
           </div>
         </div>
       </div>
-      <div class="fx-rig" id="fx-rig" hidden>
+      <div class="fx-rig" id="fx-rig">
         <div class="fx-top">
           <span class="fx-kg" id="fx-kg">20 kg</span>
           <div class="fx-max"><label for="fx-max">Best squat</label><span class="with-unit"><input class="k-input" id="fx-max" type="number" inputmode="decimal" min="20" max="350" step="2.5" value="100"><span>kg</span></span>
@@ -618,7 +625,7 @@
       </div>
       <div class="fx-find">
         <!-- Shown by /fitness.js, which also loads its index (/fitness/search.json) when the box is first used. Without scripts the cards below do the job. -->
-        <div class="hub-find" id="find" role="search" aria-label="The field guide" hidden>
+        <div class="hub-find" id="find" role="search" aria-label="The field guide">
           <label class="k-label" for="f-q">Search every entry</label>
           <div class="hub-find-row">
             <input class="k-input" id="f-q" type="search" placeholder="Protein, deload, zone 2, RIR…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-describedby="f-hint">
@@ -1322,7 +1329,7 @@
 
 <div data-ks="footer"></div>
 
-<script src="/ks.js?v=2027.26"></script>
-<script src="/fitness.js?v=2027.26"></script>
+<script src="/ks.js?v=2027.28"></script>
+<script src="/fitness.js?v=2027.28"></script>
 </body>
 </html>

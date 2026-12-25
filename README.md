@@ -103,13 +103,15 @@ source/                     ← archived ORIGINAL design-tool exports (.dc.html)
 
 ## Changing things
 
+- **After changing `site-index.js`, `blog/posts.js` or `projects.js`:** run `python3 scripts/build_agent_files.py` (needs node). It
+  writes the lists on `/library`, `/blog` and `/games`, and the menu shown with scripts off, into the HTML.
 - **Add a page:** create the HTML, then add one entry to `public/site-index.js` and one line to
   `public/sitemap.xml`. `scripts/check_site.py` fails if you forget either, so a page can't
   become unreachable.
 - **Change the nav / sections:** `SECTIONS` at the top of `public/ks.js`. The blog
   post template carries its own small KiteSink nav — search for `/consulting` in that file.
   Every other page mounts the shared header or slim bar.
-- **Change `ks.css`, `ks.js`, `site-index.js`, `fitness.js`, `fitness.css`, `fitness-ref.js`, `music-ref.css`, `music-ref.js` or `music-tools.js`:** bump the `?v=2027.26` (the current number) on the
+- **Change `ks.css`, `ks.js`, `site-index.js`, `fitness.js`, `fitness.css`, `fitness-ref.js`, `music-ref.css`, `music-ref.js` or `music-tools.js`:** bump the `?v=2027.28` (the current number) on the
   `<link>`/`<script>` tags in every page (find-and-replace) and `ASSET_V` at the top of `ks.js`. Those files are cached for an hour or more, and a new page with an
   old cached stylesheet looks broken. The audit checks every page uses the same version.
   The fitness pages are generated, so change the number in `content/fitness/page.html` and

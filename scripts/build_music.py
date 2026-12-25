@@ -58,6 +58,9 @@ from collections import Counter, OrderedDict
 from contextlib import contextmanager
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import nojs  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SRC = ROOT / "content" / "music"
 # The two environment variables exist for tests and previews: build sample data into a scratch folder.
@@ -1263,7 +1266,7 @@ def render_sub(template, route, pages, sections, numbers, meta, head=""):
         "head": head, "foot": "",
     }
     if any(hook in fills["body"] for hook in ("data-rate-calc", "data-unclaimed", "data-id-check", "data-split-sheet")):
-        fills["foot"] = '<script src="/music-tools.js?v=2027.26"></script>'
+        fills["foot"] = '<script src="/music-tools.js?v=2027.28"></script>'
 
     def fill(m):
         if m.group(1) not in fills:
@@ -2408,6 +2411,8 @@ def build():
 
 def main():
     out, stats = build()
+    for p in [p for p in out if p.suffix == ".html"]:
+        out[p] = nojs.add(out[p])
     if "--check" in sys.argv:
         stale = [p.relative_to(PUBLIC).as_posix() for p, text in out.items() if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if stale:
