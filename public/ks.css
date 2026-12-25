@@ -182,7 +182,7 @@ html[data-theme="dark"] .ks-logo .lgl { fill: #63a576; } html[data-theme="dark"]
 .ks-bottombar { background: var(--k-paper); border-top: 1px solid var(--k-rule); padding: 16px clamp(16px, 4vw, 40px);
   display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
   font: 400 12px/1.4 var(--k-mono); color: var(--k-mute); }
-.ks-bottombar a { color: var(--k-copy); text-decoration: none; }
+.ks-bottombar a { color: var(--k-copy); text-decoration: none; display: inline-flex; align-items: center; min-height: 24px; }
 .ks-bottombar a:hover { color: var(--k-green); }
 
 /* footer — pine in both themes */
@@ -200,7 +200,7 @@ html[data-theme="dark"] .ks-logo .lgl { fill: #63a576; } html[data-theme="dark"]
 .ks-ft-col a:hover { color: #f3ecd9; translate: 3px 0; }
 .ks-ft-base { margin-top: 36px; padding-top: 18px; border-top: 1px solid rgba(236,226,203,.2); display: flex; justify-content: space-between;
   align-items: center; gap: 12px 20px; flex-wrap: wrap; font: 400 12px/1.5 var(--k-mono); color: rgba(236,226,203,.62); }
-.ks-ft-base a { color: inherit; text-decoration: none; }
+.ks-ft-base a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; min-height: 24px; }
 .ks-ft-base a:hover { color: #d8b07a; }
 .ks-ft-base .ks-status { display: inline-flex; color: #d8b07a; }
 .ks-ft-base .ks-status i { background: #5c9a6e; }
