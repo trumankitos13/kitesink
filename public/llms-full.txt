@@ -10304,7 +10304,7 @@ FILE: https://kitesink.com/music.md
 
 # KiteSink Music
 
-Three music projects by Truman Kitos-Lindsey, and a free field guide to music rights and royalties. The guide holds 269 sourced entries in 8 of 15 planned areas. Every entry says who it is for (songwriters, artists, producers, publishers and labels, administrators), where it applies, how well sourced it is, and the date of anything that moves.
+Three music projects by Truman Kitos-Lindsey, and a free field guide to music rights and royalties. The guide holds 275 sourced entries in 8 of 15 planned areas. Every entry says who it is for (songwriters, artists, producers, publishers and labels, administrators), where it applies, how well sourced it is, and the date of anything that moves.
 
 ## Music projects
 
@@ -10339,8 +10339,8 @@ General information on how music rights and royalties work, not legal advice. Fo
 
 - [Royalty basics](https://kitesink.com/music/royalty-basics.md): The two copyrights in a song, and the money each one earns. 36 entries.
 - [Performance royalties](https://kitesink.com/music/pros-performance.md): PROs, public performance, and how plays become pay. 31 entries.
-- [Mechanicals and the MLC](https://kitesink.com/music/mechanicals-mlc.md): Reproduction royalties, US rates and the Mechanical Licensing Collective. 43 entries.
-- [Neighbouring rights](https://kitesink.com/music/recorded-neighboring.md): What the recording earns on its own: SoundExchange, PPL and performer shares. 24 entries.
+- [Mechanicals and the MLC](https://kitesink.com/music/mechanicals-mlc.md): Reproduction royalties, US rates and the Mechanical Licensing Collective. 46 entries.
+- [Neighbouring rights](https://kitesink.com/music/recorded-neighboring.md): What the recording earns on its own: SoundExchange, PPL and performer shares. 27 entries.
 
 ### B. Infrastructure
 
@@ -10367,18 +10367,18 @@ General information on how music rights and royalties work, not legal advice. Fo
 
 ## By reader
 
-- Songwriters: Getting paid for the song: registration, performance and mechanical royalties, splits. 136 entries.
-- Artists: Getting paid for the recording, and what a deal takes from it. 129 entries.
+- Songwriters: Getting paid for the song: registration, performance and mechanical royalties, splits. 138 entries.
+- Artists: Getting paid for the recording, and what a deal takes from it. 133 entries.
 - Producers: Points, letters of direction, SoundExchange, and producers who also write. 98 entries.
-- Publishers and labels: Running a catalogue: registration, collection, deals and audits. 199 entries.
-- Administrators: The detail work: metadata, matching, claims and statements. 156 entries.
+- Publishers and labels: Running a catalogue: registration, collection, deals and audits. 205 entries.
+- Administrators: The detail work: metadata, matching, claims and statements. 162 entries.
 
 ## Reference
 
 - [Claims, checked](https://kitesink.com/music/claims.md): 14 common claims, each with a verdict, what it rests on, and the source.
 - [Glossary](https://kitesink.com/music/glossary.md): the 34 terms the areas use, in plain words.
-- [Key numbers and tables, indexed](https://kitesink.com/music/reference.md): 17 dated key numbers and 19 reference tables.
-- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 169 sources.
+- [Key numbers and tables, indexed](https://kitesink.com/music/reference.md): 23 dated key numbers and 19 reference tables.
+- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 172 sources.
 - [Claimable royalties](https://kitesink.com/music/claimable.md): 7 places where royalties can sit unclaimed, and how to claim. As data: https://kitesink.com/music/claimable.json
 - [Tools](https://kitesink.com/music/tools.md): a mechanical rate calculator, an unclaimed-money checklist, an identifier checker, a split-sheet generator and a checked directory of other tools.
 - [AI tools](https://kitesink.com/music/ai-tools.md): 13 AI tools that touch music rights work, with what each one does with your files and your data, its output terms, and the date it was checked.
@@ -10396,7 +10396,7 @@ General information on how music rights and royalties work, not legal advice. Fo
 
 Source page: https://kitesink.com/music  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/royalty-basics.md
@@ -10724,7 +10724,7 @@ Terms used on this page (9), each defined word for word in the glossary part of 
 Source page: https://kitesink.com/music/royalty-basics  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/pros-performance.md
@@ -11023,7 +11023,7 @@ Terms used on this page (3), each defined word for word in the glossary part of 
 Source page: https://kitesink.com/music/pros-performance  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/mechanicals-mlc.md
@@ -11050,21 +11050,21 @@ The license · Beginner · Sourced (official) · For: songwriters, artists, publ
 
 **For copies and downloads the rate is the larger of a flat amount and a per-minute amount, so a track over five minutes costs more per copy than a shorter one.**
 
-For 2026 the larger of two figures applies: a flat 13.1 cents, or 2.52 cents multiplied by the minutes, counting any part of a minute as a whole one. A track of exactly five minutes works out to 12.6 cents by the minute formula, so the 13.1 cent rate wins. A track of 5:01 counts as six minutes, which gives 15.12 cents. This is arithmetic on the published rates, not a separate rule.
+The larger of two figures applies: a flat amount per work, or a per-minute amount multiplied by the minutes, counting any part of a minute as a whole one. In 2026 those are 13.1 and 2.52 cents; in 2027 they are 13.6 and 2.62 cents. A track of exactly five minutes gives 12.6 cents by the minute in 2026 and 13.1 in 2027, so the flat rate wins in both years. A track of 5:01 counts as six minutes: 15.12 cents in 2026, 15.72 cents in 2027. This is arithmetic on the published rates, not a separate rule.
 
 - Round each track up to whole minutes before comparing the two amounts
 
-Rates · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm)
+Rates · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11)
 
 ### The physical and download rate is adjusted every January for inflation
 
 **The Judges publish a cost-of-living notice at least 25 days before 1 January. It indexes base rates of 12 cents and 2.31 cents to the CPI-U published in November 2022.**
 
-The 2026 notice used a CPI-U of 324.800 against the November 2022 base of 298.012, which gave 13.1 cents and 2.52 cents. It notes that the Bureau of Labor Statistics could not collect October 2025 data during a lapse in appropriations, so the index published on 24 October 2025 was used. On 19 November 2026 the regulation still showed the 2026 rate, so no 2027 figure is given here.
+The 2027 notice, published on 27 November 2026, used a CPI-U of 337.511 against the November 2022 base of 298.012, which gave 13.6 cents and 2.62 cents. The 2026 notice used 324.800 against the same base, which gave 13.1 cents and 2.52 cents. It notes that the Bureau of Labor Statistics could not collect October 2025 data during a lapse in appropriations, so the index published on 24 October 2025 was used. Each rate covers copies made and distributed in its own calendar year.
 
-- Look for the next Federal Register notice from the Copyright Royalty Board in December
+- Check which year a copy was made and distributed in before you apply a rate
 
-Rates · Intermediate · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm)
+Rates · Intermediate · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm)
 
 ### Streaming mechanicals are worked out in four steps from a pool
 
@@ -11074,7 +11074,7 @@ Rates · Intermediate · Sourced (law) · For: publishers and labels, administra
 
 - Read the regulation itself for any Offering-specific term
 
-Rates · Advanced · Sourced (law) · For: songwriters, publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Rates · Advanced · Sourced (law) · For: songwriters, publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
 ### The MLC does not take a fee from mechanical royalties
 
@@ -11240,15 +11240,15 @@ A song and a recording of it are two separate works with separate owners. The co
 
 The license · Beginner · Sourced (official) · For: artists, producers, publishers and labels · Where: US · Sources: [U.S. Copyright Office 2018](https://www.copyright.gov/circs/circ73.pdf), [17 USC 115](https://www.law.cornell.edu/uscode/text/17/115)
 
-### Reading 13.1 cents as what a stream pays
+### Reading 13.1 cents (2026) or 13.6 cents (2027) as what a stream pays
 
-**The 13.1 cent figure is for physical copies and downloads. Streaming mechanicals come from a pool formula, not a fixed amount per play.**
+**The yearly cent figure, 13.1 in 2026 and 13.6 in 2027, is for physical copies and downloads. Streaming mechanicals come from a pool formula, not a fixed amount per play.**
 
 Subpart B sets a per-work rate for each physical copy or permanent download. Subpart C works out a royalty pool for each streaming offering, then divides it across plays. What one stream earns depends on the service, the offering and the pool, so no single per-stream figure appears in the regulation.
 
 - Use the Subpart B rate only for copies and downloads
 
-Rates · Beginner · Sourced (law) · For: songwriters, artists · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Rates · Beginner · Sourced (law) · For: songwriters, artists · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
 ### Assuming a copyright registration puts your song in the MLC
 
@@ -11264,17 +11264,20 @@ Registration and matching · Beginner · Sourced (official) · For: songwriters,
 
 | Number | What it is | As of | Where | Grade | Sources |
 |---|---|---|---|---|---|
-| 13.1 cents per work, physical and downloads, 2026 | Physical and download mechanical rate per work, 2026: The 2026 per-song rate, unless the per-minute rate of 2.52 cents is larger. The notice applies it from 1 January to 31 December 2026. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
-| 2.52 cents per minute or fraction, 2026 | Per-minute alternative for long tracks, 2026: Applies to a work when it comes out larger than the 13.1 cent flat rate. Each started minute counts as a minute. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
-| 24 cents per ringtone, per work | Ringtone mechanical rate: The fixed ringtone rate in 37 CFR 385.11(b) on the retrieval date. It is not part of the yearly cost-of-living adjustment. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11) |
-| 15.3 % of service revenue, 2026 (first prong) | Streaming revenue percentage for 2026: Table 1 in 37 CFR 385.21: the revenue prong for 2026, which is compared with a content-cost prong. The same table gives 15.35 for 2027. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
+| 13.1 cents per work, physical and downloads, 2026 | Physical and download mechanical rate per work, 2026: The 2026 per-song rate, unless the per-minute rate of 2.52 cents is larger. The notice applies it from 1 January to 31 December 2026. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
+| 13.6 cents per work, physical and downloads, 2027 | Physical and download mechanical rate per work, 2027: The 2027 per-song rate, unless the per-minute rate of 2.62 cents is larger. The notice applies it from 1 January to 31 December 2027. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11) |
+| 2.52 cents per minute or fraction, 2026 | Per-minute alternative for long tracks, 2026: In 2026, applies to a work when it comes out larger than the 13.1 cent flat rate. Each started minute counts as a minute. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
+| 2.62 cents per minute or fraction, 2027 | Per-minute alternative for long tracks, 2027: In 2027, applies to a work when it comes out larger than the 13.6 cent flat rate. Each started minute counts as a minute. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11) |
+| 24 cents per ringtone, per work, 2023 to 2027 | Ringtone mechanical rate, 2023 to 2027: The fixed ringtone rate in 37 CFR 385.11(b) for 2023 to 2027. It is not part of the yearly cost-of-living adjustment, so it is the same in 2026 and 2027. | 24 December 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm) |
+| 15.3 % of service revenue, 2026 (first prong) | Streaming revenue percentage for 2026: Table 1 in 37 CFR 385.21: the revenue prong for 2026, which is compared with a content-cost prong. The same table gives 15.35% for 2027. | 24 December 2026 | US | Sourced (law) | [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 15.35 % of service revenue, 2027 (first prong) | Streaming revenue percentage for 2027: Table 1 in 37 CFR 385.21: the revenue prong for 2027, which is compared with a content-cost prong. It is the last year in the table; 2026 was 15.3%. | 24 December 2026 | US | Sourced (law) | [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
 | 397 million USD, approx., after Phono III adjustments | Historical unmatched royalties that services transferred to the MLC: Twenty-one services transferred money for 2007 to 2020 use. The first total was about $427 million, adjusted down after final rates. | 19 November 2026 | US | Sourced (official) | [MLC: historical royalties](https://www.themlc.com/historical-royalties) |
 | 239 million USD, approx., historical royalties | Historical royalties distributed by September 2026: The MLC reports it has distributed nearly this much, which it says is over 60 percent of the historical unmatched total. | 30 September 2026 | US | Sourced (official) | [TMLC 2026b](https://www.themlc.com/news/the-mlc-holds-annual-membership-meeting-highlights-more-than-4.2-billion-in-total-royalties-distributed-and-announces-date-of-first-monthly-market-share-distribution) |
 | 49 DSPs listed on notice letters dated 10 January 2024 | Services sent MLC audit notice letters for 2021 to 2023: The MLC preserved audit rights for 1 January 2021 to 31 December 2023. The page lists the services but gives no results. | 19 November 2026 | US | Sourced (official) | [MLC: DSP audits](https://www.themlc.com/audits-dsp) |
 
-## Streaming content-cost prongs by type of offering
+## Streaming content-cost prongs by type of offering, 2023 to 2027
 
-The second prong of the streaming formula depends on the offering. TCC is the service's expensed cost of the rights it takes for streams and limited downloads.
+The second prong of the 2023 to 2027 streaming formula depends on the offering. TCC is the service's expensed cost of the rights it takes for streams and limited downloads.
 
 | Offering | TCC prong | Per-subscriber cap |
 |---|---|---|
@@ -11288,7 +11291,7 @@ The second prong of the streaming formula depends on the offering. TCC is the se
 | Standalone limited offering | 26.2% of TCC | None |
 | Paid locker service | 26.2% of TCC | None |
 
-Advanced · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21), [37 CFR 385.2](https://www.law.cornell.edu/cfr/text/37/385.2)
+Advanced · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21), [37 CFR 385.2](https://www.law.cornell.edu/cfr/text/37/385.2)
 
 ## MLC scale figures differ by date, so quote the date
 
@@ -11353,7 +11356,7 @@ Proceedings are named Phonorecords I to V. The years below are the ones the cite
 | Phonorecords IV | Streaming table lists 2023 to 2027 | 37 CFR 385.21 Table 1 |
 | Phonorecords V | 2028 to 2032 | CRB docket 25-CRB-0013-PR |
 
-Intermediate · Sourced (official) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [MLC: historical royalties](https://www.themlc.com/historical-royalties), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [CRB Phonorecords V docket](https://app.crb.gov/case/detail/25-CRB-0013-PR%20%282028-2032%29)
+Intermediate · Sourced (official) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [MLC: historical royalties](https://www.themlc.com/historical-royalties), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [CRB Phonorecords V docket](https://app.crb.gov/case/detail/25-CRB-0013-PR%20%282028-2032%29)
 
 ## Terms
 
@@ -11363,20 +11366,21 @@ Terms used on this page (9), each defined word for word in the glossary part of 
 
 ## Mechanical rate calculator
 
-For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). This is the statutory rate; a licence agreed directly with the publisher can set a different one.
+For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). Each year's rate covers copies made and distributed from 1 January to 31 December of that year. This is the statutory rate; a licence agreed directly with the publisher can set a different one.
 
-Rates as of 20 November 2026.
+Rates as of 24 December 2026.
 
 | Year | Per work | Per minute or part minute | Streaming, first prong (illustration) | Sources |
 |---|---|---|---|---|
-| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
+| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024a](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2027 | 13.6 cents | 2.62 cents | 15.35% of revenue | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
 
-Example: a 5:01 track counts as 6 minutes; at 2.52 cents a minute that is 15.12 cents, more than a 13.1-cent per-work rate, so 15.12 cents per copy.
+Example: a 5:01 track counts as 6 minutes. In 2026, at 2.52 cents a minute that is 15.12 cents, more than the 13.1-cent per-work rate, so 15.12 cents per copy. In 2027, at 2.62 cents a minute that is 15.72 cents, more than the 13.6-cent per-work rate, so 15.72 cents per copy.
 
-Ringtones: 24 cents per ringtone, whatever its length. Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11)
+Ringtones: 24 cents per ringtone from 2023 to 2027, whatever its length. Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm)
 
 Streaming mechanicals are not a per-stream rate. Under 37 CFR 385.21 a service works out a royalty pool for each offering, the larger of a share of its revenue and other measures the rule sets, takes off what it pays for performance rights, and divides the rest among the works by their share of plays. The percentages above are the first prong only, shown as an illustration.
 
@@ -11387,7 +11391,7 @@ The calculator itself: https://kitesink.com/music/mechanicals-mlc#calculator
 Source page: https://kitesink.com/music/mechanicals-mlc  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/recorded-neighboring.md
@@ -11418,7 +11422,7 @@ Section 114(g)(2) gives the dividing of statutory licence receipts to a nonprofi
 
 - Expect statutory licence money from SoundExchange, not from the service.
 
-SoundExchange and payments · Beginner · Sourced (official) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [SoundExchange n.d.-a](https://www.soundexchange.com/digital-performance-royalties/)
+SoundExchange and payments · Beginner · Sourced (official) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [SoundExchange n.d.-a](https://www.soundexchange.com/digital-performance-royalties/)
 
 ### A "featuring" credit splits the featured share equally, and each artist signs a letter
 
@@ -11461,15 +11465,15 @@ The Office says the schedule stands in place of the usual registration requireme
 
 Older recordings · Advanced · Sourced (official) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [U.S. Copyright Office n.d.-g](https://www.copyright.gov/music-modernization/pre1972-soundrecordings/)
 
-### Web VI: no final rule for section 380.10 webcasters found as of 20 November 2026
+### Web VI: no final rule for section 380.10 webcasters found as of 24 December 2026
 
-**Four Web VI final rules for 2026 to 2030 were published on 10 March 2026. None for the webcasters in 37 CFR 380.10 was found as of 20 November 2026.**
+**No final Web VI rule for the webcasters in 37 CFR 380.10 was found as of 24 December 2026. A 7 December 2026 notice carries their earlier rates on, adjusted, for 2026 and 2027.**
 
-Web V set rates for 2021 to 2025. The four Web VI rules cover noncommercial educational webcasters, Educational Media Foundation, commercial broadcasters and certain public radio stations; the CRB announced a rule for new subscription services at the same time. On 20 November 2026 the Federal Register, the CRB announcements page and the eCFR showed no final Web VI rule for commercial or noncommercial webcasters, and section 380.10 still printed 2025 rates. The last related CRB notice found set supplemental closing arguments for 13 February 2026.
+Four Web VI rules of 10 March 2026 cover other services, commercial broadcasters among them. For section 380.10, the 7 December 2026 notice sets commercial webcasters' rates per performance. For 2026: $0.0032 subscription, $0.0026 nonsubscription. For 2027: $0.0034 and $0.0027. Noncommercial webcasters pay $1,000 a year per channel or station, plus $0.0026 (2026) or $0.0027 (2027) per performance above 159,140 listening hours a month. These are Web V rates adjusted for inflation; the law keeps them in force until successor rates are set.
 
 - Before quoting a webcaster rate, check docket 23-CRB-0012-WR at the CRB and the current eCFR.
 
-Rates and status · Advanced · Sourced (official) · For: artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [Copyright Royalty Board n.d.](https://www.crb.gov/announcements/), [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [CRJLC 2021](https://www.govinfo.gov/content/pkg/FR-2021-10-27/html/2021-20621.htm), [CRBCLIICFR n.d.](https://www.law.cornell.edu/cfr/text/37/380.10)
+Rates and status · Advanced · Sourced (official) · For: artists, publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2026c](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm), [Copyright Royalty Board n.d.-a](https://www.ecfr.gov/current/title-37/section-380.10), [Copyright Royalty Board n.d.-b](https://www.crb.gov/announcements/), [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [CRJLC 2021](https://www.govinfo.gov/content/pkg/FR-2021-10-27/html/2021-20621.htm)
 
 ### Rome and the WPPT provide a payment right for broadcast use that countries may limit
 
@@ -11554,17 +11558,17 @@ Section 106(6) gives recordings a performance right only for digital audio trans
 
 - Count a station's stream as a digital service when you trace recording income.
 
-Statutory and direct licences · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-b](https://www.law.cornell.edu/uscode/text/17/106), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm)
+Statutory and direct licences · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [USCCLIIC n.d.-b](https://www.law.cornell.edu/uscode/text/17/106), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114), [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm)
 
 ### Mistake: reading a per-performance rate as what an artist is paid
 
-**A rate such as $0.0028 is what a service owes for one performance. The collective then divides it between owners, featured artists and the non-featured funds.**
+**A rate such as $0.0029 (commercial broadcasters, 2027) is what a service owes for one performance. The collective then divides it between owners, featured artists and other funds.**
 
 The rule counts each time any part of a recording is played to a listener, leaving out incidental uses and plays licensed directly from the owner. It credits 5 percent of payments to ephemeral copies and 95 percent to section 114. After reasonable costs under section 114(g)(3), section 114(g)(2) gives 50 percent to the owner, 45 percent to featured artists and 2.5 percent to each non-featured fund.
 
 - Work out an artist share from the statutory split, not from the headline rate.
 
-Rates and status · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 20 November 2026 · Sources: [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114)
+Rates and status · Beginner · Sourced (law) · For: artists, producers, publishers and labels · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm), [USCCLIIC n.d.-c](https://www.law.cornell.edu/uscode/text/17/114)
 
 ### Mistake: sending a full album, remaster or non-exclusive track as a Content ID reference
 
@@ -11580,8 +11584,11 @@ YouTube Content ID · Intermediate · Sourced (official) · For: artists, publis
 
 | Number | What it is | As of | Where | Grade | Sources |
 |---|---|---|---|---|---|
-| 0.0028 dollars per performance, commercial broadcasters, 2026 | Commercial broadcasters' nonsubscription streaming rate per performance, 2026: Web VI rate for a commercial broadcaster's nonsubscription streams in 2026, ephemeral copies included. It rises $0.0001 a year to $0.0032 in 2030. | 20 November 2026 | US | Sourced (law) | [Copyright Royalty Board 2026](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm) |
-| 0.0025 dollars per performance, commercial webcasters, 2025 | Commercial webcasters' nonsubscription rate per performance, 2025: The 2025 nonsubscription rate in 37 CFR 380.10; subscription services paid $0.0032. The section showed no 2026 rate on 18 November 2026. | 20 November 2026 | US | Sourced (law) | [CRBCLIICFR n.d.](https://www.law.cornell.edu/cfr/text/37/380.10) |
+| 0.0028 dollars per performance, commercial broadcasters, 2026 | Commercial broadcasters' nonsubscription streaming rate per performance, 2026: Web VI rate for a commercial broadcaster's nonsubscription streams in 2026, ephemeral copies included. It rises $0.0001 a year to $0.0032 in 2030. | 20 November 2026 | US | Sourced (law) | [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm) |
+| 0.0029 dollars per performance, commercial broadcasters, 2027 | Commercial broadcasters' nonsubscription streaming rate per performance, 2027: Web VI rate for a commercial broadcaster's nonsubscription streams in 2027, ephemeral copies included. It was $0.0028 in 2026 and reaches $0.0032 in 2030. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026a](https://www.govinfo.gov/content/pkg/FR-2026-03-10/html/2026-04632.htm) |
+| 0.0025 dollars per performance, commercial webcasters, 2025 | Commercial webcasters' nonsubscription rate per performance, 2025: The 2025 nonsubscription rate for commercial webcasters; subscription services paid $0.0032. It applied from 1 January to 31 December 2025. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2024b](https://www.govinfo.gov/content/pkg/FR-2024-12-06/html/2024-27834.htm) |
+| 0.0026 dollars per performance, commercial webcasters, 2026 | Commercial webcasters' nonsubscription rate per performance, 2026: The nonsubscription rate 37 CFR 380.10 sets for the year 2026; subscription services pay $0.0032. It is an adjusted Web V rate, not a Web VI one. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026c](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm), [Copyright Royalty Board n.d.-a](https://www.ecfr.gov/current/title-37/section-380.10) |
+| 0.0027 dollars per performance, commercial webcasters, 2027 | Commercial webcasters' nonsubscription rate per performance, 2027: The nonsubscription rate 37 CFR 380.10 sets for the year 2027; subscription services pay $0.0034. It is an adjusted Web V rate, not a Web VI one. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026c](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm), [Copyright Royalty Board n.d.-a](https://www.ecfr.gov/current/title-37/section-380.10) |
 
 ## How long federal remedies run for pre-1972 recordings
 
@@ -11645,7 +11652,7 @@ Terms used on this page (2), each defined word for word in the glossary part of 
 Source page: https://kitesink.com/music/recorded-neighboring  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/metadata-registration.md
@@ -12059,7 +12066,7 @@ The checker itself: https://kitesink.com/music/metadata-registration#identifiers
 Source page: https://kitesink.com/music/metadata-registration  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/unclaimed-recovery.md
@@ -12330,7 +12337,7 @@ Who can claim, the rules and the sources: https://kitesink.com/music/claimable.m
 Source page: https://kitesink.com/music/unclaimed-recovery  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/ai-rights.md
@@ -12733,7 +12740,7 @@ Terms used on this page (4), each defined word for word in the glossary part of 
 Source page: https://kitesink.com/music/ai-rights  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/producer-royalties.md
@@ -13011,7 +13018,7 @@ The generator itself: https://kitesink.com/music/producer-royalties#split-sheet
 Source page: https://kitesink.com/music/producer-royalties  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/claims.md
@@ -13135,19 +13142,19 @@ What this rests on: 37 CFR 385.21(b), Subpart C, as retrieved 19 November 2026.
 
 - Read the offering and period on your statement before comparing per-stream figures
 
-Topics: Mechanicals, Royalties · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Topics: Mechanicals, Royalties · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
-### Is 13.1 cents the streaming mechanical rate?
+### Is 13.1 cents (2026) or 13.6 cents (2027) the streaming mechanical rate?
 
-**Verdict: Not supported.** No. 13.1 cents is the 2026 US rate per work for physical copies and permanent downloads. Streaming mechanicals come from a formula, not that figure.
+**Verdict: Not supported.** No. Those are the US rates per work for physical copies and permanent downloads, in 2026 and in 2027. Streaming mechanicals come from a formula, not either figure.
 
-37 CFR 385.11 sets the 2026 rate for physical copies and permanent downloads as 13.1 cents per work, or, if larger, 2.52 cents for each minute or part of one. The Judges' 2026 cost-of-living notice applies those adjusted figures from 1 January to 31 December 2026. Streaming falls under 385.21 and has no fixed per-play amount. A 2027 figure is not given here.
+For physical copies and permanent downloads, 37 CFR 385.11 sets a rate per work or, if larger, a rate for each minute or part of one. From 1 January to 31 December 2026 those are 13.1 cents and 2.52 cents. From 1 January to 31 December 2027 they are 13.6 cents and 2.62 cents. The Judges publish the new pair in a cost-of-living notice each year. Streaming falls under 385.21 and has no fixed per-play amount.
 
-What this rests on: 37 CFR 385.11(a)(1) and 385.21; Federal Register notice of 1 December 2025, as of November 2026.
+What this rests on: 37 CFR 385.11(a)(1) and 385.21; Federal Register notices of 1 December 2025 (2026 rates) and 27 November 2026 (2027 rates), as of December 2026.
 
-- Use the 13.1 cent rate only for copies and downloads in 2026
+- Use 13.1 cents only for copies and downloads in 2026, and 13.6 cents only for those in 2027
 
-Topics: Mechanicals, Myths · Beginner · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 20 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Topics: Mechanicals, Myths · Beginner · Sourced (law) · For: songwriters, artists, publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
 ### Must publishers pay songwriters a share of unclaimed MLC money they receive?
 
@@ -13205,7 +13212,7 @@ Topics: International, Unclaimed money · Advanced · Sourced (official) · For:
 Source page: https://kitesink.com/music/claims  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/glossary.md
@@ -13266,7 +13273,7 @@ The 34 terms the KiteSink music field guide uses, in plain words, A to Z. Each n
 Source page: https://kitesink.com/music/glossary  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/reference.md
@@ -13274,7 +13281,7 @@ FILE: https://kitesink.com/music/reference.md
 
 # Music key numbers and reference tables, indexed: KiteSink
 
-An index of the 17 key numbers and 19 reference tables in the KiteSink music field guide. Each links to the area page that holds it, with its reasoning and sources. Numbers move: each carries the date it was true.
+An index of the 23 key numbers and 19 reference tables in the KiteSink music field guide. Each links to the area page that holds it, with its reasoning and sources. Numbers move: each carries the date it was true.
 
 ## Key numbers
 
@@ -13282,15 +13289,21 @@ An index of the 17 key numbers and 19 reference tables in the KiteSink music fie
 |---|---|---|---|---|
 | [Digital was 42% of CISAC collections, all repertoires, in 2025](https://kitesink.com/music/royalty-basics#roy-number-cisac-digital) | 42.4 | percent of EUR 15.5 bn, all repertoires, 2025 | 4 November 2026 | Royalty basics |
 | [In 2021 the DOJ put ASCAP and BMI at about 90 percent of performance licensing](https://kitesink.com/music/pros-performance#pro-number-market-share) | 90 | percent of US public performance licensing, ASCAP and BMI | 15 January 2021 | Performance royalties |
-| [Physical and download mechanical rate per work, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-physical-2026) | 13.1 | cents per work, physical and downloads, 2026 | 19 November 2026 | Mechanicals and the MLC |
-| [Per-minute alternative for long tracks, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-permin-2026) | 2.52 | cents per minute or fraction, 2026 | 19 November 2026 | Mechanicals and the MLC |
-| [Ringtone mechanical rate](https://kitesink.com/music/mechanicals-mlc#mech-rate-ringtone) | 24 | cents per ringtone, per work | 19 November 2026 | Mechanicals and the MLC |
-| [Streaming revenue percentage for 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-streaming-pct-2026) | 15.3 | % of service revenue, 2026 (first prong) | 19 November 2026 | Mechanicals and the MLC |
+| [Physical and download mechanical rate per work, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-physical-2026) | 13.1 | cents per work, physical and downloads, 2026 | 24 December 2026 | Mechanicals and the MLC |
+| [Physical and download mechanical rate per work, 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-physical-2027) | 13.6 | cents per work, physical and downloads, 2027 | 24 December 2026 | Mechanicals and the MLC |
+| [Per-minute alternative for long tracks, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-permin-2026) | 2.52 | cents per minute or fraction, 2026 | 24 December 2026 | Mechanicals and the MLC |
+| [Per-minute alternative for long tracks, 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-permin-2027) | 2.62 | cents per minute or fraction, 2027 | 24 December 2026 | Mechanicals and the MLC |
+| [Ringtone mechanical rate, 2023 to 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-ringtone) | 24 | cents per ringtone, per work, 2023 to 2027 | 24 December 2026 | Mechanicals and the MLC |
+| [Streaming revenue percentage for 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-streaming-pct-2026) | 15.3 | % of service revenue, 2026 (first prong) | 24 December 2026 | Mechanicals and the MLC |
+| [Streaming revenue percentage for 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-streaming-pct-2027) | 15.35 | % of service revenue, 2027 (first prong) | 24 December 2026 | Mechanicals and the MLC |
 | [Historical unmatched royalties that services transferred to the MLC](https://kitesink.com/music/mechanicals-mlc#mech-number-historical-transferred) | 397 | million USD, approx., after Phono III adjustments | 19 November 2026 | Mechanicals and the MLC |
 | [Historical royalties distributed by September 2026](https://kitesink.com/music/mechanicals-mlc#mech-number-historical-distributed) | 239 | million USD, approx., historical royalties | 30 September 2026 | Mechanicals and the MLC |
 | [Services sent MLC audit notice letters for 2021 to 2023](https://kitesink.com/music/mechanicals-mlc#mech-number-audit-notices) | 49 | DSPs listed on notice letters dated 10 January 2024 | 19 November 2026 | Mechanicals and the MLC |
 | [Commercial broadcasters' nonsubscription streaming rate per performance, 2026](https://kitesink.com/music/recorded-neighboring#nbr-number-broadcasters-2026) | 0.0028 | dollars per performance, commercial broadcasters, 2026 | 20 November 2026 | Neighbouring rights |
-| [Commercial webcasters' nonsubscription rate per performance, 2025](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2025) | 0.0025 | dollars per performance, commercial webcasters, 2025 | 20 November 2026 | Neighbouring rights |
+| [Commercial broadcasters' nonsubscription streaming rate per performance, 2027](https://kitesink.com/music/recorded-neighboring#nbr-number-broadcasters-2027) | 0.0029 | dollars per performance, commercial broadcasters, 2027 | 24 December 2026 | Neighbouring rights |
+| [Commercial webcasters' nonsubscription rate per performance, 2025](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2025) | 0.0025 | dollars per performance, commercial webcasters, 2025 | 24 December 2026 | Neighbouring rights |
+| [Commercial webcasters' nonsubscription rate per performance, 2026](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2026) | 0.0026 | dollars per performance, commercial webcasters, 2026 | 24 December 2026 | Neighbouring rights |
+| [Commercial webcasters' nonsubscription rate per performance, 2027](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2027) | 0.0027 | dollars per performance, commercial webcasters, 2027 | 24 December 2026 | Neighbouring rights |
 | [US Rights Owner Prefix fee at the US ISRC Agency](https://kitesink.com/music/metadata-registration#meta-number-us-isrc-prefix) | $95 | one-time fee for a US rights owner prefix | 20 November 2026 | Metadata and registration |
 | [Minimum notice before a US unclaimed distribution](https://kitesink.com/music/unclaimed-recovery#unc-number-notice-days) | 90 | days' minimum notice before an MLC unclaimed distribution | 20 November 2026 | Unclaimed royalties |
 | [Music collections by CISAC member societies in 2025](https://kitesink.com/music/unclaimed-recovery#unc-number-cisac-music) | 14.06 | EUR billion, gross, 2025 | 4 November 2026 | Unclaimed royalties |
@@ -13305,7 +13318,7 @@ An index of the 17 key numbers and 19 reference tables in the KiteSink music fie
 - [Who collects what in the UK, Canada and Germany](https://kitesink.com/music/royalty-basics#roy-table-international) (Royalty basics)
 - [ASCAP, BMI, SESAC and GMR compared on facts the sources state](https://kitesink.com/music/pros-performance#pro-table-us-pros) (Performance royalties)
 - [Joining terms at SOCAN, GEMA and GMR as their pages state them](https://kitesink.com/music/pros-performance#pro-table-join) (Performance royalties)
-- [Streaming content-cost prongs by type of offering](https://kitesink.com/music/mechanicals-mlc#mech-table-streaming-prongs) (Mechanicals and the MLC)
+- [Streaming content-cost prongs by type of offering, 2023 to 2027](https://kitesink.com/music/mechanicals-mlc#mech-table-streaming-prongs) (Mechanicals and the MLC)
 - [MLC scale figures differ by date, so quote the date](https://kitesink.com/music/mechanicals-mlc#mech-table-mlc-snapshots) (Mechanicals and the MLC)
 - [Three pools of MLC money and where each stands](https://kitesink.com/music/mechanicals-mlc#mech-table-money-pools) (Mechanicals and the MLC)
 - [The rate periods referred to in MLC and CRB documents](https://kitesink.com/music/mechanicals-mlc#mech-table-rate-periods) (Mechanicals and the MLC)
@@ -13329,7 +13342,7 @@ The same as the section "Read the areas" in FILE: https://kitesink.com/music/glo
 Source page: https://kitesink.com/music/reference  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/sources.md
@@ -13337,7 +13350,7 @@ FILE: https://kitesink.com/music/sources.md
 
 # Music sources and grading: KiteSink
 
-Where the KiteSink music field guide comes from: how entries are graded and all 169 sources it cites.
+Where the KiteSink music field guide comes from: how entries are graded and all 172 sources it cites.
 
 ## How the entries are graded
 
@@ -13354,9 +13367,9 @@ Each entry records one of four grades. Pages show two labels: Sourced and Direct
 
 Articles and trade press are credited where they are the source of a point. An entry that rests on them alone is graded Directional. Every entry is written in this guide's own words.
 
-## All 169 sources, A to Z
+## All 172 sources, A to Z
 
-Left out of this file for its size: the full reference of each of the 169 sources is at https://kitesink.com/music/sources.md. Every source's address is still in this file: the entries link their own sources, and the 1 that no entry here links are listed below.
+Left out of this file for its size: the full reference of each of the 172 sources is at https://kitesink.com/music/sources.md. Every source's address is still in this file: the entries link their own sources, and the 1 that no entry here links are listed below.
 
 - CISAC (2026). *Global Collections Report 2026 (for 2025 data)*. 4 November 2026. Published 4 November 2026, 2025 data; landing page https://www.cisac.org/Newsroom/global-collections/global-collections-report-2026. International. https://members.cisac.org/CisacPortal/cisacDownloadFileSearch.do?docId=51839&lang=en (Standard, retrieved 20 November 2026, cited 3×)
 
@@ -13365,7 +13378,7 @@ Left out of this file for its size: the full reference of each of the 169 source
 Source page: https://kitesink.com/music/sources  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/claimable.md
@@ -13456,7 +13469,7 @@ To work through these as a checklist: https://kitesink.com/music/tools.md
 Source page: https://kitesink.com/music/claimable  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/tools.md
@@ -13468,20 +13481,21 @@ Tools built here (a mechanical rate calculator, an unclaimed-money checklist, an
 
 ## Mechanical rate calculator
 
-For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). This is the statutory rate; a licence agreed directly with the publisher can set a different one.
+For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). Each year's rate covers copies made and distributed from 1 January to 31 December of that year. This is the statutory rate; a licence agreed directly with the publisher can set a different one.
 
-Rates as of 20 November 2026.
+Rates as of 24 December 2026.
 
 | Year | Per work | Per minute or part minute | Streaming, first prong (illustration) | Sources |
 |---|---|---|---|---|
-| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
+| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024a](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2027 | 13.6 cents | 2.62 cents | 15.35% of revenue | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
 
-Example: a 5:01 track counts as 6 minutes; at 2.52 cents a minute that is 15.12 cents, more than a 13.1-cent per-work rate, so 15.12 cents per copy.
+Example: a 5:01 track counts as 6 minutes. In 2026, at 2.52 cents a minute that is 15.12 cents, more than the 13.1-cent per-work rate, so 15.12 cents per copy. In 2027, at 2.62 cents a minute that is 15.72 cents, more than the 13.6-cent per-work rate, so 15.72 cents per copy.
 
-Ringtones: 24 cents per ringtone, whatever its length. Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11)
+Ringtones: 24 cents per ringtone from 2023 to 2027, whatever its length. Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm)
 
 Streaming mechanicals are not a per-stream rate. Under 37 CFR 385.21 a service works out a royalty pool for each offering, the larger of a share of its revenue and other measures the rule sets, takes off what it pays for performance rights, and divides the rest among the works by their share of plays. The percentages above are the first prong only, shown as an illustration.
 
@@ -13584,7 +13598,7 @@ AI tools have a directory of their own, with what each one does with your files 
 Source page: https://kitesink.com/music/tools  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/music/ai-tools.md
@@ -13743,7 +13757,7 @@ For the law, the licensing deals and the court cases: https://kitesink.com/music
 Source page: https://kitesink.com/music/ai-tools  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/listening-club.md

@@ -1,6 +1,6 @@
 # Music key numbers and reference tables, indexed: KiteSink
 
-An index of the 17 key numbers and 19 reference tables in the KiteSink music field guide. Each links to the area page that holds it, with its reasoning and sources. Numbers move: each carries the date it was true.
+An index of the 23 key numbers and 19 reference tables in the KiteSink music field guide. Each links to the area page that holds it, with its reasoning and sources. Numbers move: each carries the date it was true.
 
 ## Key numbers
 
@@ -8,15 +8,21 @@ An index of the 17 key numbers and 19 reference tables in the KiteSink music fie
 |---|---|---|---|---|
 | [Digital was 42% of CISAC collections, all repertoires, in 2025](https://kitesink.com/music/royalty-basics#roy-number-cisac-digital) | 42.4 | percent of EUR 15.5 bn, all repertoires, 2025 | 4 November 2026 | Royalty basics |
 | [In 2021 the DOJ put ASCAP and BMI at about 90 percent of performance licensing](https://kitesink.com/music/pros-performance#pro-number-market-share) | 90 | percent of US public performance licensing, ASCAP and BMI | 15 January 2021 | Performance royalties |
-| [Physical and download mechanical rate per work, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-physical-2026) | 13.1 | cents per work, physical and downloads, 2026 | 19 November 2026 | Mechanicals and the MLC |
-| [Per-minute alternative for long tracks, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-permin-2026) | 2.52 | cents per minute or fraction, 2026 | 19 November 2026 | Mechanicals and the MLC |
-| [Ringtone mechanical rate](https://kitesink.com/music/mechanicals-mlc#mech-rate-ringtone) | 24 | cents per ringtone, per work | 19 November 2026 | Mechanicals and the MLC |
-| [Streaming revenue percentage for 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-streaming-pct-2026) | 15.3 | % of service revenue, 2026 (first prong) | 19 November 2026 | Mechanicals and the MLC |
+| [Physical and download mechanical rate per work, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-physical-2026) | 13.1 | cents per work, physical and downloads, 2026 | 24 December 2026 | Mechanicals and the MLC |
+| [Physical and download mechanical rate per work, 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-physical-2027) | 13.6 | cents per work, physical and downloads, 2027 | 24 December 2026 | Mechanicals and the MLC |
+| [Per-minute alternative for long tracks, 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-permin-2026) | 2.52 | cents per minute or fraction, 2026 | 24 December 2026 | Mechanicals and the MLC |
+| [Per-minute alternative for long tracks, 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-permin-2027) | 2.62 | cents per minute or fraction, 2027 | 24 December 2026 | Mechanicals and the MLC |
+| [Ringtone mechanical rate, 2023 to 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-ringtone) | 24 | cents per ringtone, per work, 2023 to 2027 | 24 December 2026 | Mechanicals and the MLC |
+| [Streaming revenue percentage for 2026](https://kitesink.com/music/mechanicals-mlc#mech-rate-streaming-pct-2026) | 15.3 | % of service revenue, 2026 (first prong) | 24 December 2026 | Mechanicals and the MLC |
+| [Streaming revenue percentage for 2027](https://kitesink.com/music/mechanicals-mlc#mech-rate-streaming-pct-2027) | 15.35 | % of service revenue, 2027 (first prong) | 24 December 2026 | Mechanicals and the MLC |
 | [Historical unmatched royalties that services transferred to the MLC](https://kitesink.com/music/mechanicals-mlc#mech-number-historical-transferred) | 397 | million USD, approx., after Phono III adjustments | 19 November 2026 | Mechanicals and the MLC |
 | [Historical royalties distributed by September 2026](https://kitesink.com/music/mechanicals-mlc#mech-number-historical-distributed) | 239 | million USD, approx., historical royalties | 30 September 2026 | Mechanicals and the MLC |
 | [Services sent MLC audit notice letters for 2021 to 2023](https://kitesink.com/music/mechanicals-mlc#mech-number-audit-notices) | 49 | DSPs listed on notice letters dated 10 January 2024 | 19 November 2026 | Mechanicals and the MLC |
 | [Commercial broadcasters' nonsubscription streaming rate per performance, 2026](https://kitesink.com/music/recorded-neighboring#nbr-number-broadcasters-2026) | 0.0028 | dollars per performance, commercial broadcasters, 2026 | 20 November 2026 | Neighbouring rights |
-| [Commercial webcasters' nonsubscription rate per performance, 2025](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2025) | 0.0025 | dollars per performance, commercial webcasters, 2025 | 20 November 2026 | Neighbouring rights |
+| [Commercial broadcasters' nonsubscription streaming rate per performance, 2027](https://kitesink.com/music/recorded-neighboring#nbr-number-broadcasters-2027) | 0.0029 | dollars per performance, commercial broadcasters, 2027 | 24 December 2026 | Neighbouring rights |
+| [Commercial webcasters' nonsubscription rate per performance, 2025](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2025) | 0.0025 | dollars per performance, commercial webcasters, 2025 | 24 December 2026 | Neighbouring rights |
+| [Commercial webcasters' nonsubscription rate per performance, 2026](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2026) | 0.0026 | dollars per performance, commercial webcasters, 2026 | 24 December 2026 | Neighbouring rights |
+| [Commercial webcasters' nonsubscription rate per performance, 2027](https://kitesink.com/music/recorded-neighboring#nbr-number-webcasters-2027) | 0.0027 | dollars per performance, commercial webcasters, 2027 | 24 December 2026 | Neighbouring rights |
 | [US Rights Owner Prefix fee at the US ISRC Agency](https://kitesink.com/music/metadata-registration#meta-number-us-isrc-prefix) | $95 | one-time fee for a US rights owner prefix | 20 November 2026 | Metadata and registration |
 | [Minimum notice before a US unclaimed distribution](https://kitesink.com/music/unclaimed-recovery#unc-number-notice-days) | 90 | days' minimum notice before an MLC unclaimed distribution | 20 November 2026 | Unclaimed royalties |
 | [Music collections by CISAC member societies in 2025](https://kitesink.com/music/unclaimed-recovery#unc-number-cisac-music) | 14.06 | EUR billion, gross, 2025 | 4 November 2026 | Unclaimed royalties |
@@ -31,7 +37,7 @@ An index of the 17 key numbers and 19 reference tables in the KiteSink music fie
 - [Who collects what in the UK, Canada and Germany](https://kitesink.com/music/royalty-basics#roy-table-international) (Royalty basics)
 - [ASCAP, BMI, SESAC and GMR compared on facts the sources state](https://kitesink.com/music/pros-performance#pro-table-us-pros) (Performance royalties)
 - [Joining terms at SOCAN, GEMA and GMR as their pages state them](https://kitesink.com/music/pros-performance#pro-table-join) (Performance royalties)
-- [Streaming content-cost prongs by type of offering](https://kitesink.com/music/mechanicals-mlc#mech-table-streaming-prongs) (Mechanicals and the MLC)
+- [Streaming content-cost prongs by type of offering, 2023 to 2027](https://kitesink.com/music/mechanicals-mlc#mech-table-streaming-prongs) (Mechanicals and the MLC)
 - [MLC scale figures differ by date, so quote the date](https://kitesink.com/music/mechanicals-mlc#mech-table-mlc-snapshots) (Mechanicals and the MLC)
 - [Three pools of MLC money and where each stands](https://kitesink.com/music/mechanicals-mlc#mech-table-money-pools) (Mechanicals and the MLC)
 - [The rate periods referred to in MLC and CRB documents](https://kitesink.com/music/mechanicals-mlc#mech-table-rate-periods) (Mechanicals and the MLC)
@@ -72,4 +78,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 Source page: https://kitesink.com/music/reference  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.

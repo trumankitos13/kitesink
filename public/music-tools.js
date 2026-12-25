@@ -20,6 +20,7 @@
                 minutes, a part minute counting as a whole one ("per minute of playing time or
                 fraction thereof")
      total    = per copy x copies
+   It opens on this year's rate, by the date on the visitor's device, until they choose another year.
    Money is worked in hundredths of a cent, as whole numbers, so 4 x 2.52 is exactly 10.08.
    ================================================================== */
 (function () {
@@ -60,6 +61,18 @@
     defaultYear: function (rates, now) {
       var ys = M.years(rates), y = now == null ? new Date().getFullYear() : now;
       return ys.indexOf(y) >= 0 ? y : ys[ys.length - 1];
+    },
+    // What the page says when the data has no rate for this year, so an old rate never passes for the
+    // current one; "" when it has one.
+    noRateYet: function (rates, now) {
+      var ys = M.years(rates), latest = ys[ys.length - 1];
+      return ys.indexOf(now) >= 0 ? "" : "This page has no rate for " + now + ". The latest it has is " + latest + ", so these figures are not the " + now + " rate.";
+    },
+    // The year a visitor chose on an earlier visit, or null to follow the calendar. Before "picked", every
+    // visit saved the year shown, chosen or not. It opened on 2026 then, so only an earlier year was a choice.
+    savedYear: function (rates, saved) {
+      var y = saved.picked != null ? +saved.picked : +saved.year < 2026 ? +saved.year : null;
+      return M.years(rates).indexOf(y) >= 0 ? y : null;
     },
 
     // The rate per copy for one year's row and a playing time.
@@ -459,8 +472,7 @@
       var year = form.querySelector('[name="year"]'), min = form.querySelector('[name="min"]'), sec = form.querySelector('[name="sec"]'),
           copies = form.querySelector('[name="copies"]'), out = box.querySelector(".rc-out"), table = box.querySelector(".rc-table");
       function o(name) { return box.querySelector('[data-o="' + name + '"]'); }
-      var saved = store.get().rc || {};
-      year.value = String(M.years(rates).indexOf(+saved.year) >= 0 ? saved.year : M.defaultYear(rates));
+      var saved = store.get().rc || {}, picked = M.savedYear(rates, saved), shownIn = null;
       if (saved.min != null) min.value = saved.min;
       if (saved.sec != null) sec.value = saved.sec;
       if (saved.copies != null) copies.value = saved.copies;
@@ -469,10 +481,21 @@
       function srcLine(row) {
         return "Rates for " + esc(row.year) + (rates.as_of_label ? ", as of " + esc(rates.as_of_label) : "") + ". Source: " + cites(row.cite);
       }
+      // The year follows the calendar on the visitor's device until they choose another one. It is worked
+      // out on every render, never at build time, so the same page is right on both sides of a 1 January.
+      function setYear() {
+        shownIn = new Date().getFullYear();
+        var auto = M.defaultYear(rates, shownIn), notice = o("notice"), old = picked === null || picked === auto ? M.noRateYet(rates, shownIn) : "";
+        if (picked === auto) picked = null;
+        year.value = String(picked === null ? auto : picked);
+        if (o("year")) o("year").textContent = ", " + year.value;
+        if (notice) { notice.textContent = old; notice.hidden = !old; }
+      }
       function render() {
+        setYear();
         var s = M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
         var r = M.calc(rates, year.value, s, copies.value), row = M.yearRow(rates, year.value);
-        store.set({ rc: { year: year.value, min: min.value, sec: sec.value, copies: copies.value } });
+        store.set({ rc: { picked: picked, min: min.value, sec: sec.value, copies: copies.value } });
         if (!r) {
           o("cents").textContent = "–"; o("total").textContent = "–";
           o("rule").textContent = !(s > 0) ? "Enter a playing time: whole minutes and seconds, more than zero."
@@ -499,7 +522,13 @@
             : "The rates data gives no streaming percentage for " + esc(year.value) + ".";
         }
       }
-      [year, min, sec, copies].forEach(function (el) { el.addEventListener("input", render); el.addEventListener("change", render); });
+      function pick() { picked = +year.value; render(); }
+      year.addEventListener("input", pick); year.addEventListener("change", pick);
+      [min, sec, copies].forEach(function (el) { el.addEventListener("input", render); el.addEventListener("change", render); });
+      // A page left open, or brought back from the browser's memory, after the year has turned.
+      function newYear() { if (new Date().getFullYear() !== shownIn) render(); }
+      document.addEventListener("visibilitychange", newYear);
+      window.addEventListener("pageshow", newYear);
       form.addEventListener("submit", function (e) { e.preventDefault(); render(); });
       form.hidden = false;
       if (out) out.hidden = false;

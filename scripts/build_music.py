@@ -1422,10 +1422,34 @@ def reader_options(items):
 
 CALC_METHOD = ("For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger "
                "of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole "
-               "one (37 CFR 385.11). This is the statutory rate; a licence agreed directly with the publisher can set a different one.")
+               "one (37 CFR 385.11). Each year's rate covers copies made and distributed from 1 January to 31 December of that year. "
+               "This is the statutory rate; a licence agreed directly with the publisher can set a different one.")
 STREAM_NOTE = ("Streaming mechanicals are not a per-stream rate. Under 37 CFR 385.21 a service works out a royalty pool for each "
                "offering, the larger of a share of its revenue and other measures the rule sets, takes off what it pays for "
                "performance rights, and divides the rest among the works by their share of plays.")
+
+
+def stream_years(rates):
+    """The last two years of the first prong, each with its year named, as (year, percent, sources). The page is
+    built once and read on both sides of a 1 January, so no text without a script shows one year's figure alone."""
+    return [(r["year"], r["percent"], r["sources"]) for r in sorted(rates.get("streaming_revenue_percent", []), key=lambda r: r["year"])[-2:]]
+
+
+def ringtone_label(ring):
+    """'24 cents per ringtone from 2023 to 2027, whatever its length'. A missing year stops the build."""
+    return f'{cents_label(ring["value"])} cents per ringtone from {ring["first_year"]} to {ring["last_year"]}, whatever its length'
+
+
+def rate_example(rates, minutes=6):
+    """The worked example of a long track (5:01, so 6 minutes), from the last two years in the data, each named."""
+    out = []
+    for r in sorted(rates["physical"], key=lambda r: r["year"])[-2:]:
+        work, minute = round(r["per_work_cents"] * 100), round(r["per_minute_cents"] * 100)  # hundredths of a cent
+        by_time = minute * minutes
+        than = "more than" if by_time > work else "less than" if by_time < work else "the same as"
+        out.append(f"In {r['year']}, at {cents_label(minute / 100)} cents a minute that is {cents_label(by_time / 100)} cents, {than} the "
+                   f"{cents_label(work / 100)}-cent per-work rate, so {cents_label(max(by_time, work) / 100)} cents per copy.")
+    return f"Example: a 5:01 track counts as {minutes} minutes. " + " ".join(out)
 
 
 def calculator_html(lib, rates):
@@ -1433,7 +1457,6 @@ def calculator_html(lib, rates):
     the ringtone note, the streaming illustration, and the yearly rates as a table."""
     rows = sorted(rates["physical"], key=lambda r: r["year"])
     stream = OrderedDict((r["year"], r) for r in sorted(rates.get("streaming_revenue_percent", []), key=lambda r: r["year"]))
-    latest = rows[-1]["year"]
     asof = date_label(rates["as_of"])
     payload = {
         "as_of": rates["as_of"], "as_of_label": asof,
@@ -1450,33 +1473,37 @@ def calculator_html(lib, rates):
                  + ((f'<td>{esc(stream[r["year"]]["percent"])}% of revenue</td>' if r["year"] in stream else "<td>Not given</td>") if stream else "")
                  + "<td>" + bare_cite(lib, "rates", keys) + "</td>")
         body.append(f"<tr>{cells}</tr>")
-    years = "".join(f'<option value="{r["year"]}"' + (" selected" if r["year"] == latest else "") + f'>{r["year"]}</option>' for r in rows)
+    # No year is marked as chosen here: the page is built once, so /music-tools.js picks this year's when it opens.
+    years = "".join(f'<option value="{r["year"]}">{r["year"]}</option>' for r in rows)
     form = (
         '<form class="rc-form" hidden><div class="rc-in">'
-        f'<label class="k-field" for="rc-year"><span class="k-label">Year</span><select class="k-select" id="rc-year" name="year">{years}</select></label>'
+        f'<label class="k-field" for="rc-year"><span class="k-label">Year</span><select class="k-select" id="rc-year" name="year" autocomplete="off">{years}</select></label>'
         '<fieldset class="k-field rc-time"><legend class="k-label">Playing time</legend><div class="rc-pair">'
         '<span class="rc-unit"><input class="k-input" id="rc-min" name="min" type="number" inputmode="numeric" min="0" max="999" step="1" value="3" aria-label="Playing time, minutes"><span aria-hidden="true">min</span></span>'
         '<span class="rc-unit"><input class="k-input" id="rc-sec" name="sec" type="number" inputmode="numeric" min="0" max="59" step="1" value="30" aria-label="Playing time, seconds"><span aria-hidden="true">sec</span></span>'
         '</div></fieldset>'
         '<label class="k-field" for="rc-copies"><span class="k-label">Copies</span><input class="k-input" id="rc-copies" name="copies" type="number" inputmode="numeric" min="1" step="1" value="1000"></label>'
+        '<p class="rc-note">Opens on this year\'s rate, by the date on your device. Choose another year for copies made and distributed in it.</p>'
         '</div>'
         '<div class="rc-out" aria-live="polite">'
-        '<div class="rc-fig"><p class="k-label">Per copy</p><p class="rc-stat"><span data-o="cents">–</span><small>cents</small></p></div>'
+        '<p class="rc-rule" data-o="notice" hidden></p>'
+        '<div class="rc-fig"><p class="k-label">Per copy<span data-o="year"></span></p><p class="rc-stat"><span data-o="cents">–</span><small>cents</small></p></div>'
         '<div class="rc-fig"><p class="k-label">Total</p><p class="rc-stat"><span data-o="total">–</span></p><p class="k-small" data-o="total-note"></p></div>'
         '<p class="rc-rule" data-o="rule"></p><p class="rc-src" data-o="src"></p>'
         '</div></form>'
     )
     ring = rates.get("ringtone_cents")
-    ring_html = (f'<p class="rc-note"><b>Ringtones.</b> {cents_label(ring["value"])} cents per ringtone, whatever its length (37 CFR 385.11). '
+    ring_html = (f'<p class="rc-note"><b>Ringtones.</b> {ringtone_label(ring)} (37 CFR 385.11). '
                  + lib.cite_html("rates", ring["sources"]).replace('<p class="cite">', '<span class="cite">').replace("</p>", "</span>") + "</p>") if ring else ""
     stream_html = ""
     if stream:
-        last = stream[next(reversed(stream))]
+        last = stream_years(rates)
         stream_html = (
             '<div class="rc-stream"><p class="k-label">Streaming: an illustration, not a rate</p>'
             f'<p>{esc(STREAM_NOTE)}</p>'
-            f'<p data-o="stream">In {last["year"]} the first prong is <b>{esc(last["percent"])}%</b> of the service\'s revenue for the offering. '
-            + " · ".join(f'<a href="{esc(h)}">{esc(l)}</a>' for l, h in cite_pairs(lib, "rates", last["sources"])) + "</p></div>"
+            '<p data-o="stream">The first prong is ' + " and ".join(f"<b>{esc(p)}%</b> in {y}" for y, p, _ in last)
+            + " of the service's revenue for the offering. "
+            + " · ".join(f'<a href="{esc(h)}">{esc(l)}</a>' for l, h in cite_pairs(lib, "rates", list(OrderedDict.fromkeys(k for _, _, keys in last for k in keys)))) + "</p></div>"
         )
     table = (f'<details class="rc-table" open><summary>The yearly rates, as of {esc(asof)}</summary>'
              f'<div class="rt-scroll" tabindex="0" role="region" aria-label="Mechanical rates by year"><table><caption class="k-vh">US mechanical rates by year, as of {esc(asof)}</caption>'
@@ -2080,9 +2107,9 @@ def md_rates(lib, rates):
         keys = list(r["sources"]) + [k for k in (s["sources"] if s else []) if k not in r["sources"]]
         out.append(f"| {r['year']} | {cents_label(r['per_work_cents'])} cents | {cents_label(r['per_minute_cents'])} cents | "
                    f"{str(s['percent']) + '% of revenue' if s else 'Not given'} | {lib.cite_md('rates', keys)} |")
-    out += ["", "Example: a 5:01 track counts as 6 minutes; at 2.52 cents a minute that is 15.12 cents, more than a 13.1-cent per-work rate, so 15.12 cents per copy.", ""]
+    out += ["", rate_example(rates), ""]
     if rates.get("ringtone_cents"):
-        out += [f"Ringtones: {cents_label(rates['ringtone_cents']['value'])} cents per ringtone, whatever its length. Sources: {lib.cite_md('rates', rates['ringtone_cents']['sources'])}", ""]
+        out += [f"Ringtones: {ringtone_label(rates['ringtone_cents'])}. Sources: {lib.cite_md('rates', rates['ringtone_cents']['sources'])}", ""]
     if stream:
         out += [STREAM_NOTE + " The percentages above are the first prong only, shown as an illustration.", ""]
     return out

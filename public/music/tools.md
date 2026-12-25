@@ -4,20 +4,21 @@ Tools built here (a mechanical rate calculator, an unclaimed-money checklist, an
 
 ## Mechanical rate calculator
 
-For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). This is the statutory rate; a licence agreed directly with the publisher can set a different one.
+For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). Each year's rate covers copies made and distributed from 1 January to 31 December of that year. This is the statutory rate; a licence agreed directly with the publisher can set a different one.
 
-Rates as of 20 November 2026.
+Rates as of 24 December 2026.
 
 | Year | Per work | Per minute or part minute | Streaming, first prong (illustration) | Sources |
 |---|---|---|---|---|
-| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
+| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024a](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2027 | 13.6 cents | 2.62 cents | 15.35% of revenue | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
 
-Example: a 5:01 track counts as 6 minutes; at 2.52 cents a minute that is 15.12 cents, more than a 13.1-cent per-work rate, so 15.12 cents per copy.
+Example: a 5:01 track counts as 6 minutes. In 2026, at 2.52 cents a minute that is 15.12 cents, more than the 13.1-cent per-work rate, so 15.12 cents per copy. In 2027, at 2.62 cents a minute that is 15.72 cents, more than the 13.6-cent per-work rate, so 15.72 cents per copy.
 
-Ringtones: 24 cents per ringtone, whatever its length. Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11)
+Ringtones: 24 cents per ringtone from 2023 to 2027, whatever its length. Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm)
 
 Streaming mechanicals are not a per-stream rate. Under 37 CFR 385.21 a service works out a royalty pool for each offering, the larger of a share of its revenue and other measures the rule sets, takes off what it pays for performance rights, and divides the rest among the works by their share of plays. The percentages above are the first prong only, shown as an illustration.
 
@@ -140,4 +141,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 Source page: https://kitesink.com/music/tools  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.

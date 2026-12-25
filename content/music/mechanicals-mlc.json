@@ -213,14 +213,39 @@
       ],
       "confidence": "law",
       "sources": [
-        "cfr-385-11",
         "fr-2025-21695"
       ],
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-24",
       "value": "13.1",
       "unit": "cents per work, physical and downloads, 2026",
       "sort": 13.1,
       "take": "The 2026 per-song rate, unless the per-minute rate of 2.52 cents is larger. The notice applies it from 1 January to 31 December 2026."
+    },
+    {
+      "id": "mech-rate-physical-2027",
+      "type": "number",
+      "title": "Physical and download mechanical rate per work, 2027",
+      "topic": "rates",
+      "level": "beginner",
+      "readers": [
+        "writer",
+        "artist",
+        "publisher-label",
+        "admin"
+      ],
+      "territory": [
+        "US"
+      ],
+      "confidence": "law",
+      "sources": [
+        "fr-2026-24124",
+        "cfr-385-11"
+      ],
+      "as_of": "2026-12-24",
+      "value": "13.6",
+      "unit": "cents per work, physical and downloads, 2027",
+      "sort": 13.6,
+      "take": "The 2027 per-song rate, unless the per-minute rate of 2.62 cents is larger. The notice applies it from 1 January to 31 December 2027."
     },
     {
       "id": "mech-rate-permin-2026",
@@ -238,19 +263,43 @@
       ],
       "confidence": "law",
       "sources": [
-        "cfr-385-11",
         "fr-2025-21695"
       ],
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-24",
       "value": "2.52",
       "unit": "cents per minute or fraction, 2026",
       "sort": 2.52,
-      "take": "Applies to a work when it comes out larger than the 13.1 cent flat rate. Each started minute counts as a minute."
+      "take": "In 2026, applies to a work when it comes out larger than the 13.1 cent flat rate. Each started minute counts as a minute."
+    },
+    {
+      "id": "mech-rate-permin-2027",
+      "type": "number",
+      "title": "Per-minute alternative for long tracks, 2027",
+      "topic": "rates",
+      "level": "intermediate",
+      "readers": [
+        "writer",
+        "publisher-label",
+        "admin"
+      ],
+      "territory": [
+        "US"
+      ],
+      "confidence": "law",
+      "sources": [
+        "fr-2026-24124",
+        "cfr-385-11"
+      ],
+      "as_of": "2026-12-24",
+      "value": "2.62",
+      "unit": "cents per minute or fraction, 2027",
+      "sort": 2.62,
+      "take": "In 2027, applies to a work when it comes out larger than the 13.6 cent flat rate. Each started minute counts as a minute."
     },
     {
       "id": "mech-rate-ringtone",
       "type": "number",
-      "title": "Ringtone mechanical rate",
+      "title": "Ringtone mechanical rate, 2023 to 2027",
       "topic": "rates",
       "level": "intermediate",
       "readers": [
@@ -262,13 +311,14 @@
       ],
       "confidence": "law",
       "sources": [
-        "cfr-385-11"
+        "cfr-385-11",
+        "fr-2022-27237"
       ],
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-24",
       "value": "24",
-      "unit": "cents per ringtone, per work",
+      "unit": "cents per ringtone, per work, 2023 to 2027",
       "sort": 24,
-      "take": "The fixed ringtone rate in 37 CFR 385.11(b) on the retrieval date. It is not part of the yearly cost-of-living adjustment."
+      "take": "The fixed ringtone rate in 37 CFR 385.11(b) for 2023 to 2027. It is not part of the yearly cost-of-living adjustment, so it is the same in 2026 and 2027."
     },
     {
       "id": "mech-note-long-tracks",
@@ -286,12 +336,13 @@
       ],
       "confidence": "law",
       "sources": [
-        "cfr-385-11",
-        "fr-2025-21695"
+        "fr-2025-21695",
+        "fr-2026-24124",
+        "cfr-385-11"
       ],
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-24",
       "take": "For copies and downloads the rate is the larger of a flat amount and a per-minute amount, so a track over five minutes costs more per copy than a shorter one.",
-      "body": "For 2026 the larger of two figures applies: a flat 13.1 cents, or 2.52 cents multiplied by the minutes, counting any part of a minute as a whole one. A track of exactly five minutes works out to 12.6 cents by the minute formula, so the 13.1 cent rate wins. A track of 5:01 counts as six minutes, which gives 15.12 cents. This is arithmetic on the published rates, not a separate rule.",
+      "body": "The larger of two figures applies: a flat amount per work, or a per-minute amount multiplied by the minutes, counting any part of a minute as a whole one. In 2026 those are 13.1 and 2.52 cents; in 2027 they are 13.6 and 2.62 cents. A track of exactly five minutes gives 12.6 cents by the minute in 2026 and 13.1 in 2027, so the flat rate wins in both years. A track of 5:01 counts as six minutes: 15.12 cents in 2026, 15.72 cents in 2027. This is arithmetic on the published rates, not a separate rule.",
       "do": [
         "Round each track up to whole minutes before comparing the two amounts"
       ]
@@ -312,19 +363,20 @@
       "confidence": "law",
       "sources": [
         "cfr-385-11",
-        "fr-2025-21695"
+        "fr-2025-21695",
+        "fr-2026-24124"
       ],
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-24",
       "take": "The Judges publish a cost-of-living notice at least 25 days before 1 January. It indexes base rates of 12 cents and 2.31 cents to the CPI-U published in November 2022.",
-      "body": "The 2026 notice used a CPI-U of 324.800 against the November 2022 base of 298.012, which gave 13.1 cents and 2.52 cents. It notes that the Bureau of Labor Statistics could not collect October 2025 data during a lapse in appropriations, so the index published on 24 October 2025 was used. On 19 November 2026 the regulation still showed the 2026 rate, so no 2027 figure is given here.",
+      "body": "The 2027 notice, published on 27 November 2026, used a CPI-U of 337.511 against the November 2022 base of 298.012, which gave 13.6 cents and 2.62 cents. The 2026 notice used 324.800 against the same base, which gave 13.1 cents and 2.52 cents. It notes that the Bureau of Labor Statistics could not collect October 2025 data during a lapse in appropriations, so the index published on 24 October 2025 was used. Each rate covers copies made and distributed in its own calendar year.",
       "do": [
-        "Look for the next Federal Register notice from the Copyright Royalty Board in December"
+        "Check which year a copy was made and distributed in before you apply a rate"
       ]
     },
     {
       "id": "mech-mistake-streaming-per-stream",
       "type": "mistake",
-      "title": "Reading 13.1 cents as what a stream pays",
+      "title": "Reading 13.1 cents (2026) or 13.6 cents (2027) as what a stream pays",
       "topic": "rates",
       "level": "beginner",
       "readers": [
@@ -336,11 +388,13 @@
       ],
       "confidence": "law",
       "sources": [
+        "fr-2025-21695",
+        "fr-2026-24124",
         "cfr-385-11",
         "cfr-385-21"
       ],
-      "as_of": "2026-11-19",
-      "take": "The 13.1 cent figure is for physical copies and downloads. Streaming mechanicals come from a pool formula, not a fixed amount per play.",
+      "as_of": "2026-12-24",
+      "take": "The yearly cent figure, 13.1 in 2026 and 13.6 in 2027, is for physical copies and downloads. Streaming mechanicals come from a pool formula, not a fixed amount per play.",
       "body": "Subpart B sets a per-work rate for each physical copy or permanent download. Subpart C works out a royalty pool for each streaming offering, then divides it across plays. What one stream earns depends on the service, the offering and the pool, so no single per-stream figure appears in the regulation.",
       "do": [
         "Use the Subpart B rate only for copies and downloads"
@@ -363,16 +417,39 @@
       "sources": [
         "cfr-385-21"
       ],
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-24",
       "value": "15.3",
       "unit": "% of service revenue, 2026 (first prong)",
       "sort": 15.3,
-      "take": "Table 1 in 37 CFR 385.21: the revenue prong for 2026, which is compared with a content-cost prong. The same table gives 15.35 for 2027."
+      "take": "Table 1 in 37 CFR 385.21: the revenue prong for 2026, which is compared with a content-cost prong. The same table gives 15.35% for 2027."
+    },
+    {
+      "id": "mech-rate-streaming-pct-2027",
+      "type": "number",
+      "title": "Streaming revenue percentage for 2027",
+      "topic": "rates",
+      "level": "advanced",
+      "readers": [
+        "publisher-label",
+        "admin"
+      ],
+      "territory": [
+        "US"
+      ],
+      "confidence": "law",
+      "sources": [
+        "cfr-385-21"
+      ],
+      "as_of": "2026-12-24",
+      "value": "15.35",
+      "unit": "% of service revenue, 2027 (first prong)",
+      "sort": 15.35,
+      "take": "Table 1 in 37 CFR 385.21: the revenue prong for 2027, which is compared with a content-cost prong. It is the last year in the table; 2026 was 15.3%."
     },
     {
       "id": "mech-table-streaming-prongs",
       "type": "table",
-      "title": "Streaming content-cost prongs by type of offering",
+      "title": "Streaming content-cost prongs by type of offering, 2023 to 2027",
       "topic": "rates",
       "level": "advanced",
       "readers": [
@@ -387,8 +464,8 @@
         "cfr-385-21",
         "cfr-385-2"
       ],
-      "as_of": "2026-11-19",
-      "take": "The second prong of the streaming formula depends on the offering. TCC is the service's expensed cost of the rights it takes for streams and limited downloads.",
+      "as_of": "2026-12-24",
+      "take": "The second prong of the 2023 to 2027 streaming formula depends on the offering. TCC is the service's expensed cost of the rights it takes for streams and limited downloads.",
       "columns": [
         "Offering",
         "TCC prong",
@@ -1256,21 +1333,21 @@
       "type": "regulation",
       "publisher": "Copyright Royalty Board",
       "title": "37 CFR 385.11: Royalty rates (Subpart B, physical phonorecords, permanent downloads, ringtones)",
-      "url": "https://www.law.cornell.edu/cfr/text/37/385.11",
+      "url": "https://www.ecfr.gov/current/title-37/section-385.11",
       "jurisdiction": "US",
-      "retrieved": "2026-11-19",
-      "support": "(a)(1) 2026 rate 13.1 cents or 2.52 cents per minute, whichever is larger; (a)(2) annual CPI-U adjustment; (b) ringtone 24 cents; (c) bundles.",
-      "edition": "Mirror of the eCFR text; the eCFR page itself is script-driven and could not be read automatically"
+      "retrieved": "2026-12-24",
+      "support": "(a)(1) 2027 rate 13.6 cents or 2.62 cents per minute, whichever is larger; (a)(2) annual CPI-U adjustment; (b) ringtone 24 cents; (c) bundles. Last amended 91 FR 76638, 27 Nov 2026.",
+      "edition": "eCFR, title 37 up to date as of 22 December 2026"
     },
     "cfr-385-21": {
       "type": "regulation",
       "publisher": "Copyright Royalty Board",
       "title": "37 CFR 385.21: Royalty rates and calculations (Subpart C, interactive streaming and limited downloads)",
-      "url": "https://www.law.cornell.edu/cfr/text/37/385.21",
+      "url": "https://www.ecfr.gov/current/title-37/section-385.21",
       "jurisdiction": "US",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-24",
       "support": "Four-step calculation in (b); Table 1 revenue percentages by year; Table 2 TCC prongs by offering; (c) overtime adjustment for tracks over five minutes.",
-      "edition": "Mirror of the eCFR text"
+      "edition": "eCFR, title 37 up to date as of 22 December 2026"
     },
     "cfr-385-2": {
       "type": "regulation",
@@ -1292,6 +1369,28 @@
       "support": "Adjusted 2026 rates 13.1 cents per work and 2.52 cents per minute; CPI-U 324.800 against base 298.012; applies 1 January to 31 December 2026.",
       "date": "2025-12-01",
       "edition": "90 FR 55044, Docket 25-CRB-0012-PR COLA (2026)"
+    },
+    "fr-2026-24124": {
+      "type": "regulation",
+      "publisher": "Copyright Royalty Board",
+      "title": "Cost of Living Adjustment to Royalty Rates and Terms for Making and Distributing Phonorecords",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm",
+      "jurisdiction": "US",
+      "retrieved": "2026-12-24",
+      "support": "Adjusted 2027 rates 13.6 cents per work and 2.62 cents per minute; CPI-U 337.511 against base 298.012; applies 1 January to 31 December 2027.",
+      "date": "2026-11-27",
+      "edition": "91 FR 76638, Docket 26-CRB-0009 COLA PR (2027)"
+    },
+    "fr-2022-27237": {
+      "type": "regulation",
+      "publisher": "Copyright Royalty Board",
+      "title": "Determination of Royalty Rates and Terms for Making and Distributing Phonorecords (Phonorecords IV)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm",
+      "jurisdiction": "US",
+      "retrieved": "2026-11-20",
+      "support": "37 CFR 385.11: (a)(1) for 2023, 12.0 cents or 2.31 cents per minute of playing time or fraction, whichever is larger; (b) ringtone 24 cents. Subpart B rates apply 1 January 2023 to 31 December 2027.",
+      "date": "2022-12-16",
+      "edition": "87 FR 76937-76942, Docket 21-CRB-0001-PR (2023-2027)"
     },
     "crb-phono-v": {
       "type": "government",

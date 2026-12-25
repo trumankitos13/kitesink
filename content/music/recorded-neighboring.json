@@ -351,6 +351,30 @@
       "as_of": "2026-11-20"
     },
     {
+      "id": "nbr-number-broadcasters-2027",
+      "type": "number",
+      "title": "Commercial broadcasters' nonsubscription streaming rate per performance, 2027",
+      "topic": "rates",
+      "level": "intermediate",
+      "readers": [
+        "artist",
+        "publisher-label",
+        "admin"
+      ],
+      "territory": [
+        "US"
+      ],
+      "confidence": "law",
+      "sources": [
+        "fr-2026-04632"
+      ],
+      "value": "0.0029",
+      "unit": "dollars per performance, commercial broadcasters, 2027",
+      "sort": 0.0029,
+      "take": "Web VI rate for a commercial broadcaster's nonsubscription streams in 2027, ephemeral copies included. It was $0.0028 in 2026 and reaches $0.0032 in 2030.",
+      "as_of": "2026-12-24"
+    },
+    {
       "id": "nbr-number-webcasters-2025",
       "type": "number",
       "title": "Commercial webcasters' nonsubscription rate per performance, 2025",
@@ -366,18 +390,68 @@
       ],
       "confidence": "law",
       "sources": [
-        "cfr-380-10"
+        "fr-2024-27834"
       ],
       "value": "0.0025",
       "unit": "dollars per performance, commercial webcasters, 2025",
       "sort": 0.0025,
-      "take": "The 2025 nonsubscription rate in 37 CFR 380.10; subscription services paid $0.0032. The section showed no 2026 rate on 18 November 2026.",
-      "as_of": "2026-11-20"
+      "take": "The 2025 nonsubscription rate for commercial webcasters; subscription services paid $0.0032. It applied from 1 January to 31 December 2025.",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "nbr-number-webcasters-2026",
+      "type": "number",
+      "title": "Commercial webcasters' nonsubscription rate per performance, 2026",
+      "topic": "rates",
+      "level": "intermediate",
+      "readers": [
+        "artist",
+        "publisher-label",
+        "admin"
+      ],
+      "territory": [
+        "US"
+      ],
+      "confidence": "law",
+      "sources": [
+        "fr-2026-24792",
+        "cfr-380-10"
+      ],
+      "value": "0.0026",
+      "unit": "dollars per performance, commercial webcasters, 2026",
+      "sort": 0.0026,
+      "take": "The nonsubscription rate 37 CFR 380.10 sets for the year 2026; subscription services pay $0.0032. It is an adjusted Web V rate, not a Web VI one.",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "nbr-number-webcasters-2027",
+      "type": "number",
+      "title": "Commercial webcasters' nonsubscription rate per performance, 2027",
+      "topic": "rates",
+      "level": "intermediate",
+      "readers": [
+        "artist",
+        "publisher-label",
+        "admin"
+      ],
+      "territory": [
+        "US"
+      ],
+      "confidence": "law",
+      "sources": [
+        "fr-2026-24792",
+        "cfr-380-10"
+      ],
+      "value": "0.0027",
+      "unit": "dollars per performance, commercial webcasters, 2027",
+      "sort": 0.0027,
+      "take": "The nonsubscription rate 37 CFR 380.10 sets for the year 2027; subscription services pay $0.0034. It is an adjusted Web V rate, not a Web VI one.",
+      "as_of": "2026-12-24"
     },
     {
       "id": "nbr-note-web6-status",
       "type": "note",
-      "title": "Web VI: no final rule for section 380.10 webcasters found as of 20 November 2026",
+      "title": "Web VI: no final rule for section 380.10 webcasters found as of 24 December 2026",
       "topic": "rates",
       "level": "advanced",
       "readers": [
@@ -390,17 +464,18 @@
       ],
       "confidence": "official",
       "sources": [
+        "fr-2026-24792",
+        "cfr-380-10",
         "crb-announcements",
         "fr-2026-04632",
-        "fr-2021-20621",
-        "cfr-380-10"
+        "fr-2021-20621"
       ],
-      "take": "Four Web VI final rules for 2026 to 2030 were published on 10 March 2026. None for the webcasters in 37 CFR 380.10 was found as of 20 November 2026.",
-      "body": "Web V set rates for 2021 to 2025. The four Web VI rules cover noncommercial educational webcasters, Educational Media Foundation, commercial broadcasters and certain public radio stations; the CRB announced a rule for new subscription services at the same time. On 20 November 2026 the Federal Register, the CRB announcements page and the eCFR showed no final Web VI rule for commercial or noncommercial webcasters, and section 380.10 still printed 2025 rates. The last related CRB notice found set supplemental closing arguments for 13 February 2026.",
+      "take": "No final Web VI rule for the webcasters in 37 CFR 380.10 was found as of 24 December 2026. A 7 December 2026 notice carries their earlier rates on, adjusted, for 2026 and 2027.",
+      "body": "Four Web VI rules of 10 March 2026 cover other services, commercial broadcasters among them. For section 380.10, the 7 December 2026 notice sets commercial webcasters' rates per performance. For 2026: $0.0032 subscription, $0.0026 nonsubscription. For 2027: $0.0034 and $0.0027. Noncommercial webcasters pay $1,000 a year per channel or station, plus $0.0026 (2026) or $0.0027 (2027) per performance above 159,140 listening hours a month. These are Web V rates adjusted for inflation; the law keeps them in force until successor rates are set.",
       "do": [
         "Before quoting a webcaster rate, check docket 23-CRB-0012-WR at the CRB and the current eCFR."
       ],
-      "as_of": "2026-11-20"
+      "as_of": "2026-12-24"
     },
     {
       "id": "nbr-mistake-rate-artist-pay",
@@ -421,12 +496,12 @@
         "fr-2026-04632",
         "usc-114"
       ],
-      "take": "A rate such as $0.0028 is what a service owes for one performance. The collective then divides it between owners, featured artists and the non-featured funds.",
+      "take": "A rate such as $0.0029 (commercial broadcasters, 2027) is what a service owes for one performance. The collective then divides it between owners, featured artists and other funds.",
       "body": "The rule counts each time any part of a recording is played to a listener, leaving out incidental uses and plays licensed directly from the owner. It credits 5 percent of payments to ephemeral copies and 95 percent to section 114. After reasonable costs under section 114(g)(3), section 114(g)(2) gives 50 percent to the owner, 45 percent to featured artists and 2.5 percent to each non-featured fund.",
       "do": [
         "Work out an artist share from the statutory split, not from the headline rate."
       ],
-      "as_of": "2026-11-20"
+      "as_of": "2026-12-24"
     },
     {
       "id": "nbr-note-rome-wppt",
@@ -800,13 +875,35 @@
     },
     "cfr-380-10": {
       "type": "regulation",
-      "publisher": "Copyright Royalty Board (Cornell LII copy of the Code of Federal Regulations)",
+      "publisher": "Copyright Royalty Board",
       "title": "37 CFR 380.10: Royalty fees for the public performance of sound recordings and the making of ephemeral recordings",
-      "url": "https://www.law.cornell.edu/cfr/text/37/380.10",
+      "url": "https://www.ecfr.gov/current/title-37/section-380.10",
       "jurisdiction": "US",
-      "retrieved": "2026-11-20",
-      "support": "(a) \"For the year 2025\": commercial webcasters $0.0032 per Performance for subscription services and $0.0025 for nonsubscription; (d) 5% credited to ephemeral recordings. eCFR versioner text as of 2026-11-18 reads the same.",
-      "edition": "Section 380.10 as shown by LII; eCFR current text checked 2026-11-18"
+      "retrieved": "2026-12-24",
+      "support": "(a) commercial webcasters per Performance: 2026 $0.0032 subscription, $0.0026 nonsubscription; 2027 $0.0034 and $0.0027; noncommercial $1,000 a year plus $0.0026 or $0.0027 above 159,140 ATH a month; (d) 5% credited to ephemeral recordings.",
+      "edition": "eCFR, title 37 up to date as of 22 December 2026"
+    },
+    "fr-2026-24792": {
+      "type": "regulation",
+      "publisher": "Copyright Royalty Board",
+      "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24792.htm",
+      "jurisdiction": "US",
+      "retrieved": "2026-12-24",
+      "support": "380.10(a)(1): commercial webcasters, subscription $0.0032 in 2026 and $0.0034 in 2027; nonsubscription $0.0026 and $0.0027. Carries the 2021-2025 rates on, adjusted, under 17 U.S.C. 803(d)(2)(A).",
+      "date": "2026-12-07",
+      "edition": "91 FR 79905, Docket 19-CRB-0005-WR (2021-2025) COLA (2026 and 2027)"
+    },
+    "fr-2024-27834": {
+      "type": "regulation",
+      "publisher": "Copyright Royalty Board",
+      "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-06/html/2024-27834.htm",
+      "jurisdiction": "US",
+      "retrieved": "2026-12-24",
+      "support": "380.10(a)(1): for 2025, commercial webcasters $0.0032 per performance for subscription services and $0.0025 for nonsubscription; 1 January to 31 December 2025.",
+      "date": "2024-12-06",
+      "edition": "89 FR 96904, Docket 19-CRB-0005-WR (2021-2025) COLA (2025)"
     },
     "fr-2026-04632": {
       "type": "regulation",
@@ -946,8 +1043,8 @@
       "title": "Announcements",
       "url": "https://www.crb.gov/announcements/",
       "jurisdiction": "US",
-      "retrieved": "2026-11-20",
-      "support": "13 March 2026: four Web VI final rules (noncommercial educational webcasters, EMF, commercial broadcasters, certain public radio) and a new subscription services rule, 2026-2030; 4 February 2026: Web VI supplemental closing arguments set for 13 February 2026; nothing later on Web VI."
+      "retrieved": "2026-12-24",
+      "support": "13 March 2026: four Web VI final rules (noncommercial educational webcasters, EMF, commercial broadcasters, certain public radio) and a new subscription services rule, 2026-2030. Latest item 27 November 2026; no final Web VI rule for 380.10 webcasters."
     }
   }
 }
