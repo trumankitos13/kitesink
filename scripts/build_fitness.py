@@ -45,6 +45,9 @@ from collections import Counter, OrderedDict
 from contextlib import contextmanager
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import nojs  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 # The two environment variables exist for tests: build sample data into a scratch folder.
 SRC = Path(os.environ.get("KS_FITNESS_SRC") or ROOT / "content" / "fitness")
@@ -2047,6 +2050,8 @@ def build():
 
 def main():
     out, stats = build()
+    for p in [p for p in out if p.suffix == ".html"]:
+        out[p] = nojs.add(out[p])
     if "--check" in sys.argv:
         stale = [p.relative_to(PUBLIC).as_posix() for p, text in out.items() if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if stale:

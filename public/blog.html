@@ -20,7 +20,7 @@
   .hv4:hover { text-decoration:underline; }
 </style>
   <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-  <link rel="stylesheet" href="/ks.css?v=2027.25">
+  <link rel="stylesheet" href="/ks.css?v=2027.28">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <!--KS-SEO-->
 <link rel="canonical" href="https://kitesink.com/blog">
@@ -38,9 +38,13 @@
 <meta name="twitter:title" content="KiteSink — Writing">
 <meta name="twitter:description" content="The logbook — long-form, infrequent essays on training, longevity, nutrition, AI, culture, and what it takes to build alone.">
 <meta name="twitter:image" content="https://kitesink.com/og-image.png">
+<noscript><style>#chips{display:none !important}</style></noscript>
 </head>
 <body class="ks-paper">
 <a class="k-skip" href="#main">Skip to content</a>
+<!-- nojs:menu, written by the build -->
+<noscript><style>[data-ks]:empty{display:none}.ks-nojs{display:flex;flex-wrap:wrap;gap:4px 8px;padding:8px 14px;background:#ece2cb;border-bottom:1px solid #c9bda0;font:600 14px/1.4 system-ui,sans-serif}.ks-nojs a{color:#23402b;padding:6px 8px;text-decoration:underline}</style><nav class="ks-nojs" aria-label="Site"><a href="/">Home</a><a href="/consulting">Consulting</a><a href="/fitness">Fitness</a><a href="/music">Music</a><a href="/library">Library</a><a href="/about">About</a></nav></noscript>
+<!-- /nojs:menu -->
 
 <div style="background:#ece2cb;color:#221c10;font-family:'Geist',sans-serif;min-height:100%;overflow-x:hidden">
 
@@ -50,7 +54,7 @@
   <section style="position:relative;padding:clamp(40px,6vw,64px) clamp(20px,4vw,40px) 24px;max-width:1180px;margin:0 auto">
     <svg class="ks-kite" width="60" height="60" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;top:8px;right:24px;animation:bob 5s ease-in-out infinite;z-index:2;pointer-events:none"><polygon points="32,4 52,26 32,48 12,26" fill="#b07227"></polygon><line x1="32" y1="4" x2="32" y2="48" stroke="#ece2cb" stroke-width="1.6"></line><line x1="12" y1="26" x2="52" y2="26" stroke="#ece2cb" stroke-width="1.6"></line><path d="M32 48 Q38 54 32 58 Q26 62 32 64" stroke="#b07227" stroke-width="1.8" stroke-linecap="round" fill="none"></path></svg>
     <div style="display:flex;align-items:center;gap:10px;font:600 12px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.16em;color:#2f5436;margin-bottom:22px">
-      <span style="font-size:15px">✱</span><span>Writing · <span id="introCount"></span></span>
+      <span style="font-size:15px">✱</span><span>Writing · <span id="introCount"><!-- list:introCount -->2 entries &amp; counting<!-- /list:introCount --></span></span>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,56px);align-items:flex-end">
       <h1 style="font:800 clamp(48px,8vw,104px)/.9 'Geist',sans-serif;letter-spacing:-.045em;color:#1d1810;margin:0;flex:1 1 360px">The<br><span style="font-style:italic;font-weight:700;color:#2f5436">logbook.</span></h1>
@@ -61,20 +65,20 @@
   <section style="padding:0 clamp(20px,4vw,40px);max-width:1180px;margin:0 auto">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;padding:18px 0;border-top:1px solid rgba(34,28,16,.16);border-bottom:1px solid rgba(34,28,16,.16)">
       <div id="chips" style="display:flex;gap:9px;flex-wrap:wrap"></div>
-      <div id="legend" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;font:600 11px 'Geist Mono',monospace;letter-spacing:.04em"></div>
+      <div id="legend" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;font:600 11px 'Geist Mono',monospace;letter-spacing:.04em"><!-- list:legend --><span style="color:#5e5238">Key</span><span style="display:flex;align-items:center;gap:6px;color:#2f5436"><span style="font-size:13px">✍</span>Mine</span><span style="display:flex;align-items:center;gap:6px;color:#8a5a18"><span style="font-size:13px">↗</span>External link</span><!-- /list:legend --></div>
     </div>
   </section>
 
   <section id="featuredSection" style="padding:clamp(34px,5vw,52px) clamp(20px,4vw,40px) 20px;max-width:1180px;margin:0 auto">
-    <div id="featured"></div>
+    <div id="featured"><!-- list:featured --><a href="/blog/campground-tycoon-the-story-so-far" class="hv2" style="display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,44px);align-items:stretch;border:1.5px solid rgba(34,28,16,.2);border-radius:16px;overflow:hidden;background:#f3ecd9;transition:transform .2s,box-shadow .2s"><div style="flex:1 1 300px;min-height:240px;background:linear-gradient(135deg,#2f5436,#23402b);position:relative;display:flex;align-items:flex-end;padding:26px"><div aria-hidden="true" style="position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(125deg,transparent 0 16px,rgba(216,176,122,.14) 16px 17px)"></div><div style="position:relative"><div style="font:600 11px 'Geist Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#f0d9b0;margin-bottom:8px">Featured · Devlog · Gaming</div><div style="font:800 clamp(26px,3vw,38px)/1.04 'Geist',sans-serif;letter-spacing:-.03em;color:#f0e8d6">Campground Tycoon: the story so far</div></div></div><div style="flex:1 1 320px;padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;justify-content:center"><div style="font:500 12px 'Geist Mono',monospace;color:#6f6040;margin-bottom:12px">2026.06.24 · 7 min read</div><p style="font:400 18px/1.6 'Geist',sans-serif;color:#5e5238;margin:0">From a static campground to a living valley in under two weeks — eighteen updates, the milestones, and what's next.</p><div style="display:flex;align-items:center;gap:10px;margin-top:22px;font:600 13px 'Geist Mono',monospace;color:#2f5436">Read the essay <span style="width:30px;height:30px;border:1.5px solid #2f5436;border-radius:50%;display:flex;align-items:center;justify-content:center">→</span></div></div></a><!-- /list:featured --></div>
   </section>
 
   <section style="padding:clamp(28px,4vw,40px) clamp(20px,4vw,40px) clamp(48px,7vw,72px);max-width:1180px;margin:0 auto">
     <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;margin-bottom:6px">
-      <h2 id="listHeading" style="font:700 22px 'Geist',sans-serif;letter-spacing:-.02em;color:#1d1810;margin:0">All essays</h2>
-      <span id="shownCount" style="font:500 12px 'Geist Mono',monospace;color:#6f6040">14 shown</span>
+      <h2 id="listHeading" style="font:700 22px 'Geist',sans-serif;letter-spacing:-.02em;color:#1d1810;margin:0"><!-- list:listHeading -->All writing<!-- /list:listHeading --></h2>
+      <span id="shownCount" style="font:500 12px 'Geist Mono',monospace;color:#6f6040"><!-- list:shownCount -->2 shown<!-- /list:shownCount --></span>
     </div>
-    <div id="postList"></div>
+    <div id="postList"><!-- list:postList --><a href="https://worksinprogress.co/issue/the-worlds-most-complex-machine/?utm_source=tldrnewsletter" target="_blank" rel="noopener" data-cats="Reading" data-ext="1" class="hv3" style="background:linear-gradient(90deg,rgba(176,114,39,.06),transparent 55%);display:flex;flex-wrap:wrap;gap:14px 28px;align-items:baseline;padding:24px 0;border-top:1px solid rgba(34,28,16,.16)"><div style="flex:0 0 auto;width:118px;font:600 11px 'Geist Mono',monospace;color:#6f6040;padding-top:5px">2026.07.16</div><div style="flex:1 1 420px;min-width:260px"><div style="font:600 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#b07227;margin-bottom:6px">↗ Works in Progress · Neil Hacker</div><h3 style="font:700 clamp(21px,2.4vw,27px)/1.18 'Geist',sans-serif;letter-spacing:-.02em;color:#221c10;margin:0">The World’s Most Complex Machine <span style="color:#8a5a18;font-size:.8em">↗</span></h3><p style="font:400 15px/1.55 'Geist',sans-serif;color:#5e5238;margin:8px 0 0;max-width:620px">How a decades-long bet on extreme-ultraviolet lithography made ASML the indispensable chokepoint for cutting-edge chips.</p><p style="font:italic 400 14px/1.5 'Geist',sans-serif;color:#6f6040;margin:8px 0 0;padding-left:12px;border-left:2px solid #b07227;max-width:620px">A remarkable story about patient technical ambition, modular systems, tacit knowledge, and the five-thousand-company supply chain behind one machine.</p></div><div style="flex:0 0 auto;margin-left:auto;font:500 12px 'Geist Mono',monospace;color:#6f6040;padding-top:5px">link</div></a><a href="/blog/campground-tycoon-the-story-so-far" data-cats="Devlog|Gaming" data-ext="0" class="hv3" style="display:flex;flex-wrap:wrap;gap:14px 28px;align-items:baseline;padding:24px 0;border-top:1px solid rgba(34,28,16,.16)"><div style="flex:0 0 auto;width:118px;font:600 11px 'Geist Mono',monospace;color:#6f6040;padding-top:5px">2026.06.24</div><div style="flex:1 1 420px;min-width:260px"><div style="font:600 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#2f5436;margin-bottom:6px">Devlog · Gaming</div><h3 style="font:700 clamp(21px,2.4vw,27px)/1.18 'Geist',sans-serif;letter-spacing:-.02em;color:#221c10;margin:0">Campground Tycoon: the story so far</h3><p style="font:400 15px/1.55 'Geist',sans-serif;color:#5e5238;margin:8px 0 0;max-width:620px">From a static campground to a living valley in under two weeks — eighteen updates, the milestones, and what's next.</p></div><div style="flex:0 0 auto;margin-left:auto;font:500 12px 'Geist Mono',monospace;color:#6f6040;padding-top:5px">7 min</div></a><!-- /list:postList --></div>
   </section>
 
   </main>
@@ -213,6 +217,6 @@
 })();
 </script>
 
-<script src="/ks.js?v=2027.25"></script>
+<script src="/ks.js?v=2027.28"></script>
 </body>
 </html>

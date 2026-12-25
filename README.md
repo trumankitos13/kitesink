@@ -103,6 +103,8 @@ source/                     ← archived ORIGINAL design-tool exports (.dc.html)
 
 ## Changing things
 
+- **After changing `site-index.js`, `blog/posts.js` or `projects.js`:** run `python3 scripts/build_agent_files.py` (needs node). It
+  writes the lists on `/library`, `/blog` and `/games`, and the menu shown with scripts off, into the HTML.
 - **Add a page:** create the HTML, then add one entry to `public/site-index.js` and one line to
   `public/sitemap.xml`. `scripts/check_site.py` fails if you forget either, so a page can't
   become unreachable.
