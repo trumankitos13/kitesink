@@ -46,7 +46,9 @@ changes, copy answers here, tick what is closed, then continue.
 - [x] Is the Cornell LII mirror acceptable as the cited text of 37 CFR 385 and 210? (D4: yes,
       2026-11-20)
 - [ ] The 2027 cost-of-living notice for mechanical rates is due by about 7 December 2026:
-      update the rate numbers when it is published
+      update the rate numbers when it is published. Published 27 November 2026 (91 FR 76638):
+      13.6 cents per work or 2.62 cents a minute for 2027. Added 2026-12-24 with the 2026 rates
+      kept; ready for the owner to close
 - [ ] Phonorecords V: recheck the docket before publishing (decision on the Subpart B partial
       settlement pending; a subpoena motion on the MLC had responses due 23 November 2026)
 - [ ] MLC pages disagree with each other: works count (55M on the tools page, 53M in the June
@@ -121,7 +123,12 @@ changes, copy answers here, tick what is closed, then continue.
 - [ ] Re:Sound (challenge page) and ACTRA RACS (connection refused): Canada appears only through
       SoundExchange's partner list. Hand check
 - [ ] eCRB docket 23-CRB-0012-WR (Web VI): any determination for section 380.10 webcasters not
-      yet in the Federal Register? The page says "not found as of 20 November 2026"
+      yet in the Federal Register? The page says "not found as of 24 December 2026". Until one
+      is published, the 7 December 2026 notice (91 FR 79905) carries the earlier rates on for
+      2026 and 2027, adjusted for inflation; both years are on the page. When a determination
+      comes, replace them: it can set different rates for the same years
+- [ ] Cornell LII's pages for 37 CFR 380.10, 385.11 and 385.21 showed no text on 2026-12-24, so
+      those citations now link to the official eCFR. 37 CFR 385.2 still links to LII: hand check
 - [ ] Candidate claims (not added): does a letter of direction need every featured artist; are
       session musicians paid by SoundExchange; does PPL pay any performer; Content ID for a full
       album; a US performance right for pre-1972 recordings

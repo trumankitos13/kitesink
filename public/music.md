@@ -1,6 +1,6 @@
 # KiteSink Music
 
-Three music projects by Truman Kitos-Lindsey, and a free field guide to music rights and royalties. The guide holds 269 sourced entries in 8 of 15 planned areas. Every entry says who it is for (songwriters, artists, producers, publishers and labels, administrators), where it applies, how well sourced it is, and the date of anything that moves.
+Three music projects by Truman Kitos-Lindsey, and a free field guide to music rights and royalties. The guide holds 275 sourced entries in 8 of 15 planned areas. Every entry says who it is for (songwriters, artists, producers, publishers and labels, administrators), where it applies, how well sourced it is, and the date of anything that moves.
 
 ## Music projects
 
@@ -35,8 +35,8 @@ General information on how music rights and royalties work, not legal advice. Fo
 
 - [Royalty basics](https://kitesink.com/music/royalty-basics.md): The two copyrights in a song, and the money each one earns. 36 entries.
 - [Performance royalties](https://kitesink.com/music/pros-performance.md): PROs, public performance, and how plays become pay. 31 entries.
-- [Mechanicals and the MLC](https://kitesink.com/music/mechanicals-mlc.md): Reproduction royalties, US rates and the Mechanical Licensing Collective. 43 entries.
-- [Neighbouring rights](https://kitesink.com/music/recorded-neighboring.md): What the recording earns on its own: SoundExchange, PPL and performer shares. 24 entries.
+- [Mechanicals and the MLC](https://kitesink.com/music/mechanicals-mlc.md): Reproduction royalties, US rates and the Mechanical Licensing Collective. 46 entries.
+- [Neighbouring rights](https://kitesink.com/music/recorded-neighboring.md): What the recording earns on its own: SoundExchange, PPL and performer shares. 27 entries.
 
 ### B. Infrastructure
 
@@ -63,18 +63,18 @@ General information on how music rights and royalties work, not legal advice. Fo
 
 ## By reader
 
-- Songwriters: Getting paid for the song: registration, performance and mechanical royalties, splits. 136 entries.
-- Artists: Getting paid for the recording, and what a deal takes from it. 129 entries.
+- Songwriters: Getting paid for the song: registration, performance and mechanical royalties, splits. 138 entries.
+- Artists: Getting paid for the recording, and what a deal takes from it. 133 entries.
 - Producers: Points, letters of direction, SoundExchange, and producers who also write. 98 entries.
-- Publishers and labels: Running a catalogue: registration, collection, deals and audits. 199 entries.
-- Administrators: The detail work: metadata, matching, claims and statements. 156 entries.
+- Publishers and labels: Running a catalogue: registration, collection, deals and audits. 205 entries.
+- Administrators: The detail work: metadata, matching, claims and statements. 162 entries.
 
 ## Reference
 
 - [Claims, checked](https://kitesink.com/music/claims.md): 14 common claims, each with a verdict, what it rests on, and the source.
 - [Glossary](https://kitesink.com/music/glossary.md): the 34 terms the areas use, in plain words.
-- [Key numbers and tables, indexed](https://kitesink.com/music/reference.md): 17 dated key numbers and 19 reference tables.
-- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 169 sources.
+- [Key numbers and tables, indexed](https://kitesink.com/music/reference.md): 23 dated key numbers and 19 reference tables.
+- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 172 sources.
 - [Claimable royalties](https://kitesink.com/music/claimable.md): 7 places where royalties can sit unclaimed, and how to claim. As data: https://kitesink.com/music/claimable.json
 - [Tools](https://kitesink.com/music/tools.md): a mechanical rate calculator, an unclaimed-money checklist, an identifier checker, a split-sheet generator and a checked directory of other tools.
 - [AI tools](https://kitesink.com/music/ai-tools.md): 13 AI tools that touch music rights work, with what each one does with your files and your data, its output terms, and the date it was checked.
@@ -102,4 +102,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 
 Source page: https://kitesink.com/music  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
