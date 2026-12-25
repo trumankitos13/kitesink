@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-<link rel="stylesheet" href="/ks.css?v=2027.27">
+<link rel="stylesheet" href="/ks.css?v=2027.29">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://kitesink.com/">
 <link rel="alternate" type="text/markdown" href="https://kitesink.com/index.md" title="Plain-text version">
@@ -290,7 +290,7 @@
     box-shadow: 0 18px 40px rgba(34,28,16,.16); rotate: 2.2deg; transition: rotate .4s var(--k-ease), translate .4s var(--k-ease); justify-self: center; }
   .polaroid:hover { rotate: -1deg; translate: 0 -4px; }
   html[data-theme="dark"] .polaroid { background: #2a2418; }
-  .polaroid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; }
+  .polaroid img { display: block; width: 100%; height: auto; aspect-ratio: 760 / 1051; border-radius: 3px; }
   .polaroid figcaption { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font: 500 max(11px,var(--fs-min,0px)) var(--k-mono); color: var(--k-mute); }
   .polaroid figcaption i { width: 9px; height: 9px; background: var(--k-brass-fill); rotate: 45deg; }
   .about-grid .k-copy + .k-copy { margin-top: 14px; }
@@ -630,7 +630,11 @@
         </div>
       </div>
       <figure class="polaroid k-reveal" style="margin:0">
-        <img src="/img/pin.jpg" alt="Truman — enamel-pin portrait" width="760" height="950" loading="lazy" decoding="async">
+        <picture>
+          <source type="image/avif" srcset="/img/truman-portrait-760.avif 760w, /img/truman-portrait-1360.avif 1360w" sizes="273px">
+          <source type="image/webp" srcset="/img/truman-portrait-760.webp 760w, /img/truman-portrait-1360.webp 1360w" sizes="273px">
+          <img src="/img/truman-portrait-760.jpg" srcset="/img/truman-portrait-760.jpg 760w, /img/truman-portrait-1360.jpg 1360w" sizes="273px" alt="Truman in a shirt and tie, speaking into a microphone" width="760" height="1051" loading="lazy" decoding="async">
+        </picture>
         <figcaption><span>fig. 01 — the operator</span><i aria-hidden="true"></i></figcaption>
       </figure>
     </div>
@@ -640,9 +644,9 @@
 
 <div data-ks="footer"></div>
 
-<script src="/site-index.js?v=2027.27"></script>
+<script src="/site-index.js?v=2027.29"></script>
 <script src="/blog/posts.js"></script>
-<script src="/ks.js?v=2027.27"></script>
+<script src="/ks.js?v=2027.29"></script>
 <script>
 (function () {
   "use strict";
