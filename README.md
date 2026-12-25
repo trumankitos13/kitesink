@@ -280,8 +280,7 @@ so nothing depends on an external runtime anymore.
 - **Listening club** — relaunched for 2027: the inaugural session is Sat 30 Jan 2027, the last Saturday of
   January, and the last Saturday of every month after that. One session in January.
   The Spotify playlist embed is still a placeholder.
-- **Vantix tiers** — `/vantix#pricing` shows Free (v1.0 "The Free Core", in progress, target
-  Dec 31, 2026), Plus (paid athlete tier, no price) and Pro · Coach (v2.5, planned, no dates).
+- **Vantix tiers** — `/vantix#pricing` shows Free (v1.0 "The Free Core", in progress), Plus (paid athlete tier, no price) and Pro · Coach (v2.5, planned, no dates).
 - **Vantix roadmap and changelog** — hidden, not deleted. Both pages still load at their addresses
   but are `noindex` and out of the nav, the Library, the sitemap and every link. They are listed in
   `UNLISTED_PAGES` in `scripts/check_site.py`, which fails the audit if a listed page links to them.

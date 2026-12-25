@@ -24,7 +24,7 @@ KiteSink is the one-person workshop of Truman Kitos-Lindsey. He makes tools for 
 
 | Project | What it is | Status |
 |---|---|---|
-| [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress, target 31 December 2026 |
+| [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress |
 | [One Workflow Fix](https://kitesink.com/consulting.md) | Music operations consulting in Nashville, fixed fee | Taking enquiries |
 | Song of the Day | One curated song a day, with the story behind it (iOS) | Coming soon |
 | Stage First | The business side of a live show: staffing and closeout | Staffing app in staging beta; closeout at design stage |
@@ -212,7 +212,7 @@ The 1RM calculator also takes how hard the set was (reps in reserve or RPE), and
 
 ## Vantix
 
-Vantix is a periodization app for lifters. Its free core (v1.0) is in progress, with a target of 31 December 2026. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
+Vantix is a periodization app for lifters. Its free core (v1.0) is in progress. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
 
 ## How sources are handled
 
@@ -10282,7 +10282,7 @@ Vantix is a periodization app for lifters who have outgrown a spreadsheet, made 
 
 | Tier | What it is | Status |
 |---|---|---|
-| Free | v1.0, "The Free Core": the core athlete app | In progress, target 31 December 2026 |
+| Free | v1.0, "The Free Core": the core athlete app | In progress |
 | Plus | A paid athlete tier. So far: Template Builder, AI Coach normalization, mesocycle volume auto-scaling | Later. No price set |
 | Pro · Coach | The coach system: coach dashboard, check-ins, messaging, booking, plan locking, coach-gated AI review | Planned. No dates |
 

@@ -14,7 +14,7 @@ KiteSink is the one-person workshop of Truman Kitos-Lindsey. He makes tools for 
 
 | Project | What it is | Status |
 |---|---|---|
-| [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress, target 31 December 2026 |
+| [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress |
 | [One Workflow Fix](https://kitesink.com/consulting.md) | Music operations consulting in Nashville, fixed fee | Taking enquiries |
 | Song of the Day | One curated song a day, with the story behind it (iOS) | Coming soon |
 | Stage First | The business side of a live show: staffing and closeout | Staffing app in staging beta; closeout at design stage |
