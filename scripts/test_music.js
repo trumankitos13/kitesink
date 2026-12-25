@@ -227,5 +227,76 @@ eq('text no samples', /Samples or interpolations: None\n/.test(txt2) && !/need c
 eq('text total ok', /Total: 100%\n/.test(txt2), true); eq('text leaves out empty codes', /ISWC|ISRC/.test(txt2), false);
 eq('date label', M.dateLabel('2026-02-03'), '3 February 2026'); eq('date label passthrough', M.dateLabel('soon'), 'soon');
 
+// The calculator's year, through the page's own wiring: the rates built into public/music/tools.html, a small
+// stand-in for the form, and a set clock and time zone. The page is built once, so the change from one year's rate
+// to the next has to happen in the visitor's browser, at midnight where they are.
+const realRates = fs.existsSync(toolsPage) && /<script type="application\/json" class="rc-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(toolsPage, 'utf8'));
+eq('tools page holds the rates', !!realRates, true);
+function openCalc(when, saved) {
+  let now = typeof when === 'number' ? when : new Date(when).getTime();
+  const mem = { ksMusic: JSON.stringify(saved ? { rc: saved } : {}) }, heard = {};
+  class Clock extends Date { constructor(...a) { if (a.length) super(...a); else super(now); } static now() { return now; } }
+  const el = (value) => ({ value, hidden: true, textContent: '', innerHTML: '', on: {}, addEventListener(t, f) { (this.on[t] = this.on[t] || []).push(f); } });
+  const inputs = { year: el(''), min: el('3'), sec: el('30'), copies: el('1000') }, shown = {}, form = el(), out = el();
+  ['cents', 'total', 'rule', 'src', 'total-note', 'stream', 'year', 'notice'].forEach(k => { shown[k] = el(); });
+  form.querySelector = (q) => inputs[/name="(\w+)"/.exec(q)[1]];
+  const box = { classList: { add() {} }, querySelector(q) {
+    const m = /data-o="([\w-]+)"/.exec(q);
+    return m ? shown[m[1]] : q === 'script.rc-data' ? { textContent: realRates[1] } : q === '.rc-form' ? form : q === '.rc-out' ? out : null;
+  } };
+  const listen = (t, f) => { (heard[t] = heard[t] || []).push(f); };
+  const doc = { querySelectorAll: (q) => q === '[data-rate-calc]' ? [box] : [], querySelector: () => null, getElementById: () => null, addEventListener: listen, visibilityState: 'visible' };
+  const win = { addEventListener: listen, document: doc, console, localStorage: { getItem: (k) => mem[k] || null, setItem: (k, v) => { mem[k] = v; } } };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'public', 'music-tools.js'), 'utf8'), { window: win, document: doc, console, Math, JSON, Date: Clock });
+  const set = (name, v) => { inputs[name].value = String(v); (inputs[name].on.change || []).forEach(f => f()); };
+  return { set, goTo: (t) => { now = new Date(t).getTime(); (heard.visibilitychange || []).forEach(f => f()); }, saved: () => JSON.parse(mem.ksMusic).rc,
+    // year chosen | cents per copy | year named beside the figure and by the source line | streaming percentage
+    read: () => [inputs.year.value, shown.cents.textContent, shown.year.textContent, /^Rates for \d+/.exec(shown.src.innerHTML), /\d[\d.]*(?=%)/.exec(shown.stream.innerHTML)].join('|'),
+    notice: () => shown.notice.hidden ? '' : shown.notice.textContent };
+}
+if (realRates) {
+  const y26 = '2026|13.1|, 2026|Rates for 2026|15.3', y27 = '2027|13.6|, 2027|Rates for 2027|15.35', tz = process.env.TZ;
+  for (const zone of ['America/Los_Angeles', 'America/New_York', 'Europe/London', 'Asia/Tokyo']) {
+    process.env.TZ = zone;
+    eq(zone + ': the clock is in the zone', new Date(2026, 11, 31, 23, 59).getTimezoneOffset(), { 'America/Los_Angeles': 480, 'America/New_York': 300, 'Europe/London': 0, 'Asia/Tokyo': -540 }[zone]);
+    eq(zone + ': 24 Dec 2026', openCalc('2026-12-24T12:00:00').read(), y26);
+    eq(zone + ': 31 Dec 2026, 23:59:59', openCalc('2026-12-31T23:59:59').read(), y26);
+    eq(zone + ': 1 Jan 2027, 00:00:00', openCalc('2027-01-01T00:00:00').read(), y27);
+    eq(zone + ': 31 Dec 2027, 23:59:59', openCalc('2027-12-31T23:59:59').read(), y27);
+    eq(zone + ': no notice while the year has a rate', openCalc('2027-12-31T23:59:59').notice(), '');
+    eq(zone + ': 1 Jan 2028 says it has no 2028 rate', /no rate for 2028.*latest it has is 2027.*not the 2028 rate/.test(openCalc('2028-01-01T00:00:00').notice()), true);
+  }
+  // One moment, two zones: 06:00 UTC on 1 January is already 2027 in New York and still 2026 in Los Angeles.
+  const moment = Date.UTC(2027, 0, 1, 6);
+  process.env.TZ = 'America/New_York'; eq('same moment, New York', openCalc(moment).read(), y27);
+  process.env.TZ = 'America/Los_Angeles'; eq('same moment, Los Angeles', openCalc(moment).read(), y26);
+  let c = openCalc('2026-12-31T23:50:00'); eq('open tab before midnight', c.read(), y26);
+  c.goTo('2027-01-01T00:10:00'); eq('open tab after midnight', c.read(), y27);
+  // A visitor who came back: earlier versions saved the year shown on every visit, chosen or not.
+  eq('returning visitor, year saved by an earlier version', openCalc('2027-01-01T09:00:00', { year: '2026', min: '3', sec: '30', copies: '1000' }).read(), y27);
+  eq('returning visitor, an earlier year they had chosen', openCalc('2027-01-01T09:00:00', { year: '2024' }).read().slice(0, 9), '2024|12.4');
+  c = openCalc('2026-12-24T12:00:00'); eq('a visit saves no year of its own', c.saved().picked, null);
+  eq('and the next one, in January, opens on 2027', openCalc('2027-01-02T12:00:00', c.saved()).read(), y27);
+  // A chosen past year keeps its own rate: on the page, across midnight and on the next visit.
+  c = openCalc('2027-01-01T09:00:00'); c.set('year', 2026); eq('2026 chosen in 2027', c.read(), y26); eq('2026 chosen, no notice', c.notice(), '');
+  c.set('min', 4); eq('2026 still chosen after another field changes', c.read(), y26);
+  eq('2026 still chosen on the next visit', openCalc('2027-02-01T09:00:00', c.saved()).read(), y26);
+  c = openCalc('2026-12-31T23:50:00'); c.set('year', 2025); c.goTo('2027-01-01T00:10:00'); eq('2025 chosen before midnight stays', c.read().slice(0, 9), '2025|12.7');
+  c = openCalc('2026-12-24T12:00:00'); c.set('year', 2027); eq('2027 can be chosen early', c.read(), y27);
+  // Long tracks: 5:00 is 5 x 2.62 = 13.1, under 13.6; 5:01 is 6 x 2.62 = 15.72.
+  c = openCalc('2027-01-01T00:00:00'); c.set('min', 5); c.set('sec', 0); eq('2027 5:00', c.read(), y27); c.set('sec', 1); eq('2027 5:01', c.read().slice(0, 10), '2027|15.72');
+  if (tz === undefined) delete process.env.TZ; else process.env.TZ = tz;
+  // Without a script, and in the text version, both years are named with their own figure.
+  const page = fs.readFileSync(toolsPage, 'utf8'), text = fs.readFileSync(toolsPage.replace(/html$/, 'md'), 'utf8');
+  const cells = (y) => ((new RegExp('<tr><th scope="row">' + y + '</th>(.*?)<td><').exec(page) || [])[1] || '').replace(/<[^>]+>/g, ' ').trim().split(/\s{2,}/).join('|');
+  eq('page table 2026', cells(2026), '13.1 cents|2.52 cents|15.3% of revenue'); eq('page table 2027', cells(2027), '13.6 cents|2.62 cents|15.35% of revenue');
+  eq('page says the days a rate covers', page.includes('from 1 January to 31 December of that year'), true);
+  eq('page streaming line names both years', page.includes('<b>15.3%</b> in 2026 and <b>15.35%</b> in 2027'), true);
+  eq('page marks no year as chosen', /<option value="\d{4}" selected/.test(page), false);
+  eq('text table', /\| 2026 \| 13\.1 cents \| 2\.52 cents \|/.test(text) && /\| 2027 \| 13\.6 cents \| 2\.62 cents \|/.test(text), true);
+  eq('text example, 2026', text.includes('In 2026, at 2.52 cents a minute that is 15.12 cents, more than the 13.1-cent per-work rate, so 15.12 cents per copy.'), true);
+  eq('text example, 2027', text.includes('In 2027, at 2.62 cents a minute that is 15.72 cents, more than the 13.6-cent per-work rate, so 15.72 cents per copy.'), true);
+}
+
 console.log(fail ? `\n${fail} FAILED` : '\nALL PASS');
 process.exit(fail ? 1 : 0);

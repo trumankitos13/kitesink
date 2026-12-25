@@ -19,21 +19,21 @@ The license · Beginner · Sourced (official) · For: songwriters, artists, publ
 
 **For copies and downloads the rate is the larger of a flat amount and a per-minute amount, so a track over five minutes costs more per copy than a shorter one.**
 
-For 2026 the larger of two figures applies: a flat 13.1 cents, or 2.52 cents multiplied by the minutes, counting any part of a minute as a whole one. A track of exactly five minutes works out to 12.6 cents by the minute formula, so the 13.1 cent rate wins. A track of 5:01 counts as six minutes, which gives 15.12 cents. This is arithmetic on the published rates, not a separate rule.
+The larger of two figures applies: a flat amount per work, or a per-minute amount multiplied by the minutes, counting any part of a minute as a whole one. In 2026 those are 13.1 and 2.52 cents; in 2027 they are 13.6 and 2.62 cents. A track of exactly five minutes gives 12.6 cents by the minute in 2026 and 13.1 in 2027, so the flat rate wins in both years. A track of 5:01 counts as six minutes: 15.12 cents in 2026, 15.72 cents in 2027. This is arithmetic on the published rates, not a separate rule.
 
 - Round each track up to whole minutes before comparing the two amounts
 
-Rates · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm)
+Rates · Intermediate · Sourced (law) · For: songwriters, artists, publishers and labels · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11)
 
 ### The physical and download rate is adjusted every January for inflation
 
 **The Judges publish a cost-of-living notice at least 25 days before 1 January. It indexes base rates of 12 cents and 2.31 cents to the CPI-U published in November 2022.**
 
-The 2026 notice used a CPI-U of 324.800 against the November 2022 base of 298.012, which gave 13.1 cents and 2.52 cents. It notes that the Bureau of Labor Statistics could not collect October 2025 data during a lapse in appropriations, so the index published on 24 October 2025 was used. On 19 November 2026 the regulation still showed the 2026 rate, so no 2027 figure is given here.
+The 2027 notice, published on 27 November 2026, used a CPI-U of 337.511 against the November 2022 base of 298.012, which gave 13.6 cents and 2.62 cents. The 2026 notice used 324.800 against the same base, which gave 13.1 cents and 2.52 cents. It notes that the Bureau of Labor Statistics could not collect October 2025 data during a lapse in appropriations, so the index published on 24 October 2025 was used. Each rate covers copies made and distributed in its own calendar year.
 
-- Look for the next Federal Register notice from the Copyright Royalty Board in December
+- Check which year a copy was made and distributed in before you apply a rate
 
-Rates · Intermediate · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm)
+Rates · Intermediate · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm)
 
 ### Streaming mechanicals are worked out in four steps from a pool
 
@@ -43,7 +43,7 @@ Rates · Intermediate · Sourced (law) · For: publishers and labels, administra
 
 - Read the regulation itself for any Offering-specific term
 
-Rates · Advanced · Sourced (law) · For: songwriters, publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Rates · Advanced · Sourced (law) · For: songwriters, publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
 ### The MLC does not take a fee from mechanical royalties
 
@@ -209,15 +209,15 @@ A song and a recording of it are two separate works with separate owners. The co
 
 The license · Beginner · Sourced (official) · For: artists, producers, publishers and labels · Where: US · Sources: [U.S. Copyright Office 2018](https://www.copyright.gov/circs/circ73.pdf), [17 USC 115](https://www.law.cornell.edu/uscode/text/17/115)
 
-### Reading 13.1 cents as what a stream pays
+### Reading 13.1 cents (2026) or 13.6 cents (2027) as what a stream pays
 
-**The 13.1 cent figure is for physical copies and downloads. Streaming mechanicals come from a pool formula, not a fixed amount per play.**
+**The yearly cent figure, 13.1 in 2026 and 13.6 in 2027, is for physical copies and downloads. Streaming mechanicals come from a pool formula, not a fixed amount per play.**
 
 Subpart B sets a per-work rate for each physical copy or permanent download. Subpart C works out a royalty pool for each streaming offering, then divides it across plays. What one stream earns depends on the service, the offering and the pool, so no single per-stream figure appears in the regulation.
 
 - Use the Subpart B rate only for copies and downloads
 
-Rates · Beginner · Sourced (law) · For: songwriters, artists · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21)
+Rates · Beginner · Sourced (law) · For: songwriters, artists · Where: US · As of 24 December 2026 · Sources: [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21)
 
 ### Assuming a copyright registration puts your song in the MLC
 
@@ -233,17 +233,20 @@ Registration and matching · Beginner · Sourced (official) · For: songwriters,
 
 | Number | What it is | As of | Where | Grade | Sources |
 |---|---|---|---|---|---|
-| 13.1 cents per work, physical and downloads, 2026 | Physical and download mechanical rate per work, 2026: The 2026 per-song rate, unless the per-minute rate of 2.52 cents is larger. The notice applies it from 1 January to 31 December 2026. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
-| 2.52 cents per minute or fraction, 2026 | Per-minute alternative for long tracks, 2026: Applies to a work when it comes out larger than the 13.1 cent flat rate. Each started minute counts as a minute. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
-| 24 cents per ringtone, per work | Ringtone mechanical rate: The fixed ringtone rate in 37 CFR 385.11(b) on the retrieval date. It is not part of the yearly cost-of-living adjustment. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11) |
-| 15.3 % of service revenue, 2026 (first prong) | Streaming revenue percentage for 2026: Table 1 in 37 CFR 385.21: the revenue prong for 2026, which is compared with a content-cost prong. The same table gives 15.35 for 2027. | 19 November 2026 | US | Sourced (law) | [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
+| 13.1 cents per work, physical and downloads, 2026 | Physical and download mechanical rate per work, 2026: The 2026 per-song rate, unless the per-minute rate of 2.52 cents is larger. The notice applies it from 1 January to 31 December 2026. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
+| 13.6 cents per work, physical and downloads, 2027 | Physical and download mechanical rate per work, 2027: The 2027 per-song rate, unless the per-minute rate of 2.62 cents is larger. The notice applies it from 1 January to 31 December 2027. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11) |
+| 2.52 cents per minute or fraction, 2026 | Per-minute alternative for long tracks, 2026: In 2026, applies to a work when it comes out larger than the 13.1 cent flat rate. Each started minute counts as a minute. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm) |
+| 2.62 cents per minute or fraction, 2027 | Per-minute alternative for long tracks, 2027: In 2027, applies to a work when it comes out larger than the 13.6 cent flat rate. Each started minute counts as a minute. | 24 December 2026 | US | Sourced (law) | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11) |
+| 24 cents per ringtone, per work, 2023 to 2027 | Ringtone mechanical rate, 2023 to 2027: The fixed ringtone rate in 37 CFR 385.11(b) for 2023 to 2027. It is not part of the yearly cost-of-living adjustment, so it is the same in 2026 and 2027. | 24 December 2026 | US | Sourced (law) | [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm) |
+| 15.3 % of service revenue, 2026 (first prong) | Streaming revenue percentage for 2026: Table 1 in 37 CFR 385.21: the revenue prong for 2026, which is compared with a content-cost prong. The same table gives 15.35% for 2027. | 24 December 2026 | US | Sourced (law) | [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 15.35 % of service revenue, 2027 (first prong) | Streaming revenue percentage for 2027: Table 1 in 37 CFR 385.21: the revenue prong for 2027, which is compared with a content-cost prong. It is the last year in the table; 2026 was 15.3%. | 24 December 2026 | US | Sourced (law) | [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
 | 397 million USD, approx., after Phono III adjustments | Historical unmatched royalties that services transferred to the MLC: Twenty-one services transferred money for 2007 to 2020 use. The first total was about $427 million, adjusted down after final rates. | 19 November 2026 | US | Sourced (official) | [MLC: historical royalties](https://www.themlc.com/historical-royalties) |
 | 239 million USD, approx., historical royalties | Historical royalties distributed by September 2026: The MLC reports it has distributed nearly this much, which it says is over 60 percent of the historical unmatched total. | 30 September 2026 | US | Sourced (official) | [TMLC 2026b](https://www.themlc.com/news/the-mlc-holds-annual-membership-meeting-highlights-more-than-4.2-billion-in-total-royalties-distributed-and-announces-date-of-first-monthly-market-share-distribution) |
 | 49 DSPs listed on notice letters dated 10 January 2024 | Services sent MLC audit notice letters for 2021 to 2023: The MLC preserved audit rights for 1 January 2021 to 31 December 2023. The page lists the services but gives no results. | 19 November 2026 | US | Sourced (official) | [MLC: DSP audits](https://www.themlc.com/audits-dsp) |
 
-## Streaming content-cost prongs by type of offering
+## Streaming content-cost prongs by type of offering, 2023 to 2027
 
-The second prong of the streaming formula depends on the offering. TCC is the service's expensed cost of the rights it takes for streams and limited downloads.
+The second prong of the 2023 to 2027 streaming formula depends on the offering. TCC is the service's expensed cost of the rights it takes for streams and limited downloads.
 
 | Offering | TCC prong | Per-subscriber cap |
 |---|---|---|
@@ -257,7 +260,7 @@ The second prong of the streaming formula depends on the offering. TCC is the se
 | Standalone limited offering | 26.2% of TCC | None |
 | Paid locker service | 26.2% of TCC | None |
 
-Advanced · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21), [37 CFR 385.2](https://www.law.cornell.edu/cfr/text/37/385.2)
+Advanced · Sourced (law) · For: publishers and labels, administrators · Where: US · As of 24 December 2026 · Sources: [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21), [37 CFR 385.2](https://www.law.cornell.edu/cfr/text/37/385.2)
 
 ## MLC scale figures differ by date, so quote the date
 
@@ -322,7 +325,7 @@ Proceedings are named Phonorecords I to V. The years below are the ones the cite
 | Phonorecords IV | Streaming table lists 2023 to 2027 | 37 CFR 385.21 Table 1 |
 | Phonorecords V | 2028 to 2032 | CRB docket 25-CRB-0013-PR |
 
-Intermediate · Sourced (official) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [MLC: historical royalties](https://www.themlc.com/historical-royalties), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [CRB Phonorecords V docket](https://app.crb.gov/case/detail/25-CRB-0013-PR%20%282028-2032%29)
+Intermediate · Sourced (official) · For: publishers and labels, administrators · Where: US · As of 19 November 2026 · Sources: [MLC: historical royalties](https://www.themlc.com/historical-royalties), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21), [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [CRB Phonorecords V docket](https://app.crb.gov/case/detail/25-CRB-0013-PR%20%282028-2032%29)
 
 ## Terms
 
@@ -340,20 +343,21 @@ Defined on the glossary: https://kitesink.com/music/glossary.md
 
 ## Mechanical rate calculator
 
-For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). This is the statutory rate; a licence agreed directly with the publisher can set a different one.
+For physical copies and permanent downloads made and distributed in the US. Per copy, the rate is the larger of the per-work rate and the per-minute rate times the playing time, with a part minute counted as a whole one (37 CFR 385.11). Each year's rate covers copies made and distributed from 1 January to 31 December of that year. This is the statutory rate; a licence agreed directly with the publisher can set a different one.
 
-Rates as of 20 November 2026.
+Rates as of 24 December 2026.
 
 | Year | Per work | Per minute or part minute | Streaming, first prong (illustration) | Sources |
 |---|---|---|---|---|
-| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
-| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.law.cornell.edu/cfr/text/37/385.21) |
+| 2023 | 12 cents | 2.31 cents | 15.1% of revenue | [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2024 | 12.4 cents | 2.38 cents | 15.2% of revenue | [Copyright Royalty Board 2023](https://www.govinfo.gov/content/pkg/FR-2023-12-21/html/2023-28075.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2025 | 12.7 cents | 2.45 cents | 15.25% of revenue | [Copyright Royalty Board 2024a](https://www.govinfo.gov/content/pkg/FR-2024-11-27/html/2024-27819.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2026 | 13.1 cents | 2.52 cents | 15.3% of revenue | [Copyright Royalty Board 2025](https://www.govinfo.gov/content/pkg/FR-2025-12-01/html/2025-21695.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
+| 2027 | 13.6 cents | 2.62 cents | 15.35% of revenue | [Copyright Royalty Board 2026b](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24124.htm), [37 CFR 385.21](https://www.ecfr.gov/current/title-37/section-385.21) |
 
-Example: a 5:01 track counts as 6 minutes; at 2.52 cents a minute that is 15.12 cents, more than a 13.1-cent per-work rate, so 15.12 cents per copy.
+Example: a 5:01 track counts as 6 minutes. In 2026, at 2.52 cents a minute that is 15.12 cents, more than the 13.1-cent per-work rate, so 15.12 cents per copy. In 2027, at 2.62 cents a minute that is 15.72 cents, more than the 13.6-cent per-work rate, so 15.72 cents per copy.
 
-Ringtones: 24 cents per ringtone, whatever its length. Sources: [37 CFR 385.11](https://www.law.cornell.edu/cfr/text/37/385.11)
+Ringtones: 24 cents per ringtone from 2023 to 2027, whatever its length. Sources: [37 CFR 385.11](https://www.ecfr.gov/current/title-37/section-385.11), [Copyright Royalty Board 2022](https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm)
 
 Streaming mechanicals are not a per-stream rate. Under 37 CFR 385.21 a service works out a royalty pool for each offering, the larger of a share of its revenue and other measures the rule sets, takes off what it pays for performance rights, and divides the rest among the works by their share of plays. The percentages above are the first prong only, shown as an illustration.
 
@@ -374,4 +378,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 Source page: https://kitesink.com/music/mechanicals-mlc  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
-General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-11-20.
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
