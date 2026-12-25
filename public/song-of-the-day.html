@@ -144,6 +144,9 @@ html[data-theme="dark"] .sotd::before { opacity: .06; }
 @media (max-width: 660px) { .mast nav a:not(.keep) { display: none; } .mast-in { min-height: 60px; } }
 
 /* ---------- dock: the app's floating tab bar, as page navigation ---------- */
+/* keyboard focus scrolls clear of the floating bar */
+html:has(.dockwrap) { scroll-padding-bottom: calc(98px + env(safe-area-inset-bottom, 0px)); }
+nav[aria-label="KiteSink, bottom of page"] .ks-link { display: inline-flex; align-items: center; min-height: 24px; }
 .dockwrap { position: sticky; top: calc(100vh - 82px); top: calc(100dvh - 82px - env(safe-area-inset-bottom, 0px)); z-index: 60; height: 0;
   display: flex; justify-content: center; pointer-events: none; }
 .dock { --blur: 20px; pointer-events: auto; flex: none; position: relative; display: grid; grid-template-columns: repeat(4, 1fr);
@@ -223,7 +226,7 @@ html[data-theme="dark"] .pg-art { box-shadow: 0 calc(var(--u) * 8) calc(var(--u)
 .fab { position: absolute; right: calc(var(--u) * -14); bottom: calc(var(--u) * -14); width: calc(var(--u) * 60); height: calc(var(--u) * 60); border-radius: 50%; display: grid; place-items: center;
   background: var(--paper); box-shadow: inset 0 0 0 .75px var(--rule), 0 calc(var(--u) * 10) calc(var(--u) * 13) rgba(0, 0, 0, .35); font: italic 500 calc(var(--u) * 34)/1 var(--serif); padding-bottom: calc(var(--u) * 4); }
 .pg-title { margin-top: calc(var(--u) * 26); font: italic 500 calc(var(--u) * 42)/1.05 var(--serif); letter-spacing: -.012em; font-variation-settings: "opsz" 48; white-space: nowrap; }
-.pg-artist { margin-top: calc(var(--u) * 8); font: 400 calc(var(--u) * 19)/1.25 var(--serif); color: var(--ink2); }
+.pg-artist { margin-top: calc(var(--u) * 8); font: 400 max(calc(var(--u) * 19), var(--fs-min,0px))/1.25 var(--serif); color: var(--ink2); }
 .pg-wave { margin-top: calc(var(--u) * 18); height: calc(var(--u) * 34); display: flex; align-items: center; gap: calc(var(--u) * 12); font: 500 max(calc(var(--u) * 9), var(--fs-min, 0px))/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--ink3t); }
 .pg-wave span:first-child { flex: none; min-width: calc(var(--u) * 54); }
 .pg-wave span:last-child { flex: none; min-width: calc(var(--u) * 36); text-align: right; }
@@ -349,7 +352,7 @@ html[data-theme="dark"] .sheet-wash { background: radial-gradient(closest-side, 
 .lineage text { font: 500 max(11px,var(--fs-min,0px)) var(--mono); letter-spacing: .12em; fill: var(--ink3t); text-transform: uppercase; }
 .lineage text.t { font: italic 500 14px var(--serif); letter-spacing: 0; fill: var(--ink); text-transform: none; }
 .lineage text.me { fill: var(--tone); }
-@media (max-width: 700px) { .wheel text { font-size: 12.6px; } .lineage text.t, .lineage text.me { font-size: 14.4px; } }
+@media (max-width: 700px) { .wheel text { font-size: 12.6px; } .lineage text.t, .lineage text.me { font-size: 15.8px; } }
 .notes { display: grid; gap: 10px; }
 .note { padding: 10px 14px 11px 12px; border-left: 2px solid var(--rule); border-radius: 4px; background: color-mix(in srgb, var(--paperD) 50%, transparent); }
 .note small { display: block; font: 500 max(11px,var(--fs-min,0px))/1.3 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--ink3t); }

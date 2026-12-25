@@ -493,7 +493,9 @@
       }
       function render() {
         setYear();
-        var s = M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
+        // A half-typed time such as "3e" reads as empty, so it must not count as 0.
+        var half = (min.validity || {}).badInput || (sec.validity || {}).badInput;
+        var s = half ? NaN : M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
         var r = M.calc(rates, year.value, s, copies.value), row = M.yearRow(rates, year.value);
         store.set({ rc: { picked: picked, min: min.value, sec: sec.value, copies: copies.value } });
         if (!r) {
