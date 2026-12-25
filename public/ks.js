@@ -41,7 +41,7 @@
   // The release of the shared files. It must match the ?v= on every page's
   // ks.css / ks.js / site-index.js tags (scripts/check_site.py checks), so a
   // file fetched from here and the same file named by a page are one cache entry.
-  var ASSET_V = "2027.25";
+  var ASSET_V = "2027.27";
 
   // The five sections. Order = nav order. `quiet` renders Library understated:
   // always reachable, never the loudest thing on the page.
@@ -186,6 +186,16 @@
     var current = nav.querySelector(".on");
     if (current) nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
     document.body.classList.add("ks-haspill");
+    // Keyboard focus is never left under this bar: scroll up by the part it covers.
+    document.addEventListener("focusin", function (e) {
+      var el = e.target;
+      if (nav.contains(el) || !el.matches || !el.matches(":focus-visible")) return;
+      requestAnimationFrame(function () {
+        var r = el.getBoundingClientRect(), bar = nav.getBoundingClientRect();
+        if (!bar.height || r.bottom <= bar.top || r.right <= bar.left || r.left >= bar.right || r.height > bar.top / 2) return;
+        window.scrollBy(0, r.bottom - bar.top + 8);
+      });
+    });
   }
 
   // ---- Night mode: follows the system (prefers-color-scheme) by default; the

@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-<link rel="stylesheet" href="/ks.css?v=2027.25">
+<link rel="stylesheet" href="/ks.css?v=2027.27">
 <style>
   /* ============ Album Listening Club ============
      The club keeps its own sub-brand under the shared KiteSink chrome:
@@ -72,7 +72,7 @@
 
   .cl-wrap { max-width: var(--k-max); margin-inline: auto; padding-inline: var(--k-gutter); }
   .cl-band { padding-block: clamp(52px, 7.6vw, 108px); }
-  .cl .cl-label { margin: 0; max-width: none; font: 600 11.5px/1.5 var(--k-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--c-brass); }
+  .cl .cl-label { margin: 0; max-width: none; font: 600 max(11.5px,var(--fs-min,0px))/1.5 var(--k-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--c-brass); }
   .cl-h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -.022em; }
   .cl-label + .cl-h2 { margin-top: 12px; }
 
@@ -127,16 +127,16 @@
   .sleeve > .sleeve-hole { position: absolute; right: calc(var(--hx) - var(--hole)); top: calc(var(--hy) - var(--hole)); width: calc(var(--hole) * 2); height: calc(var(--hole) * 2);
     border-radius: 50%; box-shadow: inset 0 0 0 1px var(--c-rule-strong), inset 0 3px 6px rgba(0,0,0,.34); pointer-events: none; }
 
-  .sl-kick { font: 600 11px/16px var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-brass); white-space: nowrap; }
+  .sl-kick { font: 600 max(11px,var(--fs-min,0px))/16px var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-brass); white-space: nowrap; }
   .cl .sl-h { font-size: 19px; line-height: 24px; letter-spacing: -.01em; white-space: nowrap; }
   .sl-date { display: grid; justify-items: start; margin-top: 10px; padding-right: calc(var(--hx) + var(--hole) + 6px); color: var(--c-ink); font-family: var(--c-serif); font-synthesis: none; font-variant-numeric: lining-nums; }
-  .sl-dow { font: 600 11px/16px var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
+  .sl-dow { font: 600 max(11px,var(--fs-min,0px))/16px var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
   .sl-day { font-size: 62px; line-height: 56px; font-weight: 600; letter-spacing: -.04em; }
   .sl-mon { font-size: 21px; line-height: 26px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; }
   .sl-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin: 14px 0 0; padding-top: 13px; border-top: 1px dashed var(--c-rule-strong); }
-  .sl-facts dt { font: 600 11px/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
+  .sl-facts dt { font: 600 max(11px,var(--fs-min,0px))/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
   .sl-facts dd { margin: 1px 0 0; font: 500 15px/1.35 var(--k-sans); color: var(--c-ink); }
-  .sl-foot { margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--c-rule); font: 500 11px/1.5 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
+  .sl-foot { margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--c-rule); font: 500 max(11px,var(--fs-min,0px))/1.5 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
 
   @media (max-width: 359px) { .sl-mon { white-space: normal; } }
   @media (min-width: 720px) {
@@ -189,7 +189,7 @@
   .run-end { position: relative; display: grid; gap: 1px; padding-block: 2px; }
   .run-end::before { content: ""; position: absolute; left: -30px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--c-sunk); border: 2px solid var(--c-ink); }
   .run-vote::before { border-radius: 2px; rotate: 45deg; background: var(--c-brass-fill); border-color: var(--c-brass-fill); }
-  .run-when { font: 600 11.5px/1.5 var(--k-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--c-mute); }
+  .run-when { font: 600 max(11.5px,var(--fs-min,0px))/1.5 var(--k-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--c-mute); }
   .run-what { font: 600 21px/1.2 var(--c-serif); font-synthesis: none; letter-spacing: -.01em; color: var(--c-ink); }
   .run-bar { position: relative; z-index: 1; display: flex; align-items: center; min-height: 60px; padding: 0 20px; border-radius: 3px;
     background: repeating-linear-gradient(0deg, var(--c-vinyl) 0 2px, var(--c-vinyl-2) 2px 3px) var(--c-vinyl); box-shadow: 0 0 0 1px var(--c-vinyl-edge);
@@ -241,7 +241,7 @@
   .dial .dl-t-after { right: 21%; top: 32.5%; }
   .dial .dl-t-three { right: 18%; top: 50%; translate: 0 -50%; }
   .dial .dl-t-one { left: 18%; top: 50%; translate: 0 -50%; }
-  .dial .dl-t-round { left: 50%; top: 66%; translate: -50% 0; font: 500 11.5px/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
+  .dial .dl-t-round { left: 50%; top: 66%; translate: -50% 0; font: 500 max(11.5px,var(--fs-min,0px))/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
   .steps { list-style: none; margin: 0; padding: 0; }
   .steps li { position: relative; padding: 15px 0 16px 34px; border-top: 1px solid var(--c-rule); }
   .steps li:last-child { border-bottom: 1px solid var(--c-rule); }
@@ -276,7 +276,7 @@
     /* the spine */
     .back::before { content: "Album Listening Club \00a0\00b7\00a0 House rules"; position: absolute; left: 0; top: 0; bottom: 0; width: 34px; display: flex; align-items: center; justify-content: center;
       writing-mode: vertical-rl; rotate: 180deg; border-left: 1px solid var(--c-rule-strong); background: var(--c-sunk); border-radius: 0 2px 2px 0;
-      font: 500 11px/1 var(--k-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--c-mute); white-space: nowrap; }
+      font: 500 max(11px,var(--fs-min,0px))/1 var(--k-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--c-mute); white-space: nowrap; }
     .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (min-width: 900px) { .back-head { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); column-gap: clamp(32px, 5vw, 80px); align-items: end; } }
@@ -316,7 +316,7 @@
   .slip h3 { margin-top: 10px; font-size: clamp(26px, 2.6vw, 32px); line-height: 1.1; letter-spacing: -.02em; }
   .slip > p { margin-top: 10px; font-size: 15.5px; }
   .slip form { display: grid; gap: 14px; margin-top: 22px; }
-  .slip label { display: block; margin-bottom: 6px; font: 600 11.5px/1.5 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
+  .slip label { display: block; margin-bottom: 6px; font: 600 max(11.5px,var(--fs-min,0px))/1.5 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-mute); }
   .slip :is(input, select, textarea) { display: block; width: 100%; min-height: 48px; padding: 11px 12px; border: 1.5px solid var(--c-field); border-radius: 3px;
     background: var(--c-paper); color: var(--c-ink); font: 400 16px/1.45 var(--k-sans); }
   .slip textarea { min-height: 112px; resize: vertical; }
@@ -664,7 +664,7 @@
 
 <div data-ks="footer" data-active="music"></div>
 
-<script src="/ks.js?v=2027.25"></script>
+<script src="/ks.js?v=2027.27"></script>
 <script>
 (function () {
   "use strict";

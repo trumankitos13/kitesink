@@ -24,7 +24,7 @@
   .hv4:hover { text-decoration:underline; }
 </style>
   <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-  <link rel="stylesheet" href="/ks.css?v=2027.25">
+  <link rel="stylesheet" href="/ks.css?v=2027.27">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <!--KS-SEO-->
 <link rel="canonical" href="https://kitesink.com/games">
@@ -59,9 +59,9 @@
       <h1 style="font:800 clamp(48px,8vw,104px)/.9 'Geist',sans-serif;letter-spacing:-.045em;color:#1d1810;margin:0;flex:1 1 360px">Press <i style="font-style:italic;font-weight:700;color:#2f5436">start.</i></h1>
       <p style="font:400 18px/1.6 'Geist',sans-serif;color:#5e5238;margin:0;max-width:480px;flex:1 1 320px">My own games live here alongside the ones that shaped how I think about a loop worth repeating. Cozy systems, quiet math, and the small studios doing it best — with devlogs and notes from the log attached.</p>
     </div>
-    <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:30px;padding-top:18px;border-top:1px solid rgba(34,28,16,.16);font:600 11px 'Geist Mono',monospace;color:#5e5238">
-      <span style="display:flex;align-items:center;gap:8px"><span style="font:700 10px 'Geist Mono',monospace;letter-spacing:.1em;color:#2f5436;background:rgba(47,84,54,.1);border-radius:30px;padding:3px 9px">MINE</span> built here</span>
-      <span style="display:flex;align-items:center;gap:8px"><span style="font:700 10px 'Geist Mono',monospace;letter-spacing:.1em;color:#8a5a18;border:1px solid rgba(176,114,39,.5);border-radius:30px;padding:3px 9px">PLAYED ↗</span> a game I love</span>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:30px;padding-top:18px;border-top:1px solid rgba(34,28,16,.16);font:600 max(11px,var(--fs-min,0px)) 'Geist Mono',monospace;color:#5e5238">
+      <span style="display:flex;align-items:center;gap:8px"><span style="font:700 max(10px,var(--fs-min,0px)) 'Geist Mono',monospace;letter-spacing:.1em;color:#2f5436;background:rgba(47,84,54,.1);border-radius:30px;padding:3px 9px">MINE</span> built here</span>
+      <span style="display:flex;align-items:center;gap:8px"><span style="font:700 max(10px,var(--fs-min,0px)) 'Geist Mono',monospace;letter-spacing:.1em;color:#8a5a18;border:1px solid rgba(176,114,39,.5);border-radius:30px;padding:3px 9px">PLAYED ↗</span> a game I love</span>
     </div>
   </section>
 
@@ -151,12 +151,12 @@
             var rHref = r.href || "#";
             var rExt = isExtUrl(rHref);
             var rAttrs = rExt ? ' target="_blank" rel="noopener"' : '';
-            return '<a href="' + esc(rHref) + '"' + rAttrs + ' class="hvChit" style="display:inline-flex;align-items:center;gap:7px;font:600 11px \'Geist Mono\',monospace;color:#5e5238;border:1px solid rgba(34,28,16,.2);border-radius:30px;padding:5px 11px;transition:border-color .15s,color .15s">' +
-              '<span style="font-size:9px;letter-spacing:.1em;color:#8a5a18">' + esc(r.kind) + '</span>' + esc(r.title) + '</a>';
+            return '<a href="' + esc(rHref) + '"' + rAttrs + ' class="hvChit" style="display:inline-flex;align-items:center;gap:7px;font:600 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;color:#5e5238;border:1px solid rgba(34,28,16,.2);border-radius:30px;padding:5px 11px;transition:border-color .15s,color .15s">' +
+              '<span style="font-size:max(9px,var(--fs-min,0px));letter-spacing:.1em;color:#8a5a18">' + esc(r.kind) + '</span>' + esc(r.title) + '</a>';
           }).join("");
           var chitsBlock = chits
             ? '<div style="display:flex;align-items:center;gap:8px;margin-top:18px;flex-wrap:wrap">' +
-                '<span style="font:600 10px \'Geist Mono\',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6f6040">From the log</span>' +
+                '<span style="font:600 max(10px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6f6040">From the log</span>' +
                 chits +
               '</div>'
             : '';
@@ -164,15 +164,15 @@
           return '<div style="display:flex;flex-wrap:wrap;border:1.5px solid rgba(34,28,16,.2);border-radius:18px;overflow:hidden;background:#f3ecd9;margin-top:22px">' +
             '<a href="' + esc(href) + '" class="hvFeat" style="flex:1 1 320px;min-height:260px;background:linear-gradient(135deg,#1f3024,#26392c);position:relative;display:flex;align-items:flex-end;padding:26px;transition:opacity .2s">' +
               '<div aria-hidden="true" style="position:absolute;inset:0;opacity:.45;background:repeating-linear-gradient(125deg,transparent 0 16px,rgba(224,179,92,.14) 16px 17px)"></div>' +
-              '<div style="position:absolute;right:22px;top:22px;display:flex;align-items:center;gap:7px;font:700 10px \'Geist Mono\',monospace;letter-spacing:.1em;color:#0c110d;background:#e0b35c;border-radius:30px;padding:4px 11px">▶ PLAYABLE DEMO</div>' +
+              '<div style="position:absolute;right:22px;top:22px;display:flex;align-items:center;gap:7px;font:700 max(10px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.1em;color:#0c110d;background:#e0b35c;border-radius:30px;padding:4px 11px">▶ PLAYABLE DEMO</div>' +
               '<div style="position:relative">' +
-                '<div style="font:700 11px \'Geist Mono\',monospace;letter-spacing:.16em;text-transform:uppercase;color:#d8b07a;margin-bottom:8px">' + esc(g.eyebrow) + '</div>' +
+                '<div style="font:700 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.16em;text-transform:uppercase;color:#d8b07a;margin-bottom:8px">' + esc(g.eyebrow) + '</div>' +
                 '<div style="font:800 clamp(30px,3.6vw,46px)/1 \'Geist\',sans-serif;letter-spacing:-.03em;color:#f5eedb">' + titleHtml + '</div>' +
               '</div>' +
             '</a>' +
             '<div style="flex:1 1 360px;padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;justify-content:center">' +
-              '<div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;font:600 11px \'Geist Mono\',monospace;flex-wrap:wrap">' +
-                '<span style="font:700 10px \'Geist Mono\',monospace;letter-spacing:.1em;color:#2f5436;background:rgba(47,84,54,.1);border-radius:30px;padding:3px 9px">MINE</span>' +
+              '<div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;font:600 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;flex-wrap:wrap">' +
+                '<span style="font:700 max(10px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.1em;color:#2f5436;background:rgba(47,84,54,.1);border-radius:30px;padding:3px 9px">MINE</span>' +
                 '<span style="display:flex;align-items:center;gap:7px;color:#2f5436"><span style="width:8px;height:8px;border-radius:50%;background:#2f5436;animation:pulse 3.6s ease-in-out infinite"></span>' + esc(g.status) + '</span>' +
                 '<span style="color:#6f6040">' + esc(g.platforms) + '</span>' +
               '</div>' +
@@ -204,10 +204,10 @@
               '<div style="width:46px;height:46px;border-radius:11px;background:' + esc(g.color) + ';display:flex;align-items:center;justify-content:center;font:800 20px \'Geist\',sans-serif;color:#ece2cb">' + esc(g.letter) + '</div>' +
               '<div>' +
                 '<div class="loveTitle" style="font:700 19px \'Geist\',sans-serif;letter-spacing:-.02em;color:#1d1810;transition:color .15s">' + esc(g.name) + '</div>' +
-                '<div style="font:500 11px \'Geist Mono\',monospace;color:#6f6040">' + esc(g.studio) + ' · ' + esc(g.year) + '</div>' +
+                '<div style="font:500 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;color:#6f6040">' + esc(g.studio) + ' · ' + esc(g.year) + '</div>' +
               '</div>' +
             '</div>' +
-            '<span style="align-self:flex-start;font:700 9px \'Geist Mono\',monospace;letter-spacing:.1em;color:#8a5a18;border:1px solid rgba(176,114,39,.5);border-radius:30px;padding:3px 9px;margin-bottom:12px">PLAYED ↗ · ' + esc(g.genre) + '</span>' +
+            '<span style="align-self:flex-start;font:700 max(9px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.1em;color:#8a5a18;border:1px solid rgba(176,114,39,.5);border-radius:30px;padding:3px 9px;margin-bottom:12px">PLAYED ↗ · ' + esc(g.genre) + '</span>' +
             '<p style="font:400 14px/1.55 \'Geist\',sans-serif;color:#5e5238;margin:0;flex:1">' + esc(g.take) + '</p>' +
           '</a>';
         }).join("");
@@ -220,6 +220,6 @@
   })();
 </script>
 
-<script src="/ks.js?v=2027.25"></script>
+<script src="/ks.js?v=2027.27"></script>
 </body>
 </html>
