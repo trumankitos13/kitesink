@@ -41,7 +41,7 @@
   // The release of the shared files. It must match the ?v= on every page's
   // ks.css / ks.js / site-index.js tags (scripts/check_site.py checks), so a
   // file fetched from here and the same file named by a page are one cache entry.
-  var ASSET_V = "2027.27";
+  var ASSET_V = "2027.29";
 
   // The five sections. Order = nav order. `quiet` renders Library understated:
   // always reachable, never the loudest thing on the page.
@@ -120,8 +120,8 @@
     return '<footer class="ks-ft"><div class="ks-ft-in">' +
       '<div class="ks-ft-top">' +
         '<div><div class="ks-ft-word"><b>Kite</b>Sink</div>' +
-          '<div class="ks-ft-me"><picture><source srcset="/img/pin-avatar-80.avif" type="image/avif"><source srcset="/img/pin-avatar-80.webp" type="image/webp">' +
-          '<img src="/img/pin-avatar.jpg" alt="Truman" width="40" height="40" decoding="async"></picture>' +
+          '<div class="ks-ft-me"><picture><source srcset="/img/truman-avatar-80.avif 80w, /img/truman-avatar-160.avif 160w" sizes="40px" type="image/avif"><source srcset="/img/truman-avatar-80.webp 80w, /img/truman-avatar-160.webp 160w" sizes="40px" type="image/webp">' +
+          '<img src="/img/truman-avatar-160.jpg" alt="Truman" width="40" height="40" decoding="async"></picture>' +
           '<p>Independent maker &amp; founder. One workshop, many surfaces — built &amp; maintained by one person.</p></div></div>' +
         '<div class="ks-ft-cols">' +
           col("Sections", SECTIONS.map(function (s) { return [s.label, s.href]; })) +
