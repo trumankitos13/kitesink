@@ -62,6 +62,15 @@ for (let kg = 20; kg <= 350; kg += 2.5) for (const c of [false, true]) {
   if (Math.abs(sum - kg) > 1e-9 || p.some((x, i) => i && x > p[i - 1])) { off++; console.log('BAD plates', kg, c, p); }
 }
 eq('plates: every load from 20 to 350 kg adds up, biggest first', off, 0);
+// in pounds: a 45 lb bar, 5 lb steps, pound plates and 5 lb collars, which go on only when they fit
+eq('heroLoad lb rounds to 5', F.heroLoad(315, 72, 'lb'), 225); eq('heroLoad lb never under the bar', F.heroLoad(50, 60, 'lb'), 45);
+same('plates 225 lb', F.plates(225, false, 'lb').join(' '), '45 45');
+let offLb = 0;
+for (let w = 45; w <= 770; w += 5) for (const c of [false, true]) {
+  const p = F.plates(w, c, 'lb'), sum = 45 + (F.collared(w, c, 'lb') ? 10 : 0) + 2 * p.reduce((a, b) => a + b, 0);
+  if (sum !== w) { offLb++; console.log('BAD lb plates', w, c, p); }
+}
+eq('plates: every load from 45 to 770 lb adds up', offLb, 0);
 // navy body fat (Hodgdon & Beckett 1984, inch form), worked by hand:
 //   man 70 in tall, neck 15, abdomen 34: 86.010·log10(19) − 70.041·log10(70) + 36.76 = 17.51
 //   woman 65 in, neck 13, waist 28, hip 38: 163.205·log10(53) − 97.684·log10(65) − 78.387 = 25.93

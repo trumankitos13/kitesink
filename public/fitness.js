@@ -597,17 +597,25 @@
   };
 
   /* ---------- the hero's bar ----------
-     heroLoad: the load for a share of a max, to the nearest 2.5 kg and never below the 20 kg bar.
-     plates: what goes on each side, biggest first (so innermost), from 25, 20, 15, 10, 5, 2.5 and
-     1.25 kg plates; with collars, 2.5 kg a side of the load is theirs. */
-  F.HERO_PLATES = [25, 20, 15, 10, 5, 2.5, 1.25];
-  F.heroLoad = function (max, pct) {
-    if (!(max > 0) || !(pct > 0)) return 20;
-    return Math.max(20, Math.round(max * pct / 100 / 2.5) * 2.5);
+     In kilograms or pounds; max and load are in that unit.
+     heroLoad: the load for a share of a max, to the nearest 2.5 kg (5 lb), never below the bar
+     (20 kg, 45 lb).
+     plates: what goes on each side, biggest first (so innermost); with collars, 2.5 kg (5 lb) a
+     side of the load is theirs. collared: pound collars go on only when the load has room for them. */
+  F.HERO_PLATES = { kg: [25, 20, 15, 10, 5, 2.5, 1.25], lb: [45, 35, 25, 10, 5, 2.5] };
+  F.HERO_BAR = { kg: { bar: 20, step: 2.5, collar: 2.5 }, lb: { bar: 45, step: 5, collar: 5 } };
+  F.heroLoad = function (max, pct, unit) {
+    var u = F.HERO_BAR[unit || "kg"];
+    if (!(max > 0) || !(pct > 0)) return u.bar;
+    return Math.max(u.bar, Math.round(max * pct / 100 / u.step) * u.step);
   };
-  F.plates = function (kg, collars) {
-    var per = (kg - 20 - (collars ? 5 : 0)) / 2, out = [];
-    F.HERO_PLATES.forEach(function (p) { while (per >= p - 1e-9) { out.push(p); per -= p; } });
+  F.collared = function (load, collars, unit) {
+    var u = F.HERO_BAR[unit || "kg"];
+    return !!collars && (unit !== "lb" || load >= u.bar + 2 * u.collar);
+  };
+  F.plates = function (load, collars, unit) {
+    var u = F.HERO_BAR[unit || "kg"], per = (load - u.bar - (F.collared(load, collars, unit) ? 2 * u.collar : 0)) / 2, out = [];
+    F.HERO_PLATES[unit || "kg"].forEach(function (p) { while (per >= p - 1e-9) { out.push(p); per -= p; } });
     return out;
   };
 
@@ -1903,30 +1911,52 @@
     var days = $("fx-days"), dayEl = $("fx-day"), rx = $("fx-rx"), ent = $("fx-ent"), then = $("fx-then");
     var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     var DN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+    // drawn width, height, colour; a pound plate takes the look of the kg plate nearest its size
     var PLATE = { 25: [15, 118, "var(--k-brass-fill)"], 20: [13, 118, "var(--k-green-fill)"], 15: [11, 118, "var(--k-tan)"], 10: [9, 118, "var(--fx-iron)"], 5: [7, 72, "var(--fx-bar)"], 2.5: [6, 54, "var(--k-copy)"], 1.25: [5, 44, "var(--k-mute)"] };
+    var PLATE_LB = { 45: PLATE[25], 35: PLATE[20], 25: PLATE[15], 10: PLATE[5], 5: PLATE[2.5], 2.5: PLATE[1.25] };
     var mine = saved.hero || {}, goal = D.goals[mine.goal] ? mine.goal : null, today = (new Date().getDay() + 6) % 7, sel = today;
     var level = seg(lvEl, mine.level, "mid", function () { paint(true); keep(); });
     var load = 20, shown = "", impulse = 0, t0 = 0, moving = !RM, onScreen = true, frame = 0;
     // the best squat is My numbers' squat: the visitor's once typed here or in any tool, else the example
     // saved from 20 to 350 kg only, the range the bar draws; empty clears it
-    unitField(maxIn, { kind: "mass", per: [10, 10], me: "squat", example: D.max, accept: function (v, raw) { return raw === "" || (v >= 20 && v <= 350); },
-      input: function () { paint(false); keep(); } }).show();
-    onMe(function (keys) { if (hits(keys, ["squat"])) { paint(false); keep(); } });
+    // It is kept in kg and only shown in pounds, so switching units never changes it.
+    var units = seg($("fx-units"), mine.units || (ME.units() === "imperial" ? "lb" : ""), "kg", function () { showUnit(); });
+    function lb() { return units.get() === "lb"; }
+    function inUnit(kg) { return lb() ? Math.round(F.lb(kg) * 10) / 10 : kg; }
+    var squat = unitField(maxIn, { kind: "mass", imp: lb, per: [10, 10], me: "squat", example: D.max,
+      accept: function (v, raw) { var kg = lb() ? F.kg(v) : v; return raw === "" || (kg >= 20 && kg <= 350); },
+      input: function () { paint(false); keep(); } });
+    function dress() {   // the box's limits and unit, in the unit shown
+      maxIn.min = lb() ? "45" : "20"; maxIn.max = String(inUnit(350)); maxIn.step = lb() ? "5" : "2.5";
+      if ($("fx-u")) $("fx-u").textContent = units.get();
+    }
+    function showUnit() {
+      if (document.activeElement === maxIn) maxIn.blur();   // a box being typed in is never rewritten
+      dress(); squat.show(); paint(false); keep();
+    }
+    dress(); squat.show();
+    onMe(function (keys) {
+      if (hits(keys, ["units"]) && ME.units()) { units.set(ME.units() === "imperial" ? "lb" : "kg"); showUnit(); }
+      else if (hits(keys, ["squat"])) { paint(false); keep(); }
+    });
     $("fx-pick").hidden = false; rig.hidden = false;
 
     var k = ""; for (var x = 128; x <= 232; x += 4) if (x < 172 || x > 188) k += '<line x1="' + x + '" y1="71" x2="' + x + '" y2="79"/>';
     knurl.innerHTML = k;
-    function keep() { store.set({ hero: { goal: goal, level: level.get(), max: maxOf() } }); }
-    function maxOf() { var v = parseFloat(maxIn.value); return isFinite(v) ? Math.max(20, Math.min(350, v)) : D.max; }
+    function keep() { store.set({ hero: { goal: goal, level: level.get(), max: lb() ? F.kg(maxOf()) : maxOf(), units: units.get() } }); }
+    function maxOf() { var v = parseFloat(maxIn.value); return isFinite(v) ? Math.max(inUnit(20), Math.min(inUnit(350), v)) : inUnit(D.max); }
     function side(g, plates, dir, collars, animate) {
       var x = dir < 0 ? 88 : 272, cls = animate && !RM ? (dir < 0 ? " in-l" : " in-r") : "";
       var h = '<rect x="' + (dir < 0 ? 8 : 272) + '" y="70" width="80" height="10" rx="3" fill="var(--fx-bar)"/><rect x="' + (dir < 0 ? 88 : 266) + '" y="60" width="6" height="30" rx="2" fill="var(--fx-bar-hi)"/>';
+      var set = lb() ? PLATE_LB : PLATE;
+      var long = plates.reduce(function (n, p) { return n + set[p][0] + 1.5; }, collars ? 10 : 0);
+      var fit = lb() ? Math.min(1, 86 / long) : 1;
       plates.forEach(function (p, i) {
-        var d = PLATE[p];
-        h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (i * 70) + 'ms" x="' + (dir < 0 ? x - d[0] : x) + '" y="' + (75 - d[1] / 2) + '" width="' + d[0] + '" height="' + d[1] + '" rx="2.5" fill="' + d[2] + '"/>';
-        x += dir * (d[0] + 1.5);
+        var d = set[p], w = d[0] * fit;
+        h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (i * 70) + 'ms" x="' + (dir < 0 ? x - w : x) + '" y="' + (75 - d[1] / 2) + '" width="' + w + '" height="' + d[1] + '" rx="2.5" fill="' + d[2] + '"/>';
+        x += dir * (d[0] + 1.5) * fit;
       });
-      if (collars) h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (plates.length * 70) + 'ms" x="' + (dir < 0 ? x - 10 : x) + '" y="61" width="10" height="28" rx="2" fill="var(--k-brass)"/>';
+      if (collars) h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (plates.length * 70) + 'ms" x="' + (dir < 0 ? x - 10 * fit : x) + '" y="61" width="' + (10 * fit) + '" height="28" rx="2" fill="var(--k-brass)"/>';
       g.innerHTML = h;
     }
     function swap(el, html, animate) {
@@ -1963,13 +1993,15 @@
     }
     function paint(animate) {
       var g = goal && D.goals[goal], lv = g && g.levels[level.get()], max = maxOf();
-      load = lv ? F.heroLoad(max, lv.pct) : 20;
-      var plates = lv ? F.plates(load, lv.collars) : [], sig = (goal || "") + load + (lv && lv.collars);
-      if (sig !== shown) { shown = sig; side(L, plates, -1, lv && lv.collars, animate); side(R, plates, 1, lv && lv.collars, animate); if (animate) { impulse = 1; t0 = now(); } }
-      $("fx-kg").textContent = num(load, load % 1 ? 1 : 0) + " kg";
-      $("fx-plates").textContent = !lv ? "The empty bar. Pick a goal to load it." : (plates.length ? plates.join(" · ") + " kg a side" : "Just the bar") + (lv.collars ? ", 2.5 kg collars" : "");
+      var u = units.get(), collars = false;
+      load = lv ? F.heroLoad(max, lv.pct, u) : F.HERO_BAR[u].bar;
+      if (lv) collars = F.collared(load, lv.collars, u);
+      var plates = lv ? F.plates(load, lv.collars, u) : [], sig = (goal || "") + u + load + collars;
+      if (sig !== shown) { shown = sig; side(L, plates, -1, collars, animate); side(R, plates, 1, collars, animate); if (animate) { impulse = 1; t0 = now(); } }
+      $("fx-kg").textContent = num(load, load % 1 ? 1 : 0) + " " + u;
+      $("fx-plates").textContent = !lv ? "The empty bar. Pick a goal to load it." : (plates.length ? plates.join(" · ") + " " + u + " a side" : "Just the bar") + (collars ? ", " + F.HERO_BAR[u].collar + " " + u + " collars" : "");
       swap(rx, !lv ? "Pick what you’re after. The bar loads a share of your best squat, and the week below lays out the training."
-        : "<span>" + num(lv.pct, lv.pct % 1 ? 1 : 0) + "%</span> of " + num(max, max % 1 ? 1 : 0) + " kg, for " + esc(lv.how) +
+        : "<span>" + num(lv.pct, lv.pct % 1 ? 1 : 0) + "%</span> of " + num(max, max % 1 ? 1 : 0) + " " + u + ", for " + esc(lv.how) +
           "<small>" + (lv.rest ? "Rest " + esc(lv.rest) + " · " : "") + (/\d/.test(lv.days) ? "Lifting days: " + esc(lv.days) : esc(lv.days.charAt(0).toUpperCase() + lv.days.slice(1))) + (lv.example ? ' · <span>an example load, not a figure from the guide</span>' : "") + "</small>", animate);
       swap(ent, entryHTML(lv ? lv.entry : D.daysFrom), animate);
       then.innerHTML = !lv ? "" : lv.tools.map(function (t) { return '<a class="fx-chip" href="' + esc(D.tools[t].href) + '"><small>Tool</small>' + esc(D.tools[t].label) + "</a>"; }).join("") +
@@ -1989,12 +2021,12 @@
       clear.hidden = !goal;
       headline(g ? g.h1 : "lift.", animate);
       ring(lv);
-      if (lv) say("fx-say", g.label + ": " + num(load, load % 1 ? 1 : 0) + " kg on the bar, " + lv.pct + "% of " + max + " kg, for " + lv.how + ". " + (goal === "meet" ? "A meet week." : "Lifting days a week: " + lv.days + "."));
+      if (lv) say("fx-say", g.label + ": " + num(load, load % 1 ? 1 : 0) + " " + u + " on the bar, " + lv.pct + "% of " + max + " " + u + ", for " + lv.how + ". " + (goal === "meet" ? "A meet week." : "Lifting days a week: " + lv.days + "."));
     }
     function now() { return window.performance ? performance.now() : Date.now(); }
     function step(t) {
       frame = 0;
-      var kk = 1.5 + load / 220 * 4, b = Math.sin(t / 1600) * kk * .22;
+      var kk = 1.5 + (lb() ? F.kg(load) : load) / 220 * 4, b = Math.sin(t / 1600) * kk * .22;
       if (impulse) { var s = (t - t0) / 1000; b += kk * 1.1 * Math.exp(-s * 3.2) * Math.sin(s * 11); if (s > 2) impulse = 0; }
       shaft.setAttribute("d", "M8 " + (75 + b) + " Q180 " + (75 - b) + " 352 " + (75 + b));
       L.setAttribute("transform", "translate(0 " + (b * .8).toFixed(2) + ") rotate(" + (-b * .25).toFixed(2) + " 92 75)");

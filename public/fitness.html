@@ -53,7 +53,7 @@
   window.addEventListener("pageswap", function (e) { if (e.viewTransition && root.classList.contains("fwd")) e.viewTransition.skipTransition(); });
 })();
 </script>
-<link rel="stylesheet" href="/ks.css?v=2027.29">
+<link rel="stylesheet" href="/ks.css?v=2027.30">
 <style>
   .hero-note { margin-top: clamp(20px, 3vw, 30px); max-width: 72ch; font: 500 max(11.5px,var(--fs-min,0px))/1.6 var(--k-mono); color: var(--k-mute); }
 
@@ -109,6 +109,7 @@
   .fx-pause { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--k-rule-strong); background: transparent; color: var(--k-ink); cursor: pointer; display: grid; place-items: center; }
   .fx-pause:hover { border-color: var(--k-green); color: var(--k-green); }
   .fx-pause svg { width: 14px; height: 14px; }
+  .fx-units { grid-column: 1 / -1; justify-self: end; }
   .fx-plates { grid-column: 1 / -1; font: 500 max(11px,var(--fs-min,0px))/1.4 var(--k-mono); color: var(--k-mute); }
   .fx-bar { display: block; width: 100%; height: auto; overflow: visible; }
   .fx-plate { stroke: var(--fx-edge); stroke-width: 1; }
@@ -601,8 +602,9 @@
       <div class="fx-rig" id="fx-rig" hidden>
         <div class="fx-top">
           <span class="fx-kg" id="fx-kg">20 kg</span>
-          <div class="fx-max"><label for="fx-max">Best squat</label><span class="with-unit"><input class="k-input" id="fx-max" type="number" inputmode="decimal" min="20" max="350" step="2.5" value="100"><span>kg</span></span>
+          <div class="fx-max"><label for="fx-max">Best squat</label><span class="with-unit"><input class="k-input" id="fx-max" type="number" inputmode="decimal" min="20" max="350" step="2.5" value="100"><span id="fx-u">kg</span></span>
             <button type="button" class="fx-pause" id="fx-pause" aria-pressed="false" aria-label="Stop the bar moving"></button></div>
+          <div class="k-seg fx-units" id="fx-units" role="group" aria-label="Best squat units"><button type="button" value="kg">kg</button><button type="button" value="lb">lb</button></div>
           <span class="fx-plates" id="fx-plates">The empty bar.</span>
         </div>
         <svg class="fx-bar" viewBox="0 0 360 140" aria-hidden="true" focusable="false">
@@ -1359,7 +1361,7 @@
 
 <div data-ks="footer"></div>
 
-<script src="/ks.js?v=2027.29"></script>
-<script src="/fitness.js?v=2027.29"></script>
+<script src="/ks.js?v=2027.30"></script>
+<script src="/fitness.js?v=2027.30"></script>
 </body>
 </html>
