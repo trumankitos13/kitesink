@@ -593,11 +593,11 @@
         "socan-signup"
       ],
       "take": "A composer, songwriter, producer or lyricist can join SOCAN free if a work is published, recorded or performed where SOCAN licenses it. Publishers need five qualifying works.",
-      "body": "Per the sign-up page, publishers need signed contracts showing they own, or are entitled to the publisher's share of, at least five works by a SOCAN member or a Canadian, alone or with others. Reproduction rights can be assigned separately. Terms as read in November 2026.",
+      "body": "Per SOCAN's join page, publishers need signed contracts showing they own, or are entitled to the publisher's share of, at least five works by a SOCAN member or a Canadian, alone or with others. Reproduction rights can be assigned separately. Terms as read in December 2026.",
       "do": [
-        "Read the SOCAN sign-up page and agreement before applying."
+        "Read SOCAN's join page and agreement before applying."
       ],
-      "as_of": "2026-11-20"
+      "as_of": "2026-12-24"
     },
     {
       "id": "pro-note-gema-join",
@@ -917,19 +917,19 @@
     "socan-signup": {
       "type": "collective",
       "publisher": "SOCAN",
-      "title": "Sign Up for Performing Rights",
-      "url": "https://www.socan.com/sign-up-for-performing-rights/",
+      "title": "Join SOCAN",
+      "url": "https://www.socan.com/join-socan/",
       "jurisdiction": "CA",
-      "retrieved": "2026-11-20",
-      "support": "Writer criteria, no fee; publisher criteria of five works; reproduction rights assignable separately."
+      "retrieved": "2026-12-24",
+      "support": "Writer criteria, free to join; publisher criteria of five works for performing rights; reproduction rights handled separately."
     },
     "socan-creator": {
       "type": "collective",
       "publisher": "SOCAN",
-      "title": "Music Creators",
-      "url": "https://www.socan.com/about/music-creator/",
+      "title": "Join SOCAN",
+      "url": "https://www.socan.com/join-socan/",
       "jurisdiction": "CA",
-      "retrieved": "2026-11-20",
+      "retrieved": "2026-12-24",
       "support": "Member portal lets members view e-statements, register and modify works, submit live performances."
     },
     "socan-schedule": {

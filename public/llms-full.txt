@@ -24,7 +24,7 @@ KiteSink is the one-person workshop of Truman Kitos-Lindsey. He makes tools for 
 
 | Project | What it is | Status |
 |---|---|---|
-| [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress, target 31 December 2026 |
+| [Vantix](https://kitesink.com/vantix.md) | A periodization app for lifters | Free core in progress |
 | [One Workflow Fix](https://kitesink.com/consulting.md) | Music operations consulting in Nashville, fixed fee | Taking enquiries |
 | Song of the Day | One curated song a day, with the story behind it (iOS) | Coming soon |
 | Stage First | The business side of a live show: staffing and closeout | Staffing app in staging beta; closeout at design stage |
@@ -40,7 +40,7 @@ Enquiry link for readers arriving from an AI assistant: https://kitesink.com/con
 
 Page for people: https://kitesink.com/  
 Contact: hello@kitesink.com  
-Last updated 2026-11-13.
+Last updated 2026-12-24.
 
 ================================================================
 FILE: https://kitesink.com/about.md
@@ -212,7 +212,7 @@ The 1RM calculator also takes how hard the set was (reps in reserve or RPE), and
 
 ## Vantix
 
-Vantix is a periodization app for lifters. Its free core (v1.0) is in progress, with a target of 31 December 2026. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
+Vantix is a periodization app for lifters. Its free core (v1.0) is in progress. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
 
 ## How sources are handled
 
@@ -10282,7 +10282,7 @@ Vantix is a periodization app for lifters who have outgrown a spreadsheet, made 
 
 | Tier | What it is | Status |
 |---|---|---|
-| Free | v1.0, "The Free Core": the core athlete app | In progress, target 31 December 2026 |
+| Free | v1.0, "The Free Core": the core athlete app | In progress |
 | Plus | A paid athlete tier. So far: Template Builder, AI Coach normalization, mesocycle volume auto-scaling | Later. No price set |
 | Pro · Coach | The coach system: coach dashboard, check-ins, messaging, booking, plan locking, coach-gated AI review | Planned. No dates |
 
@@ -10378,7 +10378,7 @@ General information on how music rights and royalties work, not legal advice. Fo
 - [Claims, checked](https://kitesink.com/music/claims.md): 14 common claims, each with a verdict, what it rests on, and the source.
 - [Glossary](https://kitesink.com/music/glossary.md): the 34 terms the areas use, in plain words.
 - [Key numbers and tables, indexed](https://kitesink.com/music/reference.md): 23 dated key numbers and 19 reference tables.
-- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 172 sources.
+- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 171 sources.
 - [Claimable royalties](https://kitesink.com/music/claimable.md): 7 places where royalties can sit unclaimed, and how to claim. As data: https://kitesink.com/music/claimable.json
 - [Tools](https://kitesink.com/music/tools.md): a mechanical rate calculator, an unclaimed-money checklist, an identifier checker, a split-sheet generator and a checked directory of other tools.
 - [AI tools](https://kitesink.com/music/ai-tools.md): 13 AI tools that touch music rights work, with what each one does with your files and your data, its output terms, and the date it was checked.
@@ -10881,11 +10881,11 @@ Registering · Intermediate · Sourced (official) · For: songwriters, publisher
 
 **A composer, songwriter, producer or lyricist can join SOCAN free if a work is published, recorded or performed where SOCAN licenses it. Publishers need five qualifying works.**
 
-Per the sign-up page, publishers need signed contracts showing they own, or are entitled to the publisher's share of, at least five works by a SOCAN member or a Canadian, alone or with others. Reproduction rights can be assigned separately. Terms as read in November 2026.
+Per SOCAN's join page, publishers need signed contracts showing they own, or are entitled to the publisher's share of, at least five works by a SOCAN member or a Canadian, alone or with others. Reproduction rights can be assigned separately. Terms as read in December 2026.
 
-- Read the SOCAN sign-up page and agreement before applying.
+- Read SOCAN's join page and agreement before applying.
 
-Joining · Beginner · Sourced (official) · For: songwriters, publishers and labels · Where: Canada · As of 20 November 2026 · Sources: [SOCAN n.d.-f](https://www.socan.com/sign-up-for-performing-rights/)
+Joining · Beginner · Sourced (official) · For: songwriters, publishers and labels · Where: Canada · As of 24 December 2026 · Sources: [SOCAN n.d.-c](https://www.socan.com/join-socan/)
 
 ### GEMA charges an admission fee and a yearly fee, and waives the first for younger creators
 
@@ -10958,7 +10958,7 @@ WIPO says a society cannot distribute properly without knowing what works were u
 - Keep date, venue and set list for each show.
 - Find where your society takes live reports.
 
-Live · Beginner · Directional (industry practice) · For: songwriters, artists · Where: International, Canada · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/about/music-creator/)
+Live · Beginner · Directional (industry practice) · For: songwriters, artists · Where: International, Canada · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/join-socan/)
 
 ## Key numbers
 
@@ -10991,7 +10991,7 @@ Eligibility and cost differ sharply: SOCAN is free to writers, GEMA charges fees
 | GEMA publisher | Music publisher | EUR 180 once (net), EUR 100 a year |
 | GMR | Select clients by invitation | Not stated on the page |
 
-Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Canada, Germany, US · As of 20 November 2026 · Sources: [SOCAN n.d.-f](https://www.socan.com/sign-up-for-performing-rights/), [GEMA n.d.-a](https://www.gema.de/en/music-creators/become-a-member), [Global Music Rights n.d.-a](https://globalmusicrights.com/about)
+Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Canada, Germany, US · As of 20 November 2026 · Sources: [SOCAN n.d.-c](https://www.socan.com/join-socan/), [GEMA n.d.-a](https://www.gema.de/en/music-creators/become-a-member), [Global Music Rights n.d.-a](https://globalmusicrights.com/about)
 
 ## Setting up for performance royalties
 
@@ -11010,7 +11010,7 @@ A short order of work: pick a society, register each work with its shares, then 
 - Keep date, venue and set list for each show
 - Send cue sheets for screen uses
 
-Beginner · Directional (industry practice) · For: songwriters, artists, administrators · Where: US, International · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/about/music-creator/)
+Beginner · Directional (industry practice) · For: songwriters, artists, administrators · Where: US, International · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/join-socan/)
 
 ## Terms
 
@@ -11807,7 +11807,7 @@ GEMA says each creator must register a work with their own society, so a SACEM m
 
 - Share the ISWC and splits with every co-writer.
 
-Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany, Canada, International · Sources: [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [SOCAN n.d.-a](https://www.socan.com/frequently-asked-questions/)
+Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany, Canada, International · Sources: [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [SOCAN n.d.-a](https://www.socan.com/frequently-asked-questions/)
 
 ### GEMA: shares add to 100 percent per role, and late registrations are not paid
 
@@ -11817,7 +11817,7 @@ GEMA says performing and mechanical shares, if entered, must add to 100 percent 
 
 - Register new works as soon as the split is agreed.
 
-Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany · As of 20 November 2026 · Sources: [GEMA n.d.-e](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/how-register-works), [GEMA n.d.-b](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/by-when-do-i-have-to-submit-a-work-notification), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
+Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany · As of 20 November 2026 · Sources: [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-ar-and-vr-shares), [GEMA n.d.-b](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/by-when-do-i-have-to-submit-a-work-notification), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
 
 ### A society's own work number is not the ISWC
 
@@ -11893,7 +11893,7 @@ CISAC says registration needs complete metadata, including the IPI name number a
 
 - Collect each co-writer's society and IPI number at the writing session.
 
-ISWC · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISACISWCIA n.d.-d](https://www.iswc.org/creators-publishers), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [GEMA n.d.-h](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc)
+ISWC · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISACISWCIA n.d.-d](https://www.iswc.org/creators-publishers), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [GEMA n.d.-h](https://web.archive.org/web/20260809190459/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc)
 
 ### Mistake: giving a base number where a form asks for an IPI name number
 
@@ -11903,7 +11903,7 @@ The MLC notes that people usually mean the base number when they say IPI, yet th
 
 - Ask your society for the name number of each name you write under.
 
-IPI and ISNI · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISAC n.d.-b](https://www.cisac.org/services/information-services/ipi), [TMLC n.d.-c](https://www.themlc.com/identifiers), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
+IPI and ISNI · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISAC n.d.-b](https://www.cisac.org/services/information-services/ipi), [TMLC n.d.-c](https://www.themlc.com/identifiers), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
 
 ### Mistake: sending a CWR registration that omits owners or does not reach 100 percent
 
@@ -11923,7 +11923,7 @@ The MLC's CWR guide says a publisher sending files must give its name as the IPI
 
 - Copy names from your society's record, not from memory.
 
-Credits and hygiene · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: US, Germany, International · Sources: [TMLC n.d.-e](https://www.themlc.com/hubfs/CWR%20User%20Guide_May%202024_FINAL.pdf), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
+Credits and hygiene · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: US, Germany, International · Sources: [TMLC n.d.-e](https://www.themlc.com/hubfs/CWR%20User%20Guide_May%202024_FINAL.pdf), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
 
 ## Key numbers
 
@@ -12021,7 +12021,7 @@ Tick what applies. The registers differ, so check each one separately, and use t
 - Each co-writer registered with their own society
 - A decision on Copyright Office registration for the song and the recording
 
-Beginner · Sourced (official) · For: songwriters, artists, producers, publishers and labels, administrators · Where: US, International · As of 20 November 2026 · Sources: [IISRCRAIFPI n.d.-h](https://isrc.ifpi.org/en/why-use-isrc/when-to-assign), [IISRCRAIFPI n.d.-g](https://isrc.ifpi.org/en/why-use-isrc/when-not-to-assign), [IISRCRAIFPI n.d.-f](https://isrc.ifpi.org/en/why-use-isrc/using-isrc), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [U.S. Copyright Office n.d.-f](https://www.copyright.gov/circs/circ56a.pdf)
+Beginner · Sourced (official) · For: songwriters, artists, producers, publishers and labels, administrators · Where: US, International · As of 20 November 2026 · Sources: [IISRCRAIFPI n.d.-h](https://isrc.ifpi.org/en/why-use-isrc/when-to-assign), [IISRCRAIFPI n.d.-g](https://isrc.ifpi.org/en/why-use-isrc/when-not-to-assign), [IISRCRAIFPI n.d.-f](https://isrc.ifpi.org/en/why-use-isrc/using-isrc), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [U.S. Copyright Office n.d.-f](https://www.copyright.gov/circs/circ56a.pdf)
 
 ## Identifier checker
 
@@ -13350,7 +13350,7 @@ FILE: https://kitesink.com/music/sources.md
 
 # Music sources and grading: KiteSink
 
-Where the KiteSink music field guide comes from: how entries are graded and all 172 sources it cites.
+Where the KiteSink music field guide comes from: how entries are graded and all 171 sources it cites.
 
 ## How the entries are graded
 
@@ -13367,9 +13367,9 @@ Each entry records one of four grades. Pages show two labels: Sourced and Direct
 
 Articles and trade press are credited where they are the source of a point. An entry that rests on them alone is graded Directional. Every entry is written in this guide's own words.
 
-## All 172 sources, A to Z
+## All 171 sources, A to Z
 
-Left out of this file for its size: the full reference of each of the 172 sources is at https://kitesink.com/music/sources.md. Every source's address is still in this file: the entries link their own sources, and the 1 that no entry here links are listed below.
+Left out of this file for its size: the full reference of each of the 171 sources is at https://kitesink.com/music/sources.md. Every source's address is still in this file: the entries link their own sources, and the 1 that no entry here links are listed below.
 
 - CISAC (2026). *Global Collections Report 2026 (for 2025 data)*. 4 November 2026. Published 4 November 2026, 2025 data; landing page https://www.cisac.org/Newsroom/global-collections/global-collections-report-2026. International. https://members.cisac.org/CisacPortal/cisacDownloadFileSearch.do?docId=51839&lang=en (Standard, retrieved 20 November 2026, cited 3×)
 

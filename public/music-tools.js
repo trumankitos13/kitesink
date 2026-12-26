@@ -33,10 +33,10 @@
   var M = {
     hundredths: hundredths,
 
-    // Seconds from minutes and seconds; NaN when either is not a whole number >= 0 or the time is zero.
+    // Seconds from minutes and seconds; NaN when either is not a whole number >= 0, the seconds are over 59 or the time is zero.
     seconds: function (min, sec) {
       min = Number(min); sec = Number(sec);
-      if (!isFinite(min) || !isFinite(sec) || min < 0 || sec < 0 || Math.floor(min) !== min || Math.floor(sec) !== sec) return NaN;
+      if (!isFinite(min) || !isFinite(sec) || min < 0 || sec < 0 || sec > 59 || Math.floor(min) !== min || Math.floor(sec) !== sec) return NaN;
       var s = min * 60 + sec;
       return s > 0 ? s : NaN;
     },
@@ -493,12 +493,15 @@
       }
       function render() {
         setYear();
-        var s = M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
+        // A half-typed time such as "3e" reads as empty, so it must not count as 0.
+        var half = (min.validity || {}).badInput || (sec.validity || {}).badInput;
+        var s = half ? NaN : M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
         var r = M.calc(rates, year.value, s, copies.value), row = M.yearRow(rates, year.value);
         store.set({ rc: { picked: picked, min: min.value, sec: sec.value, copies: copies.value } });
         if (!r) {
-          o("cents").textContent = "–"; o("total").textContent = "–";
-          o("rule").textContent = !(s > 0) ? "Enter a playing time: whole minutes and seconds, more than zero."
+          o("cents").textContent = "–"; o("total").textContent = "–"; o("total-note").textContent = "";
+          if (o("stream")) o("stream").textContent = "";
+          o("rule").textContent = !(s > 0) ? "Enter a playing time: whole minutes, and seconds from 0 to 59, more than zero."
             : "Enter the number of copies: a whole number, 1 or more.";
           o("src").innerHTML = row ? srcLine(row) : "";
           return;

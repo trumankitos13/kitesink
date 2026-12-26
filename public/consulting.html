@@ -37,7 +37,7 @@
 
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
 <script>document.documentElement.classList.add('cf-js')</script>
-<link rel="stylesheet" href="/ks.css?v=2027.26">
+<link rel="stylesheet" href="/ks.css?v=2027.27">
 <style>
 :root { --paper:#ece2cb; --raised:#f3ecd9; --ink:#1d1810; --copy:#5e5238; --green:#2f5436; --brass:#7a4f10; --rule:rgba(34,28,16,.23); --rule-strong:rgba(34,28,16,.32); }
 html[data-theme="dark"] { --paper:#16130d; --raised:#211c13; --ink:#f2ead6; --copy:#b7ac8f; --green:#82c795; --brass:#e0a94e; --rule:rgba(236,226,203,.23); --rule-strong:rgba(236,226,203,.32); }
@@ -63,7 +63,7 @@ h1 { font-size:clamp(46px,6vw,84px); font-weight:800; line-height:.98; letter-sp
 .button:hover { filter:brightness(.92); }
 .button.ghost { background:transparent; color:var(--green); box-shadow:inset 0 0 0 1.5px var(--green); }
 .text-link { font-size:14px; font-weight:600; padding-block:12px; display:inline-block; }
-.mono-label { margin:0 0 10px; font:600 11.5px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--brass); }
+.mono-label { margin:0 0 10px; font:600 max(11.5px,var(--fs-min,0px))/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--brass); }
 .fixes-for { margin-top:40px; padding-top:20px; border-top:1px solid var(--rule); }
 .fixes-for ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
 .fixes-for a { display:inline-flex; align-items:center; min-height:44px; padding:8px 15px; border:1px solid var(--rule-strong); border-radius:30px; font-size:14px; font-weight:500; text-decoration:none; }
@@ -76,7 +76,7 @@ h1 { font-size:clamp(46px,6vw,84px); font-weight:800; line-height:.98; letter-sp
 .amt { white-space:nowrap; font-size:clamp(32px,3.5vw,46px); font-weight:800; letter-spacing:-.05em; line-height:1; color:#fff; }
 .terms { font:500 13px/1.4 'Geist Mono',ui-monospace,monospace; color:#d8b07a; }
 .scope { font-weight:600; margin:14px 0 0; }
-.list-title { margin:18px 0 10px; font:600 11.5px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:#d8b07a; }
+.list-title { margin:18px 0 10px; font:600 max(11.5px,var(--fs-min,0px))/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:#d8b07a; }
 .ticks { list-style:none; padding:0; margin:0 0 16px; display:grid; gap:9px; }
 .ticks li { position:relative; padding-left:28px; }
 .ticks li::before { content:''; position:absolute; left:2px; top:7px; width:12px; height:7px; border-left:2px solid #d8b07a; border-bottom:2px solid #d8b07a; transform:rotate(-45deg); }
@@ -111,12 +111,12 @@ h2 { font-size:clamp(32px,4.1vw,50px); line-height:1.06; letter-spacing:-.045em;
 .proof-grid h3 { font-size:22px; letter-spacing:-.03em; margin-bottom:8px; }
 .proof-grid p { color:var(--copy); margin:0 0 12px; }
 .proof-side { display:grid; gap:18px; align-content:start; }
-.proof-grid .badge { display:inline-block; margin:0 0 14px; padding:4px 10px; border-radius:6px; background:#23402b; color:#d8b07a; font:600 11px/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.06em; text-transform:uppercase; }
+.proof-grid .badge { display:inline-block; margin:0 0 14px; padding:4px 10px; border-radius:6px; background:#23402b; color:#d8b07a; font:600 max(11px,var(--fs-min,0px))/1.4 'Geist Mono',ui-monospace,monospace; letter-spacing:.06em; text-transform:uppercase; }
 html[data-theme="dark"] .proof-grid .badge:not(.alt) { background:#2d4a34; }
 .proof-grid .badge.alt { background:#d8b07a; color:#3b2a0c; }
 .sample dl { margin:0; }
 .sample dl div { display:grid; gap:2px 20px; padding:12px 0; border-top:1px solid var(--rule); }
-.sample dt { font:600 11.5px/1.6 'Geist Mono',ui-monospace,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--brass); }
+.sample dt { font:600 max(11.5px,var(--fs-min,0px))/1.6 'Geist Mono',ui-monospace,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--brass); }
 .sample dd { margin:0; color:var(--copy); }
 .stage .text-link { padding-block:6px; }
 
@@ -158,7 +158,7 @@ html:not(.cf-js) .cf { display:none; }
 .cf legend { padding:0; }
 .cf-q { display:block; margin-bottom:12px; font-size:19px; line-height:1.3; font-weight:600; letter-spacing:-.02em; color:var(--on); }
 .cf-sub { display:block; margin-bottom:9px; font-size:15px; line-height:1.35; font-weight:600; color:var(--on); }
-.cf .opt { margin-left:8px; font:500 11px/1 'Geist Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--tan); white-space:nowrap; }
+.cf .opt { margin-left:8px; font:500 max(11px,var(--fs-min,0px))/1 'Geist Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--tan); white-space:nowrap; }
 .cf-fields { display:grid; gap:32px; }
 .cf-need, .cf-extras { display:grid; gap:18px; min-width:0; }
 
@@ -183,7 +183,7 @@ html:not(.cf-js) .cf { display:none; }
 .cf-note { align-self:start; padding:2px 0 2px 16px; border-left:2px solid var(--tan); color:var(--mute); font-size:15px; line-height:1.5; }
 .cf-note p { margin:0; }
 .cf-note p + p { margin-top:10px; }
-.cf-note b { display:block; margin-bottom:2px; color:var(--tan); font:500 11px/1.7 'Geist Mono',monospace; }
+.cf-note b { display:block; margin-bottom:2px; color:var(--tan); font:500 max(11px,var(--fs-min,0px))/1.7 'Geist Mono',monospace; }
 
 .cf-field { min-width:0; }
 .cf-field input, .cf-field textarea { display:block; width:100%; min-height:50px; padding:12px 14px; border:1.5px solid var(--line); border-radius:10px; background:var(--well); color:var(--on); font:400 16px/1.45 'Geist',sans-serif; }
@@ -205,7 +205,7 @@ html:not(.cf-js) .cf { display:none; }
 html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba(236,226,203,.14),0 16px 34px rgba(0,0,0,.3); }
 .cf-head { display:grid; gap:5px; margin:0; padding:16px 18px 14px; border-bottom:1px solid var(--sheet-rule); }
 .cf-head div { display:grid; grid-template-columns:66px minmax(0,1fr); align-items:baseline; }
-.cf-head dt { color:var(--sheet-copy); font:500 11px/1.6 'Geist Mono',monospace; letter-spacing:.08em; text-transform:uppercase; }
+.cf-head dt { color:var(--sheet-copy); font:500 max(11px,var(--fs-min,0px))/1.6 'Geist Mono',monospace; letter-spacing:.08em; text-transform:uppercase; }
 .cf-head dd { margin:0; font-size:15px; line-height:21px; font-weight:600; overflow-wrap:anywhere; }
 .cf-subject { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; line-clamp:3; height:63px; overflow:hidden; }
 .cf-head a { display:inline-block; font-weight:500; }
@@ -252,8 +252,9 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
 @media(min-width:700px) { .process { grid-template-columns:repeat(2,1fr); } .job { grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); gap:6px 48px; } .job h3, .job .mono-label { grid-column:1; } .job p:last-child { grid-column:2; grid-row:1 / span 2; }
   .sample dl div { grid-template-columns:170px 1fr; } .two { grid-template-columns:1fr 1.4fr; gap:48px; } .outside { grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); align-items:baseline; } }
 @media(min-width:900px) { .hero { padding-top:54px; } .hero-grid { grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr); gap:56px; } .hero-copy { position:sticky; top:96px; } .proof-grid { grid-template-columns:1.25fr 1fr; } .process { grid-template-columns:repeat(4,1fr); } }
-@media(max-width:400px) { .identity span { font-size:11px; } .button { padding-inline:19px; } }
+@media(max-width:400px) { .identity span { font-size:max(11px,var(--fs-min,0px)); } .button { padding-inline:19px; } }
 </style>
+<style>dd a[href^="mailto:"]{display:inline-flex;align-items:center;min-height:24px}</style>
 </head>
 <body class="ks-paper">
 <a class="skip" href="#main">Skip to content</a>
@@ -288,10 +289,8 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
             <li>A one-page map of how the workflow runs today</li>
             <li>The working fix, tested on your real files, messy ones included</li>
             <li>Plain-language instructions and a named owner on your side</li>
-            <!-- PLACEHOLDER: "14 days of fixes" is not confirmed (also in the process steps and the FAQ). -->
             <li>A handover call, then 14 days of fixes</li>
           </ul>
-          <!-- PLACEHOLDER: the not-included list is not confirmed. -->
           <p class="not"><b>Not included:</b> data migrations, custom apps and ongoing support. Bigger work gets a fixed quote after a written scope.</p>
           <a class="button" href="#contact" data-need="fix">Start with one workflow</a>
         </aside>
@@ -395,7 +394,6 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
     <div>
       <p class="name">I’m Truman Kitos-Lindsey.</p>
       <p>I’m based in Nashville, with a background in music operations and hands-on data and software work. I build my own projects too: Stage First for live shows, a training app, and this site.</p>
-      <!-- PLACEHOLDER: "one consulting project at a time" is not confirmed. -->
       <p>I take one consulting project at a time, so the person on the call is the person who builds it.</p>
       <a class="text-link" href="/library#current">See my independent projects</a>
     </div>
@@ -414,7 +412,6 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
         <div class="cf-need">
           <fieldset>
             <legend class="cf-q">What do you need?</legend>
-            <!-- PLACEHOLDER: these four need choices are new and not confirmed by Truman. -->
             <div class="chips">
               <label class="chip"><input type="radio" name="need" value="fix"><span>One Workflow Fix</span></label>
               <label class="chip"><input type="radio" name="need" value="plan"><span>Free one-page plan</span></label>
@@ -499,7 +496,7 @@ html[data-theme="dark"] .cf-paper { color-scheme:dark; box-shadow:0 0 0 1px rgba
 </div>
 </main>
 <div data-ks="footer" data-active="consulting"></div>
-<script src="/ks.js?v=2027.26" defer></script>
+<script src="/ks.js?v=2027.27" defer></script>
 <script>
 // Enquiry form (#contact). One message, built in one place and handed off three ways:
 // Send (Web3Forms, through ksSubmitForm in /ks.js), the visitor's own email app, or the clipboard.

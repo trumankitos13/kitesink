@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Bitter:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/ks.css?v=2027.26">
+<link rel="stylesheet" href="/ks.css?v=2027.27">
 <style>
   /* ============================================================
      Campground Tycoon sub-brand: night forest, cream paper, campfire brass.
@@ -175,7 +175,7 @@
     box-shadow: 0 0 0 var(--ring) var(--fam), 0 2px 5px rgba(20,14,6,.45); transition: scale .15s; }
   .ct-pin.is-on { z-index: 4; scale: 1.5; box-shadow: 0 0 0 var(--ring) var(--fam), 0 0 0 calc(var(--ring) + 2px) #fffaf0, 0 3px 8px rgba(20,14,6,.55); }
   .ct-pin--flag { width: auto; height: auto; margin: 0; translate: 6px calc(-100% - 5px); padding: 3px 6px; border: 1px dashed var(--ct-brass-deep); border-radius: 3px; background: #e7d9b9; box-shadow: 0 2px 5px rgba(20,14,6,.3);
-    font: 700 11px/1 var(--ct-label); font-style: normal; letter-spacing: .08em; color: var(--ct-ink-soft); }
+    font: 700 max(11px,var(--fs-min,0px))/1 var(--ct-label); font-style: normal; letter-spacing: .08em; color: var(--ct-ink-soft); }
   .ct-pin--flag.is-on { scale: 1.15; box-shadow: 0 0 0 2px #fffaf0, 0 3px 8px rgba(20,14,6,.55); }
   .ct-map__tag { position: absolute; z-index: 5; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); translate: 14px -50%; padding: 4px 8px; border: 1px solid #a88b57; background: #fbf6e9;
     box-shadow: 2px 3px 4px rgba(30,20,8,.25); font: 800 13px/1.2 var(--ct-display); color: var(--ct-ink); white-space: nowrap; pointer-events: none; }
@@ -616,7 +616,7 @@
 </footer>
 </div>
 
-<script src="/ks.js?v=2027.26"></script>
+<script src="/ks.js?v=2027.27"></script>
 <script>
 /* keep the current sub-nav link in view when the row scrolls (phones) */
 (function () {

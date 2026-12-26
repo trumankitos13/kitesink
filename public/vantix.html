@@ -6,7 +6,7 @@
 <title>Vantix — The Periodization OS</title>
 <meta name="description" content="Vantix — a periodization OS / fitness operating system for advanced lifters. Normalized volume, mesocycle-aware training, one honest view.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/ks.css?v=2027.26">
+<link rel="stylesheet" href="/ks.css?v=2027.27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -158,7 +158,7 @@ svg { display: block; flex: none; }
 .sec-head .lede { margin-top: 16px; max-width: 70ch; }
 .lede strong { color: var(--ink-bright); }
 
-.cap { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-mid); }
+.cap { font: 500 max(11px,var(--fs-min,0px))/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-mid); }
 .eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-mid); }
 .title { font: 700 13px/1.15 var(--label); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-bright); }
 .note { color: var(--ink-mid); }
@@ -176,7 +176,7 @@ svg { display: block; flex: none; }
 .btn[aria-disabled="true"] { border-color: var(--rule); color: var(--ink-mid); background: transparent; cursor: progress; }
 .textlink { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font: 600 14px/1 var(--label); }
 
-.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border: 1px solid currentColor; font: 500 11px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border: 1px solid currentColor; font: 500 max(11px,var(--fs-min,0px))/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
 .chip-coach { background: var(--coach-surface); border-color: var(--coach-rule); color: var(--coach-ink); }
 .s-blue { --st: var(--blue); color: var(--blue); } .s-amber { --st: var(--amber); color: var(--amber); }
 .s-rust { --st: var(--rust); color: var(--rust); } .s-green { --st: var(--green); color: var(--green); }
@@ -203,8 +203,8 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .inst-head .title + .cap { display: block; margin-top: 4px; }
 .segs { display: flex; flex-wrap: wrap; gap: 8px; }
 .seg { display: flex; padding: 3px; border: 1px solid var(--rule); }
-.seg span { padding: 5px 10px 6px; text-align: center; color: var(--ink-mid); font: 700 11px/1.1 var(--label); letter-spacing: .05em; text-transform: uppercase; }
-.seg small { display: block; margin-top: 3px; font: 400 11px/1 var(--mono); letter-spacing: 0; text-transform: none; }
+.seg span { padding: 5px 10px 6px; text-align: center; color: var(--ink-mid); font: 700 max(11px,var(--fs-min,0px))/1.1 var(--label); letter-spacing: .05em; text-transform: uppercase; }
+.seg small { display: block; margin-top: 3px; font: 400 max(11px,var(--fs-min,0px))/1 var(--mono); letter-spacing: 0; text-transform: none; }
 .seg .on { background: var(--cell-active); color: var(--ink-bright); }
 .onplan { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; margin-top: 12px; padding: 9px 12px; border: 1px solid var(--rule-mid); background: var(--recessed); font-size: 12px; line-height: 1.5; color: var(--ink-mid); }
 .onplan b { color: var(--ink-bright); }
@@ -225,8 +225,8 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .vt-row .vt-name { font: 600 13px/1.15 var(--label); color: var(--ink); }
 .vt-row .vt-val { font-size: 12px; color: var(--ink-mid); }
 .vt-row .vt-val b { font-size: 14px; color: var(--z); }
-.vt-row .vt-zone { font-size: 11px; font-weight: 700; color: var(--z); }
-.vt-row .vt-dir, .vt-row .vt-syn, .vt-row .vt-delta, .vt-row .vt-band, .vt-row .vt-rated { font-size: 11.5px; line-height: 1.3; color: var(--ink-mid); }
+.vt-row .vt-zone { font-size: max(11px,var(--fs-min,0px)); font-weight: 700; color: var(--z); }
+.vt-row .vt-dir, .vt-row .vt-syn, .vt-row .vt-delta, .vt-row .vt-band, .vt-row .vt-rated { font-size: max(11.5px,var(--fs-min,0px)); line-height: 1.3; color: var(--ink-mid); }
 .vt-bars { grid-area: bars; display: grid; row-gap: 3px; --cw: calc(100% / var(--cells)); }
 .vt-plan {
   height: 6px; border-block: 1px solid var(--band-rule);
@@ -371,7 +371,7 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .d-val { display: block; margin-top: 3px; font-size: 14px; }
 .diff del { color: var(--ink-mid); }
 .diff ins { color: var(--ink-bright); font-weight: 700; text-decoration: none; }
-.tag { font: 700 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; color: var(--st, var(--ink-mid)); }
+.tag { font: 700 max(11px,var(--fs-min,0px))/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; color: var(--st, var(--ink-mid)); }
 [data-state="pass"] { --st: var(--green); }
 [data-state="fail"] { --st: var(--rust); }
 [data-state="checking"] { --st: var(--blue); }
@@ -426,13 +426,13 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .m-rows .gl { width: 16px; }
 .agenda li { grid-template-columns: 16px minmax(0, 1fr) auto; }
 .agenda b { display: block; font: 600 14px/1.2 var(--label); color: var(--ink); }
-.agenda small { display: block; margin-top: 2px; font-size: 11px; color: var(--ink-mid); }
+.agenda small { display: block; margin-top: 2px; font-size: max(11px,var(--fs-min,0px)); color: var(--ink-mid); }
 .agenda .n { font-size: 12px; font-weight: 700; color: var(--ink); }
 .m-box { margin-top: 14px; padding: 12px 14px; border: 1px solid var(--rule-mid); background: var(--recessed); }
 .m-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .m-box-head b { font-size: 13px; color: var(--ink-bright); }
 .fuel { display: flex; gap: 4px; margin-top: 10px; }
-.fuel span { flex: var(--f); padding-top: 12px; font-size: 11px; color: var(--ink-mid); white-space: nowrap; background: linear-gradient(var(--c), var(--c)) top / 100% 7px no-repeat; }
+.fuel span { flex: var(--f); padding-top: 12px; font-size: max(11px,var(--fs-min,0px)); color: var(--ink-mid); white-space: nowrap; background: linear-gradient(var(--c), var(--c)) top / 100% 7px no-repeat; }
 .zl li { grid-template-columns: minmax(0, 1fr) auto 76px; }
 .zl .v { font-weight: 700; color: var(--st); }
 .zl .tag { text-align: right; text-transform: none; letter-spacing: 0; }
@@ -463,30 +463,30 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .rx > div { padding: 9px 12px 10px; background: var(--panel); }
 .rx > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .rx b { display: block; margin-top: 3px; font: 700 14px/1.2 var(--label); color: var(--ink-bright); }
-.rx small { display: block; margin-top: 3px; font-size: 11px; line-height: 1.35; color: var(--ink-mid); }
+.rx small { display: block; margin-top: 3px; font-size: max(11px,var(--fs-min,0px)); line-height: 1.35; color: var(--ink-mid); }
 @media (min-width: 1080px) { .rx { grid-template-columns: 1.5fr 1fr 1.5fr 1fr 1fr; } .rx > div:last-child:nth-child(odd) { grid-column: auto; } }
 .weeks { display: flex; border: 1px solid var(--rule-mid); }
 .weeks li { flex: 1 0 92px; padding: 8px 6px 9px; text-align: center; color: var(--ink-mid); }
 .weeks li + li { border-left: 1px solid var(--rule-soft); }
 .weeks b { display: block; font: 700 14px/1.1 var(--label); }
-.weeks small { display: block; margin-top: 4px; font-size: 11px; line-height: 1.2; }
+.weeks small { display: block; margin-top: 4px; font-size: max(11px,var(--fs-min,0px)); line-height: 1.2; }
 .weeks .on { background: var(--cell-active); color: var(--ink-bright); box-shadow: inset 0 -2px 0 var(--blue); }
 .tk-sum { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.pill, .pills li { padding: 4px 8px; border: 1px solid var(--rule-mid); font-size: 11.5px; line-height: 1.3; color: var(--ink); white-space: nowrap; }
+.pill, .pills li { padding: 4px 8px; border: 1px solid var(--rule-mid); font-size: max(11.5px,var(--fs-min,0px)); line-height: 1.3; color: var(--ink); white-space: nowrap; }
 .pills li b { color: var(--st, var(--ink-bright)); }
 .pills li span { font-weight: 700; color: var(--st); }
 .pills .plain { padding-inline: 4px; border: 0; }
 .days { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(118px, 1fr); gap: 6px; }
-.days li { position: relative; min-height: 74px; padding: 8px 10px 9px; border: 1px solid var(--rule-mid); font-size: 11px; line-height: 1.35; color: var(--ink-mid); }
+.days li { position: relative; min-height: 74px; padding: 8px 10px 9px; border: 1px solid var(--rule-mid); font-size: max(11px,var(--fs-min,0px)); line-height: 1.35; color: var(--ink-mid); }
 .days b { display: block; margin-top: 3px; font: 600 13px/1.25 var(--label); color: var(--ink-bright); }
-.days small { display: block; margin-top: 2px; font-size: 11px; }
+.days small { display: block; margin-top: 2px; font-size: max(11px,var(--fs-min,0px)); }
 .days .st { position: absolute; top: 7px; right: 9px; font-style: normal; font-weight: 700; }
 .days .rest b { font-weight: 500; color: var(--ink-mid); }
 .days .on { border-color: var(--tick); }
 .daytabs { display: flex; border-bottom: 1px solid var(--rule); }
 .daytabs li { flex: none; padding: 11px 14px 10px; border-bottom: 2px solid transparent; color: var(--ink-mid); font: 700 13px/1.1 var(--label); letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
-.daytabs small { margin-left: 5px; font: 400 11px/1 var(--mono); letter-spacing: 0; }
+.daytabs small { margin-left: 5px; font: 400 max(11px,var(--fs-min,0px))/1 var(--mono); letter-spacing: 0; }
 .daytabs .on { background: var(--cell-active); border-bottom-color: var(--blue); color: var(--ink-bright); }
 .daytabs.week li { flex: 1 0 84px; text-align: center; }
 .daytabs.week small { display: block; margin: 5px 0 0; text-transform: none; }
@@ -510,12 +510,12 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .tt .done-row { border-top: 0; }
 .tt .done-row td { padding-top: 0; padding-bottom: 10px; }
 .tt .done-row .s-green { font-weight: 700; }
-.tt .cue { font-size: 11.5px; }
-.pri { display: inline-block; margin-right: 6px; padding: 0 4px; border: 1px solid var(--rule); font-size: 11px; color: var(--ink); }
+.tt .cue { font-size: max(11.5px,var(--fs-min,0px)); }
+.pri { display: inline-block; margin-right: 6px; padding: 0 4px; border: 1px solid var(--rule); font-size: max(11px,var(--fs-min,0px)); color: var(--ink); }
 .tt .c-x { display: none; }
 .tt-track { table-layout: fixed; }
 .tt-track th:nth-child(4) { width: 72px; } .tt-track th:nth-child(5) { width: 70px; } .tt-track th:nth-child(6) { width: 52px; }
-.tt small { display: block; font-size: 11px; font-weight: 400; color: var(--ink-mid); }
+.tt small { display: block; font-size: max(11px,var(--fs-min,0px)); font-weight: 400; color: var(--ink-mid); }
 @media (min-width: 700px) {
   .tt .c-x { display: table-cell; }
   .tt-track { min-width: 880px; }
@@ -532,7 +532,7 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .tiles-tight { margin-top: 8px; }
 .tiles > div + div { border-left: 1px solid var(--rule-mid); }
 .tiles b { display: block; margin-top: 5px; font-size: 20px; font-weight: 800; line-height: 1; color: var(--ink-bright); }
-.tiles small { display: block; margin-top: 5px; font-size: 11px; color: var(--ink-mid); }
+.tiles small { display: block; margin-top: 5px; font-size: max(11px,var(--fs-min,0px)); color: var(--ink-mid); }
 .ready { display: grid; gap: 16px; }
 .ready-score { padding: 16px 14px; border: 1px solid var(--rule-mid); background: var(--recessed); text-align: center; }
 .ready-score b { display: block; font-size: 52px; font-weight: 800; line-height: .9; color: var(--green); }
@@ -553,7 +553,7 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 .arc li { flex: 1; padding: 9px 0 7px; background: var(--cell); text-align: center; }
 .arc li + li { border-left: 1px solid var(--rule-mid); }
 .arc b { display: block; font: 700 15px/1 var(--label); color: var(--ink); }
-.arc small { display: block; margin-top: 4px; font-size: 11px; color: var(--ink-mid); }
+.arc small { display: block; margin-top: 4px; font-size: max(11px,var(--fs-min,0px)); color: var(--ink-mid); }
 .arc .now { background: var(--blue); }
 .arc .now b, .arc .now small { color: var(--accent-ink); }
 .bio { display: grid; column-gap: 20px; margin-top: 8px; }
@@ -665,6 +665,7 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
 <meta name="twitter:title" content="Vantix — The Periodization OS">
 <meta name="twitter:description" content="Vantix — a periodization OS / fitness operating system for advanced lifters. Normalized volume, mesocycle-aware training, one honest view.">
 <meta name="twitter:image" content="https://kitesink.com/og-image.png">
+<noscript><style>#vxForm{display:none !important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -707,7 +708,7 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
           <a class="btn btn-primary" href="#join">Join the list <span aria-hidden="true">→</span></a>
           <a class="textlink" href="#how">See how it works</a>
         </div>
-        <p class="hero-status"><i class="dot" aria-hidden="true"></i>Free core in progress · target Dec 31, 2026 · <span>your data stays yours</span></p>
+        <p class="hero-status"><i class="dot" aria-hidden="true"></i>Free core in progress · <span>your data stays yours</span></p>
       </div>
 
       <!-- the volume tracker, compact (example data from the app) -->
@@ -1632,7 +1633,7 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
       <div class="tiers">
         <article class="tier tier-free">
           <div class="tier-head"><h3>Free</h3><span class="cap">v1.0 · THE FREE CORE</span></div>
-          <p class="price"><b>$0</b><span>in progress · target Dec 31, 2026</span></p>
+          <p class="price"><b>$0</b><span>in progress</span></p>
           <p class="tier-for">The core athlete app. A serious lifter can run their whole training life here, free.</p>
           <ul>
             <li>Programmable periodization engine — macro→set, volume bands, effective volume</li>
@@ -1689,8 +1690,8 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
             <button type="submit" class="btn btn-primary">Join the list</button>
           </div>
           <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <noscript><p class="cap">This form needs JavaScript. Without it, email <a href="mailto:hello@kitesink.com?subject=Vantix%20list">hello@kitesink.com</a> and I&rsquo;ll add you.</p></noscript>
         </form>
+        <noscript><p class="cap">The sign-up form needs JavaScript. Without it, email <a href="mailto:hello@kitesink.com?subject=Vantix%20list">hello@kitesink.com</a> and I&rsquo;ll add you.</p></noscript>
         <p id="vxMsg" class="join-msg" role="status" aria-live="polite"></p>
       </div>
     </div>
@@ -1882,6 +1883,6 @@ h1 { margin-top: 18px; font-size: clamp(34px, 10.4vw, 58px); line-height: 1.02; 
   }
 })();
 </script>
-<script src="/ks.js?v=2027.26"></script>
+<script src="/ks.js?v=2027.27"></script>
 </body>
 </html>

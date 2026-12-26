@@ -8,7 +8,7 @@
 <title>Vantix &mdash; Changelog</title>
 <meta name="description" content="What's shipped on the way to Vantix v1.2 — the programming engine, the universal import spine, and the AI co-pilot with its review-gate.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/ks.css?v=2027.26">
+<link rel="stylesheet" href="/ks.css?v=2027.27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -27,6 +27,7 @@
   section { scroll-margin-top: 104px; }
   .ks-link { transition: color .15s; }
   .ks-link:hover { color: #2f5436 !important; }
+  .vx-sub { display: inline-flex; align-items: center; min-height: 24px; }
   .vx-sub:hover { color: oklch(0.92 0.012 250) !important; }
   /* sub-nav: nothing wraps. On phones the page label hides, "Back to site" shortens,
      and the link group scrolls sideways if it ever runs out of room. */
@@ -74,7 +75,7 @@
         <svg viewBox="0 0 56 56" width="24" height="24" style="flex: none;"><rect x="9" y="9" width="38" height="38" fill="none" stroke="#92a6cc" stroke-width="3"></rect><rect x="15" y="15" width="26" height="26" fill="none" stroke="#92a6cc" stroke-width="3" transform="rotate(22 28 28)"></rect><rect x="22" y="22" width="12" height="12" fill="#d8a652" transform="rotate(45 28 28)"></rect></svg>
         <span class="gk vx-subword" style="font-weight: 700; font-size: 17px; letter-spacing: 0.05em; color: oklch(0.95 0.012 250);">VANTIX</span>
       </a>
-      <span class="mono vx-sublabel" style="font-size: 11px; color: oklch(0.5 0.012 250); letter-spacing: 0.1em; border-left: 1px solid oklch(0.38 0.012 250); padding-left: 16px;">CHANGELOG</span>
+      <span class="mono vx-sublabel" style="font-size: max(11px,var(--fs-min,0px)); color: oklch(0.66 0.012 250); letter-spacing: 0.1em; border-left: 1px solid oklch(0.38 0.012 250); padding-left: 16px;">CHANGELOG</span>
       <div class="gk vx-sublinks" style="margin-left: auto; display: flex; align-items: center; gap: clamp(12px,2vw,20px); font-size: 13px;">
         <a href="/vantix/roadmap" class="gk vx-sub" style="color: oklch(0.62 0.012 250); text-decoration: none;">Roadmap</a><a href="/vantix/privacy" class="gk vx-sub" style="color: oklch(0.62 0.012 250); text-decoration: none;">Privacy</a>
         <a href="/vantix" class="gk vx-sub" style="color: oklch(0.7 0.012 250); text-decoration: none;">&#8592;&nbsp;<span class="vx-back-long">Back to site</span><span class="vx-back-short">Vantix</span></a>
@@ -87,7 +88,7 @@
   <!-- HERO -->
   <section style="border-bottom: 1px solid oklch(0.34 0.012 250);">
     <div style="max-width: 1180px; margin: 0 auto; padding: 60px 32px 44px;">
-      <div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: oklch(0.58 0.012 250);">CHANGELOG &middot; WHAT WE'VE SHIPPED</div>
+      <div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: oklch(0.66 0.012 250);">CHANGELOG &middot; WHAT WE'VE SHIPPED</div>
       <h1 class="gk" style="font-size: 44px; line-height: 1.06; font-weight: 700; letter-spacing: -0.025em; color: oklch(0.96 0.012 250); margin: 16px 0 0; max-width: 760px;">Building the core triad, in the open.</h1>
       <p style="font-size: 16px; line-height: 1.65; color: oklch(0.72 0.012 250); margin: 18px 0 0; max-width: 680px;">A high&#8209;level log of what's landed on the way to <span style="color: oklch(0.92 0.012 250);">v1.2</span> &mdash; the programming engine, the universal import spine, and the AI co&#8209;pilot with its review&#8209;gate. Dates are directional; the sequence holds.</p>
 
@@ -95,19 +96,19 @@
       <div class="vx-stat4" style="margin-top: 32px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: oklch(0.34 0.012 250); border: 1px solid oklch(0.34 0.012 250);">
         <div style="background: oklch(0.235 0.012 250); padding: 18px 20px;">
           <div class="gk" style="font-size: 28px; font-weight: 700; color: oklch(0.96 0.012 250); letter-spacing: -0.02em; line-height: 1;">4</div>
-          <div class="mono" style="font-size: 10.5px; letter-spacing: 0.06em; color: oklch(0.58 0.012 250); margin-top: 8px;">RELEASES SHIPPED</div>
+          <div class="mono" style="font-size: max(10.5px,var(--fs-min,0px)); letter-spacing: 0.06em; color: oklch(0.66 0.012 250); margin-top: 8px;">RELEASES SHIPPED</div>
         </div>
         <div style="background: oklch(0.235 0.012 250); padding: 18px 20px;">
           <div class="gk" style="font-size: 28px; font-weight: 700; color: #6f9f7a; letter-spacing: -0.02em; line-height: 1;">3 / 3</div>
-          <div class="mono" style="font-size: 10.5px; letter-spacing: 0.06em; color: oklch(0.58 0.012 250); margin-top: 8px;">CORE PILLARS LIVE</div>
+          <div class="mono" style="font-size: max(10.5px,var(--fs-min,0px)); letter-spacing: 0.06em; color: oklch(0.66 0.012 250); margin-top: 8px;">CORE PILLARS LIVE</div>
         </div>
         <div style="background: oklch(0.235 0.012 250); padding: 18px 20px;">
           <div class="gk" style="font-size: 28px; font-weight: 700; color: #92a6cc; letter-spacing: -0.02em; line-height: 1;">500+</div>
-          <div class="mono" style="font-size: 10.5px; letter-spacing: 0.06em; color: oklch(0.58 0.012 250); margin-top: 8px;">SOURCES IMPORTABLE</div>
+          <div class="mono" style="font-size: max(10.5px,var(--fs-min,0px)); letter-spacing: 0.06em; color: oklch(0.66 0.012 250); margin-top: 8px;">SOURCES IMPORTABLE</div>
         </div>
         <div style="background: oklch(0.235 0.012 250); padding: 18px 20px;">
           <div class="gk" style="font-size: 28px; font-weight: 700; color: #92a6cc; letter-spacing: -0.02em; line-height: 1;">v1.2</div>
-          <div class="mono" style="font-size: 10.5px; letter-spacing: 0.06em; color: oklch(0.58 0.012 250); margin-top: 8px;">CURRENT BUILD</div>
+          <div class="mono" style="font-size: max(10.5px,var(--fs-min,0px)); letter-spacing: 0.06em; color: oklch(0.66 0.012 250); margin-top: 8px;">CURRENT BUILD</div>
         </div>
       </div>
     </div>
@@ -119,50 +120,50 @@
 
       <!-- left: index + filter -->
       <div class="vx-sticky" style="position: sticky; top: 104px;">
-        <div class="mono" style="font-size: 10.5px; letter-spacing: 0.1em; color: oklch(0.55 0.012 250); margin-bottom: 12px;">FILTER</div>
+        <div class="mono" style="font-size: max(10.5px,var(--fs-min,0px)); letter-spacing: 0.1em; color: oklch(0.66 0.012 250); margin-bottom: 12px;">FILTER</div>
         <div style="display: flex; flex-direction: column; gap: 1px; background: oklch(0.34 0.012 250); border: 1px solid oklch(0.34 0.012 250);">
           <div data-filter="all" class="gk vx-filter" style="display: flex; align-items: center; gap: 9px; padding: 10px 14px; cursor: pointer; background: oklch(0.27 0.014 250); border-left: 3px solid #92a6cc;">
             <span style="width: 8px; height: 8px; background: oklch(0.6 0.012 250);"></span>
             <span class="vx-filter-label" style="font-size: 13px; font-weight: 600; color: oklch(0.95 0.012 250);">All changes</span>
-            <span class="mono" style="margin-left: auto; font-size: 10px; color: oklch(0.55 0.012 250);">17</span>
+            <span class="mono" style="margin-left: auto; font-size: max(10px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">17</span>
           </div>
           <div data-filter="new" class="gk vx-filter" style="display: flex; align-items: center; gap: 9px; padding: 10px 14px; cursor: pointer; background: oklch(0.235 0.012 250); border-left: 3px solid transparent;">
             <span style="width: 8px; height: 8px; background: #92a6cc;"></span>
             <span class="vx-filter-label" style="font-size: 13px; font-weight: 600; color: oklch(0.72 0.012 250);">New</span>
-            <span class="mono" style="margin-left: auto; font-size: 10px; color: oklch(0.55 0.012 250);">12</span>
+            <span class="mono" style="margin-left: auto; font-size: max(10px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">12</span>
           </div>
           <div data-filter="improved" class="gk vx-filter" style="display: flex; align-items: center; gap: 9px; padding: 10px 14px; cursor: pointer; background: oklch(0.235 0.012 250); border-left: 3px solid transparent;">
             <span style="width: 8px; height: 8px; background: #6f9f7a;"></span>
             <span class="vx-filter-label" style="font-size: 13px; font-weight: 600; color: oklch(0.72 0.012 250);">Improved</span>
-            <span class="mono" style="margin-left: auto; font-size: 10px; color: oklch(0.55 0.012 250);">4</span>
+            <span class="mono" style="margin-left: auto; font-size: max(10px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">4</span>
           </div>
           <div data-filter="fixed" class="gk vx-filter" style="display: flex; align-items: center; gap: 9px; padding: 10px 14px; cursor: pointer; background: oklch(0.235 0.012 250); border-left: 3px solid transparent;">
             <span style="width: 8px; height: 8px; background: #d8a652;"></span>
             <span class="vx-filter-label" style="font-size: 13px; font-weight: 600; color: oklch(0.72 0.012 250);">Fixed</span>
-            <span class="mono" style="margin-left: auto; font-size: 10px; color: oklch(0.55 0.012 250);">1</span>
+            <span class="mono" style="margin-left: auto; font-size: max(10px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">1</span>
           </div>
         </div>
-        <div class="mono" style="font-size: 10.5px; letter-spacing: 0.1em; color: oklch(0.55 0.012 250); margin: 24px 0 12px;">RELEASES</div>
+        <div class="mono" style="font-size: max(10.5px,var(--fs-min,0px)); letter-spacing: 0.1em; color: oklch(0.66 0.012 250); margin: 24px 0 12px;">RELEASES</div>
         <div style="display: flex; flex-direction: column;">
           <div data-rel="v12" class="vx-relrow" style="display: flex; align-items: baseline; gap: 9px; padding: 7px 0; cursor: pointer; border-bottom: 1px solid oklch(0.3 0.012 250);">
             <span class="mono" style="font-size: 12px; font-weight: 700; color: #92a6cc;">v1.2</span>
             <span class="gk" style="font-size: 12.5px; color: oklch(0.66 0.012 250);">Core triad complete</span>
-            <span class="mono" style="margin-left: auto; font-size: 9.5px; color: #92a6cc;">&#9679;</span>
+            <span class="mono" style="margin-left: auto; font-size: max(9.5px,var(--fs-min,0px)); color: #92a6cc;">&#9679;</span>
           </div>
           <div data-rel="v11" class="vx-relrow" style="display: flex; align-items: baseline; gap: 9px; padding: 7px 0; cursor: pointer; border-bottom: 1px solid oklch(0.3 0.012 250);">
             <span class="mono" style="font-size: 12px; font-weight: 700; color: oklch(0.8 0.012 250);">v1.1</span>
             <span class="gk" style="font-size: 12.5px; color: oklch(0.66 0.012 250);">Import engine hardening</span>
-            <span class="mono" style="margin-left: auto; font-size: 9.5px; color: #6f9f7a;">&#9679;</span>
+            <span class="mono" style="margin-left: auto; font-size: max(9.5px,var(--fs-min,0px)); color: #6f9f7a;">&#9679;</span>
           </div>
           <div data-rel="v10" class="vx-relrow" style="display: flex; align-items: baseline; gap: 9px; padding: 7px 0; cursor: pointer; border-bottom: 1px solid oklch(0.3 0.012 250);">
             <span class="mono" style="font-size: 12px; font-weight: 700; color: oklch(0.8 0.012 250);">v1.0</span>
             <span class="gk" style="font-size: 12.5px; color: oklch(0.66 0.012 250);">Programming engine</span>
-            <span class="mono" style="margin-left: auto; font-size: 9.5px; color: #6f9f7a;">&#9679;</span>
+            <span class="mono" style="margin-left: auto; font-size: max(9.5px,var(--fs-min,0px)); color: #6f9f7a;">&#9679;</span>
           </div>
           <div data-rel="v09" class="vx-relrow" style="display: flex; align-items: baseline; gap: 9px; padding: 7px 0; cursor: pointer; border-bottom: 1px solid oklch(0.3 0.012 250);">
             <span class="mono" style="font-size: 12px; font-weight: 700; color: oklch(0.8 0.012 250);">v0.9</span>
             <span class="gk" style="font-size: 12.5px; color: oklch(0.66 0.012 250);">Event spine foundation</span>
-            <span class="mono" style="margin-left: auto; font-size: 9.5px; color: #6f9f7a;">&#9679;</span>
+            <span class="mono" style="margin-left: auto; font-size: max(9.5px,var(--fs-min,0px)); color: #6f9f7a;">&#9679;</span>
           </div>
         </div>
       </div>
@@ -175,30 +176,30 @@
           <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
             <span class="mono" style="font-size: 14px; font-weight: 700; color: #92a6cc; border: 1px solid #92a6cc; padding: 4px 11px;">v1.2</span>
             <span class="gk" style="font-size: 24px; font-weight: 700; letter-spacing: -0.015em; color: oklch(0.96 0.012 250);">Core triad complete</span>
-            <span class="mono" style="margin-left: auto; font-size: 11px; letter-spacing: 0.06em; color: #92a6cc;">&#9679; CURRENT</span>
-            <span class="mono" style="font-size: 11px; color: oklch(0.55 0.012 250);">2026-06-15</span>
+            <span class="mono" style="margin-left: auto; font-size: max(11px,var(--fs-min,0px)); letter-spacing: 0.06em; color: #92a6cc;">&#9679; CURRENT</span>
+            <span class="mono" style="font-size: max(11px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">2026-06-15</span>
           </div>
           <p style="font-size: 14.5px; line-height: 1.6; color: oklch(0.72 0.012 250); margin: 14px 0 0; max-width: 660px;">The third pillar lands: the AI co-pilot now proposes changes as reviewable diffs that must clear the same hard-rule validators as your manual edits. With this, all three core pillars are live and the full 7-tab IA is wired end to end.</p>
 
           <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 11px;">
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">AI co-pilot with review-gate &mdash; chat a change, get a code-review-style diff, run the validators, accept or reject row by row.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">7-tab IA wired end to end &mdash; Dashboard and Training are deep; Nutrition, Recovery, Health and Mind render as dimmed SOON shells on real routes.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Today shell &mdash; the day&rsquo;s programmed session plus a fuel target, pulled from the active mesocycle.</span>
             </div>
             <div class="vx-change" data-tag="improved" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Effective-volume math now folds in synergist contribution rates, not just direct sets.</span>
             </div>
             <div class="vx-change" data-tag="improved" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Validator panel shows per-rule pass / fail with the reason a change was blocked.</span>
             </div>
           </div>
@@ -209,30 +210,30 @@
           <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
             <span class="mono" style="font-size: 14px; font-weight: 700; color: #6f9f7a; border: 1px solid #6f9f7a; padding: 4px 11px;">v1.1</span>
             <span class="gk" style="font-size: 24px; font-weight: 700; letter-spacing: -0.015em; color: oklch(0.96 0.012 250);">Import engine hardening</span>
-            <span class="mono" style="margin-left: auto; font-size: 11px; letter-spacing: 0.06em; color: #6f9f7a;">&#9679; SHIPPED</span>
-            <span class="mono" style="font-size: 11px; color: oklch(0.55 0.012 250);">2026-05-20</span>
+            <span class="mono" style="margin-left: auto; font-size: max(11px,var(--fs-min,0px)); letter-spacing: 0.06em; color: #6f9f7a;">&#9679; SHIPPED</span>
+            <span class="mono" style="font-size: max(11px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">2026-05-20</span>
           </div>
           <p style="font-size: 14.5px; line-height: 1.6; color: oklch(0.72 0.012 250); margin: 14px 0 0; max-width: 660px;">The integration pillar grows teeth: any export maps onto the universal event spine, unknowns route to a human-confirmed resolution queue, and overlapping sources stop double-counting.</p>
 
           <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 11px;">
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Universal importer &mdash; drop any CSV, JSON or XML export and the engine maps its columns onto canonical entities.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Resolution queue &mdash; unmatched exercises and foods wait for your confirmation instead of mapping silently.</span>
             </div>
             <div class="vx-change" data-tag="improved" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Streaming parser handles million-row exports without ever loading the whole file into memory.</span>
             </div>
             <div class="vx-change" data-tag="improved" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #6f9f7a; border: 1px solid oklch(0.4 0.04 150); background: oklch(0.24 0.02 150); padding: 4px 0; text-align: center;">IMPROVED</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Coverage tracking flags a missed or partial export so gaps are visible, not assumed.</span>
             </div>
             <div class="vx-change" data-tag="fixed" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #d8a652; border: 1px solid oklch(0.42 0.05 70); background: oklch(0.25 0.03 70); padding: 4px 0; text-align: center;">FIXED</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #d8a652; border: 1px solid oklch(0.42 0.05 70); background: oklch(0.25 0.03 70); padding: 4px 0; text-align: center;">FIXED</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Duplicate events across overlapping sources are now deduped by content hash.</span>
             </div>
           </div>
@@ -243,26 +244,26 @@
           <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
             <span class="mono" style="font-size: 14px; font-weight: 700; color: #6f9f7a; border: 1px solid #6f9f7a; padding: 4px 11px;">v1.0</span>
             <span class="gk" style="font-size: 24px; font-weight: 700; letter-spacing: -0.015em; color: oklch(0.96 0.012 250);">Programming engine</span>
-            <span class="mono" style="margin-left: auto; font-size: 11px; letter-spacing: 0.06em; color: #6f9f7a;">&#9679; SHIPPED</span>
-            <span class="mono" style="font-size: 11px; color: oklch(0.55 0.012 250);">2026-04-28</span>
+            <span class="mono" style="margin-left: auto; font-size: max(11px,var(--fs-min,0px)); letter-spacing: 0.06em; color: #6f9f7a;">&#9679; SHIPPED</span>
+            <span class="mono" style="font-size: max(11px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">2026-04-28</span>
           </div>
           <p style="font-size: 14.5px; line-height: 1.6; color: oklch(0.72 0.012 250); margin: 14px 0 0; max-width: 660px;">The first pillar: the full macro&rarr;set periodization hierarchy with volume landmarks computed continuously, the Dashboard that visualizes them, and the weekly / meso review loop.</p>
 
           <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 11px;">
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Full macro &rarr; meso &rarr; micro &rarr; session &rarr; group &rarr; exercise &rarr; set programming hierarchy.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">MV / MEV / MAV / MRV volume landmarks computed per muscle group, every week.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Dashboard landmark range bars &mdash; weekly volume scaled against your MRV ceiling.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Weekly + meso review &mdash; diff &rarr; confirm &rarr; lock, with the baseline carried into next cycle.</span>
             </div>
           </div>
@@ -273,22 +274,22 @@
           <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
             <span class="mono" style="font-size: 14px; font-weight: 700; color: #6f9f7a; border: 1px solid #6f9f7a; padding: 4px 11px;">v0.9</span>
             <span class="gk" style="font-size: 24px; font-weight: 700; letter-spacing: -0.015em; color: oklch(0.96 0.012 250);">Event spine foundation</span>
-            <span class="mono" style="margin-left: auto; font-size: 11px; letter-spacing: 0.06em; color: #6f9f7a;">&#9679; BETA</span>
-            <span class="mono" style="font-size: 11px; color: oklch(0.55 0.012 250);">2026-04-02</span>
+            <span class="mono" style="margin-left: auto; font-size: max(11px,var(--fs-min,0px)); letter-spacing: 0.06em; color: #6f9f7a;">&#9679; BETA</span>
+            <span class="mono" style="font-size: max(11px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">2026-04-02</span>
           </div>
           <p style="font-size: 14.5px; line-height: 1.6; color: oklch(0.72 0.012 250); margin: 14px 0 0; max-width: 660px;">The substrate everything else stands on: a single universal event spine, raw payloads kept verbatim so nothing is a black box, and the first live connectors.</p>
 
           <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 11px;">
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Universal event spine data model &mdash; one shape for hrv, set, macro, sleep and lab events.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">Raw payloads stored verbatim and forever, so every derived score can be re-computed.</span>
             </div>
             <div class="vx-change" data-tag="new" style="display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline;">
-              <span class="mono" style="font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
+              <span class="mono" style="font-size: max(9.5px,var(--fs-min,0px)); font-weight: 700; letter-spacing: 0.06em; color: #92a6cc; border: 1px solid #5d7396; background: oklch(0.24 0.014 250); padding: 4px 0; text-align: center;">NEW</span>
               <span class="gk" style="font-size: 14px; line-height: 1.55; color: oklch(0.82 0.012 250);">First connectors &mdash; Garmin, Whoop, Hevy and Apple Health.</span>
             </div>
           </div>
@@ -311,13 +312,13 @@
   <div style="border-top: 1px solid oklch(0.34 0.012 250); background: oklch(0.215 0.012 250);">
     <div style="max-width: 1180px; margin: 0 auto; padding: 30px clamp(16px,4vw,32px); display: flex; align-items: center; gap: 16px 20px; flex-wrap: wrap;">
       <a href="/vantix" style="display: flex; align-items: center; gap: 10px; text-decoration:none;"><svg viewBox="0 0 56 56" width="21" height="21" style="flex: none;"><rect x="9" y="9" width="38" height="38" fill="none" stroke="#92a6cc" stroke-width="3"></rect><rect x="15" y="15" width="26" height="26" fill="none" stroke="#92a6cc" stroke-width="3" transform="rotate(22 28 28)"></rect><rect x="22" y="22" width="12" height="12" fill="#d8a652" transform="rotate(45 28 28)"></rect></svg><span class="gk" style="font-weight: 700; font-size: 15px; letter-spacing: 0.05em; color: oklch(0.92 0.012 250);">VANTIX</span></a>
-      <span class="mono" style="font-size: 11.5px; color: oklch(0.55 0.012 250);">Shipped log is high-level &mdash; dates directional, sequence canonical.</span>
+      <span class="mono" style="font-size: max(11.5px,var(--fs-min,0px)); color: oklch(0.66 0.012 250);">Shipped log is high-level &mdash; dates directional, sequence canonical.</span>
       <div class="gk" style="margin-left: auto; display: flex; gap: 18px; font-size: 13px; color: oklch(0.62 0.012 250); flex-wrap: wrap;">
         <a href="/vantix" class="gk vx-sub" style="color: oklch(0.62 0.012 250); text-decoration: none;">Overview</a>
         <a href="/vantix/roadmap" class="gk vx-sub" style="color: oklch(0.62 0.012 250); text-decoration: none;">Roadmap</a>
         <a href="/vantix/changelog" class="gk vx-sub" style="color: oklch(0.62 0.012 250); text-decoration: none;">Changelog</a>
         <a href="/vantix/privacy" class="gk vx-sub" style="color: oklch(0.62 0.012 250); text-decoration: none;">Privacy</a>
-        <span class="mono" style="color: oklch(0.45 0.012 250);">&copy; 2026</span>
+        <span class="mono" style="color: oklch(0.66 0.012 250);">&copy; 2026</span>
       </div>
     </div>
   </div>
@@ -396,6 +397,6 @@
   applyFilter('all');
 })();
 </script>
-<script src="/ks.js?v=2027.26"></script>
+<script src="/ks.js?v=2027.27"></script>
 </body>
 </html>

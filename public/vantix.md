@@ -14,7 +14,7 @@ Vantix is a periodization app for lifters who have outgrown a spreadsheet, made 
 
 | Tier | What it is | Status |
 |---|---|---|
-| Free | v1.0, "The Free Core": the core athlete app | In progress, target 31 December 2026 |
+| Free | v1.0, "The Free Core": the core athlete app | In progress |
 | Plus | A paid athlete tier. So far: Template Builder, AI Coach normalization, mesocycle volume auto-scaling | Later. No price set |
 | Pro · Coach | The coach system: coach dashboard, check-ins, messaging, booking, plan locking, coach-gated AI review | Planned. No dates |
 

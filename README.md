@@ -109,7 +109,7 @@ source/                     ← archived ORIGINAL design-tool exports (.dc.html)
 - **Change the nav / sections:** `SECTIONS` at the top of `public/ks.js`. The blog
   post template carries its own small KiteSink nav — search for `/consulting` in that file.
   Every other page mounts the shared header or slim bar.
-- **Change `ks.css`, `ks.js`, `site-index.js`, `fitness.js`, `fitness.css`, `fitness-ref.js`, `music-ref.css`, `music-ref.js` or `music-tools.js`:** bump the `?v=2027.26` (the current number) on the
+- **Change `ks.css`, `ks.js`, `site-index.js`, `fitness.js`, `fitness.css`, `fitness-ref.js`, `music-ref.css`, `music-ref.js` or `music-tools.js`:** bump the `?v=2027.27` (the current number) on the
   `<link>`/`<script>` tags in every page (find-and-replace) and `ASSET_V` at the top of `ks.js`. Those files are cached for an hour or more, and a new page with an
   old cached stylesheet looks broken. The audit checks every page uses the same version.
   The fitness pages are generated, so change the number in `content/fitness/page.html` and
@@ -276,12 +276,11 @@ so nothing depends on an external runtime anymore.
 - **Campground screenshots** — ✅ added in `public/site_assets/` with modern formats and PNG fallbacks.
 - **Vantix `.co` vs `.com`** — ✅ fixed; the Home work-card now reads `vantix.kitesink.com`.
 - **Blog posts** — entries live in `public/blog/posts.js`; per-post pages under `public/blog/`
-  (copy `_template.html`). Full steps in `docs/ADDING-A-BLOG-POST.md`.
+  (copy `content/blog/_template.html`). Full steps in `docs/ADDING-A-BLOG-POST.md`.
 - **Listening club** — relaunched for 2027: the inaugural session is Sat 30 Jan 2027, the last Saturday of
   January, and the last Saturday of every month after that. One session in January.
   The Spotify playlist embed is still a placeholder.
-- **Vantix tiers** — `/vantix#pricing` shows Free (v1.0 "The Free Core", in progress, target
-  Dec 31, 2026), Plus (paid athlete tier, no price) and Pro · Coach (v2.5, planned, no dates).
+- **Vantix tiers** — `/vantix#pricing` shows Free (v1.0 "The Free Core", in progress), Plus (paid athlete tier, no price) and Pro · Coach (v2.5, planned, no dates).
 - **Vantix roadmap and changelog** — hidden, not deleted. Both pages still load at their addresses
   but are `noindex` and out of the nav, the Library, the sitemap and every link. They are listed in
   `UNLISTED_PAGES` in `scripts/check_site.py`, which fails the audit if a listed page links to them.

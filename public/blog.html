@@ -20,7 +20,7 @@
   .hv4:hover { text-decoration:underline; }
 </style>
   <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-  <link rel="stylesheet" href="/ks.css?v=2027.26">
+  <link rel="stylesheet" href="/ks.css?v=2027.27">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <!--KS-SEO-->
 <link rel="canonical" href="https://kitesink.com/blog">
@@ -61,7 +61,7 @@
   <section style="padding:0 clamp(20px,4vw,40px);max-width:1180px;margin:0 auto">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;padding:18px 0;border-top:1px solid rgba(34,28,16,.16);border-bottom:1px solid rgba(34,28,16,.16)">
       <div id="chips" style="display:flex;gap:9px;flex-wrap:wrap"></div>
-      <div id="legend" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;font:600 11px 'Geist Mono',monospace;letter-spacing:.04em"></div>
+      <div id="legend" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;font:600 max(11px,var(--fs-min,0px)) 'Geist Mono',monospace;letter-spacing:.04em"></div>
     </div>
   </section>
 
@@ -136,13 +136,13 @@
     var metaLine = esc(featured.date) + (featured.read ? " · " + esc(featured.read) + (ext ? "" : " read") : "");
     var cta = ext ? ("Read on " + esc(featured.source || "their site")) : "Read the essay";
     var noteBlock = (ext && featured.note)
-      ? '<p style="font:italic 400 15px/1.55 \'Geist\',sans-serif;color:#5e5238;margin:16px 0 0;padding-left:14px;border-left:2px solid #b07227"><span style="font:600 11px \'Geist Mono\',monospace;color:#8a5a18;display:block;margin-bottom:4px;letter-spacing:.06em">WHY I&#39;M FEATURING THIS</span>' + esc(featured.note) + '</p>'
+      ? '<p style="font:italic 400 15px/1.55 \'Geist\',sans-serif;color:#5e5238;margin:16px 0 0;padding-left:14px;border-left:2px solid #b07227"><span style="font:600 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;color:#8a5a18;display:block;margin-bottom:4px;letter-spacing:.06em">WHY I&#39;M FEATURING THIS</span>' + esc(featured.note) + '</p>'
       : '';
     featuredEl.innerHTML =
       '<a href="' + esc(postHref(featured)) + '"' + linkAttrs(featured) + ' class="hv2" style="display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,44px);align-items:stretch;border:1.5px solid rgba(34,28,16,.2);border-radius:16px;overflow:hidden;background:#f3ecd9;transition:transform .2s,box-shadow .2s">' +
         '<div style="flex:1 1 300px;min-height:240px;background:' + panelBg + ';position:relative;display:flex;align-items:flex-end;padding:26px">' +
           '<div aria-hidden="true" style="position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(125deg,transparent 0 16px,rgba(216,176,122,.14) 16px 17px)"></div>' +
-          '<div style="position:relative"><div style="font:600 11px \'Geist Mono\',monospace;letter-spacing:.16em;text-transform:uppercase;color:#f0d9b0;margin-bottom:8px">' + kicker + '</div>' +
+          '<div style="position:relative"><div style="font:600 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.16em;text-transform:uppercase;color:#f0d9b0;margin-bottom:8px">' + kicker + '</div>' +
           '<div style="font:800 clamp(26px,3vw,38px)/1.04 \'Geist\',sans-serif;letter-spacing:-.03em;color:#f0e8d6">' + esc(featured.title) + '</div></div></div>' +
         '<div style="flex:1 1 320px;padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;justify-content:center">' +
           '<div style="font:500 12px \'Geist Mono\',monospace;color:#6f6040;margin-bottom:12px">' + metaLine + '</div>' +
@@ -182,9 +182,9 @@
       : '';
     var rightCol = ext ? esc(p.read || "link") : esc(p.read);
     return '<a href="' + esc(postHref(p)) + '"' + linkAttrs(p) + ' data-cats="' + esc(catsOf(p).join("|")) + '" data-ext="' + (ext ? "1" : "0") + '" class="hv3" style="' + rowBg + 'display:flex;flex-wrap:wrap;gap:14px 28px;align-items:baseline;padding:24px 0;border-top:1px solid rgba(34,28,16,.16)">' +
-      '<div style="flex:0 0 auto;width:118px;font:600 11px \'Geist Mono\',monospace;color:#6f6040;padding-top:5px">' + esc(p.date) + '</div>' +
+      '<div style="flex:0 0 auto;width:118px;font:600 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;color:#6f6040;padding-top:5px">' + esc(p.date) + '</div>' +
       '<div style="flex:1 1 420px;min-width:260px">' +
-        '<div style="font:600 11px \'Geist Mono\',monospace;letter-spacing:.08em;text-transform:uppercase;color:' + accent + ';margin-bottom:6px">' + eyebrow + '</div>' +
+        '<div style="font:600 max(11px,var(--fs-min,0px)) \'Geist Mono\',monospace;letter-spacing:.08em;text-transform:uppercase;color:' + accent + ';margin-bottom:6px">' + eyebrow + '</div>' +
         '<h3 style="font:700 clamp(21px,2.4vw,27px)/1.18 \'Geist\',sans-serif;letter-spacing:-.02em;color:#221c10;margin:0">' + esc(p.title) + titleSuffix + '</h3>' +
         '<p style="font:400 15px/1.55 \'Geist\',sans-serif;color:#5e5238;margin:8px 0 0;max-width:620px">' + esc(p.dek) + '</p>' +
         noteBlock +
@@ -213,6 +213,6 @@
 })();
 </script>
 
-<script src="/ks.js?v=2027.26"></script>
+<script src="/ks.js?v=2027.27"></script>
 </body>
 </html>
