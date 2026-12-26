@@ -1960,8 +1960,9 @@
       g.innerHTML = h;
     }
     function swap(el, html, animate) {
-      if (!animate || RM || !el.innerHTML) { el.innerHTML = html; return; }
-      el.classList.add("swap"); setTimeout(function () { el.innerHTML = html; el.classList.remove("swap"); }, 180);
+      clearTimeout(el.swapT);   // the newest text wins over one still fading in
+      if (!animate || RM || !el.innerHTML) { el.innerHTML = html; el.classList.remove("swap"); return; }
+      el.classList.add("swap"); el.swapT = setTimeout(function () { el.innerHTML = html; el.classList.remove("swap"); }, 180);
     }
     function entryHTML(id) {
       var e = D.entries[id]; if (!e) return "";
@@ -2021,7 +2022,7 @@
       clear.hidden = !goal;
       headline(g ? g.h1 : "lift.", animate);
       ring(lv);
-      if (lv) say("fx-say", g.label + ": " + num(load, load % 1 ? 1 : 0) + " " + u + " on the bar, " + lv.pct + "% of " + max + " " + u + ", for " + lv.how + ". " + (goal === "meet" ? "A meet week." : "Lifting days a week: " + lv.days + "."));
+      say("fx-say", !lv ? "" : g.label + ": " + num(load, load % 1 ? 1 : 0) + " " + u + " on the bar, " + lv.pct + "% of " + max + " " + u + ", for " + lv.how + ". " + (goal === "meet" ? "A meet week." : "Lifting days a week: " + lv.days + "."));
     }
     function now() { return window.performance ? performance.now() : Date.now(); }
     function step(t) {
