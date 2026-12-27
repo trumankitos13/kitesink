@@ -113,6 +113,6 @@ posts have their own pages.
 
 ```bash
 git add -A && git commit -m "Update real links, contact email, and add screenshots"
-git push                       # to dev, then PR → main, or push main directly
+git push                       # to dev, then PR → main
 ```
 The `kitesink` Worker redeploys on merge to `main`. Verify with `curl -I https://kitesink.com`.

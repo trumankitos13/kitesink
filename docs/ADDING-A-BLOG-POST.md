@@ -158,10 +158,10 @@ Check the index shows the post, the link opens the page, and the reading bar mov
 ```bash
 git add -A
 git commit -m "Blog: add 'Your title'"
-git push          # to dev → PR → main, or push main directly
+git push          # to dev → PR → main
 ```
 
-The Cloudflare Worker redeploys and the post is live at `https://kitesink.com/blog/my-post-slug.html`.
+Once it is merged, the Cloudflare Worker redeploys and the post is live at `https://kitesink.com/blog/my-post-slug.html`.
 
 ---
 
