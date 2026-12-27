@@ -26,7 +26,7 @@
 - [Body composition](https://kitesink.com/fitness/bodycomp.md): fat, lean mass and how to track them
 - [Women](https://kitesink.com/fitness/women.md): what the research on women shows
 - [Health](https://kitesink.com/fitness/health.md): training for a long working life
-- [Claims, checked](https://kitesink.com/fitness/claims.md): common training and nutrition claims with a verdict, who was studied, and the source
+- [Claims, checked](https://kitesink.com/fitness/claims.md): common training and nutrition claims, each with a verdict and the source, plus who was studied where it rests on a study
 - [Glossary](https://kitesink.com/fitness/glossary.md): every term the field guide uses, in plain words
 - [Key numbers and tables, indexed](https://kitesink.com/fitness/reference.md): each key number and reference table, with a link to the page that holds it
 - [Sources and corrections](https://kitesink.com/fitness/sources.md): how entries are graded, the corrections log, and every source

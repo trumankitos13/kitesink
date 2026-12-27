@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://kitesink.com"
 KEY = "525059da019d619ff9d34c2260dddce0"
+AGENT = {"User-Agent": "kitesink-indexnow/1.0"}   # Cloudflare refuses Python's default name (403)
 
 
 def git(*args):
@@ -47,11 +48,11 @@ def main(argv):
     if not send or not changed:
         print(f"{len(changed)} address(es). Nothing sent.")
         return 0
-    with urllib.request.urlopen(f"{SITE}/{KEY}.txt", timeout=20) as reply:
+    with urllib.request.urlopen(urllib.request.Request(f"{SITE}/{KEY}.txt", headers=AGENT), timeout=20) as reply:
         if reply.read().decode().strip() != KEY:
             raise SystemExit("the key file is not live yet; deploy first")
     body = json.dumps({"host": "kitesink.com", "key": KEY, "keyLocation": f"{SITE}/{KEY}.txt", "urlList": changed}).encode()
-    request = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+    request = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={**AGENT, "Content-Type": "application/json; charset=utf-8"})
     with urllib.request.urlopen(request, timeout=30) as reply:   # an error status raises
         print(f"Sent {len(changed)} address(es): HTTP {reply.status}")
     return 0
