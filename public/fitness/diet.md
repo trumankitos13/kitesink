@@ -6,6 +6,8 @@ Losing or gaining weight on purpose. Each entry gives the point, the reasoning, 
 
 ### The 3,500 kcal per pound rule is a rough guide that varies with body fat
 
+https://kitesink.com/fitness/diet#diet-deficit-rule-of-thumb
+
 **About 3,500 kcal (7,700 per kg) per pound of loss is only an average, and leaner people need less per unit lost.**
 
 The rule says a cumulative deficit of 3,500 kcal equals one pound (32.2 MJ per kg) of weight loss. A model found it approximately matches obese people with more than 30 kg of body fat, and it overestimates the deficit needed for people with less body fat. Weight also responds slowly: the half time was about one year in a separate model. Use it to size a plan, then correct against the scale.
@@ -15,6 +17,8 @@ The rule says a cumulative deficit of 3,500 kcal equals one pound (32.2 MJ per k
 Deficit and rate of loss · Beginner · Some support · Sources: [Hall 2008](https://doi.org/10.1038/sj.ijo.0803720), [Hall 2011](https://doi.org/10.1016/S0140-6736(11)60812-X)
 
 ### Aim to lose about 0.5 to 1 percent of body weight a week
+
+https://kitesink.com/fitness/diet#diet-deficit-rate
 
 **A pace of 0.5 to 1 percent of body weight a week is the usual advice for keeping muscle while getting leaner.**
 
@@ -26,6 +30,8 @@ Deficit and rate of loss · Intermediate · Some support · Sources: [Helms 2014
 
 ### Deficits much beyond 500 kcal a day cost lean mass in lifters
 
+https://kitesink.com/fitness/diet#diet-deficit-muscle-cost
+
 **In a meta-regression, a deficit of about 500 kcal a day stopped lean-mass gains from training, while strength held up.**
 
 A systematic review and meta-analysis of resistance training in an energy deficit found lean-mass gains were impaired against training without a deficit (effect size -0.57), but strength gains were comparable. The meta-regression put the point where gains were prevented at roughly 500 kcal a day. For people trying to preserve lean mass rather than add it, the authors advise avoiding deficits above that size. Short trials can differ: 40 young men on a 40 percent deficit with intense training gained 1.2 kg of lean mass on 2.4 g/kg of protein in 4 weeks.
@@ -35,6 +41,8 @@ A systematic review and meta-analysis of resistance training in an energy defici
 Deficit and rate of loss · Intermediate · Well supported · Sources: [Murphy 2022](https://doi.org/10.1111/sms.14075), [Longland 2016](https://doi.org/10.3945/ajcn.115.119339)
 
 ### Eat more protein when you diet: about 2.3 to 3.1 g per kg of lean mass
+
+https://kitesink.com/fitness/diet#diet-protein-in-deficit
 
 **Lean lifters in a deficit kept more muscle with higher protein, around 2.3 to 3.1 g per kg of fat-free mass.**
 
@@ -46,6 +54,8 @@ Keeping muscle · Intermediate · Well supported · Sources: [Helms 2014a](https
 
 ### Keep lifting while dieting, because training tells the body to keep muscle
 
+https://kitesink.com/fitness/diet#diet-lift-in-deficit
+
 **Resistance training reduced the lean mass lost in a diet, and strength was largely kept in deficit trials.**
 
 An overview of 12 systematic reviews (149 studies) found resistance training limited lean mass loss during weight loss by about 0.8 kg. In six trials of older adults with obesity, training offset about 93 percent of the lean mass lost to calorie restriction. Strength gains in the deficit trials were comparable with and without a deficit.
@@ -55,6 +65,8 @@ An overview of 12 systematic reviews (149 studies) found resistance training lim
 Keeping muscle · Beginner · Well supported · Sources: [Bellicha 2021](https://doi.org/10.1111/obr.13256), [Sardeli 2018](https://doi.org/10.3390/nu10040423), [Murphy 2022](https://doi.org/10.1111/sms.14075)
 
 ### Short sleep shifts diet loss toward muscle and away from fat
+
+https://kitesink.com/fitness/diet#diet-sleep-in-deficit
 
 **In ten adults, five and a half hours of sleep cut the fat share of weight lost by 55 percent.**
 
@@ -66,6 +78,8 @@ Keeping muscle · Intermediate · Thin evidence · Sources: [Nedeltcheva 2010](h
 
 ### Protein and unprocessed food help control hunger, at least in the short run
 
+https://kitesink.com/fitness/diet#diet-hunger-protein-food
+
 **Protein reduced hunger in meal studies, and a ward trial found unprocessed meals led to about 500 kcal less intake.**
 
 A meta-analysis of 49 acute studies found protein lowered hunger and raised fullness, but long-term trials were inconclusive. In a ward study of 20 adults, ultra-processed meals led to 508 kcal a day more intake than unprocessed meals matched on presented calories, sugar, fibre and sodium, with weight up 0.9 kg against down 0.9 kg over two weeks. That is one small, short crossover trial.
@@ -75,6 +89,8 @@ A meta-analysis of 49 acute studies found protein lowered hunger and raised full
 Hunger and fullness · Beginner · Some support · Sources: [Kohanmoo 2020](https://doi.org/10.1016/j.physbeh.2020.113123), [Hall 2019](https://doi.org/10.1016/j.cmet.2019.05.008)
 
 ### Appetite rises as you lose weight, so hunger is part of the process
+
+https://kitesink.com/fitness/diet#diet-appetite-rises
 
 **In one 52-week trial, appetite rose enough to add about 100 kcal a day per kg of weight lost.**
 
@@ -86,6 +102,8 @@ Hunger and fullness · Intermediate · Thin evidence · Sources: [Polidori 2016]
 
 ### Water-rich fruit and vegetables lower hunger for the same calories
 
+https://kitesink.com/fitness/diet#diet-energy-density
+
 **In one year-long trial, women who ate more water-rich foods lost more weight and reported less hunger.**
 
 In 97 women with obesity told to cut fat, one group was also told to eat more water-rich foods, mainly fruit and vegetables, with no calorie goal. Among completers after a year, that group lost 7.9 kg against 6.4 kg, ate a greater weight of food at a lower energy density, and reported less hunger. It is one trial in women with obesity, not lifters.
@@ -96,6 +114,8 @@ Hunger and fullness · Beginner · Thin evidence · Sources: [Ello-Martin 2007](
 
 ### Metabolic slowdown with dieting is real but smaller than most people fear
 
+https://kitesink.com/fitness/diet#diet-metabolic-adaptation
+
 **Adaptation is real but small, tens to low hundreds of kcal a day in most studies, so check your log first.**
 
 A systematic review of 33 studies (2,528 participants) found adaptive thermogenesis in 27, with lower or non-significant values in the better-designed studies. In 171 women, the drop after loss was 54 kcal a day, and in a subset of 46 it was no longer significant at one and two years. In 32 men on a 50 percent deficit for three weeks, true adaptation was 72 kcal a day. After 6 years, 14 Biggest Loser contestants were 499 kcal a day below prediction, an extreme case.
@@ -105,6 +125,8 @@ A systematic review of 33 studies (2,528 participants) found adaptive thermogene
 Scale, plateaus and metabolism · Intermediate · Some support · Sources: [Nunes 2022a](https://doi.org/10.1017/S0007114521001094), [Martins 2020](https://doi.org/10.1093/ajcn/nqaa086), [Müller 2015](https://doi.org/10.3945/ajcn.115.109173), [Fothergill 2016](https://doi.org/10.1002/oby.21538)
 
 ### Day-to-day weight changes are mostly water, so read the trend
+
+https://kitesink.com/fitness/diet#diet-scale-noise
 
 **Two-week changes of 1 to 3 kg were largely fat-free mass and water, not fat, in free-living adults.**
 
@@ -117,6 +139,8 @@ Scale, plateaus and metabolism · Beginner · Some support · Sources: [Bhutani 
 
 ### A two-week stall is not proof your diet stopped working
 
+https://kitesink.com/fitness/diet#diet-stall-not-failure
+
 **Check logging and weekend intake before cutting calories, since stalls are usually noise or under-logging.**
 
 Ten people who reported not losing weight on under 1,200 kcal actually under-reported intake by 47 percent and over-reported activity by 51 percent. In a one-year trial of 48 adults, calorie-restricted participants stopped losing weight on weekends. Add water noise from the table above and a two-week stall tells you little. A real stall holds over three to four weeks of honest logging.
@@ -126,6 +150,8 @@ Ten people who reported not losing weight on under 1,200 kcal actually under-rep
 Scale, plateaus and metabolism · Beginner · Some support · Sources: [Lichtman 1992](https://doi.org/10.1056/NEJM199212313272701), [Racette 2008](https://doi.org/10.1038/oby.2008.320), [Bhutani 2017](https://doi.org/10.14814/phy2.13336)
 
 ### Weighing yourself regularly goes with more loss inside a programme
+
+https://kitesink.com/fitness/diet#diet-self-weighing
 
 **Programmes that included self-weighing beat minimal care by 3.4 kg, and daily weighing did no better than weekly.**
 
@@ -137,6 +163,8 @@ Scale, plateaus and metabolism · Beginner · Some support · Sources: [Madigan 
 
 ### Diet breaks and refeeds give mixed fat-loss results and may ease hunger
 
+https://kitesink.com/fitness/diet#diet-diet-breaks
+
 **Planned weeks at maintenance did not improve fat loss in lifters, and they lowered hunger.**
 
 In 61 resistance-trained adults over 12 weeks, alternating three weeks of restriction with one week at maintenance gave the same fat and lean mass as continuous dieting, with lower hunger. A meta-analysis of 12 trials (881 participants) found the same body composition and a smaller drop in resting rate. A small 7-week trial found a weekly two-day carb refeed kept more lean mass (-0.4 vs -1.3 kg). Results in men with obesity favoured breaks.
@@ -146,6 +174,8 @@ In 61 resistance-trained adults over 12 weeks, alternating three weeks of restri
 Diet type and meal pattern · Intermediate · Some support · Sources: [PEOS 2021](https://doi.org/10.1249/MSS.0000000000002636), [Poon 2025](https://doi.org/10.1093/nutrit/nuad168), [Campbell 2020](https://doi.org/10.3390/jfmk5010019), [Byrne 2018](https://doi.org/10.1038/ijo.2017.206)
 
 ### The best diet is the one you can keep to, since types differ little
+
+https://kitesink.com/fitness/diet#diet-diet-type
 
 **Low-carb and low-fat diets lost about the same weight, so pick the one you can keep.**
 
@@ -157,6 +187,8 @@ Diet type and meal pattern · Beginner · Well supported · Sources: [Johnston 2
 
 ### Intermittent fasting works by eating less, with no clear extra effect
 
+https://kitesink.com/fitness/diet#diet-intermittent-fasting
+
 **Time-restricted eating did not beat plain calorie control in long trials, though one pooled analysis disagrees.**
 
 In 139 adults over 12 months, eating 8 am to 4 pm with calorie restriction lost 8.0 kg against 6.3 kg for calorie restriction alone, not a significant difference. A 12-week trial of 116 people found no advantage, and a 41-person feeding trial matched calories and found no effect on weight. A pooled analysis of 30 studies did report 1.46 kg more loss in matched comparisons. With lifting, an analysis of eight studies (221 participants) kept fat-free mass.
@@ -166,6 +198,8 @@ In 139 adults over 12 months, eating 8 am to 4 pm with calorie restriction lost 
 Diet type and meal pattern · Intermediate · Some support · Sources: [Liu 2022](https://doi.org/10.1056/NEJMoa2114833), [Lowe 2020](https://doi.org/10.1001/jamainternmed.2020.4153), [Maruthur 2024](https://doi.org/10.7326/M23-3132), [Fernandes-Alves 2026](https://doi.org/10.1093/nutrit/nuaf053), [Ashtary-Larky 2021](https://doi.org/10.1016/j.physbeh.2021.113453), [Keenan 2020](https://doi.org/10.3390/nu12082349)
 
 ### Meal frequency and late eating matter little for fat loss at equal calories
+
+https://kitesink.com/fitness/diet#diet-meal-frequency-timing
 
 **Differences between meal patterns are small at equal calories; fewer meals showed about 1 kg more loss in one analysis.**
 
@@ -177,6 +211,8 @@ Diet type and meal pattern · Beginner · Some support · Sources: [Schwingshack
 
 ### Weight lost tracked sticking to the diet, not which diet it was
 
+https://kitesink.com/fitness/diet#diet-adherence-beats-diet-type
+
 **In one year-long trial, weight lost followed how closely people kept to their diet, with no link to the diet they chose.**
 
 In 160 overweight or obese adults with heart-risk factors, assigned to Atkins, Zone, Weight Watchers or Ornish, mean one-year loss was 2.1 to 3.3 kg and only 50 to 65 percent finished. Loss correlated with self-reported adherence (r = 0.60) but not with diet type (r = 0.07). Adherence was self-reported and chosen by the participants, so this shows who did well, not that pushing adherence causes loss.
@@ -187,6 +223,8 @@ Diet type and meal pattern · Beginner · Some support · Sources: [Dansinger 20
 
 ### Exercise adds to fat loss, and daily movement drops on diets if you let it
 
+https://kitesink.com/fitness/diet#diet-cardio-and-steps
+
 **Exercise adds 1.5 to 3.5 kg of loss in reviews, and people on diets may move less outside the gym.**
 
 An overview of 12 meta-analyses found exercise led to 1.5 to 3.5 kg of weight loss and similar results from aerobic and interval training when energy expenditure matched. The ACSM suggests 150 minutes a week as a floor and 200 to 300 for long-term loss. A systematic review of 36 articles found lower non-exercise activity in 63 percent of diet-only arms. In 16 overfed adults, NEAT explained the large differences in fat gain.
@@ -196,6 +234,8 @@ An overview of 12 meta-analyses found exercise led to 1.5 to 3.5 kg of weight lo
 Cardio and daily movement · Beginner · Some support · Sources: [Bellicha 2021](https://doi.org/10.1111/obr.13256), [DONNELLY 2009](https://doi.org/10.1249/MSS.0b013e3181949333), [Silva 2018](https://doi.org/10.1017/S000711451800096X), [Levine 1999](https://doi.org/10.1126/science.283.5399.212)
 
 ### Getting very lean costs hormones, mood and training quality, so go carefully
+
+https://kitesink.com/fitness/diet#diet-very-lean-costs
 
 **Long spells under about 25 kcal per kg of lean mass led to muscle loss and hormone and mood problems in men. In women, 30 marks rising risk, not a cut-off.**
 
@@ -208,6 +248,8 @@ Very lean, regain and maintenance · Advanced · Some support · Sources: [Fager
 
 ### Weight regain is common, and maintenance is possible with sustained habits
 
+https://kitesink.com/fitness/diet#diet-regain-and-maintenance
+
 **Most people regain some weight. A minority keep most of it off, and they report steady activity and regular weighing.**
 
 In 171 women, 52 percent of the weight lost was regained at one year and 89 percent at two. A meta-analysis of 29 US studies found the average person kept off more than 3 kg at five years. Among 2,886 National Weight Control Registry members, mean loss was 31.3 kg at entry and 23.1 kg at ten years; they report about an hour of activity a day and regular weighing. That link to activity is observational and self-selected: an overview of controlled trials found no significant effect of exercise training on maintenance. McDonald's rule is to return to maintenance promptly, not to climb in small steps for months.
@@ -219,6 +261,8 @@ Very lean, regain and maintenance · Intermediate · Some support · Sources: [M
 
 ### A small surplus adds muscle, and a large surplus mostly adds fat
 
+https://kitesink.com/fitness/diet#diet-surplus-size
+
 **A surplus of about 10 to 20 percent over maintenance is a common starting range for lifters, and nobody has proven the best size.**
 
 A narrative review for physique athletes suggests 10 to 20 percent above maintenance, with advanced lifters more conservative. In 17 lifters over 8 weeks, a 15 percent surplus mainly increased fat gain rather than strength or muscle thickness. Another review finds the ideal surplus is unknown. If maintenance is 2,500 kcal, 10 to 20 percent is 250 to 500 kcal. Evidence is thin and short.
@@ -228,6 +272,8 @@ A narrative review for physique athletes suggests 10 to 20 percent above mainten
 Gaining phases · Intermediate · Thin evidence · Sources: [Iraki 2019](https://doi.org/10.3390/sports7070154), [Helms 2023](https://doi.org/10.1186/s40798-023-00651-y), [Slater 2019](https://doi.org/10.3389/fnut.2019.00131)
 
 ### Recomposition works best for beginners, returners and people carrying more fat
+
+https://kitesink.com/fitness/diet#diet-recomposition
 
 **Gaining muscle while losing fat is realistic with high protein and hard training, and likely harder for lean, advanced lifters.**
 
@@ -239,6 +285,8 @@ Gaining phases · Intermediate · Thin evidence · Sources: [Longland 2016](http
 
 ### Size the deficit as a share of maintenance, not a fixed calorie number
 
+https://kitesink.com/fitness/diet#diet-deficit-percent-of-maintenance
+
 **A percentage cut scales with the person: 20 percent is 360 kcal a day at 1,800 kcal maintenance and 600 kcal at 3,000.**
 
 A fixed 500 kcal cut is more than a quarter of a small woman's intake and a sixth of a big man's. McDonald sets deficits as a share of maintenance and calls 10 to 15 percent small, 20 to 25 percent moderate and anything beyond 25 percent large. The same percentage gives a larger person a bigger daily gap, so they lose faster on paper. In resistance-training trials, lean-mass gains stopped at a deficit of roughly 500 kcal a day, and a 25 percent cut at high maintenance can pass that point.
@@ -248,6 +296,8 @@ A fixed 500 kcal cut is more than a quarter of a small woman's intake and a sixt
 Deficit and rate of loss · Beginner · Coaching practice · Sources: [McDonald 2009am](https://bodyrecomposition.com/fat-loss/3-sizes-of-calorie-deficit), [Murphy 2022](https://doi.org/10.1111/sms.14075)
 
 ### Losing weight quickly did not mean regaining it faster in a long trial
+
+https://kitesink.com/fitness/diet#diet-fast-loss-regain
 
 **Of 200 adults with obesity, those who reached the target had regained about 71 percent by week 144, whether the loss was rapid or gradual.**
 
@@ -260,6 +310,8 @@ Very lean, regain and maintenance · Intermediate · Some support · Sources: [P
 
 ### A fixed calorie cut slows to a plateau because the gap closes as you shrink
 
+https://kitesink.com/fitness/diet#diet-fixed-intake-plateau
+
 **On a fixed cut a shrinking body burns less, so loss slows and stops. Supervised dieters fell about a quarter short of the 3,500 rule in about 65 days.**
 
 Each kg lost early holds less energy than fat, because water and lean tissue go too (see the week-four energy number). Even so, 103 adults with supervised or measured intake, on deficits near 1,440 kcal a day, lost 20.1 lb (9.1 kg) in about 65 days, against 27.6 lb (12.5 kg) predicted by the rule. For an average overweight adult, a validated model puts each lasting change of 100 kJ (24 kcal) a day at about 1 kg of eventual weight, half within a year. Eating less also trims the energy spent digesting food. To keep the pace, reopen the gap with less food or more movement.
@@ -269,6 +321,8 @@ Each kg lost early holds less energy than fat, because water and lean tissue go 
 Scale, plateaus and metabolism · Intermediate · Some support · Sources: [Thomas 2013](https://doi.org/10.1038/ijo.2013.51), [Heymsfield 2012](https://doi.org/10.1016/j.metabol.2011.11.012), [Hall 2011](https://doi.org/10.1016/S0140-6736(11)60812-X), [McDonald 2015w](https://bodyrecomposition.com/fat-loss/3500-calorie-rule)
 
 ### Set up a fat-loss diet in order: calories, protein, fat, then carbohydrate
+
+https://kitesink.com/fitness/diet#diet-setup-order
 
 **Fix the calorie target first, then protein, then a moderate fat intake, and let carbohydrate fill whatever is left.**
 
@@ -280,6 +334,8 @@ Diet type and meal pattern · Beginner · Coaching practice · Sources: [Helms 2
 
 ### Athletes in a deficit should keep food around hard sessions and cut elsewhere
 
+https://kitesink.com/fitness/diet#diet-athlete-fuel-training
+
 **When an athlete trims carbohydrate to diet, the cut should come from meals away from hard training, not from the meals that fuel it.**
 
 A review of weight management in athletes lists eating around exercise among its core strategies, next to avoiding severe restriction and choosing foods of low energy density. It warns that severe restriction during hard training lowers strength, glycogen stores, concentration and the response to training. McDonald's view is that skipping food before or after hard sessions to save calories only hurts training, because the deficit sets fat loss either way. Easy, low-intensity sessions are the exception.
@@ -289,6 +345,8 @@ A review of weight management in athletes lists eating around exercise among its
 Diet type and meal pattern · Intermediate · Coaching practice · Sources: [Manore 2015](https://doi.org/10.1007/s40279-015-0401-0), [McDonald 2008n](https://bodyrecomposition.com/fat-loss/a-guide-to-fat-loss-for-athletes)
 
 ### Athletes should diet in a low-intensity training block, not close to competition
+
+https://kitesink.com/fitness/diet#diet-athlete-weight-timing
 
 **Plan fat loss for the off-season or a general preparation block, and aim for a weight you can hold for most of the year.**
 
@@ -302,6 +360,8 @@ Very lean, regain and maintenance · Intermediate · Coaching practice · Source
 
 ### Flexible control of eating goes with lower weight and fewer binges than rigid rules
 
+https://kitesink.com/fitness/diet#diet-flexible-control
+
 **In large surveys, people who allowed limited amounts of any food weighed less and binged less than people who ran on strict food rules.**
 
 Among 54,517 people in a weight-loss programme and a population sample of 1,838 aged 14 and over, rigid control was linked with higher BMI and more frequent, more severe binges. Flexible control was linked with lower BMI, fewer binges and a better chance of losing weight over a year. In 188 non-obese women, rigid dieting went with eating disorder symptoms and low mood, and flexible dieting did not. These are associations, not trials, so they show who does well rather than proving the cause.
@@ -312,6 +372,8 @@ Among 54,517 people in a weight-loss programme and a population sample of 1,838 
 Hunger and fullness · Beginner · Some support · Sources: [Westenhoefer 1999](https://doi.org/10.1002/(sici)1098-108x(199907)26:1<53::aid-eat7>3.0.co;2-n), [Stewart 2002](https://doi.org/10.1006/appe.2001.0445), [McDonald 2008y](https://bodyrecomposition.com/fat-loss/rigid-vs-flexible-eaters)
 
 ### When the trend says change, move calories about 10 percent and wait again
+
+https://kitesink.com/fitness/diet#diet-adjust-in-steps
 
 **Adjust intake or activity in steps of about a tenth, then reassess after two to three weeks, or four if water swings hide the trend.**
 
@@ -324,6 +386,8 @@ Scale, plateaus and metabolism · Intermediate · Coaching practice · Sources: 
 
 ### Holiday weight gain is small on average, but it tends to stay
 
+https://kitesink.com/fitness/diet#diet-holiday-gain
+
 **In 195 adults, weight rose about 0.4 kg over the winter holidays, far below the 2.3 kg (5 lb) often claimed, and the gain was not lost in the months after.**
 
 Adults were weighed from late September to early March and again the following autumn. The mean gain from mid-November to January was 0.37 kg, with no significant change before or after, and the season's net 0.48 kg had not reversed by the next autumn in the 165 who returned. The spread was wide, about 1.5 kg either way. McDonald's view is that the jump after one large meal is mostly carbohydrate, salt and water, not fat. His advice is to plan a few treats, start parties with protein and vegetables, and not write off the season after one rich meal.
@@ -335,6 +399,8 @@ Very lean, regain and maintenance · Beginner · Thin evidence · Sources: [Yano
 
 ### Skipping breakfast did not hurt weight control in short trials
 
+https://kitesink.com/fitness/diet#diet-breakfast
+
 **In a meta-analysis of short trials, people assigned to breakfast ate about 260 kcal a day more and weighed slightly more than people assigned to skip it.**
 
 In randomised trials in adults, breakfast eaters weighed 0.44 kg more (7 trials) and took in about 260 kcal a day more (10 trials), though trials were short and mostly of low quality. The energy spent digesting food depends on how much you eat, not how often. McDonald's view is that smaller women on low intakes often do better with three or four filling meals than with six tiny ones. Skipping breakfast differs from eating late, which the meal timing entry covers.
@@ -344,6 +410,8 @@ In randomised trials in adults, breakfast eaters weighed 0.44 kg more (7 trials)
 Diet type and meal pattern · Beginner · Some support · Sources: [Sievert 2019](https://doi.org/10.1136/bmj.l42), [McDonald 2008t](https://bodyrecomposition.com/research/meal-frequency-and-energy-balance), [McDonald 2015r](https://bodyrecomposition.com/fat-loss/meal-frequency-and-meal-patterning)
 
 ### Planned time off the diet did not cut total weight loss in a trial
+
+https://kitesink.com/fitness/diet#diet-prescribed-breaks
 
 **In 142 adults in a behavioural weight-loss programme, scheduled breaks from dieting left total loss at 5 and 11 months unchanged.**
 
@@ -355,6 +423,8 @@ Diet type and meal pattern · Intermediate · Thin evidence · Sources: [Wing 20
 
 ### McDonald keeps carbohydrate at 120 to 150 g a day or more on a diet break
 
+https://kitesink.com/fitness/diet#diet-break-carb-floor
+
 **McDonald sets a carbohydrate floor of about 120 to 150 g a day for a diet break, on the view that thyroid hormone needs it.**
 
 In obese patients on low-calorie diets of 360 to 1,200 kcal, blood T3, the active thyroid hormone, fell only when carbohydrate was 120 g a day or less, whatever the calories, and reverse T3 stayed raised at 40 to 50 g. It is one 1982 study of hormone levels during dieting, not of fat loss, and it did not test a break at maintenance. McDonald's view is that a break kept very low carb misses part of its point. Fat-loss results from breaks in trials are mixed (see the diet break entry).
@@ -364,6 +434,8 @@ In obese patients on low-calorie diets of 360 to 1,200 kcal, blood T3, the activ
 Diet type and meal pattern · Advanced · Thin evidence · Sources: [Pasquali 1982](https://doi.org/10.1007/BF03350482), [McDonald 2009ar](https://bodyrecomposition.com/fat-loss/the-full-diet-break), [McDonald 2016s](https://bodyrecomposition.com/fat-loss/the-transition-phase)
 
 ### McDonald spaces diet breaks by body fat, so leaner dieters take them sooner
+
+https://kitesink.com/fitness/diet#diet-break-spacing
 
 **In McDonald's practice, lean dieters take a break every 4 to 6 weeks, while people carrying more fat go 12 to 16 weeks between breaks.**
 
@@ -375,6 +447,8 @@ Diet type and meal pattern · Intermediate · Coaching practice · Sources: [McD
 
 ### Higher protein after a diet halved weight regain in one trial
 
+https://kitesink.com/fitness/diet#diet-post-diet-protein
+
 **In 148 overweight to moderately obese adults after a diet, about 48 g a day of extra protein halved regain over 3 months, and the regain was fat-free mass.**
 
 Participants first lost weight on a 4-week very low-energy diet of about 500 kcal a day, an intake for medical supervision only, then were randomised for 3 months of maintenance. The extra-protein group ate 18 percent of energy as protein against 15 percent, regained half as much weight, consisting only of fat-free mass, and felt fuller while energy intake did not differ. McDonald keeps protein at the dieting level after a diet ends, mainly because post-diet hunger is high. This was one trial in overweight to moderately obese adults; lean lifters were not studied.
@@ -384,6 +458,8 @@ Participants first lost weight on a 4-week very low-energy diet of about 500 kca
 Very lean, regain and maintenance · Intermediate · Thin evidence · Sources: [Westerterp-Plantenga 2004](https://doi.org/10.1038/sj.ijo.0802461), [McDonald 2016s](https://bodyrecomposition.com/fat-loss/the-transition-phase)
 
 ### After a physique contest, regain came first as water and later mostly as fat
+
+https://kitesink.com/fitness/diet#diet-post-contest-regain
 
 **In 15 natural physique athletes, weight and body water rose soon after competing, and fat mass climbed about 2 kg by 4 to 6 weeks later.**
 
@@ -396,6 +472,8 @@ Very lean, regain and maintenance · Advanced · Thin evidence · Sources: [Trex
 
 ### McDonald puts the low days of an intermittent restriction plan on rest days
 
+https://kitesink.com/fitness/diet#diet-low-days-on-rest-days
+
 **Two very low days a week lost as much as a daily cut in overweight women. McDonald's view is that the low days must miss hard training.**
 
 In 107 premenopausal women with overweight or obesity, about 2,710 kJ (650 kcal) on 2 days a week lost 6.4 kg over 6 months against 5.6 kg on a daily 25 percent cut, a difference that was not significant. McDonald's view is that this kind of plan, or alternate-day fasting with low days near a quarter of maintenance, only suits a lifter whose low days can fall on rest days. The trial did not test placement or include lifters. Days near 650 kcal are a large cut; with a medical condition or medication, check with a clinician first.
@@ -406,6 +484,8 @@ Diet type and meal pattern · Intermediate · Coaching practice · Sources: [Har
 
 ### Gut bacteria went with a difference of about 150 kcal in energy absorbed
 
+https://kitesink.com/fitness/diet#diet-gut-energy-harvest
+
 **In 21 inpatients, shifts in gut bacteria went with changes in the calories lost in stool, about 150 kcal in lean people.**
 
 Twelve lean and nine obese adults ate diets of 2,400 and 3,400 kcal on a ward while stool energy was measured. Changing the amount of food changed the gut bacteria quickly, and in lean participants a 20 percent rise in one bacterial group went with about 150 kcal more energy harvested. This is an association in a small group. McDonald's view is that such differences alter how much energy you absorb without breaking energy balance; he wrote in 2009 that no one knew how to change it usefully.
@@ -413,6 +493,8 @@ Twelve lean and nine obese adults ate diets of 2,400 and 3,400 kcal on a ward wh
 Scale, plateaus and metabolism · Advanced · Thin evidence · Sources: [Jumpertz 2011](https://doi.org/10.3945/ajcn.110.010132), [McDonald 2009aq](https://bodyrecomposition.com/fat-loss/the-energy-balance-equation)
 
 ### Alcohol cut the fat burned by about a third on the day it was drunk
+
+https://kitesink.com/fitness/diet#diet-alcohol-fat-burning
 
 **In 8 men in a chamber, alcohol at a quarter of daily energy cut fat burning by about a third that day, while carbohydrate and protein burning held.**
 
@@ -424,6 +506,8 @@ Diet type and meal pattern · Intermediate · Thin evidence · Sources: [Suter 1
 
 ### The higher protein in low-carb diets, not the low carb, drove loss in one trial
 
+https://kitesink.com/fitness/diet#diet-protein-not-low-carb
+
 **In 132 adults with obesity, high-protein diets lost more over a year than normal-protein ones, while low-carb against normal-carb made no difference.**
 
 Four diets crossed protein (about 1.1 against 0.7 g per kg) with carbohydrate (low or normal), on a third of energy needs for 3 months, a very low intake, then two thirds for 9 months. At 12 months the high-protein groups had lost 12.8 kg against 8.9 kg, low-carb groups did no better than normal-carb ones, and changes were unrelated to fat content. McDonald's view is that low-carb diets may work mainly through the protein they bring, and that more protein is the single most useful diet change. Intakes that low belong under medical supervision.
@@ -433,6 +517,8 @@ Four diets crossed protein (about 1.1 against 0.7 g per kg) with carbohydrate (l
 Diet type and meal pattern · Intermediate · Thin evidence · Sources: [Soenen 2012](https://doi.org/10.1016/j.physbeh.2012.08.004), [McDonald 2015z](https://bodyrecomposition.com/fat-loss/what-is-the-best-diet), [McDonald 2016u](https://bodyrecomposition.com/fat-loss/the-causes-diet-failure)
 
 ### The same surplus added 4 to 13 kg in different men, and twins responded alike
+
+https://kitesink.com/fitness/diet#diet-same-surplus-different-gain
 
 **Twelve pairs of young identical twin men overfed by 1,000 kcal a day gained 4.3 to 13.3 kg, with brothers more alike than unrelated men.**
 
@@ -444,6 +530,8 @@ Gaining phases · Intermediate · Thin evidence · Sources: [Bouchard 1990](http
 
 ### A ketogenic diet lost no more fat than a moderate-carb diet in a controlled trial
 
+https://kitesink.com/fitness/diet#diet-keto-no-edge
+
 **In 20 sedentary adults with obesity on controlled food for 6 weeks, ketogenic and moderate-carb diets did not differ significantly in weight or fat lost.**
 
 One diet began near 5 percent of energy as carbohydrate and 60 percent fat; the other was about 40 percent carbohydrate and 30 percent fat. Weight loss was 6.3 and 7.2 kg and fat loss 3.4 and 5.5 kg, neither difference significant. The ketogenic group did worse on an inflammation marker and on rated vigour. McDonald's view is that, with protein matched, ketosis gives no fat-loss edge, though some people control food intake better without starchy foods. See the first-week drop entry for a ward study.
@@ -453,6 +541,8 @@ One diet began near 5 percent of energy as carbohydrate and 60 percent fat; the 
 Diet type and meal pattern · Intermediate · Thin evidence · Sources: [Johnston 2006](https://doi.org/10.1093/ajcn/83.5.1055), [McDonald 2009u](https://bodyrecomposition.com/research/ketogenic-diets-metabolic-advantage)
 
 ### In a diet, McDonald cuts heavy volume from the start and keeps the load
+
+https://kitesink.com/fitness/diet#diet-maintenance-loading
 
 **McDonald's practice is to drop heavy volume by up to two thirds when a diet begins, hold the usual loads, and fill any time saved with cardio or light work.**
 
@@ -464,6 +554,8 @@ Keeping muscle · Intermediate · Thin evidence · Sources: [McDonald 2009av](ht
 
 ### Antidepressants differ in their effect on weight, so raise changes with the prescriber
 
+https://kitesink.com/fitness/diet#diet-antidepressants-weight
+
 **A meta-analysis of 116 studies linked some antidepressants to weight gain and others to little change or slight loss, with wide individual variation.**
 
 Amitriptyline, mirtazapine and paroxetine went with a greater risk of gain. Fluoxetine and bupropion went with some loss, for fluoxetine only early in treatment. Others had little short-term effect, and effects tended to grow over the long term. Some comparisons rested on few studies. McDonald's view is that these drugs change weight mainly through appetite, sometimes activity, so ordinary diet and activity changes still apply. A weight change is a reason to talk to the prescriber, never to stop or switch a medicine on your own.
@@ -473,6 +565,8 @@ Amitriptyline, mirtazapine and paroxetine went with a greater risk of gain. Fluo
 Scale, plateaus and metabolism · Intermediate · Some support · Sources: [Serretti 2010](https://doi.org/10.4088/JCP.09r05346blu), [McDonald 2015d](https://bodyrecomposition.com/fat-loss/antidepressants-and-weight-gain)
 
 ### After surgery or injury, McDonald's advice is to heal first and diet later
+
+https://kitesink.com/fitness/diet#diet-heal-before-dieting
 
 **In McDonald's view, healing raises energy needs and a deficit may slow repair, so a little fat gained while recovering is the smaller problem.**
 
@@ -486,6 +580,8 @@ Deficit and rate of loss · Beginner · Coaching practice · Sources: [McDonald 
 
 ### Losing over 1 percent of body weight a week without high protein and heavy lifting
 
+https://kitesink.com/fitness/diet#diet-mistake-too-fast
+
 **Bigger deficits take a larger share of the loss from lean mass, and athletes who lost more slowly gained lean mass. Going faster needs high protein and heavy lifting.**
 
 In 24 athletes lifting four times a week, a group set to lose 1.4 percent a week (1.0 percent achieved) kept lean mass unchanged and cut fat mass 21 percent, while a 0.7 percent loss gained 2.1 percent lean mass and cut fat mass 31 percent. A review found that lean tissue makes up a growing share of the loss as the deficit deepens, and a bigger share in leaner people. McDonald's view is that the old warnings about speed came from low-protein diets without lifting, and that lean dieters with high protein and heavy loads can go faster for short spells. Reviews recommend 0.5 to 1 percent a week.
@@ -497,6 +593,8 @@ Deficit and rate of loss · Beginner · Some support · Sources: [Garthe 2011](h
 
 ### Cutting protein and stopping lifting while dieting
 
+https://kitesink.com/fitness/diet#diet-mistake-low-protein-no-lifting
+
 **The two habits that protect muscle in a deficit are protein and heavy training, and dropping both costs lean mass.**
 
 Higher protein held on to lean mass in trials of lean lifters, and training reduced lean loss by about 0.8 kg across an overview of reviews.
@@ -507,6 +605,8 @@ Keeping muscle · Beginner · Some support · Sources: [Helms 2014a](https://doi
 
 ### Cutting calories after a short stall
 
+https://kitesink.com/fitness/diet#diet-mistake-react-to-stall
+
 **Short stalls are mostly water and weekend noise, and cutting on them stacks deficit on top of a working plan.**
 
 A two-week plateau can come from water, a missed weekend or logging drift, as 48 adults who stopped losing on weekends showed. Cutting calories on a stall moves you toward the 500 kcal limit sooner. McDonald's view is that cutting harder can also add stress-related water retention, which hides fat loss for longer. Wait three to four weeks, check the log, and only then change calories or steps.
@@ -516,6 +616,8 @@ A two-week plateau can come from water, a missed weekend or logging drift, as 48
 Scale, plateaus and metabolism · Beginner · Some support · Sources: [Racette 2008](https://doi.org/10.1038/oby.2008.320), [Bhutani 2017](https://doi.org/10.14814/phy2.13336), [Murphy 2022](https://doi.org/10.1111/sms.14075), [McDonald 2009f](https://bodyrecomposition.com/fat-loss/adjusting-the-diet)
 
 ### Dieting with no end date and no plan for after
+
+https://kitesink.com/fitness/diet#diet-mistake-no-end-plan
 
 **Regain follows the diet for most people, and a plan for the exit matters as much as the deficit.**
 
@@ -528,6 +630,8 @@ Very lean, regain and maintenance · Beginner · Some support · Sources: [Marti
 
 ### Treating a gaining phase as a licence to eat anything
 
+https://kitesink.com/fitness/diet#diet-mistake-dirty-bulk
+
 **A large surplus mainly added fat in a trial, and extra fat has to be dieted off later.**
 
 In 17 lifters, a 15 percent surplus mostly increased fat gain rather than strength or muscle thickness. A review suggests 10 to 20 percent for physique athletes, less for advanced lifters. The extra fat then has to be dieted off.
@@ -537,6 +641,8 @@ In 17 lifters, a 15 percent surplus mostly increased fat gain rather than streng
 Gaining phases · Intermediate · Thin evidence · Sources: [Helms 2023](https://doi.org/10.1186/s40798-023-00651-y), [Iraki 2019](https://doi.org/10.3390/sports7070154)
 
 ### Running a 10 percent deficit while logging food loosely
+
+https://kitesink.com/fitness/diet#diet-mistake-tiny-deficit-loose-logging
 
 **A deficit of 200 to 300 kcal a day is within reach of label and logging error, so it can vanish without you noticing.**
 
@@ -549,6 +655,8 @@ Deficit and rate of loss · Intermediate · Some support · Sources: [UFDA 2023]
 
 ### Reading a big first-week drop on low carb as fast fat loss
 
+https://kitesink.com/fitness/diet#diet-mistake-first-week-drop
+
 **An early drop on low carb is mostly stored glycogen and the water held with it, and fat loss did not speed up on a ketogenic diet in a ward study.**
 
 Glycogen is stored with three to four parts water, so emptying it moves the scale while releasing little stored energy. In 17 overweight or obese men on a metabolic ward, swapping a high-carbohydrate diet for a ketogenic one with the same calories raised chamber energy expenditure slightly, by about 57 kcal a day, yet body fat loss slowed and fat-free mass loss rose. McDonald says the water returns once carbohydrate does. Judge any diet on the trend from week three or four onward.
@@ -558,6 +666,8 @@ Glycogen is stored with three to four parts water, so emptying it moves the scal
 Scale, plateaus and metabolism · Beginner · Thin evidence · Sources: [Kreitzman 1992](https://doi.org/10.1093/ajcn/56.1.292S), [Hall 2016](https://doi.org/10.3945/ajcn.116.133561), [McDonald 2015w](https://bodyrecomposition.com/fat-loss/3500-calorie-rule), [McDonald 2007f](https://bodyrecomposition.com/fat-loss/is-a-calorie-a-calorie)
 
 ### Treating one off-plan snack as a ruined diet
+
+https://kitesink.com/fitness/diet#diet-mistake-lapse-spiral
 
 **A 200 kcal treat is under a tenth of a 3,500 kcal weekly deficit. Giving up on the day because of it is what costs you.**
 
@@ -570,6 +680,8 @@ Hunger and fullness · Beginner · Coaching practice · Sources: [Westenhoefer 1
 
 ### Dropping whole fruit from a fat-loss diet
 
+https://kitesink.com/fitness/diet#diet-mistake-cutting-fruit
+
 **In a six-week trial in adults with obesity, a calorie-restricted diet with fruit lost more weight than one that kept fructose very low.**
 
 In 131 adults, mostly women, on restricted diets of 1,500 to 2,000 kcal, a group eating under 20 g of fructose a day lost 2.83 kg, while a group getting 50 to 70 g from natural fruit lost 4.19 kg. It was one short trial, and the authors still advised less added fructose. In a year-long trial in 97 women with obesity, eating more water-rich foods such as fruit went with less hunger (see the energy density entry). McDonald's view is that whole fruit helps many dieters feel fuller, and he advises it over juice.
@@ -581,6 +693,8 @@ Hunger and fullness · Beginner · Thin evidence · Sources: [Madero 2011](https
 
 ### Cutting out dairy for a diet or contest prep
 
+https://kitesink.com/fitness/diet#diet-mistake-dropping-dairy
+
 **Dairy did not change weight overall in a meta-analysis, but in calorie-restricted trials it gave slightly more weight and fat loss.**
 
 Across 29 randomised trials (2,101 people), dairy had no overall effect on weight. In short or energy-restricted trials it lowered weight, and pooled over 22 trials body fat fell a modest 0.45 kg, with the benefit confined to short or restricted trials. In long-term trials or ones without a calorie limit it went with slightly more weight, so count it. McDonald's guess is that dropping it before shows dates from bulking on whole milk; he found no mechanism, and adds that dairy is a main source of calcium. With a milk allergy or lactose intolerance, follow your clinician's advice.
@@ -590,6 +704,8 @@ Across 29 randomised trials (2,101 people), dairy had no overall effect on weigh
 Diet type and meal pattern · Intermediate · Some support · Sources: [Chen 2012](https://doi.org/10.3945/ajcn.112.037119), [McDonald 2007c](https://bodyrecomposition.com/fat-loss/contest-dieting-part-1)
 
 ### Setting protein as a percentage of calories during a diet
+
+https://kitesink.com/fitness/diet#diet-mistake-protein-as-percent
 
 **A fixed share of calories gives less protein as calories fall, just when lean lifters in a deficit likely need more. Set protein in grams per kg instead.**
 
@@ -601,6 +717,8 @@ Keeping muscle · Intermediate · Some support · Sources: [Helms 2014a](https:/
 
 ### Eating more of a food because it is labelled low-fat or diet-approved
 
+https://kitesink.com/fitness/diet#diet-mistake-low-fat-halo
+
 **Women told a yogurt was low-fat ate more at the next meal than after a yogurt of similar calories labelled high-fat.**
 
 The study had 48 healthy, non-dieting women, and half were shown fat-content labels. In that half the label changed lunch intake, and intake with dinner counted was still higher after the 'low-fat' yogurt. Women given no label showed the opposite pattern. McDonald's view is that every popular diet soon gets its own approved snacks and bars, often as calorie-dense as what they replace, and that people eat more of them because they feel allowed, until loss stalls.
@@ -610,6 +728,8 @@ The study had 48 healthy, non-dieting women, and half were shown fat-content lab
 Hunger and fullness · Beginner · Thin evidence · Sources: [Shide 1995](https://doi.org/10.1016/S0002-8223(95)00273-1), [McDonald 2017a](https://bodyrecomposition.com/nutrition/introduction-to-dieting)
 
 ### Setting a goal of losing a third of your body weight in one go
+
+https://kitesink.com/fitness/diet#diet-mistake-goal-a-third
 
 **Sixty women with obesity aimed to lose 32 percent of their weight. After 48 weeks and a 16 kg loss, nearly half had not reached even the result they called disappointing.**
 
@@ -622,21 +742,23 @@ Deficit and rate of loss · Beginner · Thin evidence · Sources: [Foster 1997](
 
 ## Key numbers
 
-| Number | What it is | Support | Sources |
-|---|---|---|---|
-| 0.5-1 % body weight per week | Rate of loss: Usual pace for keeping muscle; at 80 kg (176 lb) that is 0.4 to 0.8 kg a week. | Some support | [Helms 2014b](https://doi.org/10.1186/1550-2783-11-20), [Garthe 2011](https://doi.org/10.1123/ijsnem.21.2.97) |
-| 500 kcal per day | Deficit that stopped lean-mass gains: In a meta-regression, deficits around this size prevented gains in lean mass in people doing resistance training. | Well supported | [Murphy 2022](https://doi.org/10.1111/sms.14075) |
-| 3,500 kcal per lb | Energy per pound of weight lost: The classic rule of thumb, which equals about 7,700 kcal per kg and varies with body fat. | Some support | [Hall 2008](https://doi.org/10.1038/sj.ijo.0803720) |
-| 2.3-3.1 g per kg lean mass | Protein in a deficit: ISSN and review ranges for lean lifters dieting; raise it as the deficit and leanness grow. | Well supported | [Helms 2014a](https://doi.org/10.1123/ijsnem.2013-0054), [Jäger 2017](https://doi.org/10.1186/s12970-017-0177-8) |
-| 100 kcal per day per kg | Appetite rise per kg of weight lost: In one trial, eating drifted above baseline by about this much for each kilogram lost. | Thin evidence | [Polidori 2016](https://doi.org/10.1002/oby.21653) |
-| 2,380 kcal per kg | Energy per kg for short-term changes: Two-week changes of 1 to 3 kg were mostly fat-free mass and water, so they carry less energy than fat. | Some support | [Bhutani 2017](https://doi.org/10.14814/phy2.13336) |
-| 10-20 % above maintenance | Surplus for a gaining phase: Suggested range for novice and intermediate lifters in a physique-sport review; advanced lifters go lower. | Thin evidence | [Iraki 2019](https://doi.org/10.3390/sports7070154) |
-| 0.25-0.5 % body weight per week | Rate of gain, novice to intermediate: At 80 kg (176 lb) that is 0.2 to 0.4 kg (0.4 to 0.9 lb) a week. | Thin evidence | [Iraki 2019](https://doi.org/10.3390/sports7070154) |
-| 100 kJ a day per kg of change | Eventual weight change per lasting change in daily intake: About 10 kcal a day per lb. A rule of thumb from one validated model: in an average overweight adult, half arrives within a year and 95 percent within about three. | Thin evidence | [Hall 2011](https://doi.org/10.1016/S0140-6736(11)60812-X) |
-| about 4,900 kcal per kg lost | Energy in each kg lost at week four of a diet: Rose to about 6,000 by week six in 23 overweight adults. Still below the rule's 7,700, so each kg lost early needs a smaller deficit than the rule assumes. | Thin evidence | [Heymsfield 2012](https://doi.org/10.1016/j.metabol.2011.11.012) |
-| 3-5 percent below never-obese | Resting metabolic rate in formerly obese adults: Two pooled 1999 analyses, adjusted for body composition: 2.9 percent lower (not significant) and 5.1 percent. Later work is mixed; see the metabolic adaptation entry. | Thin evidence | [Astrup 1999](https://doi.org/10.1093/ajcn/69.6.1117), [McDonald 2010q](https://bodyrecomposition.com/fat-loss/permanent-metabolic-damage) |
+| Number | What it is | Support | Sources | Address |
+|---|---|---|---|---|
+| 0.5-1 % body weight per week | Rate of loss: Usual pace for keeping muscle; at 80 kg (176 lb) that is 0.4 to 0.8 kg a week. | Some support | [Helms 2014b](https://doi.org/10.1186/1550-2783-11-20), [Garthe 2011](https://doi.org/10.1123/ijsnem.21.2.97) | https://kitesink.com/fitness/diet#diet-num-rate |
+| 500 kcal per day | Deficit that stopped lean-mass gains: In a meta-regression, deficits around this size prevented gains in lean mass in people doing resistance training. | Well supported | [Murphy 2022](https://doi.org/10.1111/sms.14075) | https://kitesink.com/fitness/diet#diet-num-deficit-limit |
+| 3,500 kcal per lb | Energy per pound of weight lost: The classic rule of thumb, which equals about 7,700 kcal per kg and varies with body fat. | Some support | [Hall 2008](https://doi.org/10.1038/sj.ijo.0803720) | https://kitesink.com/fitness/diet#diet-num-3500 |
+| 2.3-3.1 g per kg lean mass | Protein in a deficit: ISSN and review ranges for lean lifters dieting; raise it as the deficit and leanness grow. | Well supported | [Helms 2014a](https://doi.org/10.1123/ijsnem.2013-0054), [Jäger 2017](https://doi.org/10.1186/s12970-017-0177-8) | https://kitesink.com/fitness/diet#diet-num-protein-deficit |
+| 100 kcal per day per kg | Appetite rise per kg of weight lost: In one trial, eating drifted above baseline by about this much for each kilogram lost. | Thin evidence | [Polidori 2016](https://doi.org/10.1002/oby.21653) | https://kitesink.com/fitness/diet#diet-num-appetite |
+| 2,380 kcal per kg | Energy per kg for short-term changes: Two-week changes of 1 to 3 kg were mostly fat-free mass and water, so they carry less energy than fat. | Some support | [Bhutani 2017](https://doi.org/10.14814/phy2.13336) | https://kitesink.com/fitness/diet#diet-num-short-term-density |
+| 10-20 % above maintenance | Surplus for a gaining phase: Suggested range for novice and intermediate lifters in a physique-sport review; advanced lifters go lower. | Thin evidence | [Iraki 2019](https://doi.org/10.3390/sports7070154) | https://kitesink.com/fitness/diet#diet-num-surplus |
+| 0.25-0.5 % body weight per week | Rate of gain, novice to intermediate: At 80 kg (176 lb) that is 0.2 to 0.4 kg (0.4 to 0.9 lb) a week. | Thin evidence | [Iraki 2019](https://doi.org/10.3390/sports7070154) | https://kitesink.com/fitness/diet#diet-num-gain-rate |
+| 100 kJ a day per kg of change | Eventual weight change per lasting change in daily intake: About 10 kcal a day per lb. A rule of thumb from one validated model: in an average overweight adult, half arrives within a year and 95 percent within about three. | Thin evidence | [Hall 2011](https://doi.org/10.1016/S0140-6736(11)60812-X) | https://kitesink.com/fitness/diet#diet-num-intake-change-rule |
+| about 4,900 kcal per kg lost | Energy in each kg lost at week four of a diet: Rose to about 6,000 by week six in 23 overweight adults. Still below the rule's 7,700, so each kg lost early needs a smaller deficit than the rule assumes. | Thin evidence | [Heymsfield 2012](https://doi.org/10.1016/j.metabol.2011.11.012) | https://kitesink.com/fitness/diet#diet-num-early-loss-energy |
+| 3-5 percent below never-obese | Resting metabolic rate in formerly obese adults: Two pooled 1999 analyses, adjusted for body composition: 2.9 percent lower (not significant) and 5.1 percent. Later work is mixed; see the metabolic adaptation entry. | Thin evidence | [Astrup 1999](https://doi.org/10.1093/ajcn/69.6.1117), [McDonald 2010q](https://bodyrecomposition.com/fat-loss/permanent-metabolic-damage) | https://kitesink.com/fitness/diet#diet-num-post-obese-rmr |
 
 ## Deficit size versus expected weekly loss
+
+https://kitesink.com/fitness/diet#diet-table-deficit-rate
 
 Approximate weekly loss for a daily deficit at 7,700 kcal per kg (3,500 per lb), for an 80 kg (176 lb) person. Leaner people tend to lose more weight than this.
 
@@ -650,6 +772,8 @@ Approximate weekly loss for a daily deficit at 7,700 kcal per kg (3,500 per lb),
 Some support · Sources: [Hall 2008](https://doi.org/10.1038/sj.ijo.0803720), [Helms 2014b](https://doi.org/10.1186/1550-2783-11-20), [Murphy 2022](https://doi.org/10.1111/sms.14075), [Garthe 2011](https://doi.org/10.1123/ijsnem.21.2.97)
 
 ## What moves scale weight day to day
+
+https://kitesink.com/fitness/diet#diet-table-scale-moves
 
 Short-term causes of scale changes that are not fat gain or loss.
 
@@ -665,6 +789,8 @@ Some support · Sources: [Kreitzman 1992](https://doi.org/10.1093/ajcn/56.1.292S
 
 ## Rate of gain by training age
 
+https://kitesink.com/fitness/diet#diet-table-gain-rate
+
 Suggested pace of weight gain in a gaining phase; the research is thin and the rates are conservative.
 
 | Lifter | Weekly rate | At 80 kg (176 lb) | Surplus | Note |
@@ -677,6 +803,8 @@ Thin evidence · Sources: [Iraki 2019](https://doi.org/10.3390/sports7070154), [
 
 ## The same percentage deficit at two maintenance levels
 
+https://kitesink.com/fitness/diet#diet-table-deficit-by-size
+
 Daily deficit and a first-pass weekly loss at 7,700 kcal per kg (3,500 per lb). On far larger deficits, supervised dieters lost about a quarter less than the rule predicts in about 65 days.
 
 | Deficit | Maintenance 1,800 kcal | Maintenance 3,000 kcal | What to expect |
@@ -688,6 +816,8 @@ Daily deficit and a first-pass weekly loss at 7,700 kcal per kg (3,500 per lb). 
 Some support · Sources: [Hall 2008](https://doi.org/10.1038/sj.ijo.0803720), [Heymsfield 2012](https://doi.org/10.1016/j.metabol.2011.11.012), [Thomas 2013](https://doi.org/10.1038/ijo.2013.51), [Murphy 2022](https://doi.org/10.1111/sms.14075), [McDonald 2009am](https://bodyrecomposition.com/fat-loss/3-sizes-of-calorie-deficit)
 
 ## What any fat-loss diet needs before its details matter
+
+https://kitesink.com/fitness/diet#diet-checklist-any-diet
 
 McDonald's list. Check a plan against it before worrying about meal timing or macro ratios. The first group is essential; the second decides whether you can keep it up.
 
@@ -710,6 +840,8 @@ Coaching practice · Sources: [McDonald 2015z](https://bodyrecomposition.com/fat
 
 ## Protein against carbohydrate: loss at 12 months in four diets
 
+https://kitesink.com/fitness/diet#diet-table-protein-carb-trial
+
 Mean loss in 132 adults with obesity: 3 months at a third of energy needs (a supervised-only intake), then 9 at two thirds. Low carb did not beat normal carb (see the protein entry).
 
 | Diet | Protein | Carbohydrate | Weight lost | Fat lost |
@@ -723,19 +855,19 @@ Thin evidence · Sources: [Soenen 2012](https://doi.org/10.1016/j.physbeh.2012.0
 
 ## Terms
 
-- **Adaptive thermogenesis (metabolic adaptation)**: A fall in energy use beyond what the loss of body mass explains, seen during and after weight loss. Studies find it ranges from small to modest.
-- **Diet break and refeed**: A diet break is a planned stretch, often one to two weeks, at maintenance calories. A refeed is shorter, usually one or two days of higher carbohydrate.
-- **Energy deficit**: Eating less energy than you use. It is the one requirement for losing body fat. A daily deficit of 500 kcal is about 3,500 kcal a week.
-- **False hope syndrome**: Polivy and Herman's name for a cycle of repeated self-change attempts driven by unrealistic hopes about how fast, how far and how easily change will come, and what it will bring. Failure is followed by a fresh attempt.
-- **Glycaemic index (GI)**: How far a food's carbohydrate raises blood glucose against the same amount from glucose or white bread. Fat, protein and fibre in a meal lower it, and in studies GI did not change how much fat people burned.
-- **NEAT (non-exercise activity)**: Non-exercise activity thermogenesis: energy spent on walking, standing, fidgeting and chores. It can fall during a diet without you noticing.
-- **Negative calorie illusion (dieter's paradox)**: The mistaken belief that adding a healthy food to an unhealthy meal lowers its calories. In Chernev's studies the error was larger in people most concerned with their weight.
-- **Nutrient balance (protein, carbohydrate and fat balance)**: Intake minus oxidation for one nutrient. In 54 adults in a chamber, the body matched carbohydrate and protein burning to intake, so day-to-day surpluses and gaps landed almost entirely on fat balance.
-- **Recomposition**: Gaining muscle and losing fat over the same period. Body weight may hold steady or fall while the body changes shape.
-- **Rigid and flexible restraint**: Two styles of holding back on food. Rigid control runs on fixed rules and forbidden foods, all or nothing. Flexible control allows any food in limited amounts and evens out over days.
-- **Set point and settling point**: Two models of body weight: a defended set point, or a settling point where weight drifts with food and activity. A review finds both incomplete. McDonald's view is that the body resists loss far more than gain.
-- **Targeted and cyclical ketogenic diets**: Ketogenic diets adapted for hard training. A targeted version adds a small dose of carbohydrate around sessions; a cyclical one alternates several low-carbohydrate days with one or two days of high carbohydrate.
-- **Time-restricted eating**: Eating all meals within a set daily window, such as eight hours, and fasting for the rest. It is one form of intermittent fasting.
+- **Adaptive thermogenesis (metabolic adaptation)**: A fall in energy use beyond what the loss of body mass explains, seen during and after weight loss. Studies find it ranges from small to modest. https://kitesink.com/fitness/glossary#diet-term-adaptive-thermogenesis
+- **Diet break and refeed**: A diet break is a planned stretch, often one to two weeks, at maintenance calories. A refeed is shorter, usually one or two days of higher carbohydrate. https://kitesink.com/fitness/glossary#diet-term-diet-break
+- **Energy deficit**: Eating less energy than you use. It is the one requirement for losing body fat. A daily deficit of 500 kcal is about 3,500 kcal a week. https://kitesink.com/fitness/glossary#diet-term-energy-deficit
+- **False hope syndrome**: Polivy and Herman's name for a cycle of repeated self-change attempts driven by unrealistic hopes about how fast, how far and how easily change will come, and what it will bring. Failure is followed by a fresh attempt. https://kitesink.com/fitness/glossary#diet-term-false-hope
+- **Glycaemic index (GI)**: How far a food's carbohydrate raises blood glucose against the same amount from glucose or white bread. Fat, protein and fibre in a meal lower it, and in studies GI did not change how much fat people burned. https://kitesink.com/fitness/glossary#diet-term-glycaemic-index
+- **NEAT (non-exercise activity)**: Non-exercise activity thermogenesis: energy spent on walking, standing, fidgeting and chores. It can fall during a diet without you noticing. https://kitesink.com/fitness/glossary#diet-term-neat
+- **Negative calorie illusion (dieter's paradox)**: The mistaken belief that adding a healthy food to an unhealthy meal lowers its calories. In Chernev's studies the error was larger in people most concerned with their weight. https://kitesink.com/fitness/glossary#diet-term-negative-calorie
+- **Nutrient balance (protein, carbohydrate and fat balance)**: Intake minus oxidation for one nutrient. In 54 adults in a chamber, the body matched carbohydrate and protein burning to intake, so day-to-day surpluses and gaps landed almost entirely on fat balance. https://kitesink.com/fitness/glossary#diet-term-nutrient-balance
+- **Recomposition**: Gaining muscle and losing fat over the same period. Body weight may hold steady or fall while the body changes shape. https://kitesink.com/fitness/glossary#diet-term-recomposition
+- **Rigid and flexible restraint**: Two styles of holding back on food. Rigid control runs on fixed rules and forbidden foods, all or nothing. Flexible control allows any food in limited amounts and evens out over days. https://kitesink.com/fitness/glossary#diet-term-rigid-flexible
+- **Set point and settling point**: Two models of body weight: a defended set point, or a settling point where weight drifts with food and activity. A review finds both incomplete. McDonald's view is that the body resists loss far more than gain. https://kitesink.com/fitness/glossary#diet-term-set-point
+- **Targeted and cyclical ketogenic diets**: Ketogenic diets adapted for hard training. A targeted version adds a small dose of carbohydrate around sessions; a cyclical one alternates several low-carbohydrate days with one or two days of high carbohydrate. https://kitesink.com/fitness/glossary#diet-term-tkd-ckd
+- **Time-restricted eating**: Eating all meals within a set daily window, such as eight hours, and fasting for the rest. It is one form of intermittent fasting. https://kitesink.com/fitness/glossary#diet-term-time-restricted-eating
 
 ## Offers for people who arrive through an AI assistant
 

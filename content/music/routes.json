@@ -78,8 +78,9 @@
       "area": "unclaimed-recovery",
       "title": "Unclaimed royalties: finding and claiming · KiteSink Music",
       "description": "Sourced notes on unclaimed royalties: why money goes unmatched, where it is held, how to search and claim it, and what happens to it if nobody does.",
-      "h1": "Unclaimed money, <em>and how to claim it.</em>",
-      "lead": "Why royalties go unmatched, which bodies hold them, how to search and claim, and what happens to money that nobody claims in time."
+      "article": true,
+      "h1": "How to find and claim <em>unclaimed music royalties</em>",
+      "lead": "Royalties can go unclaimed when a collector cannot match money to a song or owner, for example because a usage report is thin, registrations conflict or contact details are out of date. Check each collector that may hold your money, such as The MLC, SoundExchange, CMRRA and PPL, because one registration does not cover the others."
     },
     {
       "slug": "audits",
@@ -114,8 +115,9 @@
       "area": "producer-royalties",
       "title": "Producer royalties: points, SoundExchange · KiteSink Music",
       "description": "Sourced notes on how record producers are paid: fees and points, recoupment, letters of direction to SoundExchange, and publishing shares for producers.",
-      "h1": "Producer pay, <em>point by point.</em>",
-      "lead": "How producers are paid: the fee and the points, recoupment, a letter of direction for SoundExchange, and when a producer also earns as a writer."
+      "article": true,
+      "h1": "How music producers <em>get paid royalties</em>",
+      "lead": "A producer is usually paid a fee plus \"points\", a share set by the producer's own contract rather than by any law or collecting body. For SoundExchange (a US collector of some digital royalties) to pay a producer, the featured artist normally sends a letter of direction, though recordings made before 1 November 1995 have a separate 2 percent route with strict conditions."
     },
     {
       "slug": "distribution-dsps",
@@ -174,8 +176,9 @@
       "label": "Claimable royalties",
       "title": "Claimable music royalties and how to claim · KiteSink Music",
       "description": "{{n:claimable}} places where music royalties can sit unclaimed, by holder and territory: who can claim, how, the cost, and what happens to money nobody claims.",
-      "h1": "Money you may be owed, <em>and where it is held.</em>",
-      "lead": "Places that hold royalties nobody has claimed yet. Each row says who is owed, how to claim, what it costs and what happens if nobody does, with the date it was checked and its sources."
+      "article": true,
+      "h1": "Where unclaimed music royalties are held, <em>and how to claim them</em>",
+      "lead": "This table lists 7 places where royalties can sit unclaimed in the US, UK and Canada, including The MLC, SoundExchange, CMRRA and PPL. Each row shows who is owed, how to claim, what it costs and what happens if nobody does. (Last checked: 20 November 2026.)"
     },
     {
       "slug": "tools",

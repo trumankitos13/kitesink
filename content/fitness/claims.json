@@ -766,13 +766,13 @@
       ],
       "verdict": "depends",
       "take": "A very heavy dose after training blunted muscle repair in one small study, and light drinking has not been tested.",
-      "body": "Eight active men trained, then drank alcohol at 1.5 g per kg (about 12 standard drinks) with protein or carbohydrate. Muscle protein synthesis was 24 percent lower with alcohol and protein, and 37 percent lower with alcohol and carbohydrate, than with protein alone. A meta-analysis of 22 studies (701 participants) found people did not eat less to offset alcohol: total energy intake rose by 1,072 kJ (about 256 kcal).",
+      "body": "Eight active men trained, then drank alcohol at 1.5 g per kg (about 12 standard drinks) with protein or carbohydrate. Muscle protein synthesis was 24 percent lower with alcohol and protein, and 37 percent lower with alcohol and carbohydrate, than with protein alone. A review of 22 studies (701 participants) found people did not eat less to offset alcohol. Pooling 12 of them, total energy intake rose by 1,072 kJ (about 256 kcal), in adults aged 18 to 37; the authors noted small-study effects for some pooled results.",
       "do": [
         "Keep heavy drinking away from the days you most want to recover.",
         "If you drink after a hard session, eat a protein-containing meal too.",
         "Log drinks like food, and count mixers."
       ],
-      "studied": "Parr: 8 active men, one session, 8 hours of measurement. Kwok: 22 studies with 701 participants.",
+      "studied": "Parr: 8 active men, one session, 8 hours of measurement. Kwok: 22 studies, 701 adults aged 18 to 37; energy totals pooled from 12.",
       "evidence": "mixed",
       "level": "intermediate",
       "confidence": "limited",
@@ -3886,7 +3886,7 @@
       "pmid": "30630543",
       "n_studies": 22,
       "n_participants": 701,
-      "support": "22 studies involving 701 participants; no compensation for alcoholic beverage energy; food energy intake rose 343 kJ and total energy 1072 kJ."
+      "support": "Systematic review of 22 studies, 701 participants: no compensation for alcoholic beverage energy. Meta-analyses of 12 of them: food energy intake rose 343 kJ and total energy 1072 kJ. Adults 18 to 37; heterogeneity or small-study effects for some outcomes."
     },
     "lim-2021": {
       "type": "meta-analysis",

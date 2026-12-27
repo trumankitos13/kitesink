@@ -305,10 +305,11 @@
 
   /* ---------- search over the field guide ----------
      index is /fitness/search.json, written by scripts/build_fitness.py:
-       { pages, kinds, areas, rows: [[id, page, kind, area, title, short answer, extra?], …] }
-     where page, kind and area are positions in the three lists, and extra is a number's
-     value or a claim's verdict. Every word of the query has to be in a row's title or short
-     answer. A word in the title counts for more than one in the answer, the start of a word
+       { pages, kinds, areas, rows: [[id, page, kind, area, title, short answer, extra, grade, words], …] }
+     where page, kind and area are positions in the three lists, extra is a number's value
+     or a claim's verdict, and words are the rest of the entry's text. Every word of the query
+     has to be in a row's title or short answer, or start one of its other words, which counts
+     least. A word in the title counts for more than one in the answer, the start of a word
      for more than the middle of one, and a title that is the query comes first.
      Returns { total, hits: [{ id, href, title, take, kind, area, extra }] }, best first. */
   function wordHit(text, w) {   // 2: w starts a word of text, 1: w is inside one, 0: not there
@@ -323,13 +324,13 @@
     var text = String(query == null ? "" : query).toLowerCase().replace(/\s+/g, " ").replace(/^ | $/g, "");
     var words = text ? text.split(" ") : [], rows = (index && index.rows) || [], scored = [];
     if (!words.length) return { total: 0, hits: [] };
-    if (!index.lower) index.lower = rows.map(function (r) { return [String(r[4]).toLowerCase(), String(r[5]).toLowerCase()]; });
+    if (!index.lower) index.lower = rows.map(function (r) { return [String(r[4]).toLowerCase(), String(r[5]).toLowerCase(), String(r[8] || "")]; });
     rows.forEach(function (r, n) {
       var title = index.lower[n][0], take = index.lower[n][1], score = 0;
       for (var i = 0; i < words.length; i++) {
         var t = wordHit(title, words[i]), a = t ? 0 : wordHit(take, words[i]);
-        if (!t && !a) return;
-        score += t === 2 ? 8 : t === 1 ? 4 : a === 2 ? 2 : 1;
+        if (!t && !a && wordHit(index.lower[n][2], words[i]) !== 2) return;
+        score += t === 2 ? 8 : t === 1 ? 4 : a === 2 ? 2 : a === 1 ? 1 : 0.5;
       }
       if (title === text) score += 20; else if (title.indexOf(text) === 0) score += 10; else if (title.indexOf(text) > 0) score += 3;
       scored.push([score, n]);
