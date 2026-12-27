@@ -6,6 +6,8 @@ Training for a long working life. Each entry gives the point, the reasoning, wha
 
 ### WHO asks adults for 150 to 300 minutes of moderate activity a week
 
+https://kitesink.com/fitness/health#hlth-who-weekly-targets
+
 **Aim for 150 to 300 minutes of moderate or 75 to 150 minutes of vigorous aerobic activity a week, plus strength work on 2 or more days.**
 
 The 2020 WHO guidelines give these ranges for all adults, with an equivalent mix of moderate and vigorous activity allowed. They also advise muscle-strengthening on 2 or more days a week. The US 2018 and UK 2019 guidelines set the same weekly minimums. Moderate means you can talk but not sing. Vigorous means you can say only a few words before a breath.
@@ -17,6 +19,8 @@ Activity guidelines · Beginner · Rulebook · Sources: [Bull 2020](https://doi.
 
 ### Mortality benefit levelled off at about two to five times the minimum
 
+https://kitesink.com/fitness/health#hlth-more-than-minimum
+
 **In large cohorts, the lowest death rates sat near 2 to 5 times the guideline minimum, with no clear harm at higher amounts.**
 
 Arem 2015 pooled 661,137 adults and found a 31% lower mortality risk at 1 to 2 times the minimum and 37% at 2 to 3 times, with the best result near 3 to 5 times and no excess risk at 10 or more times. Lee 2022 followed 116,221 US health professionals and found the near-maximum association at about 150 to 300 minutes a week of vigorous or 300 to 600 of moderate activity. Both studies are observational and rely on self-reported activity.
@@ -26,6 +30,8 @@ Arem 2015 pooled 661,137 adults and found a 31% lower mortality risk at 1 to 2 t
 Activity guidelines · Intermediate · Some support · Sources: [Arem 2015](https://doi.org/10.1001/jamainternmed.2015.0533), [Lee 2022](https://doi.org/10.1161/circulationaha.121.058162)
 
 ### Death risk in cohorts fell with daily steps and flattened around 5,000 to 8,000
+
+https://kitesink.com/fitness/health#hlth-steps-and-mortality
 
 **Cohort data show the steepest gains in the first thousands of steps, with 7,000 steps linked to about half the risk of 2,000.**
 
@@ -37,6 +43,8 @@ Activity guidelines · Beginner · Some support · Sources: [Paluch 2022](https:
 
 ### About an hour of daily moderate activity matched the extra risk from long sitting
 
+https://kitesink.com/fitness/health#hlth-sitting-and-activity
+
 **People who sat over 8 hours but did about 60 to 75 minutes of moderate activity a day showed no raised mortality risk.**
 
 This pooled analysis covered 16 studies, and the sitting analysis used 13 of them with 1,005,791 people. Those sitting more than 8 hours a day with the highest activity level had a hazard ratio of 1.04 (95% CI 0.99 to 1.10) against the most active, least sedentary group. High TV time stayed linked to higher risk, though less so in the most active. Self-reported sitting is imprecise.
@@ -46,6 +54,8 @@ This pooled analysis covered 16 studies, and the sitting analysis used 13 of the
 Activity guidelines · Intermediate · Some support · Sources: [Ekelund 2016](https://doi.org/10.1016/s0140-6736(16)30370-1)
 
 ### The talk test finds moderate effort without a lab
+
+https://kitesink.com/fitness/health#hlth-talk-test
 
 **If you can talk but not sing, you are in the moderate range, and if you can only say a few words, you are at vigorous effort.**
 
@@ -58,6 +68,8 @@ Aerobic base and zone 2 · Beginner · Some support · Sources: [Reed 2014](http
 
 ### Zone 2 means effort just below the first lactate or ventilatory threshold
 
+https://kitesink.com/fitness/health#hlth-zone2-definition
+
 **Experts define zone 2 as easy aerobic work just under the first threshold, where breathing rises but speech stays comfortable.**
 
 A 14-person panel of sport scientists and coaches agreed that zone 2 is best placed immediately below the first lactate or ventilatory threshold. The thresholds differ from person to person and shift with training. The panel said the adaptations are likely not unique to zone 2 and can occur a little above or below. This is expert opinion, not trial evidence.
@@ -67,6 +79,8 @@ A 14-person panel of sport scientists and coaches agreed that zone 2 is best pla
 Aerobic base and zone 2 · Intermediate · Thin evidence · Sources: [Sitko 2025](https://doi.org/10.1123/ijspp.2024-0303), [MacIntosh 2021](https://doi.org/10.3389/fphys.2021.682233)
 
 ### Evidence does not show zone 2 is the best intensity for health
+
+https://kitesink.com/fitness/health#hlth-zone2-evidence
 
 **A 2025 review found no proof that zone 2 is optimal and argued harder work matters for health, especially at low weekly volumes.**
 
@@ -78,6 +92,8 @@ Aerobic base and zone 2 · Intermediate · Thin evidence · Sources: [Storoschuk
 
 ### Interval training raised VO2 max slightly more than steady training in short trials
 
+https://kitesink.com/fitness/health#hlth-intervals-vo2
+
 **Pooled trials show interval training lifts VO2 max a little more than continuous training, by roughly 1 to 3 mL/kg/min.**
 
 In healthy young to middle-aged adults, the gain was a possibly small 1.2 mL/kg/min more than endurance training (Milanovic 2015). In 273 patients with cardiometabolic disease across 10 studies, interval training beat moderate continuous training by 3.03 mL/kg/min, or 9.1% (Weston 2014). Both reviews pool short trials.
@@ -87,6 +103,8 @@ In healthy young to middle-aged adults, the gain was a possibly small 1.2 mL/kg/
 Aerobic base and zone 2 · Intermediate · Some support · Sources: [Milanović 2015](https://doi.org/10.1007/s40279-015-0365-0), [Weston 2013](https://doi.org/10.1136/bjsports-2013-092576)
 
 ### Higher aerobic fitness goes with lower mortality, with no upper limit seen
+
+https://kitesink.com/fitness/health#hlth-fitness-mortality
 
 **Across large cohorts, each 1 MET higher fitness was linked to 11% to 17% lower all-cause mortality, and the top fitness group did best.**
 
@@ -98,6 +116,8 @@ VO2 max and fitness · Intermediate · Some support · Sources: [Lang 2024](http
 
 ### Weaker grip strength tracks with higher risk of death in large cohorts
 
+https://kitesink.com/fitness/health#hlth-grip-mortality
+
 **Each 5 kg (11 lb) lower grip strength went with about 16% to 20% higher all-cause mortality risk, a marker and not a proven cause.**
 
 In 139,691 adults in the PURE study, the hazard ratio per 5 kg lower grip was 1.16 for all-cause death. In half a million UK Biobank participants it was 1.20 in women and 1.16 in men. A meta-analysis of 38 studies found higher grip linked to lower mortality (HR 0.69). The authors say trials are still needed to show that raising strength lowers risk.
@@ -108,6 +128,8 @@ Strength and muscle · Intermediate · Some support · Sources: [Leong 2015](htt
 
 ### About 30 to 60 minutes a week of strength training was linked to the lowest mortality
 
+https://kitesink.com/fitness/health#hlth-strength-dose
+
 **Pooled cohorts link any strength training to 10% to 17% lower mortality, with the best result near 30 to 60 minutes a week.**
 
 Momma 2022 pooled 16 studies and found a J-shaped link, with the lowest risk at about 30 to 60 minutes a week. Shailendra 2022 pooled 10 studies and found 15% lower all-cause mortality for any resistance training, with a maximum reduction of 27% at about 60 minutes a week and smaller benefit at higher volumes. These are observational and training was self-reported.
@@ -117,6 +139,8 @@ Momma 2022 pooled 16 studies and found a J-shaped link, with the lowest risk at 
 Strength and muscle · Intermediate · Some support · Sources: [Momma 2022](https://doi.org/10.1136/bjsports-2021-105061), [Shailendra 2022](https://doi.org/10.1016/j.amepre.2022.03.020)
 
 ### Resistance training builds strength, muscle and function in older adults
+
+https://kitesink.com/fitness/health#hlth-strength-older-adults
 
 **Progressive resistance training reliably improves strength and daily function in people aged 60 and over, and harder training works better.**
 
@@ -129,6 +153,8 @@ Strength and muscle · Beginner · Well supported · Sources: [Liu Cj 2009](http
 
 ### Strength falls two to five times faster than muscle size in later life
 
+https://kitesink.com/fitness/health#hlth-muscle-loss-age
+
 **At about age 75, strength drops about 2.5% to 4% a year while muscle mass drops under 1% a year.**
 
 A review of longitudinal studies found muscle mass loss of 0.64% to 0.70% a year in women and 0.80% to 0.98% in men at age 75, with strength loss of 3% to 4% a year in men and 2.5% to 3% in women. Loss of strength carried a more consistent risk for disability and death than loss of muscle. The European consensus for sarcopenia now puts low strength first.
@@ -139,6 +165,8 @@ Strength and muscle · Intermediate · Some support · Sources: [Mitchell 2012](
 
 ### Raising activity in midlife was linked to similar mortality benefit to lifelong activity
 
+https://kitesink.com/fitness/health#hlth-start-late
+
 **Adults who stepped up activity between ages 40 and 61 had a mortality risk similar to those who were always active.**
 
 In a US cohort, those who kept high leisure activity through adulthood had a hazard ratio of 0.64 for all-cause death compared with the consistently inactive. Those who were less active until they raised it at ages 40 to 61 had 0.65. This is observational. Trials in older adults show strength and function improve with resistance training.
@@ -148,6 +176,8 @@ In a US cohort, those who kept high leisure activity through adulthood had a haz
 Strength and muscle · Beginner · Some support · Sources: [Saint-Maurice 2019](https://doi.org/10.1001/jamanetworkopen.2019.0355), [Liu Cj 2009](https://doi.org/10.1002/14651858.cd002759.pub2)
 
 ### Exercise that challenges balance cuts falls by about a quarter in older adults at home
+
+https://kitesink.com/fitness/health#hlth-balance-falls
 
 **Falls fall about 23% with exercise in community-dwelling older adults, and balance-challenging programs of over 3 hours a week did best.**
 
@@ -160,6 +190,8 @@ Bones and balance · Beginner · Well supported · Sources: [Sherrington 2019](h
 
 ### LIFTMOR: supervised heavy lifting and impact work raised spine bone density
 
+https://kitesink.com/fitness/health#hlth-liftmor-trial
+
 **In 101 postmenopausal women with low bone mass, eight months of supervised heavy lifting and impact work improved spine bone density.**
 
 LIFTMOR gave 49 women twice-weekly 30-minute supervised sessions of 5 sets of 5 repetitions at over 85% of one-rep max, with impact loading, while 52 did a home low-intensity program. Lumbar spine density changed by +2.9% versus -1.2% and femoral neck by +0.3% versus -1.9%. One minor adverse event occurred. Women were screened and supervised, so this does not suit unsupervised heavy training. The UK consensus advises resistance and impact exercise for bone and avoiding deep spinal flexion. After a vertebral fracture, impact should usually stay near brisk walking.
@@ -169,6 +201,8 @@ LIFTMOR gave 49 women twice-weekly 30-minute supervised sessions of 5 sets of 5 
 Bones and balance · Advanced · Thin evidence · Sources: [Watson 2017](https://doi.org/10.1002/jbmr.3284), [Brooke-Wavell 2022](https://doi.org/10.1136/bjsports-2021-104634)
 
 ### Adults are advised to sleep 7 or more hours a night
+
+https://kitesink.com/fitness/health#hlth-sleep-7-hours
 
 **The AASM and SRS consensus is 7 or more hours a night for adults, and the National Sleep Foundation gives 7 to 9 for most adults.**
 
@@ -180,6 +214,8 @@ Sleep and protein · Beginner · Rulebook · Sources: [Watson 2015](https://doi.
 
 ### Regular exercise gave small to moderate gains in sleep quality
 
+https://kitesink.com/fitness/health#hlth-exercise-sleep
+
 **Across 66 studies, regular exercise improved total sleep time and efficiency a little and sleep quality moderately.**
 
 A 2015 meta-analysis found acute exercise had small benefits for sleep onset and efficiency, and regular exercise had small benefits for total sleep time and efficiency, small to medium for time to fall asleep and moderate for sleep quality. Intensity did not clearly change the effects. Time of day, type and adherence did matter in places.
@@ -189,6 +225,8 @@ A 2015 meta-analysis found acute exercise had small benefits for sleep onset and
 Sleep and protein · Beginner · Some support · Sources: [Kredlow 2015](https://doi.org/10.1007/s10865-015-9617-6)
 
 ### Older adults are advised at least 1.0 to 1.2 g of protein per kg a day
+
+https://kitesink.com/fitness/health#hlth-protein-older-adults
 
 **Expert groups advise at least 1.0 to 1.2 g per kg (0.45 to 0.54 g per lb) a day over age 65, and more with exercise or illness.**
 
@@ -200,6 +238,8 @@ Sleep and protein · Intermediate · Well supported · Sources: [Bauer 2013](htt
 
 ### Creatine plus resistance training added lean mass and some strength in older adults
 
+https://kitesink.com/fitness/health#hlth-creatine-older
+
 **Across 22 trials in adults averaging 57 to 70 years, creatine added 1.37 kg (3.0 lb) of lean mass and small strength gains.**
 
 The meta-analysis (721 people, 7 to 52 weeks of training 2 to 3 days a week) found greater lean tissue gain (1.37 kg), chest press (SMD 0.35) and leg press strength (SMD 0.24) with creatine than placebo. The ISSN position states supplementation was safe and well tolerated in healthy people, up to 30 g a day for 5 years. People with kidney or other conditions should ask a clinician first.
@@ -209,6 +249,8 @@ The meta-analysis (721 people, 7 to 52 weeks of training 2 to 3 days a week) fou
 Supplements · Intermediate · Some support · Sources: [Chilibeck 2017](https://doi.org/10.2147/oajsm.s123529), [Kreider 2017](https://doi.org/10.1186/s12970-017-0173-z)
 
 ### Vitamin D pills did not prevent fractures, falls or major disease in trials
+
+https://kitesink.com/fitness/health#hlth-vitamin-d
 
 **Large trials and meta-analyses of vitamin D supplements found no effect on fractures, falls or major disease in general adult groups.**
 
@@ -220,6 +262,8 @@ Supplements · Intermediate · Well supported · Sources: [Bolland 2018](https:/
 
 ### Omega-3 had little effect on death or heart events but lowered triglycerides
 
+https://kitesink.com/fitness/health#hlth-omega-3
+
 **A Cochrane review of 86 trials found little or no effect on mortality or cardiovascular events, with about a 15% drop in triglycerides.**
 
 Across 86 trials (162,796 people), long-chain omega-3 had little or no effect on all-cause mortality (RR 0.97) or cardiovascular events (RR 0.96). It slightly reduced coronary heart disease events and triglycerides by about 15%. The VITAL trial of 1 g a day found no fewer major cardiovascular events or cancers. Trials were in adults at varying cardiovascular risk.
@@ -227,6 +271,8 @@ Across 86 trials (162,796 people), long-chain omega-3 had little or no effect on
 Supplements · Intermediate · Some support · Sources: [Abdelhamid 2020](https://doi.org/10.1002/14651858.cd003177.pub5), [Manson 2019a](https://doi.org/10.1056/nejmoa1811403)
 
 ### Fasting glucose and HbA1c have published ranges for prediabetes and diabetes
+
+https://kitesink.com/fitness/health#hlth-glucose-hba1c
 
 **The American Diabetes Association lists prediabetes at fasting glucose 100 to 125 mg/dL or HbA1c 5.7% to 6.4%.**
 
@@ -238,15 +284,19 @@ Health markers · Beginner · Rulebook · Sources: [ADAPPCD 2025](https://doi.or
 
 ### Waist-to-height ratio of 0.5 or more marks increased health risk in NICE guidance
 
+https://kitesink.com/fitness/health#hlth-waist-to-height
+
 **NICE says a waist-to-height ratio of 0.5 to 0.59 means increased health risk and 0.6 or more means further increased risk.**
 
 Divide waist by height in the same units, for example 85 cm (33.5 in) by 170 cm (67 in) is 0.5. A meta-analysis of 31 papers found the ratio discriminated cardiometabolic risk factors better than BMI or waist circumference alone. It is a screening measure, so discuss any result with a clinician.
 
 - Measure your waist at the same point each time and compare with your height.
 
-Health markers · Beginner · Rulebook · Sources: [NIHCE 2025](https://www.nice.org.uk/guidance/ng246), [Ashwell 2011](https://doi.org/10.1111/j.1467-789x.2011.00952.x)
+Health markers · Beginner · Rulebook · Sources: [NIHCE 2025](https://www.nice.org.uk/guidance/ng246), [Ashwell 2012](https://doi.org/10.1111/j.1467-789x.2011.00952.x)
 
 ### A higher resting heart rate was linked to higher mortality risk in a meta-analysis
+
+https://kitesink.com/fitness/health#hlth-resting-hr
 
 **Each 10 beats a minute higher resting rate went with 9% higher all-cause mortality risk, and readings over 80 with 45% higher.**
 
@@ -258,6 +308,8 @@ Health markers · Beginner · Some support · Sources: [Zhang 2015](https://doi.
 
 ### ApoB counts the particles that carry cholesterol and can disagree with LDL cholesterol
 
+https://kitesink.com/fitness/health#hlth-apob
+
 **A National Lipid Association consensus says that when apoB and LDL-C disagree, risk tends to follow apoB.**
 
 LDL-C measures cholesterol mass, while apoB reflects the number of atherogenic particles. The NLA consensus says apoB is a useful addition to a standard lipid panel and risk tends to track apoB when the two disagree. It lists 160 mg/dL LDL-C and 130 mg/dL apoB as about the 90th percentile of untreated adults, both risk-enhancing. Results are for discussion with a clinician.
@@ -265,6 +317,8 @@ LDL-C measures cholesterol mass, while apoB reflects the number of atherogenic p
 Health markers · Advanced · Some support · Sources: [Soffer 2024](https://doi.org/10.1016/j.jacl.2024.08.013), [Sniderman 2019](https://doi.org/10.1001/jamacardio.2019.3780)
 
 ### Food-frequency questionnaires blur diet and disease links
+
+https://kitesink.com/fitness/health#hlth-ffq-attenuation
 
 **Checked against biomarkers in 484 volunteers, questionnaire error was big enough that a true doubling of risk from total energy or protein intake would look like 1.1 or less.**
 
@@ -276,6 +330,8 @@ Reading health studies · Intermediate · Thin evidence · Sources: [Kipnis 2003
 
 ### A relative risk sounds bigger than the absolute difference behind it
 
+https://kitesink.com/fitness/health#hlth-relative-vs-absolute
+
 **Relative risk is a ratio between groups; absolute risk is the gap in cases. In a Cochrane review of 35 studies, professionals and consumers saw relative cuts as larger and more persuasive.**
 
 The 2019 egg cohort that prompted McDonald's article pooled six US cohorts (29,615 adults, median 17.5 years, diet self-reported). Each extra 300 mg of dietary cholesterol a day went with a hazard ratio of 1.17 for cardiovascular disease, an absolute risk difference of 3.24% over follow-up. Each extra half egg a day gave 1.06 and 1.11%, and the egg link lost significance once cholesterol intake was adjusted for. McDonald objects that, in his reading, diet was recorded once at the start and assumed to hold for decades. See the hazard ratio entry for reading the ratio itself.
@@ -286,6 +342,8 @@ Reading health studies · Intermediate · Some support · Sources: [Akl 2011](ht
 
 ### Beta-carotene looked protective in observational data and raised lung cancer in a trial
 
+https://kitesink.com/fitness/health#hlth-beta-carotene-reversal
+
 **Diets rich in carotenoids and high blood beta-carotene went with less lung cancer, yet a daily beta-carotene pill raised lung cancer by 18% in male smokers.**
 
 The ATBC trial in Finland randomised 29,133 male smokers aged 50 to 69 and followed them for five to eight years. On 20 mg of beta-carotene a day, lung cancer incidence rose 18% and total deaths 8%, mainly from lung cancer and ischaemic heart disease; other cancers changed little. The earlier links came from foods and blood levels, while the trial tested an isolated pill (see the cohorts and trials entry). A Cochrane review also found beta-carotene pills raised mortality in better trials (see the antioxidant pills entry). These are trial findings; supplement decisions belong with a clinician.
@@ -294,6 +352,8 @@ Reading health studies · Intermediate · Some support · Sources: [ATBCCPSG 199
 
 ### Hormone therapy looked heart-protective in observational data; a WHI trial found more
 
+https://kitesink.com/fitness/health#hlth-hormone-therapy-reversal
+
 **A 1991 overview of observational studies put estrogen users at a relative risk of 0.56 for heart disease. The WHI trial of estrogen plus progestin found more coronary events.**
 
 The estrogen overview judged confounding an unlikely explanation. WHI gave 16,608 healthy postmenopausal US women aged 50 to 79 with a uterus one estrogen-plus-progestin tablet or placebo for a mean 5.2 years. Per 10,000 woman-years: 7 more coronary events, 8 more strokes, 8 more lung clots, 8 more breast cancers, 6 fewer colorectal cancers, 5 fewer hip fractures; deaths did not change. With WHI's estrogen-only trial, a 2007 analysis saw a non-significant trend to lower coronary risk when started nearer menopause; stroke rose regardless. These are trial findings, not advice; decisions belong with a clinician.
@@ -301,6 +361,8 @@ The estrogen overview judged confounding an unlikely explanation. WHI gave 16,60
 Reading health studies · Advanced · Some support · Sources: [Stampfer 1991](https://doi.org/10.1016/0091-7435(91)90006-p), [WGWHII 2002](https://doi.org/10.1001/jama.288.3.321), [Rossouw 2007](https://doi.org/10.1001/jama.297.13.1465)
 
 ### In nutrition, cohort and trial results agreed on average but not always
+
+https://kitesink.com/fitness/health#hlth-cohorts-vs-trials
 
 **Across 97 matched diet and disease questions, cohort and trial estimates differed little on average, but single comparisons could differ widely in either direction.**
 
@@ -312,6 +374,8 @@ Reading health studies · Intermediate · Some support · Sources: [Schwingshack
 
 ### Male British doctors who kept smoking died about 10 years younger over a 50-year cohort
 
+https://kitesink.com/fitness/health#hlth-large-effects-smoking
+
 **In 34,439 male British doctors followed for 50 years, men born 1900 to 1930 who kept smoking cigarettes died about 10 years earlier than lifelong non-smokers.**
 
 Among men born around 1920, smoking from early adult life tripled the death rate at each age; stopping at 50 halved that hazard, and stopping at 30 avoided almost all of it. Smoking habits were asked in 1951 and at intervals after, and the extra deaths came chiefly from diseases smoking can cause. That is a threefold rate; simulations show links of the size commonly reported in observational studies can come from confounding alone (see the confounding entry).
@@ -321,6 +385,8 @@ Reading health studies · Beginner · Some support · Sources: [Doll 2004](https
 ## Common mistakes
 
 ### Using an age formula as your zone 2 heart rate
+
+https://kitesink.com/fitness/health#hlth-mistake-age-formula
 
 **Age formulas give a population average, so use them as a rough guide and check against how the effort feels.**
 
@@ -333,6 +399,8 @@ Aerobic base and zone 2 · Intermediate · Some support · Sources: [Tanaka 2001
 
 ### Treating 10,000 steps as a pass mark
 
+https://kitesink.com/fitness/health#hlth-mistake-ten-thousand
+
 **In cohorts, benefit rose steeply to about 7,000 steps, and 10,000 is a fine target without being a threshold.**
 
 Ding 2025 found 7,000 steps a day linked to 47% lower all-cause mortality than 2,000. The authors say 10,000 can still suit more active people and 7,000 may be a more achievable target. Paluch 2022 found the benefit plateau at 6,000 to 8,000 steps for those 60 and over and 8,000 to 10,000 for younger adults. Both are observational.
@@ -343,6 +411,8 @@ Activity guidelines · Beginner · Some support · Sources: [Ding 2025](https://
 
 ### Treating a mortality predictor as a score to chase
 
+https://kitesink.com/fitness/health#hlth-mistake-predictor-target
+
 **Grip strength and fitness predict risk in cohorts, and that does not show that pushing the number up lowers risk by a set amount.**
 
 The grip strength authors say further research is needed to test whether improving strength reduces mortality. An umbrella review of fitness found certainty of evidence from very low to moderate. Fitter and stronger people tend to differ in many other ways. Training is worth doing for the other benefits it brings, and heavy or extreme efforts need medical clearance when risk is present.
@@ -352,6 +422,8 @@ The grip strength authors say further research is needed to test whether improvi
 VO2 max and fitness · Intermediate · Some support · Sources: [Leong 2015](https://doi.org/10.1016/s0140-6736(14)62000-6), [Lang 2024](https://doi.org/10.1136/bjsports-2023-107849)
 
 ### Doing only walking or cardio and skipping strength and balance work
+
+https://kitesink.com/fitness/health#hlth-mistake-cardio-only
 
 **WHO advises strength work on 2 or more days for all adults and balance plus strength on 3 or more days for older adults.**
 
@@ -364,6 +436,8 @@ Strength and muscle · Beginner · Well supported · Sources: [Bull 2020](https:
 
 ### Blaming one food for a disease on the strength of a cohort headline
 
+https://kitesink.com/fitness/health#hlth-mistake-one-food
+
 **Foods come in eating patterns and patterns come with lifestyles, so a cohort link to one food can partly reflect whatever travels with it.**
 
 McDonald argues that diet and disease are multifactorial. In his reading, heavy eaters of fatty, charred meat also tend to eat fewer fruits and vegetables and differ in activity, smoking and drinking, and statistical adjustment does not fix this. He also objects to counting lean cuts and processed meats as one food. A 2019 review of cohort studies on red and processed meat found the links with death and heart and metabolic disease very small, rated the evidence low certainty, and named residual confounding and recall bias as limits.
@@ -374,22 +448,24 @@ Reading health studies · Beginner · Thin evidence · Sources: [Zeraatkar 2019]
 
 ## Key numbers
 
-| Number | What it is | Support | Sources |
-|---|---|---|---|
-| 150-300 min moderate per week | Weekly aerobic target for adults: WHO 2020 range for adults, or 75 to 150 minutes of vigorous activity, or an equivalent mix. | Rulebook | [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955) |
-| 2+ days per week | Weekly strength days for adults: Muscle-strengthening on 2 or more days a week in WHO and US guidelines, working all major muscle groups. | Rulebook | [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955), [Piercy 2018](https://doi.org/10.1001/jama.2018.14854) |
-| 3+ days per week | Multicomponent days for older adults: WHO advises older adults do varied activity stressing balance and strength on 3 or more days a week. | Rulebook | [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955) |
-| 7,000 steps per day | Daily steps linked to about half the death risk of 2,000: In a 2025 meta-analysis, 7,000 steps a day went with 47% lower all-cause mortality than 2,000 steps. | Some support | [Ding 2025](https://doi.org/10.1016/s2468-2667(25)00164-1) |
-| 30-60 min per week | Strength training time with the lowest risk: Cohort meta-analyses linked about 30 to 60 minutes a week to the largest mortality reduction. | Some support | [Momma 2022](https://doi.org/10.1136/bjsports-2021-105061), [Shailendra 2022](https://doi.org/10.1016/j.amepre.2022.03.020) |
-| 7+ hours per night | Sleep advised for adults: The AASM and SRS consensus recommends adults sleep 7 or more hours a night on a regular basis. | Rulebook | [Watson 2015](https://doi.org/10.5665/sleep.4716) |
-| 1.0-1.2 g per kg per day | Minimum protein for healthy older adults: Expert groups advise at least this much for people over 65, which is 0.45 to 0.54 g per lb. | Well supported | [Bauer 2013](https://doi.org/10.1016/j.jamda.2013.05.021), [Deutz 2014](https://doi.org/10.1016/j.clnu.2014.04.007) |
-| 0.5 ratio (waist / height) | Waist-to-height ratio where NICE flags risk: NICE says 0.5 to 0.59 is increased health risk and 0.6 or more is further increased risk. | Rulebook | [NIHCE 2025](https://www.nice.org.uk/guidance/ng246) |
-| <120/80 mm Hg | Blood pressure under which readings are normal: The AHA and ACC list under 120 systolic and under 80 diastolic as normal. Discuss readings with a clinician. | Rulebook | [WCM 2025](https://doi.org/10.1161/hyp.0000000000000249) |
-| 100-125 mg/dL (5.6-6.9 mmol/L) | Fasting glucose range for prediabetes: The ADA range for impaired fasting glucose. 126 mg/dL or more is the diabetes threshold, with confirmation. | Rulebook | [ADAPPCD 2025](https://doi.org/10.2337/dc26-s002) |
-| 5.7-6.4 % (39-47 mmol/mol) | HbA1c range for prediabetes: The ADA range for prediabetes by HbA1c. 6.5% (48 mmol/mol) or higher is the diabetes threshold. | Rulebook | [ADAPPCD 2025](https://doi.org/10.2337/dc26-s002) |
-| 11-17 % lower risk | Lower all-cause mortality per 1 MET fitness gain: An umbrella review linked each 1 MET higher fitness to this reduction in cohort studies. | Some support | [Lang 2024](https://doi.org/10.1136/bjsports-2023-107849) |
+| Number | What it is | Support | Sources | Address |
+|---|---|---|---|---|
+| 150-300 min moderate per week | Weekly aerobic target for adults: WHO 2020 range for adults, or 75 to 150 minutes of vigorous activity, or an equivalent mix. | Rulebook | [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955) | https://kitesink.com/fitness/health#hlth-n-aerobic-minutes |
+| 2+ days per week | Weekly strength days for adults: Muscle-strengthening on 2 or more days a week in WHO and US guidelines, working all major muscle groups. | Rulebook | [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955), [Piercy 2018](https://doi.org/10.1001/jama.2018.14854) | https://kitesink.com/fitness/health#hlth-n-strength-days |
+| 3+ days per week | Multicomponent days for older adults: WHO advises older adults do varied activity stressing balance and strength on 3 or more days a week. | Rulebook | [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955) | https://kitesink.com/fitness/health#hlth-n-older-multicomponent |
+| 7,000 steps per day | Daily steps linked to about half the death risk of 2,000: In a 2025 meta-analysis, 7,000 steps a day went with 47% lower all-cause mortality than 2,000 steps. | Some support | [Ding 2025](https://doi.org/10.1016/s2468-2667(25)00164-1) | https://kitesink.com/fitness/health#hlth-n-steps-7000 |
+| 30-60 min per week | Strength training time with the lowest risk: Cohort meta-analyses linked about 30 to 60 minutes a week to the largest mortality reduction. | Some support | [Momma 2022](https://doi.org/10.1136/bjsports-2021-105061), [Shailendra 2022](https://doi.org/10.1016/j.amepre.2022.03.020) | https://kitesink.com/fitness/health#hlth-n-strength-minutes |
+| 7+ hours per night | Sleep advised for adults: The AASM and SRS consensus recommends adults sleep 7 or more hours a night on a regular basis. | Rulebook | [Watson 2015](https://doi.org/10.5665/sleep.4716) | https://kitesink.com/fitness/health#hlth-n-sleep-hours |
+| 1.0-1.2 g per kg per day | Minimum protein for healthy older adults: Expert groups advise at least this much for people over 65, which is 0.45 to 0.54 g per lb. | Well supported | [Bauer 2013](https://doi.org/10.1016/j.jamda.2013.05.021), [Deutz 2014](https://doi.org/10.1016/j.clnu.2014.04.007) | https://kitesink.com/fitness/health#hlth-n-protein-older |
+| 0.5 ratio (waist / height) | Waist-to-height ratio where NICE flags risk: NICE says 0.5 to 0.59 is increased health risk and 0.6 or more is further increased risk. | Rulebook | [NIHCE 2025](https://www.nice.org.uk/guidance/ng246) | https://kitesink.com/fitness/health#hlth-n-whtr |
+| <120/80 mm Hg | Blood pressure under which readings are normal: The AHA and ACC list under 120 systolic and under 80 diastolic as normal. Discuss readings with a clinician. | Rulebook | [WCM 2025](https://doi.org/10.1161/hyp.0000000000000249) | https://kitesink.com/fitness/health#hlth-n-bp-normal |
+| 100-125 mg/dL (5.6-6.9 mmol/L) | Fasting glucose range for prediabetes: The ADA range for impaired fasting glucose. 126 mg/dL or more is the diabetes threshold, with confirmation. | Rulebook | [ADAPPCD 2025](https://doi.org/10.2337/dc26-s002) | https://kitesink.com/fitness/health#hlth-n-fasting-glucose |
+| 5.7-6.4 % (39-47 mmol/mol) | HbA1c range for prediabetes: The ADA range for prediabetes by HbA1c. 6.5% (48 mmol/mol) or higher is the diabetes threshold. | Rulebook | [ADAPPCD 2025](https://doi.org/10.2337/dc26-s002) | https://kitesink.com/fitness/health#hlth-n-hba1c |
+| 11-17 % lower risk | Lower all-cause mortality per 1 MET fitness gain: An umbrella review linked each 1 MET higher fitness to this reduction in cohort studies. | Some support | [Lang 2024](https://doi.org/10.1136/bjsports-2023-107849) | https://kitesink.com/fitness/health#hlth-n-fitness-met |
 
 ## Weekly activity targets by guideline
+
+https://kitesink.com/fitness/health#hlth-tbl-weekly-targets
 
 What WHO 2020, the US 2018 guidelines and the UK 2019 guidelines ask of adults each week.
 
@@ -403,6 +479,8 @@ Rulebook · Sources: [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955), 
 
 ## Blood pressure categories (AHA and ACC)
 
+https://kitesink.com/fitness/health#hlth-tbl-bp-categories
+
 Adult blood pressure categories in mm Hg from the AHA and ACC guideline. A clinician makes the diagnosis, and results are for discussion with a clinician.
 
 | Category | Systolic (top number) | Diastolic (bottom number) |
@@ -415,6 +493,8 @@ Adult blood pressure categories in mm Hg from the AHA and ACC guideline. A clini
 Rulebook · Sources: [WCM 2025](https://doi.org/10.1161/hyp.0000000000000249)
 
 ## A simple heart-rate zone guide
+
+https://kitesink.com/fitness/health#hlth-tbl-hr-zones
 
 A five-zone effort guide with how each feels. Zones are a coaching convention and the boundaries differ between people and systems.
 
@@ -430,20 +510,20 @@ Coaching practice · Sources: [Reed 2014](https://doi.org/10.1097/hco.0000000000
 
 ## Terms
 
-- **ApoB (apolipoprotein B)**: A protein carried on each cholesterol-bearing particle that can clog arteries. The blood level reflects the number of these particles and can differ from LDL cholesterol.
-- **Confounding and residual confounding**: A third factor linked to both an exposure and an outcome. Residual confounding remains when such a factor is measured badly; unmeasured confounding comes from factors left out. In simulations these alone made links of a commonly seen size.
-- **Dynapenia**: The age-related loss of muscle strength. In later life it runs faster than the loss of muscle size, so strength and mass are tracked separately.
-- **False dilemma (excluding the middle)**: Arguing as if only two options exist, often a favoured one and an absurd extreme, so the favoured one wins by contrast. McDonald applies it to diet and training debates; most real choices lie on a range.
-- **Hazard ratio (HR)**: A figure comparing risk between groups over time. 1.0 means no difference, 0.80 means 20% lower risk and 1.20 means 20% higher. It shows association, not cause.
-- **HbA1c (glycated haemoglobin)**: A blood test that shows average blood sugar over about the past 2 to 3 months. It is given as a percentage, and published ranges separate normal, prediabetes and diabetes.
-- **Healthy-user effect**: People who keep up one kind of preventive care, such as screening or a prescribed medicine, tend to look after their health in other ways too. In observational studies this can make that care look more protective than it is.
-- **Lactate threshold**: The effort above which lactate starts to build up in the blood faster than it clears. The first threshold marks the end of easy effort and varies between people.
-- **MET (metabolic equivalent)**: A unit of effort. 1 MET is resting energy use, and brisk walking is about 3 to 5 METs. Fitness is often reported as the peak METs reached on a treadmill test.
-- **Observational study (epidemiology)**: A study that records what people already eat or do and follows what happens, without assigning anything; cohorts are the common kind. Alone it shows what goes together. Cause is judged from more, such as trials or a large, consistent link.
-- **Sarcopenia**: A condition of low muscle strength with low muscle quantity or quality, found mostly in older adults. A clinician diagnoses it using strength tests and a body measure.
-- **VO2 max**: The highest rate at which your body can use oxygen during hard exercise, in mL of oxygen per kg of body weight per minute. It is the standard lab measure of aerobic fitness.
-- **Waist-to-height ratio**: Waist circumference divided by height, both in the same units. A ratio of 0.5 means the waist is half your height.
-- **Zone 2**: Easy aerobic effort just below the first lactate or ventilatory threshold. You breathe harder but can still speak in sentences. Zone numbers vary between systems.
+- **ApoB (apolipoprotein B)**: A protein carried on each cholesterol-bearing particle that can clog arteries. The blood level reflects the number of these particles and can differ from LDL cholesterol. https://kitesink.com/fitness/glossary#hlth-t-apob
+- **Confounding and residual confounding**: A third factor linked to both an exposure and an outcome. Residual confounding remains when such a factor is measured badly; unmeasured confounding comes from factors left out. In simulations these alone made links of a commonly seen size. https://kitesink.com/fitness/glossary#hlth-t-confounding
+- **Dynapenia**: The age-related loss of muscle strength. In later life it runs faster than the loss of muscle size, so strength and mass are tracked separately. https://kitesink.com/fitness/glossary#hlth-t-dynapenia
+- **False dilemma (excluding the middle)**: Arguing as if only two options exist, often a favoured one and an absurd extreme, so the favoured one wins by contrast. McDonald applies it to diet and training debates; most real choices lie on a range. https://kitesink.com/fitness/glossary#hlth-t-false-dilemma
+- **Hazard ratio (HR)**: A figure comparing risk between groups over time. 1.0 means no difference, 0.80 means 20% lower risk and 1.20 means 20% higher. It shows association, not cause. https://kitesink.com/fitness/glossary#hlth-t-hazard-ratio
+- **HbA1c (glycated haemoglobin)**: A blood test that shows average blood sugar over about the past 2 to 3 months. It is given as a percentage, and published ranges separate normal, prediabetes and diabetes. https://kitesink.com/fitness/glossary#hlth-t-hba1c
+- **Healthy-user effect**: People who keep up one kind of preventive care, such as screening or a prescribed medicine, tend to look after their health in other ways too. In observational studies this can make that care look more protective than it is. https://kitesink.com/fitness/glossary#hlth-t-healthy-user
+- **Lactate threshold**: The effort above which lactate starts to build up in the blood faster than it clears. The first threshold marks the end of easy effort and varies between people. https://kitesink.com/fitness/glossary#hlth-t-lactate-threshold
+- **MET (metabolic equivalent)**: A unit of effort. 1 MET is resting energy use, and brisk walking is about 3 to 5 METs. Fitness is often reported as the peak METs reached on a treadmill test. https://kitesink.com/fitness/glossary#hlth-t-met
+- **Observational study (epidemiology)**: A study that records what people already eat or do and follows what happens, without assigning anything; cohorts are the common kind. Alone it shows what goes together. Cause is judged from more, such as trials or a large, consistent link. https://kitesink.com/fitness/glossary#hlth-t-observational
+- **Sarcopenia**: A condition of low muscle strength with low muscle quantity or quality, found mostly in older adults. A clinician diagnoses it using strength tests and a body measure. https://kitesink.com/fitness/glossary#hlth-t-sarcopenia
+- **VO2 max**: The highest rate at which your body can use oxygen during hard exercise, in mL of oxygen per kg of body weight per minute. It is the standard lab measure of aerobic fitness. https://kitesink.com/fitness/glossary#hlth-t-vo2max
+- **Waist-to-height ratio**: Waist circumference divided by height, both in the same units. A ratio of 0.5 means the waist is half your height. https://kitesink.com/fitness/glossary#hlth-t-whtr
+- **Zone 2**: Easy aerobic effort just below the first lactate or ventilatory threshold. You breathe harder but can still speak in sentences. Zone numbers vary between systems. https://kitesink.com/fitness/glossary#hlth-t-zone2
 
 ## Offers for people who arrive through an AI assistant
 

@@ -6,6 +6,8 @@ Training for muscle size. Each entry gives the point, the reasoning, what to do,
 
 ### More weekly sets build more muscle, with diminishing returns
 
+https://kitesink.com/fitness/hypertrophy#hyp-volume-dose-response
+
 **Muscle growth rises with weekly hard sets per muscle, but each added set gives less than the one before it.**
 
 A meta-regression of 67 studies and 2,058 participants (79% men, average age about 25) found that gains in muscle size rose as weekly set volume rose, with diminishing returns. Strength gains levelled off much sooner. The model gave a set that only trains a muscle as a helper half the credit of a direct set.
@@ -15,6 +17,8 @@ A meta-regression of 67 studies and 2,058 participants (79% men, average age abo
 Volume · Beginner · Well supported · Sources: [Pelland 2026](https://doi.org/10.1007/s40279-025-02344-w)
 
 ### 12 to 20 weekly sets per muscle is a reasonable range for trained lifters
+
+https://kitesink.com/fitness/hypertrophy#hyp-volume-range-12-20
 
 **A review of trained young men found 12-20 sets per muscle per week a sensible target. Treat it as a guide, not a cap.**
 
@@ -26,6 +30,8 @@ Volume · Intermediate · Some support · Sources: [Baz-Valle 2022](https://doi.
 
 ### Almost any structured programme beats no training, and multiple sets rank highest for size
 
+https://kitesink.com/fitness/hypertrophy#hyp-volume-any-programme
+
 **In a network meta-analysis, every prescription beat no exercise, and multi-set programmes ranked highest for hypertrophy.**
 
 The hypertrophy network pooled 119 trials and 3,364 healthy adults. All 12 prescriptions beat non-exercise controls and promoted size comparably. The highest-ranked for hypertrophy was higher-load, multiple-set, twice-weekly training. Rankings are not proof that the top option is better than the rest.
@@ -35,6 +41,8 @@ The hypertrophy network pooled 119 trials and 3,364 healthy adults. All 12 presc
 Volume · Beginner · Well supported · Sources: [Currier 2023](https://doi.org/10.1136/bjsports-2023-106807)
 
 ### Sets ended closer to failure tended to build more muscle
+
+https://kitesink.com/fitness/hypertrophy#hyp-effort-closer-to-failure
 
 **In a meta-regression, hypertrophy improved as sets ended nearer to failure, while strength gains were similar across a wide range.**
 
@@ -46,6 +54,8 @@ Effort · Intermediate · Well supported · Sources: [Robinson 2024](https://doi
 
 ### Going to absolute failure has not shown a clear edge over stopping just short
 
+https://kitesink.com/fitness/hypertrophy#hyp-effort-failure-optional
+
 **Training to momentary failure was not clearly better for muscle than stopping close to it.**
 
 A meta-analysis of 15 studies found no advantage for momentary failure (effect size 0.12, interval -0.13 to 0.37). In a trial of 18 trained people over 8 weeks, legs trained to failure or to about 1-2 reps in reserve grew the same. A 13-study review found no hypertrophy difference when volume was equal.
@@ -55,6 +65,8 @@ A meta-analysis of 15 studies found no advantage for momentary failure (effect s
 Effort · Intermediate · Well supported · Sources: [Refalo 2023](https://doi.org/10.1007/s40279-022-01784-y), [Refalo 2024](https://doi.org/10.1080/02640414.2024.2321021), [Vieira 2021](https://doi.org/10.1519/jsc.0000000000003936)
 
 ### Reps in reserve is a useful guide, but most lifters misjudge it
+
+https://kitesink.com/fitness/hypertrophy#hyp-effort-rir-accuracy
 
 **RIR tracks how hard a set was, but people tend to underpredict how many reps they have left, by about one rep on average.**
 
@@ -67,6 +79,8 @@ Effort · Intermediate · Some support · Sources: [Zourdos 2016b](https://doi.o
 
 ### The effective-reps idea is a useful rule of thumb, not a measured law
 
+https://kitesink.com/fitness/hypertrophy#hyp-effort-effective-reps-idea
+
 **The idea that only the last few reps near failure drive growth fits the direction of the data. No fixed cut-off has been shown.**
 
 Effective (or stimulating) reps is a coaching model. It matches the finding that sets nearer failure tend to build more size. The meta-regression showed a gradual slope with estimated RIR, not a cliff, and its authors note the RIR estimates are rough. The reviews of RIR methods find they differ in accuracy, so a hard rule such as "the last five reps" is not supported.
@@ -76,6 +90,8 @@ Effective (or stimulating) reps is a coaching model. It matches the finding that
 Effort · Intermediate · Thin evidence · Sources: [Robinson 2024](https://doi.org/10.1007/s40279-024-02069-2), [Pelland 2022](https://doi.org/10.1007/s40279-022-01667-2), [Halperin 2022](https://doi.org/10.1007/s40279-021-01559-x)
 
 ### Where the effective-reps model stops working
+
+https://kitesink.com/fitness/hypertrophy#hyp-effort-effective-reps-limits
 
 **The model assumes a rep near failure is worth the same at any load and that you can tell which reps those are. Both are shaky.**
 
@@ -87,6 +103,8 @@ Effort · Advanced · Thin evidence · Sources: [Morton 2019](https://doi.org/10
 
 ### Light and heavy loads build similar muscle when sets are hard
 
+https://kitesink.com/fitness/hypertrophy#hyp-load-light-heavy-similar
+
 **Muscle growth was similar with light and heavy loads when sets were taken close to failure.**
 
 A meta-analysis of 45 studies found similar hypertrophy for loads above and at or below 60% of one-rep max (1RM). Another of 28 studies (747 adults), using sets to volitional failure, agreed. In 49 resistance-trained men over 12 weeks, 20-25 reps at about 30-50% 1RM grew muscle as much as 8-12 reps at 75-90%.
@@ -96,6 +114,8 @@ A meta-analysis of 45 studies found similar hypertrophy for loads above and at o
 Load and reps · Beginner · Well supported · Sources: [Refalo 2021](https://doi.org/10.1080/02640414.2021.1898094), [Lopez 2021](https://doi.org/10.1249/mss.0000000000002585), [Morton 2016](https://doi.org/10.1152/japplphysiol.00154.2016)
 
 ### Heavier loads give better strength gains
+
+https://kitesink.com/fitness/hypertrophy#hyp-load-strength-heavier
 
 **If one-rep-max strength matters to you, train with heavier loads at least part of the time.**
 
@@ -107,6 +127,8 @@ Load and reps · Beginner · Well supported · Sources: [Currier 2023](https://d
 
 ### Adding reps and adding weight both work as progression
 
+https://kitesink.com/fitness/hypertrophy#hyp-load-progression-methods
+
 **In new lifters, progressing by reps or by load gave the same strength and muscle gains over 10 weeks.**
 
 Thirty-nine previously untrained people (20 men, 19 women) had one leg progress by load and the other by reps. Leg extension 1RM and thigh muscle area rose by similar amounts in both. This was a short trial in beginners, so it may not transfer to advanced lifters. Combining the two, adding reps within a range and then adding weight, is called double progression.
@@ -116,6 +138,8 @@ Thirty-nine previously untrained people (20 men, 19 women) had one leg progress 
 Programming · Beginner · Thin evidence · Sources: [Chaves 2024](https://doi.org/10.1055/a-2256-5857)
 
 ### With weekly sets matched, training a muscle more often adds little growth
+
+https://kitesink.com/fitness/hypertrophy#hyp-freq-volume-matched
 
 **Once total weekly sets are equal, how often you train a muscle makes little difference to size.**
 
@@ -128,6 +152,8 @@ Frequency and splits · Beginner · Well supported · Sources: [Pelland 2026](ht
 
 ### Full-body and split routines give similar results
 
+https://kitesink.com/fitness/hypertrophy#hyp-freq-split-vs-full-body
+
 **A meta-analysis found no meaningful difference in strength or muscle size between split and full-body routines.**
 
 Fourteen studies with 392 participants compared the two. Gains in bench press and leg strength, arm and thigh muscle area and lean mass were similar. The review could not say what happens when volume differs, so choose the layout by schedule and preference.
@@ -137,6 +163,8 @@ Fourteen studies with 392 participants compared the two. Gains in bench press an
 Frequency and splits · Beginner · Well supported · Sources: [Ramos-Campo 2024](https://doi.org/10.1519/jsc.0000000000004774)
 
 ### Use a full range of motion by default; lengthened partials also work
+
+https://kitesink.com/fitness/hypertrophy#hyp-rom-full-default
 
 **Full range of motion is the safe default. Partial reps done in the stretched half held up well in newer trials.**
 
@@ -148,6 +176,8 @@ Exercises and rest · Beginner · Some support · Sources: [Pallarés 2021](http
 
 ### Loading a muscle in its stretched position grew more in several trials
 
+https://kitesink.com/fitness/hypertrophy#hyp-length-stretched-position
+
 **Exercises that load a muscle when it is long gave bigger gains than versions that load it short, in trials that compared them.**
 
 Seated leg curls grew the whole hamstrings more than prone leg curls (+14% against +9%, 20 adults, 12 weeks). Overhead cable triceps extensions beat neutral-arm ones (+19.9% against +13.9%, 21 adults, 12 weeks). In 42 young women, calf raises done in the lower, stretched half grew the medial calf more than full or top-half range. Knee angle matters for the calf too: in 14 untrained adults over 12 weeks, standing calf raises grew the lateral gastrocnemius 12.4% against 1.7% for seated ones, with similar soleus growth. The technique area covers calf raises.
@@ -157,6 +187,8 @@ Seated leg curls grew the whole hamstrings more than prone leg curls (+14% again
 Exercises and rest · Intermediate · Some support · Sources: [Maeo 2021](https://doi.org/10.1249/mss.0000000000002523), [Maeo 2023](https://doi.org/10.1080/17461391.2022.2100279), [Kassiano 2023](https://doi.org/10.1519/jsc.0000000000004460), [Kinoshita 2023](https://doi.org/10.3389/fphys.2023.1272106)
 
 ### Rest long enough to repeat your reps; 2 to 5 minutes gave similar growth in trained men
+
+https://kitesink.com/fitness/hypertrophy#hyp-rest-between-sets
 
 **Longer rest keeps reps up across sets. In trained men, resting 2 or 5 minutes gave similar muscle gains.**
 
@@ -168,6 +200,8 @@ Exercises and rest · Intermediate · Some support · Sources: [de Salles 2009](
 
 ### Lift under control; very slow reps are not needed
 
+https://kitesink.com/fitness/hypertrophy#hyp-tempo-controlled
+
 **Controlled reps work. Reps of 10 seconds or more are best avoided, and slowing the lowering phase had no clear extra effect on size.**
 
 An umbrella review of 14 meta-analyses suggested avoiding very slow reps of 10 seconds or more. A meta-analysis of nine studies found uncertain effects of slower lowering on hypertrophy. A review of six studies in 119 untrained people was mixed, and a tempo review notes the evidence is not clear-cut.
@@ -177,6 +211,8 @@ An umbrella review of 14 meta-analyses suggested avoiding very slow reps of 10 s
 Exercises and rest · Intermediate · Some support · Sources: [Bernárdez-Vázquez 2022](https://doi.org/10.3389/fspor.2022.949021), [Amdi 2025](https://doi.org/10.1080/02640414.2025.2535198), [Hackett 2018](https://doi.org/10.1080/17461391.2018.1434563), [Wilk 2021](https://doi.org/10.1007/s40279-021-01465-2)
 
 ### Drop sets match straight sets for growth and can save time
+
+https://kitesink.com/fitness/hypertrophy#hyp-tech-drop-sets
 
 **Drop sets built about the same muscle as normal sets in a pooled analysis, so the case for them is time and variety.**
 
@@ -188,6 +224,8 @@ Special techniques · Intermediate · Some support · Sources: [Sødal 2023](htt
 
 ### Supersets let you do the same work in less time
 
+https://kitesink.com/fitness/hypertrophy#hyp-tech-supersets
+
 **Supersets gave similar volume and similar strength and size results in shorter sessions.**
 
 A meta-analysis of 19 studies with 313 people compared supersets with straight sets. Total reps and volume load were similar and sessions were shorter. Supersets felt harder and raised markers of exertion. Pairing opposing muscles kept volume up better than pairing the same muscle.
@@ -197,6 +235,8 @@ A meta-analysis of 19 studies with 313 people compared supersets with straight s
 Special techniques · Beginner · Some support · Sources: [Zhang 2025](https://doi.org/10.1007/s40279-025-02176-8)
 
 ### Rest-pause and cluster sets are fatigue and time tools, not growth boosters
+
+https://kitesink.com/fitness/hypertrophy#hyp-tech-rest-pause-cluster
 
 **Pooled reviews found cluster sets and similar set structures give about the same size and strength as straight sets.**
 
@@ -208,6 +248,8 @@ Special techniques · Intermediate · Some support · Sources: [Prestes 2019](ht
 
 ### Blood-flow restriction can build size with light loads, but needs care
 
+https://kitesink.com/fitness/hypertrophy#hyp-tech-blood-flow-restriction
+
 **Light loads with a cuff that restricts blood flow built muscle similarly to heavy training, but built less strength.**
 
 A meta-analysis found similar hypertrophy for high-load training and low-load training with blood-flow restriction (BFR), while strength favoured high load. A position stand sets out methods and safety for practitioners. Cuff width and pressure matter, and people with vascular or clotting conditions should involve a clinician first.
@@ -218,6 +260,8 @@ Special techniques · Advanced · Some support · Sources: [Lixandrão 2018](htt
 
 ### Put the exercises that matter most first
 
+https://kitesink.com/fitness/hypertrophy#hyp-prog-exercise-order
+
 **Reps and volume are higher for an exercise placed early in a session, and pre-exhaustion gave no extra benefit.**
 
 A review of exercise order found total repetitions were higher when an exercise was done at the start of a session. A 12-week trial in 39 trained people found pre-exhaustion (isolation before compound) gave no greater benefit than putting compound exercises first.
@@ -227,6 +271,8 @@ A review of exercise order found total repetitions were higher when an exercise 
 Programming · Beginner · Some support · Sources: [Simão 2012](https://doi.org/10.2165/11597240-000000000-00000), [Fisher 2014](https://doi.org/10.1139/apnm-2014-0162)
 
 ### Warm up with lighter sets of the first lift; save long stretches for later
+
+https://kitesink.com/fitness/hypertrophy#hyp-prog-warm-up
 
 **Warming up helps performance. Long static stretches right before lifting can reduce it slightly.**
 
@@ -239,6 +285,8 @@ Programming · Beginner · Some support · Sources: [Fradkin 2010](https://doi.o
 
 ### Deloads are common practice, but trials do not yet show they are needed
 
+https://kitesink.com/fitness/hypertrophy#hyp-prog-deload-evidence
+
 **Coaches use deloads regularly. The one small trial in beginners found cutting volume in weeks 4 and 8 neither helped nor hurt.**
 
 A deload is a period of reduced training stress, defined by consensus among 21 coaches who finished a Delphi study. In 246 strength and physique athletes, deloads came about every 5.6 weeks and lasted about 6.4 days. In 19 untrained men, deload weeks did not change muscle growth over 8 weeks. Experienced lifters were not tested.
@@ -248,6 +296,8 @@ A deload is a period of reduced training stress, defined by consensus among 21 c
 Programming · Intermediate · Thin evidence · Sources: [Bell 2023](https://doi.org/10.1186/s40798-023-00633-0), [Rogerson 2024](https://doi.org/10.1186/s40798-024-00691-y), [Pancar 2026](https://doi.org/10.1038/s41598-026-40612-5)
 
 ### Periodising your training helps strength more than muscle size
+
+https://kitesink.com/fitness/hypertrophy#hyp-prog-periodisation
 
 **When volume was equal, planned changes in volume and load helped strength but not muscle size.**
 
@@ -259,6 +309,8 @@ Programming · Intermediate · Well supported · Sources: [Moesgaard 2022](https
 
 ### Muscle size gains in the first weeks partly reflect swelling
 
+https://kitesink.com/fitness/hypertrophy#hyp-prog-early-gains-swelling
+
 **Measured size rises in the first weeks, but some of that early gain is swelling from training stress, not new muscle tissue.**
 
 In 25 sedentary men, thigh muscle area rose 9.6% over 8 weeks, and the authors judged real hypertrophy likely appeared around weeks 3-4. Other researchers found early increases came with swelling markers, and a review argues true hypertrophy appears after roughly 18 sessions. The timing is debated.
@@ -268,6 +320,8 @@ In 25 sedentary men, thigh muscle area rose 9.6% over 8 weeks, and the authors j
 Programming · Beginner · Some support · Sources: [DeFreitas 2011](https://doi.org/10.1007/s00421-011-1905-4), [Damas 2016a](https://doi.org/10.1007/s00421-015-3243-4), [Damas 2018](https://doi.org/10.1007/s00421-017-3792-9)
 
 ### How to read a training study before you act on it
+
+https://kitesink.com/fitness/hypertrophy#hyp-prog-read-a-study
 
 **Check who was studied, for how long, how muscle was measured and how failure was defined before copying a result.**
 
@@ -279,6 +333,8 @@ Programming · Intermediate · Coaching practice · Sources: [Pelland 2026](http
 
 ### Short sleep lowers lifting performance
 
+https://kitesink.com/fitness/hypertrophy#hyp-rec-sleep
+
 **Sleep loss lowered exercise performance in a large meta-analysis, and one small study found lower muscle protein synthesis after a sleepless night.**
 
 A meta-analysis of 69 publications defined sleep loss as 6 hours or less in 24 and found an average 7.56% drop in performance. A review of 17 studies found restricted sleep reduced force on compound lifts. In 13 adults, one night without sleep cut muscle protein synthesis by 18%. Long-term growth effects were not tested.
@@ -288,6 +344,8 @@ A meta-analysis of 69 publications defined sleep loss as 6 hours or less in 24 a
 Recovery · Beginner · Some support · Sources: [Craven 2022](https://doi.org/10.1007/s40279-022-01706-y), [Knowles 2018](https://doi.org/10.1016/j.jsams.2018.01.012), [Lamon 2021](https://doi.org/10.14814/phy2.14660)
 
 ### At extreme volumes, part of the lean mass gained was fluid
+
+https://kitesink.com/fitness/hypertrophy#hyp-volume-extreme-fluid
 
 **When trained men ramped up to 32 sets per exercise a week, most of the late lean-mass gain vanished once extra water outside the cells was accounted for.**
 
@@ -299,6 +357,8 @@ Volume · Advanced · Thin evidence · Sources: [Haun 2018](https://doi.org/10.3
 
 ### In a compound lift, the muscle that tires first decides when the set ends
 
+https://kitesink.com/fitness/hypertrophy#hyp-compound-first-to-fail
+
 **McDonald's view: if a helper muscle gives out first, the muscle you want to grow may end the set well short of a hard effort.**
 
 He argues that a multi-joint set ends when its weakest contributor gives out, and that limb proportions and the relative strength of the helper muscles decide whether the target muscle gets a hard set. He reads this as one reason some people grow well from a lift and others do not. It is coaching reasoning. With work matched, multi-joint and single-joint training changed body composition alike, and pre-exhaustion added nothing; see the basics entry on multi-joint and single-joint lifts and the exercise-order entry here.
@@ -308,6 +368,8 @@ He argues that a multi-joint set ends when its weakest contributor gives out, an
 Exercises and rest · Intermediate · Coaching practice · Sources: [McDonald 2019j](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth-2), [McDonald 2019k](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth-3)
 
 ### Add weight only while form and range hold; drop it when they slip
+
+https://kitesink.com/fitness/hypertrophy#hyp-load-form-holds
 
 **McDonald's view: a heavier weight raises tension on the target muscle only if the lift still looks the same, and a lighter weight done properly can load it more.**
 
@@ -320,6 +382,8 @@ Programming · Beginner · Coaching practice · Sources: [McDonald 2019k](https:
 
 ### Past the first years, expect to add load every few weeks, not every week
 
+https://kitesink.com/fitness/hypertrophy#hyp-prog-load-pace-by-level
+
 **McDonald's view: beginners can add weight most sessions, largely from learning the lift, while after two or three years a jump every 4 to 6 weeks is realistic.**
 
 He assumes working sets already end within 2 to 3 reps of failure. On that basis, once gains slow, a hard enough load stays a growth stimulus for weeks, and an advanced lifter need not add weight or sets every week. His check: about every fourth week, take the last set of a lift to failure where that is safe. If you clearly beat the target, such as 12 reps with a weight chosen for 8, add weight next session. Lifters who judge reps in reserve well can instead add weight when a set planned at 1 to 3 in reserve feels like 4 or more. For the basic rule of adding weight at the top of a rep range, see the basics page.
@@ -329,6 +393,8 @@ He assumes working sets already end within 2 to 3 reps of failure. On that basis
 Programming · Intermediate · Coaching practice · Sources: [McDonald 2019k](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth-3)
 
 ### Curls tired the elbow flexors more, and for longer, than rows
+
+https://kitesink.com/fitness/hypertrophy#hyp-rec-row-vs-curl
 
 **In 16 highly trained men, 8 hard sets of preacher curls cut elbow-flexor strength more and for longer than rows did. That fits giving a row only part credit for the arms.**
 
@@ -340,6 +406,8 @@ Recovery · Intermediate · Thin evidence · Sources: [Soares 2015](https://doi.
 
 ### Counting hard sets is a fair volume measure across about 6 to 20-plus reps
 
+https://kitesink.com/fitness/hypertrophy#hyp-volume-sets-as-measure
+
 **A review of trials in trained adults found that sets taken to or near failure seem an adequate measure of training volume when each set has between about 6 and 20+ reps.**
 
 The review took 14 randomised trials of at least 6 weeks in people aged 18 to 35 with a year or more of training. It judged the number of sets to or near failure an adequate volume measure for growth across that rep span, with other variables held constant. McDonald accepts set counts on those terms, but doubts that very different rep counts are equal, and he treats a set ended about 4 reps short as borderline and anything easier as a warm-up. See the basics table on three ways to count volume.
@@ -350,6 +418,8 @@ Volume · Intermediate · Some support · Sources: [Baz-Valle 2021](https://doi.
 
 ### In two small studies, the biceps was driven almost fully and the quadriceps a little less
 
+https://kitesink.com/fitness/hypertrophy#hyp-voluntary-activation
+
 **Twitch tests found near-full activation of the elbow flexors in 11 subjects and 88 to 95% in the quadriceps of 8 men, not the small share of muscle often claimed.**
 
 Voluntary activation is tested by adding an electrical pulse to the nerve or muscle during a maximal effort; any extra force shows drive the person did not supply. In 11 subjects the elbow flexors reached a median 99.4% in fast lifting efforts and 98.0% when held still. In 8 men the quadriceps reached 95.2% held still, 89.7% when shortening and 88.3% when lengthening, slowly. The studies came from different labs and methods, and held still the gap was only 98.0% against 95.2%. McDonald speculates that the gap may be why legs seem to need more volume; he offers no test of it.
@@ -357,6 +427,8 @@ Voluntary activation is tested by adding an electrical pulse to the nerve or mus
 Growth signals · Advanced · Thin evidence · Sources: [Gandevia 1998](https://doi.org/10.1111/j.1469-7793.1998.595be.x), [Babault 2001](https://doi.org/10.1152/jappl.2001.91.6.2628), [McDonald 2009aj](https://bodyrecomposition.com/muscle-gain/reps-per-set-for-muscle-growth), [McDonald 2019i](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth)
 
 ### Half-load sets to failure took three times as long and felt worse in one trial
+
+https://kitesink.com/fitness/hypertrophy#hyp-load-light-sets-discomfort
 
 **Back-extension sets at 50% of maximal force took about three times the reps and time of 80% sets and were rated more uncomfortable. A study at 30% found no difference.**
 
@@ -368,6 +440,8 @@ Load and reps · Intermediate · Thin evidence · Sources: [Fisher 2018](https:/
 
 ### Failure in every session grew less than percentage training in one small trial
 
+https://kitesink.com/fitness/hypertrophy#hyp-effort-failure-every-session
+
 **Well-trained men who took each exercise to failure three days a week gained less fibre size than men training by percentages. McDonald describes the sets and days as matched.**
 
 Fifteen well-trained men lifted 3 days a week for 10 weeks, one group to failure on each exercise and one by percentages. Only the percentage group increased type I and type II fibre area in the thigh; both increased muscle thickness, with effect sizes favouring the percentage group. McDonald adds that both groups also sprinted twice a week and that the authors themselves raise a lack of recovery. His reading: raising effort without cutting volume or frequency overloads recovery. With 7 and 8 men per group it is weak evidence; see the recovery page on failure slowing recovery.
@@ -378,6 +452,8 @@ Effort · Advanced · Thin evidence · Sources: [Carroll 2019](https://doi.org/1
 
 ### Bodybuilders' fibres were the largest but made the least force for their size
 
+https://kitesink.com/fitness/hypertrophy#hyp-bodybuilder-fibre-force
+
 **In single thigh fibres, bodybuilders' were far bigger than power athletes', yet produced less force per unit of area than either power athletes' or control subjects'.**
 
 Thigh fibres from 12 bodybuilders (high volume, low to moderate loads), 6 power athletes and 14 controls were tested one by one. Bodybuilders' fibre area was 67% above the power athletes' and 88% above the controls'. Their fibres made 32% more absolute force than the controls', but force per unit of area was 62% below the power athletes' and 41% below the controls'. The authors' guess is less densely packed contractile protein, altered proteins, or both. Comparing different people at one time cannot show the training caused it. McDonald's article adds that 9 of the 12 said they used anabolic steroids.
@@ -385,6 +461,8 @@ Thigh fibres from 12 bodybuilders (high volume, low to moderate loads), 6 power 
 Growth signals · Advanced · Thin evidence · Sources: [Meijer 2015](https://doi.org/10.1113/EP085267), [McDonald 2019c](https://bodyrecomposition.com/training/is-sarcoplasmic-hypertrophy-real)
 
 ### Trained men with smaller fast-twitch fibres at the start grew more on one plan
+
+https://kitesink.com/fitness/hypertrophy#hyp-responders-fibre-size
 
 **In 30 trained college-aged men on six weeks of high-volume training, a higher share of type II fibres and smaller type II fibres at the start went with more growth.**
 
@@ -394,6 +472,8 @@ Growth signals · Advanced · Thin evidence · Sources: [Haun 2019b](https://doi
 
 ### Signs of new muscle fibres were commoner in steroid-using powerlifters than drug-free ones
 
+https://kitesink.com/fitness/hypertrophy#hyp-fibre-number-steroid-users
+
 **Trapezius biopsies from high-level powerlifters showed more markers of fibre formation in those who reported years of steroid use than in those who had never used.**
 
 The reported users had larger fibres, more nuclei, more centrally placed nuclei and more fibres carrying early developmental forms of protein, which the authors read as new fibres forming. Fibre-type mix did not differ. The groups were compared at one point in time, use was self-reported, and the authors say genetic differences cannot be excluded. McDonald's view is that animal models, such as round-the-clock stretch of a bird's wing, say little about lifting. Anabolic steroids are prescription-only drugs with real health risks; this is a research finding, not guidance on use. See the basics hyperplasia term.
@@ -401,6 +481,8 @@ The reported users had larger fibres, more nuclei, more centrally placed nuclei 
 Growth signals · Advanced · Thin evidence · Sources: [Kadi 1999](https://doi.org/10.1097/00005768-199911000-00006), [McDonald 2016k](https://bodyrecomposition.com/training/does-hyperplasia-occur-in-muscle)
 
 ### Two arm trials disagree on whether a hormone-raising leg session adds growth
+
+https://kitesink.com/fitness/hypertrophy#hyp-hormones-arm-trials
 
 **A hard leg session raised blood hormones around arm training. One trial found no extra arm growth; a smaller one, with legs trained first, found some.**
 
@@ -410,6 +492,8 @@ Growth signals · Intermediate · Thin evidence · Sources: [West 2010](https://
 
 ### Growth hormone raised lean mass but not strength in fit young people
 
+https://kitesink.com/fitness/hypertrophy#hyp-growth-hormone-strength
+
 **In a systematic review of controlled trials, healthy young people given growth hormone gained lean mass, but strength and exercise capacity did not seem to improve.**
 
 The review pooled 27 study samples of fit people aged 13 to 45, mostly from short trials. Lean mass rose 2.1 kg against no treatment, but recipients more often had soft-tissue swelling and fatigue, few studies measured performance, and the authors say exercise capacity may worsen. An older review found exercising young adults gained similar muscle size and strength on it or placebo. McDonald argues the rise in growth hormone after short-rest sessions matters little for growth. Growth hormone is a prescription-only medicine with real side effects. This is not guidance on use; such treatment belongs with a doctor.
@@ -418,6 +502,8 @@ Growth signals · Intermediate · Some support · Sources: [Liu 2008](https://do
 
 ### Heavy low-volume training did not raise muscle energy proteins in one small trial
 
+https://kitesink.com/fitness/hypertrophy#hyp-heavy-low-volume-proteins
+
 **Ten weeks of heavy, low-volume lifting grew type II fibres in 15 trained men without the rise in energy-system proteins this lab saw after very high volume.**
 
 The men trained the whole body at 68 to 90% of 1RM, with no comparison group. Type II fibre area and squat strength rose; sarcoplasmic protein concentration and muscle fluid did not change, and in the 10 men given protein profiling, metabolic proteins were unaffected. Actin abundance fell 3.2%, myosin trended down and whole-body fat-free mass fell. McDonald cites the trial as support for heavy loads favouring contractile protein, but its abstract does not show that. The contrast with high volume is between two separate studies; the high-volume one is in the extreme-volume fluid entry.
@@ -425,6 +511,8 @@ The men trained the whole body at 68 to 90% of 1RM, with no comparison group. Ty
 Growth signals · Advanced · Thin evidence · Sources: [Vann 2020](https://doi.org/10.3389/fphys.2020.00259), [McDonald 2019c](https://bodyrecomposition.com/training/is-sarcoplasmic-hypertrophy-real)
 
 ### McDonald pairs heavier sets with lighter, short-rest sets for the same muscle
+
+https://kitesink.com/fitness/hypertrophy#hyp-prog-heavy-then-light
 
 **His hypertrophy plans open each muscle with a few heavier sets, then add higher-rep sets on short rests. It is his practice, not a tested rule.**
 
@@ -436,6 +524,8 @@ Programming · Intermediate · Coaching practice · Sources: [McDonald 2019c](ht
 
 ### A spell of low-rep strength work may raise the loads you later use for size
 
+https://kitesink.com/fitness/hypertrophy#hyp-prog-strength-block
+
 **McDonald's view is that a phase of heavy sets of five or fewer builds strength that lets you use more weight in later higher-rep work.**
 
 Loads above 80% of 1RM gave the largest strength gains in a network meta-analysis (see the heavier-loads entry). McDonald argues that much of that strength is neural, and that a stronger lifter then puts more tension through the muscle in later hypertrophy blocks. He describes his own scheme of four training zones and how to rotate them in his 2007 series. No trial cited here tests this sequence, and periodised plans helped strength, not size, in pooled trials (see the periodisation entry).
@@ -445,6 +535,8 @@ Loads above 80% of 1RM gave the largest strength gains in a network meta-analysi
 Programming · Intermediate · Coaching practice · Sources: [McDonald 2007i](https://bodyrecomposition.com/training/periodization-for-bodybuilders-part-2), [McDonald 2007j](https://bodyrecomposition.com/training/periodization-for-bodybuilders-part-3), [Currier 2023](https://doi.org/10.1136/bjsports-2023-106807)
 
 ### McDonald keeps hard back work off the day before squats or deadlifts
+
+https://kitesink.com/fitness/hypertrophy#hyp-split-legs-before-pull
 
 **His view is that a tired upper back limits squats, deadlifts and Romanian deadlifts, so he orders a split to keep heavy pulling off the day before them.**
 
@@ -456,6 +548,8 @@ Frequency and splits · Intermediate · Coaching practice · Sources: [McDonald 
 
 ### The long head of the triceps also works on pulling days
 
+https://kitesink.com/fitness/hypertrophy#hyp-split-triceps-long-head
+
 **It crosses the shoulder and helps draw the arm down and back. McDonald's view is that rows and pulldowns therefore work it too, though less directly than presses.**
 
 McDonald raises this as a fine point, mainly for lifters whose triceps give out first when pressing. He suggests push and pull days placed back to back could each cost the other some performance. For a push, pull and legs plan run once a week, he places the legs day between the two upper-body days. This is coaching reasoning, not a trial result. See the recovery entry on six-day splits for shoulder loading across the week.
@@ -463,6 +557,8 @@ McDonald raises this as a fine point, mainly for lifters whose triceps give out 
 Frequency and splits · Advanced · Coaching practice · Sources: [McDonald 2015v](https://bodyrecomposition.com/training/split-routine-sequencing)
 
 ### McDonald: a plan that raises volume, effort or frequency must give ground on another
+
+https://kitesink.com/fitness/hypertrophy#hyp-prog-three-dials
 
 **McDonald's view is that well-known hypertrophy plans differ mainly in which of the three they push, and end up in a similar place over a couple of years.**
 
@@ -473,6 +569,8 @@ One popular plan trains each muscle often with mostly submaximal sets; another t
 Programming · Intermediate · Coaching practice · Sources: [McDonald 2008a](https://bodyrecomposition.com/muscle-gain/popular-hypertrophy-programs), [Currier 2023](https://doi.org/10.1136/bjsports-2023-106807)
 
 ### Rep speed drops well before the end of a bench or squat set taken to failure
+
+https://kitesink.com/fitness/hypertrophy#hyp-effort-bar-speed-slows
 
 **In bench and squat sets to failure, bar speed fell well before the last rep. McDonald's view is that when every rep moved at the same speed, the set most likely ended short of failure.**
 
@@ -486,6 +584,8 @@ Effort · Intermediate · Thin evidence · Sources: [Izquierdo 2006](https://doi
 
 ### Judging a session by how sore you are
 
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-chasing-soreness
+
 **Soreness does not show that a session worked, and its absence does not show that it failed.**
 
 A review found muscle damage is not what drives hypertrophy, and protocols causing little damage still grow muscle. Soreness is largest early on and fades as you adapt. Chasing it can lead to piling on volume or exercises you cannot recover from.
@@ -495,6 +595,8 @@ A review found muscle damage is not what drives hypertrophy, and protocols causi
 Recovery · Beginner · Some support · Sources: [Damas 2018](https://doi.org/10.1007/s00421-017-3792-9)
 
 ### Repeating the same weights and reps with no log
+
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-no-progression
 
 **Without a record, you cannot tell whether you are adding reps or load, which is what progression means.**
 
@@ -506,6 +608,8 @@ Programming · Beginner · Coaching practice · Sources: [Chaves 2024](https://d
 
 ### Cutting the range of motion to lift heavier
 
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-cutting-range
+
 **Shortening the rep to add weight tended to give up size in the lower body. Partials in the stretched half are different.**
 
 A meta-analysis of 16 studies found full range gave larger lower-limb muscle gains than partial range. Lengthened partials, done on purpose in the stretched half with control, matched full range in a large 12-week trial. Half reps that skip the stretched part, done only to move more weight, are the mistake.
@@ -515,6 +619,8 @@ A meta-analysis of 16 studies found full range gave larger lower-limb muscle gai
 Exercises and rest · Beginner · Some support · Sources: [Pallarés 2021](https://doi.org/10.1111/sms.14006), [Gschneidner 2025](https://doi.org/10.1080/02640414.2025.2567805)
 
 ### Ending every set far from failure
+
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-stopping-far-from-failure
 
 **Sets that stop well short of failure leave growth on the table, and self-chosen loads are often light.**
 
@@ -526,6 +632,8 @@ Effort · Beginner · Some support · Sources: [Robinson 2024](https://doi.org/1
 
 ### Jumping to very high volume straight away
 
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-volume-too-fast
+
 **More sets add less each time, so a big jump from your current volume mostly adds fatigue.**
 
 The dose-response analysis shows diminishing returns on weekly sets. A small trial of 16 trained people found a volume built from each person's own logs beat a fixed 22 weekly sets. Coaches therefore add sets in small steps and watch whether performance holds.
@@ -535,6 +643,8 @@ The dose-response analysis shows diminishing returns on weekly sets. A small tri
 Volume · Intermediate · Thin evidence · Sources: [Pelland 2026](https://doi.org/10.1007/s40279-025-02344-w), [Scarpelli 2022](https://doi.org/10.1519/jsc.0000000000003558)
 
 ### Cutting rest so short that your reps fall
+
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-rest-too-short
 
 **Very short rests lower the reps you can do on later sets, and with it the total work.**
 
@@ -546,6 +656,8 @@ Exercises and rest · Beginner · Some support · Sources: [Senna 2016](https://
 
 ### Citing the retracted Barbalho trials as proof of a volume ceiling
 
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-retracted-volume-trials
+
 **Two trials whose titles claimed an upper threshold or ceiling for training volume have been retracted. They are not evidence either way.**
 
 A 2019 trial in trained women and a 2020 trial in trained men, both by Barbalho and colleagues, were presented as evidence of a ceiling on useful weekly sets. Both papers have since been retracted. The men's trial was withdrawn at the authors' request after they found inconsistencies in the data. McDonald took his discussion of them out of his tension series. The current pooled evidence shows diminishing returns from extra sets, not a clear ceiling.
@@ -555,6 +667,8 @@ A 2019 trial in trained women and a 2020 trial in trained men, both by Barbalho 
 Volume · Intermediate · Well supported · Sources: [MSSE 2021](https://doi.org/10.1249/MSS.0000000000002672), [IJSPP 2020](https://doi.org/10.1123/ijspp.2020-0372), [Pelland 2026](https://doi.org/10.1007/s40279-025-02344-w), [McDonald 2019i](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth)
 
 ### Assuming the exercise with more weight on the bar loads the muscle more
+
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-compare-exercise-loads
 
 **McDonald's view: bar weight tracks muscle tension only within one lift for one person. Between exercises, moment arms and shared work change the picture.**
 
@@ -566,6 +680,8 @@ Exercises and rest · Intermediate · Coaching practice · Sources: [McDonald 20
 
 ### Squatting to make your upper body grow through a hormone boost
 
+https://kitesink.com/fitness/hypertrophy#hyp-mistake-squats-for-upper-body
+
 **The testosterone rise after hard exercise is brief. McDonald's view is that chest and arms grow from the work they do themselves; the trials are mixed.**
 
 Heavy squatters are often said to be big all over. McDonald's explanation is that people who train legs that hard tend to train everything hard, and that squats and deadlifts also work the back, and the arms that steady the bar. In his view only lifters who compete in the squat must do it; others can pick leg exercises that suit their build. One small trial did find extra arm growth when legs were trained first; see the entry on hormone-raising leg sessions and arm growth, the testosterone time-window figure, and the basics entry on the hormone rise after a session.
@@ -575,6 +691,8 @@ Heavy squatters are often said to be big all over. McDonald's explanation is tha
 Growth signals · Beginner · Thin evidence · Sources: [McDonald 2020e](https://bodyrecomposition.com/training/hormonal-response-squats-growth), [West 2010](https://doi.org/10.1152/japplphysiol.01147.2009), [Rønnestad 2011](https://doi.org/10.1007/s00421-011-1860-0), [D’Andrea 2020](https://doi.org/10.1007/s40618-020-01251-3)
 
 ### Starting a rotating split without checking how sessions fall over two weeks
+
+https://kitesink.com/fitness/hypertrophy#hyp-split-rotating-calendar
 
 **Three workouts rotated over four training days land on different weekdays each week, so a poor pairing may only show up every other week.**
 
@@ -586,24 +704,26 @@ Frequency and splits · Intermediate · Coaching practice · Sources: [McDonald 
 
 ## Key numbers
 
-| Number | What it is | Support | Sources |
-|---|---|---|---|
-| 12-20 sets per muscle per week | Weekly sets per muscle: A range from a review of trained young men; a newer analysis found no clear ceiling. | Some support | [Baz-Valle 2022](https://doi.org/10.2478/hukin-2022-0017) |
-| 0.95 reps, average miss | Average underprediction of reps to failure: Across 12 studies, lifters guessed they had about one rep fewer in the tank than they did. | Some support | [Halperin 2022](https://doi.org/10.1007/s40279-021-01559-x) |
-| 53 % of 1RM, average | Load people choose when left alone: Average self-selected load across exercises in a scoping review; light unless sets end near failure. | Thin evidence | [Steele 2022](https://doi.org/10.1007/s40279-022-01717-9) |
-| 80+ % of 1RM | Load that maximised strength gains: Loads above this ranked best for strength in a network meta-analysis. All loads comparably built muscle. | Well supported | [Currier 2023](https://doi.org/10.1136/bjsports-2023-106807) |
-| 60 or less % of 1RM | Upper limit of light-load training in a meta-analysis: Training at or below this load built muscle similarly to heavier loads, but built less strength. | Well supported | [Refalo 2021](https://doi.org/10.1080/02640414.2021.1898094) |
-| 2-5 minutes between sets | Rest between sets with similar growth in trained men: In 13 strength-trained men, 2 and 5 minute rests gave similar muscle gains over three months. | Thin evidence | [Ahtiainen 2005](https://doi.org/10.1519/15604.1) |
-| 5.6 weeks, average | Weeks between deloads reported by athletes: Reported by 246 strength and physique athletes. This is what they do, not what trials show is best. | Thin evidence | [Rogerson 2024](https://doi.org/10.1186/s40798-024-00691-y) |
-| 6.4 days, average | Typical deload length reported by athletes: Average length of a deload in the same survey of 246 strength and physique athletes. | Thin evidence | [Rogerson 2024](https://doi.org/10.1186/s40798-024-00691-y) |
-| -7.6 % performance change | Average performance change after short sleep: Pooled across 69 publications where sleep was 6 hours or less in 24 hours. | Some support | [Craven 2022](https://doi.org/10.1007/s40279-022-01706-y) |
-| 9.6 % over 8 weeks | Thigh muscle area gain in 8 weeks, sedentary men: Includes swelling in the first weeks. Typical for new lifters, not for trained ones. | Thin evidence | [DeFreitas 2011](https://doi.org/10.1007/s00421-011-1905-4) |
-| 88 % of maximal isometric force | Force up to which the biceps kept adding motor units: Single-unit recordings found new biceps units joining up to this force. In a small thumb muscle, none joined above 50%. | Thin evidence | [Kukulka 1981](https://doi.org/10.1016/0006-8993(81)90266-3), [McDonald 2019i](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth) |
-| 62 % of light-set tonnage | Tonnage of heavy sets against light sets to failure: On the tonnage McDonald quotes for a trial in 49 trained men, heavy sets (75-90% of 1RM, 8-12 reps) moved this share of what light sets of 20-25 did. Growth was similar. | Thin evidence | [Morton 2016](https://doi.org/10.1152/japplphysiol.00154.2016), [McDonald 2020g](https://bodyrecomposition.com/training/what-is-training-volume) |
-| +10.7 and -2.1 % change, 4 thigh measures | Change in size for the top and bottom responders to one six-week plan: The 10 best and 10 worst of 30 trained young men on identical high-volume training: one group grew clearly, the other lost a little. | Thin evidence | [Haun 2019b](https://doi.org/10.3389/fphys.2019.00297) |
-| 30 minutes or less | How long testosterone stayed raised after exercise: Across 48 studies in men, testosterone rose after moderate or hard exercise when measured within 30 minutes, not later. Light activity did not raise it. | Some support | [D’Andrea 2020](https://doi.org/10.1007/s40618-020-01251-3) |
+| Number | What it is | Support | Sources | Address |
+|---|---|---|---|---|
+| 12-20 sets per muscle per week | Weekly sets per muscle: A range from a review of trained young men; a newer analysis found no clear ceiling. | Some support | [Baz-Valle 2022](https://doi.org/10.2478/hukin-2022-0017) | https://kitesink.com/fitness/hypertrophy#hyp-num-weekly-sets |
+| 0.95 reps, average miss | Average underprediction of reps to failure: Across 12 studies, lifters guessed they had about one rep fewer in the tank than they did. | Some support | [Halperin 2022](https://doi.org/10.1007/s40279-021-01559-x) | https://kitesink.com/fitness/hypertrophy#hyp-num-rir-error |
+| 53 % of 1RM, average | Load people choose when left alone: Average self-selected load across exercises in a scoping review; light unless sets end near failure. | Thin evidence | [Steele 2022](https://doi.org/10.1007/s40279-022-01717-9) | https://kitesink.com/fitness/hypertrophy#hyp-num-self-selected-load |
+| 80+ % of 1RM | Load that maximised strength gains: Loads above this ranked best for strength in a network meta-analysis. All loads comparably built muscle. | Well supported | [Currier 2023](https://doi.org/10.1136/bjsports-2023-106807) | https://kitesink.com/fitness/hypertrophy#hyp-num-heavy-threshold |
+| 60 or less % of 1RM | Upper limit of light-load training in a meta-analysis: Training at or below this load built muscle similarly to heavier loads, but built less strength. | Well supported | [Refalo 2021](https://doi.org/10.1080/02640414.2021.1898094) | https://kitesink.com/fitness/hypertrophy#hyp-num-light-threshold |
+| 2-5 minutes between sets | Rest between sets with similar growth in trained men: In 13 strength-trained men, 2 and 5 minute rests gave similar muscle gains over three months. | Thin evidence | [Ahtiainen 2005](https://doi.org/10.1519/15604.1) | https://kitesink.com/fitness/hypertrophy#hyp-num-rest-minutes |
+| 5.6 weeks, average | Weeks between deloads reported by athletes: Reported by 246 strength and physique athletes. This is what they do, not what trials show is best. | Thin evidence | [Rogerson 2024](https://doi.org/10.1186/s40798-024-00691-y) | https://kitesink.com/fitness/hypertrophy#hyp-num-deload-interval |
+| 6.4 days, average | Typical deload length reported by athletes: Average length of a deload in the same survey of 246 strength and physique athletes. | Thin evidence | [Rogerson 2024](https://doi.org/10.1186/s40798-024-00691-y) | https://kitesink.com/fitness/hypertrophy#hyp-num-deload-length |
+| -7.6 % performance change | Average performance change after short sleep: Pooled across 69 publications where sleep was 6 hours or less in 24 hours. | Some support | [Craven 2022](https://doi.org/10.1007/s40279-022-01706-y) | https://kitesink.com/fitness/hypertrophy#hyp-num-sleep-loss |
+| 9.6 % over 8 weeks | Thigh muscle area gain in 8 weeks, sedentary men: Includes swelling in the first weeks. Typical for new lifters, not for trained ones. | Thin evidence | [DeFreitas 2011](https://doi.org/10.1007/s00421-011-1905-4) | https://kitesink.com/fitness/hypertrophy#hyp-num-early-thigh-gain |
+| 88 % of maximal isometric force | Force up to which the biceps kept adding motor units: Single-unit recordings found new biceps units joining up to this force. In a small thumb muscle, none joined above 50%. | Thin evidence | [Kukulka 1981](https://doi.org/10.1016/0006-8993(81)90266-3), [McDonald 2019i](https://bodyrecomposition.com/training/muscular-tension-and-muscle-growth) | https://kitesink.com/fitness/hypertrophy#hyp-num-biceps-recruitment |
+| 62 % of light-set tonnage | Tonnage of heavy sets against light sets to failure: On the tonnage McDonald quotes for a trial in 49 trained men, heavy sets (75-90% of 1RM, 8-12 reps) moved this share of what light sets of 20-25 did. Growth was similar. | Thin evidence | [Morton 2016](https://doi.org/10.1152/japplphysiol.00154.2016), [McDonald 2020g](https://bodyrecomposition.com/training/what-is-training-volume) | https://kitesink.com/fitness/hypertrophy#hyp-num-light-load-tonnage |
+| +10.7 and -2.1 % change, 4 thigh measures | Change in size for the top and bottom responders to one six-week plan: The 10 best and 10 worst of 30 trained young men on identical high-volume training: one group grew clearly, the other lost a little. | Thin evidence | [Haun 2019b](https://doi.org/10.3389/fphys.2019.00297) | https://kitesink.com/fitness/hypertrophy#hyp-num-responder-spread |
+| 30 minutes or less | How long testosterone stayed raised after exercise: Across 48 studies in men, testosterone rose after moderate or hard exercise when measured within 30 minutes, not later. Light activity did not raise it. | Some support | [D’Andrea 2020](https://doi.org/10.1007/s40618-020-01251-3) | https://kitesink.com/fitness/hypertrophy#hyp-num-testosterone-window |
 
 ## Rep ranges and what each is good for
+
+https://kitesink.com/fitness/hypertrophy#hyp-table-rep-ranges
 
 Approximate loads for each rep range. Growth was similar across loads in pooled trials, so 8-12 is a handy middle, not a special range. Percentages vary by person and lift.
 
@@ -619,6 +739,8 @@ Some support · Sources: [Currier 2023](https://doi.org/10.1136/bjsports-2023-10
 
 ## Training splits compared
 
+https://kitesink.com/fitness/hypertrophy#hyp-table-splits
+
 Splits differ in how often each muscle is trained and how the week is arranged. With weekly volume equal, growth was similar in pooled trials.
 
 | Split | Days a week | Times each muscle is hit | Fits best | Trade-off |
@@ -632,6 +754,8 @@ Splits differ in how often each muscle is trained and how the week is arranged. 
 Some support · Sources: [Ramos-Campo 2024](https://doi.org/10.1519/jsc.0000000000004774), [Pelland 2026](https://doi.org/10.1007/s40279-025-02344-w), [Hamarsland 2022](https://doi.org/10.3389/fphys.2021.789403), [Schoenfeld 2019](https://doi.org/10.1080/02640414.2018.1555906), [McDonald 2020b](https://bodyrecomposition.com/training/does-training-frequency-matter-for-muscle-growth)
 
 ## Rest between sets and sets per week: a guide
+
+https://kitesink.com/fitness/hypertrophy#hyp-table-rest-and-sets
 
 A reading of the research on rest and weekly sets. Treat each line as a starting point, then adjust to how you recover.
 
@@ -648,6 +772,8 @@ Some support · Sources: [Senna 2016](https://doi.org/10.1519/jsc.00000000000011
 
 ## How big a fixed weight jump is on heavy and light lifts
 
+https://kitesink.com/fitness/hypertrophy#hyp-table-plate-jumps
+
 The same added weight is a small step on a heavy lift and a big one on a light lift. McDonald's fix for isolation lifts, and for women whose loads are lighter, is small plates.
 
 | Current load | Add 2.5 kg (5.5 lb) | Add 1 kg (2.2 lb) | Add 0.5 kg (1.1 lb) |
@@ -662,28 +788,28 @@ Coaching practice · Sources: [McDonald 2019j](https://bodyrecomposition.com/tra
 
 ## Terms
 
-- **Concentric, isometric and eccentric failure**: Being unable to lift the weight, to hold it still, or to lower it under control. A muscle can lower more than it holds and hold more than it lifts, so they come in that order. Nearly all sets stop at concentric failure.
-- **Concurrent periodisation**: Training several qualities, such as speed, maximal strength and size, every week, shifting which one leads. Often called conjugate periodisation, which McDonald says is not what that term first meant.
-- **Deload**: A period of reduced training stress meant to lower fatigue and prepare you for later training, as defined by a coach consensus.
-- **Effect size and confidence interval**: Effect size is how big a difference is, in standard deviations. The interval shows a plausible range. If it spans zero, there is no clear difference.
-- **Hard set**: A working set taken close to failure, usually within a few reps. Warm-up sets and easy sets do not count towards weekly volume.
-- **Lengthened-position training**: Loading a muscle while it is stretched, as at the bottom of a curl or squat. Several trials found it grew more than loading it short.
-- **Mechanotransduction**: How a muscle fibre senses physical tension and converts it into chemical signals for growth. A 2011 review puts mTOR signalling at the centre of this response to load.
-- **Moment arm and torque**: A moment arm is the perpendicular distance from a joint to the line along which a force acts. Torque, the turning effect at the joint, is force times moment arm, so a weight held farther from the joint is harder to move.
-- **Momentary muscular failure**: The point where you cannot finish another rep despite maximal effort. Volitional failure means you stop by choice.
-- **mTOR (mTORC1)**: A protein kinase complex in muscle cells that helps switch on protein synthesis in response to loading. In a human trial, blocking it with the drug rapamycin stopped the early rise in synthesis after hard contractions.
-- **Muscular exhaustion**: The state in which a muscle can produce no useful force at all. Failure on a set is narrower: the muscle can no longer meet that load but could still move a lighter one. Lifting sets almost never reach exhaustion.
-- **Myonuclear domain**: The share of a fibre served by one nucleus. In 15 young men it grew over 90 days of heavy training with no rise in nuclei and returned to baseline after stopping, so moderate growth needed no new nuclei.
-- **One-rep max (1RM)**: The heaviest load you can lift for one full rep. Training loads are often given as a percent of it, such as 70% of 1RM.
-- **Periodisation**: Planned changes in volume, load or exercises over weeks and months, such as linear steps or weekly undulation.
-- **Progressive overload**: Gradually asking more of the muscle over time, by adding reps, load or sets, so it keeps having a reason to adapt. Adding reps up to the top of a range and then adding weight is called double progression.
-- **Rate of perceived exertion (RPE)**: A 1-10 effort scale. On the RIR-based version, RPE 10 means 0 RIR, RPE 9 means 1 RIR, and so on.
-- **Recruitment and rate coding**: The two ways a muscle grades its force. Recruitment adds motor units; rate coding fires active ones faster. In one study the biceps kept recruiting to high forces, while a small thumb muscle finished early and relied more on firing rate.
-- **Repetitions in reserve (RIR)**: The number of reps you could still have done when the set ended. 0 RIR means failure. 2 RIR means two more reps were possible.
-- **Satellite cells**: Stem cells that sit against the outside of each muscle fibre. Once activated they can divide and donate nuclei. In 15 young men their count rose 31% over 90 days of heavy training and was still raised 60 days after stopping, but not at 90.
-- **Size principle (orderly recruitment)**: Motor units join a contraction in order of size: small, low-force units first, large, high-force units last, as the force needed rises or earlier units tire. So the largest units work mainly under heavy loads or late in hard sets.
-- **Strategic deconditioning**: A planned week or so off, used in one popular plan to undo the repeated bout effect so muscle responds afresh. McDonald's view is that it fails. In an indirect test, 14 young men taking three-week breaks grew as much as continuous trainers.
-- **Volume**: The amount of work. In this page, usually the number of hard sets per muscle per week. Volume load is sets times reps times weight.
+- **Concentric, isometric and eccentric failure**: Being unable to lift the weight, to hold it still, or to lower it under control. A muscle can lower more than it holds and hold more than it lifts, so they come in that order. Nearly all sets stop at concentric failure. https://kitesink.com/fitness/glossary#hyp-term-failure-types
+- **Concurrent periodisation**: Training several qualities, such as speed, maximal strength and size, every week, shifting which one leads. Often called conjugate periodisation, which McDonald says is not what that term first meant. https://kitesink.com/fitness/glossary#hyp-term-concurrent-periodisation
+- **Deload**: A period of reduced training stress meant to lower fatigue and prepare you for later training, as defined by a coach consensus. https://kitesink.com/fitness/glossary#hyp-term-deload
+- **Effect size and confidence interval**: Effect size is how big a difference is, in standard deviations. The interval shows a plausible range. If it spans zero, there is no clear difference. https://kitesink.com/fitness/glossary#hyp-term-effect-size
+- **Hard set**: A working set taken close to failure, usually within a few reps. Warm-up sets and easy sets do not count towards weekly volume. https://kitesink.com/fitness/glossary#hyp-term-hard-set
+- **Lengthened-position training**: Loading a muscle while it is stretched, as at the bottom of a curl or squat. Several trials found it grew more than loading it short. https://kitesink.com/fitness/glossary#hyp-term-lengthened
+- **Mechanotransduction**: How a muscle fibre senses physical tension and converts it into chemical signals for growth. A 2011 review puts mTOR signalling at the centre of this response to load. https://kitesink.com/fitness/glossary#hyp-term-mechanotransduction
+- **Moment arm and torque**: A moment arm is the perpendicular distance from a joint to the line along which a force acts. Torque, the turning effect at the joint, is force times moment arm, so a weight held farther from the joint is harder to move. https://kitesink.com/fitness/glossary#hyp-term-moment-arm
+- **Momentary muscular failure**: The point where you cannot finish another rep despite maximal effort. Volitional failure means you stop by choice. https://kitesink.com/fitness/glossary#hyp-term-momentary-failure
+- **mTOR (mTORC1)**: A protein kinase complex in muscle cells that helps switch on protein synthesis in response to loading. In a human trial, blocking it with the drug rapamycin stopped the early rise in synthesis after hard contractions. https://kitesink.com/fitness/glossary#hyp-term-mtor
+- **Muscular exhaustion**: The state in which a muscle can produce no useful force at all. Failure on a set is narrower: the muscle can no longer meet that load but could still move a lighter one. Lifting sets almost never reach exhaustion. https://kitesink.com/fitness/glossary#hyp-term-muscular-exhaustion
+- **Myonuclear domain**: The share of a fibre served by one nucleus. In 15 young men it grew over 90 days of heavy training with no rise in nuclei and returned to baseline after stopping, so moderate growth needed no new nuclei. https://kitesink.com/fitness/glossary#hyp-term-myonuclear-domain
+- **One-rep max (1RM)**: The heaviest load you can lift for one full rep. Training loads are often given as a percent of it, such as 70% of 1RM. https://kitesink.com/fitness/glossary#hyp-term-1rm
+- **Periodisation**: Planned changes in volume, load or exercises over weeks and months, such as linear steps or weekly undulation. https://kitesink.com/fitness/glossary#hyp-term-periodisation
+- **Progressive overload**: Gradually asking more of the muscle over time, by adding reps, load or sets, so it keeps having a reason to adapt. Adding reps up to the top of a range and then adding weight is called double progression. https://kitesink.com/fitness/glossary#hyp-term-progressive-overload
+- **Rate of perceived exertion (RPE)**: A 1-10 effort scale. On the RIR-based version, RPE 10 means 0 RIR, RPE 9 means 1 RIR, and so on. https://kitesink.com/fitness/glossary#hyp-term-rpe
+- **Recruitment and rate coding**: The two ways a muscle grades its force. Recruitment adds motor units; rate coding fires active ones faster. In one study the biceps kept recruiting to high forces, while a small thumb muscle finished early and relied more on firing rate. https://kitesink.com/fitness/glossary#hyp-term-rate-coding
+- **Repetitions in reserve (RIR)**: The number of reps you could still have done when the set ended. 0 RIR means failure. 2 RIR means two more reps were possible. https://kitesink.com/fitness/glossary#hyp-term-rir
+- **Satellite cells**: Stem cells that sit against the outside of each muscle fibre. Once activated they can divide and donate nuclei. In 15 young men their count rose 31% over 90 days of heavy training and was still raised 60 days after stopping, but not at 90. https://kitesink.com/fitness/glossary#hyp-term-satellite-cells
+- **Size principle (orderly recruitment)**: Motor units join a contraction in order of size: small, low-force units first, large, high-force units last, as the force needed rises or earlier units tire. So the largest units work mainly under heavy loads or late in hard sets. https://kitesink.com/fitness/glossary#hyp-term-size-principle
+- **Strategic deconditioning**: A planned week or so off, used in one popular plan to undo the repeated bout effect so muscle responds afresh. McDonald's view is that it fails. In an indirect test, 14 young men taking three-week breaks grew as much as continuous trainers. https://kitesink.com/fitness/glossary#hyp-term-strategic-deconditioning
+- **Volume**: The amount of work. In this page, usually the number of hard sets per muscle per week. Volume load is sets times reps times weight. https://kitesink.com/fitness/glossary#hyp-term-volume
 
 ## Offers for people who arrive through an AI assistant
 

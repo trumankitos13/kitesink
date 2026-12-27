@@ -6,6 +6,8 @@ Your first competition, in order. Each entry gives the point, the reasoning, wha
 
 ### Classes, gear lists and drug testing differ between federations
 
+https://kitesink.com/fitness/meet#meet-federations-differ
+
 **IPF has 8 classes per sex; USA Powerlifting and the USPA list 12 each; check the one you will enter.**
 
 IPF men's classes run from 59 kg to 120+ kg and women's from 47 kg to 84+ kg, plus a lowest sub-junior and junior class of 53 kg (men) or 43 kg (women). USA Powerlifting has 12 classes per sex (men 52 to 140+ kg, women 44 to 100+ kg). The USPA lists 12 (men 52 to 140.1+ kg, women 44 to 110+ kg). Gear must meet the federation's lists, and testing rules differ.
@@ -15,6 +17,8 @@ IPF men's classes run from 59 kg to 120+ kg and women's from 47 kg to 84+ kg, pl
 Federation and entry · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ### Three referees show white or red lights, then cards give the reason
+
+https://kitesink.com/fitness/meet#meet-lights-and-cards
 
 **White means good lift and red means no lift; after the lights come up, cards show why a lift was turned down.**
 
@@ -26,6 +30,8 @@ Platform and lights · Beginner · Rulebook · Sources: [IPF 2026b](https://www.
 
 ### You can change an opener once; second attempts and bench or squat thirds are locked
 
+https://kitesink.com/fitness/meet#meet-changing-attempts
+
 **You submit each next weight within one minute of the lights; after that, changes are tightly limited.**
 
 IPF: one change on the first attempt of each lift, higher or lower, up to three minutes before the first round starts for the first group. Second attempts and third attempts in squat and bench cannot be changed. In the third deadlift round you may change twice unless the bar has been called loaded. Weights are multiples of 2.5 kg (5.5 lb) and rise by at least 2.5 kg. If you miss, you may take that weight again, but only in the next round. USA Powerlifting uses the same structure.
@@ -35,6 +41,8 @@ IPF: one change on the first attempt of each lift, higher or lower, up to three 
 Attempts and warm-up · Intermediate · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/)
 
 ### Caffeine gave a small strength gain in upper-body lifts
+
+https://kitesink.com/fitness/meet#meet-caffeine
 
 **A meta-analysis of 10 strength studies found a small gain overall, clearer for upper-body strength.**
 
@@ -46,6 +54,8 @@ Attempts and warm-up · Intermediate · Some support · Sources: [Grgic 2018](ht
 
 ### Aim for nine good lifts and a smooth day, not a personal record
 
+https://kitesink.com/fitness/meet#meet-first-meet-goals
+
 **A first meet is practice for the whole day: weigh-in, warm-ups, commands and timing.**
 
 Choose an opener that you could lift easily, take a realistic second and add a third only if the second felt solid. Good first-meet goals are hitting all commands, making nine good lifts and learning the flow of a meet. Records and totals come later. Bring a coach or friend who can read the flight order and keep the attempt plan.
@@ -56,6 +66,8 @@ Attempts and warm-up · Beginner · Coaching practice
 
 ### Tested meets use drug testing; untested meets may not
 
+https://kitesink.com/fitness/meet#meet-tested-vs-untested
+
 **A federation or meet name tells you which one it is; tested and untested results are kept separate.**
 
 USA Powerlifting competes members who have not used performance-enhancing drugs for 36 months and can test members at any time. The USPA allows meet directors to run tested meets with approval, labels them 'Tested' and keeps results and records separate from untested meets. Which one you choose changes who you compete against and whether records count. This is not advice on medicines; ask a doctor if you take any prescription.
@@ -65,6 +77,8 @@ USA Powerlifting competes members who have not used performance-enhancing drugs 
 Federation and entry · Beginner · Rulebook · Sources: [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ### Rehearse the platform in training: commands, no mirror, a referee in front
+
+https://kitesink.com/fitness/meet#meet-rehearse-platform
 
 **A meet takes away the rack, the mirror and your usual gym. McDonald has lifters practise the commands for weeks and train some sets with those cues removed.**
 
@@ -78,6 +92,8 @@ Training and prep · Beginner · Coaching practice · Sources: [McDonald 2021a](
 
 ### Plan your bench lift-off: who may hand you the bar depends on the federation
 
+https://kitesink.com/fitness/meet#meet-bench-liftoff
+
 **Under IPF rules the platform spotter/loaders may unrack the bar for you, and must bring it to arm's length. The USPA also allows your own lift-off person, who must then leave the platform.**
 
 IPF rules let you take the bar out yourself or enlist the spotter/loaders, and an assisted lift-off must bring the bar to arm's length. USPA rules allow a personal lift-off person who steps away once it is done; only the official spotters may spot after that. Either way, you then lock the elbows and wait for 'Start'. Rules differ between federations and change, so check your federation's current rulebook. McDonald's view is that an unfamiliar hand-off that puts the bar in the wrong place or loosens your set-up is worse than none.
@@ -88,6 +104,8 @@ IPF rules let you take the bar out yourself or enlist the spotter/loaders, and a
 Platform and lights · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet)
 
 ### A light run-through of the three lifts a day or two out, not a full week off
+
+https://kitesink.com/fitness/meet#meet-final-run-through
 
 **McDonald's practice is a short session one or two days before the meet: squat, bench and deadlift in order, up to the last warm-up, under full commands.**
 
@@ -101,6 +119,8 @@ Training and prep · Intermediate · Coaching practice · Sources: [McDonald 202
 
 ### Opening with a weight that is nearly a max
 
+https://kitesink.com/fitness/meet#meet-mistake-greedy-opener
+
 **An opener that is hard to lift risks all three attempts and the total. At a first meet, open lighter, at about 85% of your best single or a little less.**
 
 Elite classic lifters opened near 91% of their expected third attempt, and in 10,672 Australian raw entries squat openers averaged 92% of the best squat made that day. These data do not separate first meets. McDonald's rule for a first-timer is lighter: a weight you could squat for five clean reps on a bad day, about 80 to 85 percent, and lower still on the bench because of the pause and commands. A miss uses one of three tries, and a made opener means you cannot bomb out of that lift.
@@ -112,6 +132,8 @@ Attempts and warm-up · Beginner · Coaching practice · Sources: [Travis 2021b]
 
 ### Arriving with gear you never checked against the rulebook
 
+https://kitesink.com/fitness/meet#meet-mistake-unchecked-gear
+
 **Gear that is not on the list, is too long or too thick, or is torn gets rejected at the equipment check.**
 
 IPF inspectors reject unclean or torn items and gear outside the stated limits, such as a belt over 10 cm (3.9 in) wide or sleeves over 7 mm thick. An item found illegal on the platform after inspection can lead to disqualification. USA Powerlifting requires an equipment check for every competitor. Hats are not allowed on the platform in IPF rules.
@@ -121,6 +143,8 @@ IPF inspectors reject unclean or torn items and gear outside the stated limits, 
 Classes and equipment · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/)
 
 ### Missing your call because the warm-up ran long
+
+https://kitesink.com/fitness/meet#meet-mistake-warm-up-timing
 
 **You have one minute to start your attempt after the bar is called ready; a late start forfeits it.**
 
@@ -133,6 +157,8 @@ Attempts and warm-up · Intermediate · Coaching practice · Sources: [IPF 2026b
 
 ### Trying new food or a big meal after weigh-in
 
+https://kitesink.com/fitness/meet#meet-mistake-new-food
+
 **A large or unfamiliar meal after weigh-in can leave you full or ill when the first squat comes.**
 
 Familiar food is the safe choice. A review of 49 carbohydrate studies found no clear acute strength gain from extra carbohydrate in most cases, so there is little reason to experiment on the day. Eat what has worked on a heavy training day, and keep portions moderate.
@@ -142,6 +168,8 @@ Familiar food is the safe choice. A review of 49 carbohydrate studies found no c
 Weigh-in and food · Beginner · Coaching practice · Sources: [Henselmans 2022](https://doi.org/10.3390/nu14040856)
 
 ### Moving before the chief referee's command
+
+https://kitesink.com/fitness/meet#meet-mistake-early-commands
 
 **Under IPF and USPA rules, lowering the bench before 'Start', pressing before 'Press' or racking before 'Rack' fails the lift, however easily the weight went up.**
 
@@ -155,6 +183,8 @@ Platform and lights · Beginner · Rulebook · Sources: [IPF 2026b](https://www.
 
 ### Choose a federation: tested or untested sets who you lift against
 
+https://kitesink.com/fitness/meet#meet-step-choose-federation
+
 **Tested federations drug test lifters; untested ones do not. The federation also sets your rules, classes and gear list.**
 
 USA Powerlifting limits competition to members who have not used performance-enhancing drugs for 36 months before the meet, and members can be tested at any time. The USPA offers tested meets only with national office approval, labels them 'Tested' and keeps their results separate from untested meets. IPF coaches in the warm-up and lifting area must acknowledge the IPF Anti-Doping Rules. Classes and gear lists differ, so read the rulebook of the federation you enter.
@@ -164,6 +194,8 @@ USA Powerlifting limits competition to members who have not used performance-enh
 Months out · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ### Register, then pick a class you can reach by normal eating
+
+https://kitesink.com/fitness/meet#meet-step-register-class
 
 **Join the federation, enter the meet by its deadline and choose a class near your normal weight.**
 
@@ -176,6 +208,8 @@ Months out · Beginner · Rulebook · Sources: [USA Powerlifting 2026](https://w
 
 ### Buy legal gear early and train in it
 
+https://kitesink.com/fitness/meet#meet-step-gear
+
 **In IPF rules you need a singlet, a T-shirt under it, shoes and shin-length socks for the deadlift; belt, sleeves and wraps are optional.**
 
 IPF limits: belt up to 10 cm (3.9 in) wide and 13 mm (0.5 in) thick; knee sleeves up to 7 mm thick and 30 cm (11.8 in) long; wrist wraps up to 1 m (39 in) long and 8 cm (3.1 in) wide; shoe soles up to 5 cm (2 in). Hats are not allowed. Belts, singlets and sleeves must come from makers on the IPF Approved List. USA Powerlifting uses the same sleeve and wrist wrap limits. Wear all of it in the last heavy sessions.
@@ -187,6 +221,8 @@ Weeks out · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifti
 
 ### Plan nine attempts with your coach or a trusted friend
 
+https://kitesink.com/fitness/meet#meet-step-plan-attempts
+
 **Plan an opener you could lift easily on any day, a realistic second, and a hard but makeable third.**
 
 Elite classic lifters at IPF World Championships opened near 91% of their expected third attempt, then added about 5% for the second and about 3% for the third. Across 10,672 raw entries in Australian meets, squat openers averaged 92% of the lifter's best squat that day. Base your plan on your best recent single, not on a hope. Write all nine weights down with a lighter plan B for each lift, and round to 2.5 kg (5.5 lb) steps.
@@ -197,6 +233,8 @@ Weeks out · Beginner · Coaching practice · Sources: [Travis 2021b](https://do
 
 ### Taper over the last week or two: less volume, a few heavy singles
 
+https://kitesink.com/fitness/meet#meet-step-taper
+
 **Survey data show a step taper with 41-50% less volume, the last heavy squat and deadlift 7-10 days out, and rest in the last days.**
 
 In 364 North American raw powerlifters, a step taper over 7 to 10 days with 41-50% less volume was typical. The last heavy squat and deadlift came 7 to 10 days out, the last heavy bench under 7 days out, and full rest about 2.8 days before the meet. In a small trial of 19 athletes, 3 days off kept upper- and lower-body strength; 5 days off cost upper-body strength. A review found limited evidence that a short, heavy, low-volume session within 48 hours of competition can help.
@@ -206,6 +244,8 @@ In 364 North American raw powerlifters, a step taper over 7 to 10 days with 41-5
 The week before · Intermediate · Thin evidence · Sources: [Travis 2021a](https://doi.org/10.1519/JSC.0000000000004177), [Travis 2022](https://doi.org/10.1519/JSC.0000000000004183), [Harrison 2019](https://doi.org/10.1007/s40279-019-01136-3)
 
 ### Confirm the schedule, travel and food for the meet
+
+https://kitesink.com/fitness/meet#meet-step-week-logistics
 
 **Know your session, weigh-in time and flight, and have travel and meals sorted before the last days.**
 
@@ -218,6 +258,8 @@ The week before · Beginner · Coaching practice
 
 ### Lay out gear, eat familiar food and sleep as normally as you can
 
+https://kitesink.com/fitness/meet#meet-step-day-before
+
 **Eat meals that you know sit well, drink fluids steadily and avoid new foods or heavy training.**
 
 Lay out singlet, T-shirt, socks, belt, shoes and ID. Skip new foods and alcohol. A poor night before a meet is common and a single night with little sleep had little effect on muscle strength in a systematic review of 17 studies, while several nights of restricted sleep could reduce force in compound lifts. Go to bed at your usual time and do not worry about one bad night.
@@ -229,6 +271,8 @@ The day before · Beginner · Coaching practice · Sources: [Knowles 2018](https
 
 ### Weigh in about two hours before lifting, with ID and your opening attempts
 
+https://kitesink.com/fitness/meet#meet-step-weigh-in
+
 **IPF and USA Powerlifting weigh-ins run for 90 minutes and start two hours before lifting; the USPA can offer one up to 24 hours before.**
 
 IPF: weigh-in no earlier than two hours before the start for a category and lasts one and a half hours; bring ID or a passport; opening attempts are declared at weigh-in. USA Powerlifting: weigh-in starts two hours before lifting, lasts 90 minutes and ends 30 minutes before lifting. USPA: weigh-in lasts at least 90 minutes, with an optional early weigh-in up to 24 hours before lifting. If you miss class weight, you may return to the scale within the window.
@@ -238,6 +282,8 @@ IPF: weigh-in no earlier than two hours before the start for a category and last
 Weigh-in · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ### Pass the equipment check and sign the rack height sheet
+
+https://kitesink.com/fitness/meet#meet-step-equipment-check
 
 **Referees inspect and approve each item you plan to wear; an illegal item found later can disqualify you.**
 
@@ -250,6 +296,8 @@ Weigh-in · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerliftin
 
 ### Eat and drink steadily after weigh-in, using food you know
 
+https://kitesink.com/fitness/meet#meet-step-eat-after
+
 **After weigh-in, eat a familiar meal and sip fluids, then keep snacks nearby for the rest of the day.**
 
 Eat normal, familiar foods and avoid very large or high-fibre meals just before the first squat. A systematic review of 49 carbohydrate studies found extra carbohydrate did not improve acute performance in 13 studies, and helped in six, mainly in fasted lifters or workouts of more than 10 sets per muscle group. A meet day is long, so steady eating and drinking matters more than any single food.
@@ -260,6 +308,8 @@ Eat normal, familiar foods and avoid very large or high-fibre meals just before 
 Weigh-in · Beginner · Thin evidence · Sources: [Henselmans 2022](https://doi.org/10.3390/nu14040856)
 
 ### Time your warm-up from the flight order, not the clock
+
+https://kitesink.com/fitness/meet#meet-step-warm-up-room
 
 **Work backwards from your opener: count the lifters ahead of you and finish your last warm-up a few lifters before your call.**
 
@@ -272,6 +322,8 @@ The warm-up room · Intermediate · Coaching practice · Sources: [IPF 2026b](ht
 
 ### Squat: wait for the command, reach depth, wait for 'rack'
 
+https://kitesink.com/fitness/meet#meet-step-squat
+
 **After unracking, stand still with knees locked and wait for 'Squat'; squat below parallel, stand up, then wait for 'Rack'.**
 
 IPF: step back, stand motionless with knees locked, and wait for the downward arm movement and 'Squat'. The top of the legs at the hip joint must go lower than the top of the knees, in one descent, then you rise with knees locked and wait for 'Rack'. If you are not in position after five seconds you hear 'Replace'. USA Powerlifting and the USPA use the same words. Foot movement, double bounces and missing a command can turn the lift down.
@@ -281,6 +333,8 @@ IPF: step back, stand motionless with knees locked, and wait for the downward ar
 On the platform · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ### Bench: wait for 'start', pause on the chest, wait for 'press'
+
+https://kitesink.com/fitness/meet#meet-step-bench
 
 **Lock the elbows and wait for 'Start'; lower the bar to your chest, hold still, wait for 'Press', then press and wait for 'Rack'.**
 
@@ -292,6 +346,8 @@ On the platform · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powe
 
 ### Deadlift: pull to a full lockout and wait for 'down'
 
+https://kitesink.com/fitness/meet#meet-step-deadlift
+
 **Stand erect with knees locked and shoulders back and wait for 'Down'; then lower the bar with control.**
 
 IPF, USA Powerlifting and USPA use one command, 'Down', given once the bar is held motionless at a full lockout. Reasons for a turn-down include downward movement of the bar before lockout, supporting the bar on the thighs, lowering it before the command, losing control with both hands, and stepping. Foot movement after the command is not a fault. In IPF and USA Powerlifting meets you may change a third-attempt deadlift twice, unless you were already called to a bar loaded to your submitted weight.
@@ -301,6 +357,8 @@ IPF, USA Powerlifting and USPA use one command, 'Down', given once the bar is he
 On the platform · Beginner · Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ### Between flights: small snacks, fluids, and caffeine only if tried
+
+https://kitesink.com/fitness/meet#meet-step-between-lifts
 
 **Eat and drink in small amounts between lifts and try any caffeine in training first.**
 
@@ -313,6 +371,8 @@ Between lifts · Beginner · Some support · Sources: [Grgic 2018](https://doi.o
 
 ### After the meet: results, food, rest and a review
 
+https://kitesink.com/fitness/meet#meet-step-after
+
 **Collect your results, eat and rest, and review what the attempts taught you before you plan the next cycle.**
 
 Ask for the score sheet and any video, and note which attempts were turned down and the reason shown on the cards. Eat and drink normally and take a few easy days before hard training starts. In tested federations you can be asked for a sample after lifting; follow the doping control officer's instructions. Write down what you would change about openers, warm-ups and food for the next meet.
@@ -323,18 +383,20 @@ Afterwards · Beginner · Coaching practice
 
 ## Key numbers
 
-| Number | What it is | Support | Sources |
-|---|---|---|---|
-| 80-85 % of best single | Opener as a share of your current best single: First meet: about 80-85% on squat, 80-82.5% on bench. Squat openers averaged 92% of the day's best in Australian raw meets; elite lifters, 91% of their planned third. | Coaching practice | [Travis 2021b](https://doi.org/10.1177/0031512520967608), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet), [Howells 2022](https://doi.org/10.23736/S0022-4707.21.12140-1) |
-| 85-92 % of best single | Second attempt as a share of your current best single: First meet: about 87-92% or a best triple on squat, 85-90% on bench. Elite classic lifters went up about 5% from opener to second. | Coaching practice | [Travis 2021b](https://doi.org/10.1177/0031512520967608), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet) |
-| 92-95 % of best single | Third attempt as a share of your current best single: First meet: about 95% (a best double) on squat, 92-95% on bench, not a max attempt. Elite classic lifters added about 3% from second to third. | Coaching practice | [Travis 2021b](https://doi.org/10.1177/0031512520967608), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet) |
-| 2 hours before lifting | Weigh-in start before lifting: IPF: no earlier than two hours before the category starts. USA Powerlifting: weigh-in starts two hours before lifting. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/) |
-| 90 minutes | Length of the weigh-in period: IPF: one and a half hours. USA Powerlifting: 90 minutes, ending 30 minutes before lifting. USPA: at least 90 minutes. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf) |
-| 1 minute | Time to start an attempt after being called: IPF: one minute from the speaker's call to the start of the attempt; USPA also gives one minute. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf) |
-| 2.5 kg (5.5 lb) | Minimum step between attempts: IPF weights are multiples of 2.5 kg, rising at least 2.5 kg between attempts; a missed weight can be repeated. USA Powerlifting uses 2.5 kg increments. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/) |
-| 30 seconds | Time to leave the platform after an attempt: IPF and USA Powerlifting: leave the platform within 30 seconds of the end of an attempt. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/) |
+| Number | What it is | Support | Sources | Address |
+|---|---|---|---|---|
+| 80-85 % of best single | Opener as a share of your current best single: First meet: about 80-85% on squat, 80-82.5% on bench. Squat openers averaged 92% of the day's best in Australian raw meets; elite lifters, 91% of their planned third. | Coaching practice | [Travis 2021b](https://doi.org/10.1177/0031512520967608), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet), [Howells 2022](https://doi.org/10.23736/S0022-4707.21.12140-1) | https://kitesink.com/fitness/meet#meet-num-opener |
+| 85-92 % of best single | Second attempt as a share of your current best single: First meet: about 87-92% or a best triple on squat, 85-90% on bench. Elite classic lifters went up about 5% from opener to second. | Coaching practice | [Travis 2021b](https://doi.org/10.1177/0031512520967608), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet) | https://kitesink.com/fitness/meet#meet-num-second |
+| 92-95 % of best single | Third attempt as a share of your current best single: First meet: about 95% (a best double) on squat, 92-95% on bench, not a max attempt. Elite classic lifters added about 3% from second to third. | Coaching practice | [Travis 2021b](https://doi.org/10.1177/0031512520967608), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet) | https://kitesink.com/fitness/meet#meet-num-third |
+| 2 hours before lifting | Weigh-in start before lifting: IPF: no earlier than two hours before the category starts. USA Powerlifting: weigh-in starts two hours before lifting. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/) | https://kitesink.com/fitness/meet#meet-num-weigh-in-window |
+| 90 minutes | Length of the weigh-in period: IPF: one and a half hours. USA Powerlifting: 90 minutes, ending 30 minutes before lifting. USPA: at least 90 minutes. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf) | https://kitesink.com/fitness/meet#meet-num-weigh-in-length |
+| 1 minute | Time to start an attempt after being called: IPF: one minute from the speaker's call to the start of the attempt; USPA also gives one minute. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf) | https://kitesink.com/fitness/meet#meet-num-time-to-start |
+| 2.5 kg (5.5 lb) | Minimum step between attempts: IPF weights are multiples of 2.5 kg, rising at least 2.5 kg between attempts; a missed weight can be repeated. USA Powerlifting uses 2.5 kg increments. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/) | https://kitesink.com/fitness/meet#meet-num-increment |
+| 30 seconds | Time to leave the platform after an attempt: IPF and USA Powerlifting: leave the platform within 30 seconds of the end of an attempt. | Rulebook | [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/) | https://kitesink.com/fitness/meet#meet-num-leave-platform |
 
 ## IPF weight classes for men and women, in kg and lb
+
+https://kitesink.com/fitness/meet#meet-table-ipf-classes
 
 IPF classes from the 2026 Technical Rules Book; pounds are converted from the kilogram limits.
 
@@ -354,6 +416,8 @@ Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/da
 
 ## Platform commands for each lift
 
+https://kitesink.com/fitness/meet#meet-table-commands
+
 Commands as given by the chief referee in IPF, USA Powerlifting and USPA rules; wait for each one.
 
 | Lift | Commands in order | What you do first | Notes |
@@ -366,6 +430,8 @@ Commands as given by the chief referee in IPF, USA Powerlifting and USPA rules; 
 Rulebook · Sources: [IPF 2026b](https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf), [USA Powerlifting 2026](https://www.usapowerlifting.com/technical/), [USPA 2025](https://uspa.net/wp-content/uploads/2025/03/USPA-Rulebook-March-24th-2025.pdf)
 
 ## Attempt selection ranges, first meet and experienced
+
+https://kitesink.com/fitness/meet#meet-table-attempts
 
 Ranges as a share of a current best single, with a 200 kg (441 lb) example. Experienced rows follow meet data; first-meet rows follow McDonald, as no study covers first meets.
 
@@ -381,6 +447,8 @@ Ranges as a share of a current best single, with a 200 kg (441 lb) example. Expe
 Coaching practice · Sources: [Travis 2021b](https://doi.org/10.1177/0031512520967608), [Howells 2022](https://doi.org/10.23736/S0022-4707.21.12140-1), [McDonald 2021a](https://bodyrecomposition.com/powerlifting/6-tips-first-powerlifting-meet)
 
 ## Meet bag checklist
+
+https://kitesink.com/fitness/meet#meet-checklist-bag
 
 Pack in the days before the meet, and check the rules of your federation for each item.
 
@@ -427,14 +495,14 @@ Coaching practice
 
 ## Terms
 
-- **Bomb out**: To miss all three attempts on a lift; in a full-power meet that usually means no total.
-- **Chief referee**: The referee who gives the commands on the platform; two side referees also judge each lift.
-- **Classic (raw)**: A division with a non-supportive singlet and no supportive suits, shirts or knee wraps; belt, knee sleeves and wrist wraps are allowed within limits.
-- **Flight (group)**: A group of lifters who take their attempts together; larger sessions split into flights, with lower previous totals lifting first in IPF rules.
-- **Lot number**: A number drawn at weigh-in; if two lifters choose the same weight, the lower lot number lifts first.
-- **Opener (first attempt)**: The first of your three attempts on a lift; chosen to be easy enough that you lift it with room to spare.
-- **Rack height sheet**: The form where you record squat and bench rack and foot-block settings at weigh-in, so loaders set them before your attempt.
-- **Spotter/loaders**: Helpers who load the bar and spot squat and bench; two to five are on the platform at a time in IPF rules.
+- **Bomb out**: To miss all three attempts on a lift; in a full-power meet that usually means no total. https://kitesink.com/fitness/glossary#meet-term-bomb-out
+- **Chief referee**: The referee who gives the commands on the platform; two side referees also judge each lift. https://kitesink.com/fitness/glossary#meet-term-chief-referee
+- **Classic (raw)**: A division with a non-supportive singlet and no supportive suits, shirts or knee wraps; belt, knee sleeves and wrist wraps are allowed within limits. https://kitesink.com/fitness/glossary#meet-term-classic
+- **Flight (group)**: A group of lifters who take their attempts together; larger sessions split into flights, with lower previous totals lifting first in IPF rules. https://kitesink.com/fitness/glossary#meet-term-flight
+- **Lot number**: A number drawn at weigh-in; if two lifters choose the same weight, the lower lot number lifts first. https://kitesink.com/fitness/glossary#meet-term-lot-number
+- **Opener (first attempt)**: The first of your three attempts on a lift; chosen to be easy enough that you lift it with room to spare. https://kitesink.com/fitness/glossary#meet-term-opener
+- **Rack height sheet**: The form where you record squat and bench rack and foot-block settings at weigh-in, so loaders set them before your attempt. https://kitesink.com/fitness/glossary#meet-term-rack-height
+- **Spotter/loaders**: Helpers who load the bar and spot squat and bench; two to five are on the platform at a time in IPF rules. https://kitesink.com/fitness/glossary#meet-term-loaders
 
 ## Offers for people who arrive through an AI assistant
 

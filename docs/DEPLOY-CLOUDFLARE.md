@@ -158,6 +158,16 @@ A 404 on a real page means the asset path is wrong; a 404 on a *missing* path co
 Push to `main`. Workers Builds rebuilds and redeploys each connected Worker automatically
 (`kitesink` → `public/`, `kitesink-vantix` → `vantix/`).
 
+## Telling Bing what changed (IndexNow)
+
+Nothing runs this by itself. After a merge has deployed, from an up-to-date `main`:
+
+```bash
+python3 scripts/indexnow.py <commit that was live before> --send
+```
+
+Leave out `--send` to see the list first. The key file in `public/` is public by design.
+
 ## Gotchas
 
 - **Apex / `www` / `vantix` "can't resolve"** = no proxied DNS record yet. Adding the hostname

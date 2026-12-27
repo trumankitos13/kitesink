@@ -45,6 +45,8 @@ from collections import Counter, OrderedDict
 from contextlib import contextmanager
 from pathlib import Path
 
+import article
+
 ROOT = Path(__file__).resolve().parents[1]
 # The two environment variables exist for tests: build sample data into a scratch folder.
 SRC = Path(os.environ.get("KS_FITNESS_SRC") or ROOT / "content" / "fitness")
@@ -446,6 +448,10 @@ def md_footer(meta, path=""):
             f"General information, not medical advice. Last updated {meta['updated']}.\n")
 
 
+def entry_url(pages, entry_id):
+    return f"{SITE}/fitness/{pages.home[entry_id]}#{entry_id}"
+
+
 def md_domain(lib, meta, dom, d, pages):
     label, blurb = DOMAINS[dom]
     topics = OrderedDict((t["id"], t["label"]) for t in d.get("topics", []))
@@ -460,7 +466,7 @@ def md_domain(lib, meta, dom, d, pages):
             es.sort(key=lambda e: list(WHEN).index(e["when"]))
         for e in es:
             where = WHEN[e["when"]] if kind == "step" else topics.get(e.get("topic"), "")
-            out += [f"### {e['title']}", "", f"**{e['take']}**", "", e["body"], ""]
+            out += [f"### {e['title']}", "", entry_url(pages, e["id"]), "", f"**{e['take']}**", "", e["body"], ""]
             out += [f"- {x}" for x in e.get("do", [])] + ([""] if e.get("do") else [])
             line = f"{where} · {LEVELS[e['level']]} · {CONF[e['confidence']]}"
             if e.get("sources"):
@@ -468,28 +474,28 @@ def md_domain(lib, meta, dom, d, pages):
             out += [line, ""]
     nums = [e for e in d["entries"] if e["type"] == "number"]
     if nums:
-        out += ["## Key numbers", "", "| Number | What it is | Support | Sources |", "|---|---|---|---|"]
-        out += [f"| {e['value']} {e.get('unit', '')} | {e['title']}: {e['take']} | {CONF[e['confidence']]} | {lib.cite_md(dom, e.get('sources', []))} |" for e in nums]
+        out += ["## Key numbers", "", "| Number | What it is | Support | Sources | Address |", "|---|---|---|---|---|"]
+        out += [f"| {e['value']} {e.get('unit', '')} | {e['title']}: {e['take']} | {CONF[e['confidence']]} | {lib.cite_md(dom, e.get('sources', []))} | {entry_url(pages, e['id'])} |" for e in nums]
         out.append("")
     for e in d["entries"]:
         if e["type"] == "table":
-            out += [f"## {e['title']}", "", e["take"], "", "| " + " | ".join(e["columns"]) + " |", "|" + "---|" * len(e["columns"])]
+            out += [f"## {e['title']}", "", entry_url(pages, e["id"]), "", e["take"], "", "| " + " | ".join(e["columns"]) + " |", "|" + "---|" * len(e["columns"])]
             out += ["| " + " | ".join(str(c) for c in r) + " |" for r in e["rows"]]
             out += ["", f"{CONF[e['confidence']]}" + (" · Sources: " + lib.cite_md(dom, e["sources"]) if e.get("sources") else ""), ""]
         if e["type"] == "checklist":
-            out += [f"## {e['title']}", "", e["take"], ""]
+            out += [f"## {e['title']}", "", entry_url(pages, e["id"]), "", e["take"], ""]
             for g in e["groups"]:
                 out += [f"**{g['name']}**", ""] + [f"- {i}" for i in g["items"]] + [""]
             out += [f"{CONF[e['confidence']]}" + (" · Sources: " + lib.cite_md(dom, e["sources"]) if e.get("sources") else ""), ""]
     terms = sorted((e for e in d["entries"] if e["type"] == "term"), key=lambda e: e["title"].lower())
     if terms:
-        out += ["## Terms", ""] + [f"- **{e['title']}**: {e['take']}" for e in terms] + [""]
+        out += ["## Terms", ""] + [f"- **{e['title']}**: {e['take']} {entry_url(pages, e['id'])}" for e in terms] + [""]
     return "\n".join(out) + md_footer(meta, "/" + pages.slug[dom])
 
 
 def md_claims(lib, meta, claims, pages):
     out = ["# Fitness claims, checked: KiteSink", "",
-           "Common things people say about training, eating and health. Each has a verdict, the reason, who was studied, and the source.",
+           "Common things people say about training, eating and health. Each has a verdict, the reason and the source, plus who was studied where it rests on a study.",
            "Verdicts: Holds up, Mostly holds, Depends, Overstated, Not supported.", ""]
     for dom, (label, _) in DOMAINS.items():
         cs = [c for c in claims if c["domain"] == dom]
@@ -497,7 +503,7 @@ def md_claims(lib, meta, claims, pages):
             continue
         out += [f"## {label}", ""]
         for c in cs:
-            out += [f"### {c['title']}", "", f"**Verdict: {VERDICTS[c['verdict']][0]}.** {c['take']}", "", c["body"], "",
+            out += [f"### {c['title']}", "", entry_url(pages, c["id"]), "", f"**Verdict: {VERDICTS[c['verdict']][0]}.** {c['take']}", "", c["body"], "",
                     f"Who was studied: {c['studied']}", ""]
             out += [f"- {x}" for x in c.get("do", [])] + ([""] if c.get("do") else [])
             out += [f"Evidence: {EVIDENCE[c['evidence']]} · {CONF[c['confidence']]}" + (" · Sources: " + lib.cite_md("claims", c["sources"]) if c.get("sources") else ""), ""]
@@ -517,7 +523,7 @@ def md_glossary(lib, meta, data, pages):
         line = f"- **{e['title']}** ({DOMAINS[dom][0]}): {e['take']}"
         if e.get("sources"):
             line += " Sources: " + lib.cite_md(dom, e["sources"])
-        out.append(line)
+        out.append(f"{line} {entry_url(pages, e['id'])}")
     out += ["", "## Read the areas", ""]
     out += [f"- [{l}]({SITE}/fitness/{d}.md): {b}" for d, (l, b) in DOMAINS.items()]
     return "\n".join(out) + "\n" + md_footer(meta, "/" + pages.slug["glossary"])
@@ -591,7 +597,7 @@ def md_index(meta, numbers, counts, pages):
         out += [f"- [{DOMAINS[d][0]}]({twin(d)}): {DOMAINS[d][1]} {count_of(counts[d], 'entry', 'entries')}." for d in doms]
         out.append("")
     out += ["## Reference", "",
-            f"- [Claims, checked]({twin('claims')}): {numbers['n:claims']} common claims, each with a verdict, who was studied, and the source.",
+            f"- [Claims, checked]({twin('claims')}): {numbers['n:claims']} common claims, each with a verdict and the source, plus who was studied where it rests on a study.",
             f"- [Glossary]({twin('glossary')}): the {numbers['n:terms']} terms the areas use, in plain words. Each term is defined here once.",
             f"- [Key numbers and tables, indexed]({twin('reference')}): {numbers['n:numbers']} key numbers and {numbers['n:tables']} reference tables, "
             "each with a link to the page that holds it.",
@@ -1252,7 +1258,12 @@ def render_sub(template, route, pages, sections, numbers, legacy=(), card=None):
     if len(sections) > 1 and route["kind"] not in ("claims", "glossary"):   # those two are one list each; the rest have sections to move between
         jump = ('<nav class="fr-jump" aria-label="On this page"><p class="k-label">On this page</p>'
                 + "".join(f'<a href="#{sid}">{esc(name)}' + (f" <b>{n}</b>" if n is not None else "") + "</a>" for sid, name, n, _ in sections) + "</nav>")
+    byline, article_ld = "", ""
+    if route.get("article"):
+        data = json.loads((SRC / f"{slug}.json").read_text(encoding="utf-8"))
+        byline, article_ld = article.blocks(slug, f"{SITE}/fitness/{slug}", filled(route["h1"]), data, load_corrections(pages), "Web sources")
     fills = {
+        "byline": byline, "article": article_ld,
         "slug": slug, "title": esc(filled(route["title"])), "description": esc(filled(route["description"])),
         "h1": filled(route["h1"]), "lead": esc(filled(route["lead"])), "breadcrumb": breadcrumb, "crumb": crumb,
         "subnav": subnav_html(pages, slug), "subnav_here": subnav_here_html(pages, slug), "n:pages": str(len(pages.routes)), "areas": " ".join(DOMAINS),
@@ -1341,7 +1352,7 @@ def check_subpages(built, pages, lib):
 # What the hub says on the cards of the pages that are not areas: a blurb and what to count.
 # The card's title is the page's own name, as in the navigation.
 REFERENCE_CARDS = OrderedDict([
-    ("claims", ("Things people say, each with a verdict, who was studied, and the source.", "{n:claims} claims")),
+    ("claims", ("Things people say, each with a verdict and the source.", "{n:claims} claims")),
     ("glossary", ("Every term the areas use, defined once in plain words.", "{n:terms} terms")),
     ("reference", ("The key numbers and the look-up tables, each linked to the page that holds it.", "{n:numbers} numbers, {n:tables} tables")),
     ("sources", ("How entries are graded, what has been corrected, and every source.", "{n:sources} sources")),
@@ -1381,20 +1392,38 @@ SEARCH_KINDS = OrderedDict([
 ])
 
 
+def body_words(e):
+    """The words of an entry that are not already in its title or short answer, each once."""
+    def strings(v):
+        if isinstance(v, str):
+            yield v
+        elif isinstance(v, (list, dict)):
+            for x in (v.values() if isinstance(v, dict) else v):
+                yield from strings(x)
+
+    def words(texts):
+        return [w for t in texts for w in re.findall(r"[^\W_]+", t.lower())]
+    said = set(words([e["title"], e["take"]]))
+    rest = words(s for k in ("body", "do", "studied", "columns", "rows", "groups") for s in strings(e.get(k)))
+    return " ".join(w for w in OrderedDict.fromkeys(rest) if w not in said)
+
+
 def search_index(data, pages):
     """What the hub's search box reads, loaded when the box is first used. One row per entry:
-    [id, page, kind, area, title, short answer] and, for a number its value, for a claim its
-    verdict. page, kind and area are positions in the three lists at the top."""
+    [id, page, kind, area, title, short answer, extra, grade, words]. extra is a number's value
+    or a claim's verdict, else empty; grade is how well supported the entry is; words are the
+    other words of its text, each once. page, kind and area are positions in the three lists
+    at the top."""
     slugs, kinds, areas = [r["slug"] for r in pages.routes], list(SEARCH_KINDS), list(DOMAINS)
     rows = []
     for dom in DOMAINS:
         for e in data[dom]["entries"]:
-            row = [e["id"], slugs.index(pages.home[e["id"]]), kinds.index(e["type"]), areas.index(dom), e["title"], e["take"]]
-            if e["type"] == "number":
-                row.append(f'{e["value"]} {e.get("unit", "")}'.strip())
-            rows.append(row)
+            extra = f'{e["value"]} {e.get("unit", "")}'.strip() if e["type"] == "number" else ""
+            rows.append([e["id"], slugs.index(pages.home[e["id"]]), kinds.index(e["type"]), areas.index(dom), e["title"], e["take"],
+                         extra, CONF[e["confidence"]], body_words(e)])
     for c in data["claims"]["entries"]:
-        rows.append([c["id"], slugs.index(pages.home[c["id"]]), kinds.index("claim"), areas.index(c["domain"]), c["title"], c["take"], VERDICTS[c["verdict"]][0]])
+        rows.append([c["id"], slugs.index(pages.home[c["id"]]), kinds.index("claim"), areas.index(c["domain"]), c["title"], c["take"],
+                     VERDICTS[c["verdict"]][0], CONF[c["confidence"]], body_words(c)])
     return {"pages": slugs, "kinds": list(SEARCH_KINDS.values()), "areas": [DOMAINS[d][0] for d in DOMAINS], "rows": rows}
 
 

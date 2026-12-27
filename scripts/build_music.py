@@ -58,6 +58,8 @@ from collections import Counter, OrderedDict
 from contextlib import contextmanager
 from pathlib import Path
 
+import article
+
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SRC = ROOT / "content" / "music"
 # The two environment variables exist for tests and previews: build sample data into a scratch folder.
@@ -1254,7 +1256,12 @@ def render_sub(template, route, pages, sections, numbers, meta, head=""):
     if len(sections) > 1 and route["kind"] not in ("claims", "glossary"):
         jump = ('<nav class="fr-jump" aria-label="On this page">'
                 + "".join(f'<a href="#{sid}">{esc(name)}' + (f" <b>{n}</b>" if n is not None else "") + "</a>" for sid, name, n, _ in sections) + "</nav>")
+    byline, article_ld = "", ""
+    if route.get("article"):
+        data = json.loads((SRC / f"{slug}.json").read_text(encoding="utf-8"))
+        byline, article_ld = article.blocks(slug, f"{SITE}/music/{slug}", filled(route["h1"]), data, load_corrections(pages), "Sources")
     fills = {
+        "byline": byline, "article": article_ld,
         "slug": slug, "title": esc(filled(route["title"])), "description": esc(filled(route["description"])),
         "h1": filled(route["h1"]), "lead": esc(filled(route["lead"])), "breadcrumb": breadcrumb, "crumb": crumb,
         "subnav": subnav_html(pages, slug), "subnav_here": subnav_here_html(pages, slug), "n:pages": str(len(pages.routes)),
@@ -1263,7 +1270,7 @@ def render_sub(template, route, pages, sections, numbers, meta, head=""):
         "head": head, "foot": "",
     }
     if any(hook in fills["body"] for hook in ("data-rate-calc", "data-unclaimed", "data-id-check", "data-split-sheet")):
-        fills["foot"] = '<script src="/music-tools.js?v=2027.30"></script>'
+        fills["foot"] = '<script src="/music-tools.js?v=2027.31"></script>'
 
     def fill(m):
         if m.group(1) not in fills:

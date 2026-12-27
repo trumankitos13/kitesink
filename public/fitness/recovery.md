@@ -6,6 +6,8 @@ Rest, fatigue and coming back after time off. Each entry gives the point, the re
 
 ### Overtraining syndrome is diagnosed by ruling other causes out
 
+https://kitesink.com/fitness/recovery#rec-ots-diagnosis-of-exclusion
+
 **No blood test or questionnaire confirms overtraining syndrome. A doctor reaches it only after excluding illness, under-eating and other causes.**
 
 The joint consensus of the European College of Sport Science and the American College of Sports Medicine reports that hormones, performance tests, mood questionnaires and immune markers have all been tried and that none is accepted as a test. The work-up excludes infection and other disease, a calorie deficit, low carbohydrate or protein intake, iron or magnesium deficiency and allergies. A 2022 scoping review of 39 studies still calls it a diagnosis of exclusion. Fatigue, low mood, repeated illness or a slump that lasts weeks without a clear reason needs a doctor, not a guess.
@@ -17,6 +19,8 @@ Overreaching and overtraining · Beginner · Well supported · Sources: [Meeusen
 
 ### Overreaching and overtraining can only be told apart afterwards
 
+https://kitesink.com/fitness/recovery#rec-label-comes-afterwards
+
 **The two look alike while they are happening. What separates them is how long recovery takes, so the label arrives after the fact.**
 
 The consensus statement says athletes with non-functional overreaching and with overtraining syndrome often show the same clinical and hormonal signs, and that the belief that symptoms are worse in the syndrome has been neither confirmed nor refuted. A 2004 review found nothing beyond anecdote to show that one leads to the other. Lyle McDonald draws the practical conclusion: the name does not change the first response. Volume and intensity come down and stay down until performance is back, and the body sets the timetable.
@@ -27,6 +31,8 @@ Overreaching and overtraining · Intermediate · Some support · Sources: [Meeus
 
 ### Full overtraining syndrome has barely been documented in lifters
 
+https://kitesink.com/fitness/recovery#rec-ots-rare-in-lifting
+
 **Reviews of resistance training found short-term overreaching and some longer slumps, but minimal evidence of the full syndrome.**
 
 A 2020 systematic review found 22 studies that tried to overreach or overtrain people with resistance exercise. Ten saw no fall in performance, eight saw a fall and tracked it afterwards, and four saw a fall but did not follow it up. A scoping review of 47 articles in the same year concluded that short blocks of very high volume or intensity can end in a rebound, that chronic high volume or intensity can cause longer slumps, and that there was minimal evidence that true overtraining syndrome had occurred. Both reviews stress how weak the methods were, so this is thin data and not proof of safety.
@@ -34,6 +40,8 @@ A 2020 systematic review found 22 studies that tried to overreach or overtrain p
 Overreaching and overtraining · Intermediate · Well supported · Sources: [Grandou 2020](https://doi.org/10.1007/s40279-019-01242-2), [Bell 2020](https://doi.org/10.1080/02640414.2020.1763077)
 
 ### Driving yourself into a performance dip on purpose is not needed
+
+https://kitesink.com/fitness/recovery#rec-planned-overreach-evidence
 
 **In trained triathletes, those who came through an overload block merely tired gained more than those pushed into overreaching.**
 
@@ -44,6 +52,8 @@ Among 33 trained male triathletes, three weeks of overload left 11 functionally 
 Overreaching and overtraining · Advanced · Some support · Sources: [Aubry 2014](https://doi.org/10.1249/mss.0000000000000301), [Bellinger 2020](https://doi.org/10.1007/s40279-020-01269-w), [McDonald 2010m](https://bodyrecomposition.com/training/guide-to-overtraining-overreaching)
 
 ### When unsure how much to do, choose the smaller amount
+
+https://kitesink.com/fitness/recovery#rec-err-on-less
 
 **A little less than the ideal amount still brings progress. Too much eventually costs weeks, so the two errors are not equal.**
 
@@ -56,6 +66,8 @@ Overreaching and overtraining · Beginner · Coaching practice · Sources: [McDo
 
 ### Long slumps are not explained by training load alone
 
+https://kitesink.com/fitness/recovery#rec-not-only-training-load
+
 **In a survey of 376 young athletes, training load did not predict who reported a long slump. Competitive level and sex did, weakly.**
 
 The survey classed 29 percent of athletes as having had non-functional overreaching or overtraining, and reports were more common in individual sports, in girls and at elite level. Training load was not a significant predictor, and the authors conclude that physical and psychosocial factors both contribute. A sports medicine review lists possible triggers beyond load: monotonous training, too many competitions, disturbed sleep, personal and work stress, and a recent illness. McDonald's framing is the same: what matters is total stress against recovery, and an athlete with the will to keep going regardless.
@@ -65,6 +77,8 @@ The survey classed 29 percent of athletes as having had non-functional overreach
 Overreaching and overtraining · Intermediate · Thin evidence · Sources: [Matos 2011](https://doi.org/10.1249/mss.0b013e318207f87b), [Kreher 2012](https://doi.org/10.1177/1941738111434406), [McDonald 2010o](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-3)
 
 ### Recovery from a long slump is rest, and it cannot be hurried
+
+https://kitesink.com/fitness/recovery#rec-recovering-from-slump
 
 **Reviews give rest or relative rest as the treatment for non-functional overreaching and overtraining syndrome. Nothing speeds it up.**
 
@@ -77,6 +91,8 @@ Overreaching and overtraining · Intermediate · Coaching practice · Sources: [
 
 ### A sustained drop in performance is the only established marker
 
+https://kitesink.com/fitness/recovery#rec-sustained-drop-only-marker
+
 **For lifting, no blood value, hormone or heart measure has been shown to flag overtraining reliably. Performance that stays down has.**
 
 The 2020 systematic review of resistance exercise concluded that nothing other than a sustained decrease in performance has been established as a reliable indicator of overtraining. The consensus statement reached the same position across sports: hormonal, biochemical and immune markers are in use, but none meets the criteria for general acceptance. McDonald made the argument in 2010 and added that ratios such as testosterone to cortisol need repeated blood draws that few people can arrange. Your training log is the instrument: the same lifts, logged in the same conditions, over weeks.
@@ -88,6 +104,8 @@ Signs and monitoring · Intermediate · Well supported · Sources: [Grandou 2020
 
 ### Rising effort for the same work is an early warning
 
+https://kitesink.com/fitness/recovery#rec-effort-climbs-first
+
 **Before the numbers fall, the same weights or paces start to feel harder. A climbing effort rating at a fixed load deserves attention.**
 
 A sports medicine review lists a higher rating of perceived exertion at a given workload among the first signs of overreaching. A systematic review of 56 studies found that self-reported measures such as mood and perceived stress followed training load with better sensitivity and consistency than blood markers or heart rate. In the weight room McDonald points to loads that feel heavy in the warm-up, slower bar speed and technique that loosens on lifts that used to be stable. Rating effort on your main sets lets you see the drift.
@@ -97,6 +115,8 @@ A sports medicine review lists a higher rating of perceived exertion at a given 
 Signs and monitoring · Intermediate · Some support · Sources: [Kreher 2012](https://doi.org/10.1177/1941738111434406), [Saw 2016](https://doi.org/10.1136/bjsports-2015-094758), [McDonald 2010n](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-2)
 
 ### Work you can always grind through hides fatigue longest
+
+https://kitesink.com/fitness/recovery#rec-grind-through-risk
 
 **Near-maximal lifts fail outright when you are run down. Moderate loads can still be finished, so a slow slide goes unnoticed for longer.**
 
@@ -108,6 +128,8 @@ Signs and monitoring · Intermediate · Coaching practice · Sources: [McDonald 
 
 ### Worse sleep and more colds travel with overreaching
 
+https://kitesink.com/fitness/recovery#rec-overreaching-sleep-illness
+
 **In two triathlete studies, only the athletes who became overreached slept less, and they reported far more infections.**
 
 Twenty-seven trained male triathletes did three weeks of overload or normal training with nightly wrist actigraphy. Nine of the 18 overloaded athletes became overreached. Only that group lost sleep time, by about 8 percent, along with a little sleep efficiency, and both recovered in the taper. Upper respiratory infections were reported by 67 percent of them, against 22 percent of overloaded athletes who kept performing and 11 percent of controls. In a second study of 33 triathletes, 7 of the 10 infections recorded fell in the overreached group. Both were small studies in men doing endurance sport.
@@ -117,6 +139,8 @@ Twenty-seven trained male triathletes did three weeks of overload or normal trai
 Signs and monitoring · Intermediate · Thin evidence · Sources: [Hausswirth 2014](https://doi.org/10.1249/mss.0000000000000177), [Aubry 2014](https://doi.org/10.1249/mss.0000000000000301)
 
 ### Many overtraining symptoms match those of eating too little
+
+https://kitesink.com/fitness/recovery#rec-symptoms-overlap-low-energy
 
 **In a 2021 review, 18 of 21 overload studies that tracked intake showed low energy or carbohydrate availability during the hard period.**
 
@@ -128,6 +152,8 @@ Signs and monitoring · Intermediate · Some support · Sources: [Stellingwerff 
 
 ### Heart-rate measures move the same way in good adaptation and in overreaching
 
+https://kitesink.com/fitness/recovery#rec-hr-measures-ambiguous
+
 **A 2016 meta-analysis found resting HRV barely changed with overreaching, and other heart-rate measures rose with both fitness and fatigue.**
 
 It pooled 24 studies of endurance athletes. When training improved performance, resting and post-exercise heart rate variability and heart rate recovery went up. When training ended in overreaching, both went up as well, and resting variability was largely unaffected. The authors conclude that other measures are needed to tell the two apart. McDonald's 2010 series treated a falling HRV as a sign of overreaching and described the older sympathetic and parasympathetic types. It predates this analysis, though he gave the same caution: read heart rate with mood and performance.
@@ -137,6 +163,8 @@ It pooled 24 studies of endurance athletes. When training improved performance, 
 Signs and monitoring · Advanced · Some support · Sources: [Bellenger 2016](https://doi.org/10.1007/s40279-016-0484-2), [McDonald 2010p](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-4), [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6)
 
 ### Letting daily HRV pick the hard days gave endurance athletes a small edge at most
+
+https://kitesink.com/fitness/recovery#rec-hrv-guided-endurance
 
 **Two 2021 meta-analyses found HRV-guided endurance training beat a fixed plan on performance by a small margin that was not significant.**
 
@@ -148,6 +176,8 @@ Signs and monitoring · Advanced · Well supported · Sources: [Düking 2021](ht
 
 ### Timing lifting sessions by HRV did not beat a fixed schedule
 
+https://kitesink.com/fitness/recovery#rec-hrv-lifting
+
 **In 20 young men, waiting for HRV to return to baseline before each session gave no more strength or muscle than lifting every 48 hours.**
 
 The men were randomised to train only when morning RMSSD was back at baseline, waiting another 24 hours when it was not, or to train every 48 hours regardless. One-rep max rose 30 percent in the HRV group and 42 percent in the fixed group, and cross-section of the vastus lateralis, the outer thigh muscle, rose 15.7 and 15.8 percent. Neither difference was significant. McDonald wrote in 2010 that he knew of no HRV studies in strength training and that anecdote suggested it showed little until too late. This one small trial points the same way. For lifters, performance on the bar remains the better guide.
@@ -155,6 +185,8 @@ The men were randomised to train only when morning RMSSD was back at baseline, w
 Signs and monitoring · Advanced · Thin evidence · Sources: [De Oliveira 2019](https://doi.org/10.1080/17461391.2019.1572227), [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6)
 
 ### A morning heart rate helps only if you take it the same way each day
+
+https://kitesink.com/fitness/recovery#rec-resting-hr-method
 
 **Measure after waking and using the toilet, lying still for several minutes, and compare with your own rested baseline, never with one reading.**
 
@@ -165,6 +197,8 @@ McDonald's procedure removes what pushes the number around: take it at the same 
 Signs and monitoring · Intermediate · Coaching practice · Sources: [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6), [Saw 2016](https://doi.org/10.1136/bjsports-2015-094758)
 
 ### Mood, sleep and appetite often shift before performance does
+
+https://kitesink.com/fitness/recovery#rec-mood-changes-precede
 
 **Loss of drive, poorer sleep and a dulled appetite tend to appear before the numbers fall, which makes them useful early signals.**
 
@@ -177,6 +211,8 @@ Signs and monitoring · Intermediate · Some support · Sources: [Kreher 2012](h
 
 ### Let the warm-up decide a doubtful session
 
+https://kitesink.com/fitness/recovery#rec-warm-up-test
+
 **Feeling flat beforehand predicts little. Do the usual warm-up: if you come good, train as planned, and if you still move badly, stop or go light.**
 
 McDonald's rule rests on two facts: how you feel walking in is unreliable, and people talk themselves into or out of sessions. Some of his athletes' best days began with yawning. So he has them do the standard warm-up and judge speed, coordination and bar feel. If it clicks, the session goes ahead. If not, the choice is to leave or to do 30 to 45 minutes of light technical work, because a tired athlete can pile on fatigue without being able to train well enough to gain from it. The warm-up already done counts as active recovery. After several flat days running he skips the test and takes a few easy days.
@@ -188,6 +224,8 @@ Signs and monitoring · Beginner · Coaching practice · Sources: [McDonald 2010
 
 ### Jump height and reaction time are optional extra checks, not proven tests
 
+https://kitesink.com/fitness/recovery#rec-jump-reaction-tests
+
 **Average jump height tracked fatigue better than best jump in pooled studies. Reaction time is a plausible marker that has not been validated.**
 
 A meta-analysis of 151 articles found the average height of several countermovement jumps more sensitive than the single best jump for detecting fatigue and rebound. A 2006 review proposed slowed psychomotor speed as an early marker of overtraining, reasoning from its consistent presence in chronic fatigue syndrome and major depression, and stated that no validated early marker existed. McDonald's skating group timed rapid starts and stops of a stopwatch and saw the times lengthen in heavy weeks. Each check needs a rested baseline, a fixed warm-up and a fixed time of day, and none replaces your training numbers.
@@ -197,6 +235,8 @@ A meta-analysis of 151 articles found the average height of several countermovem
 Signs and monitoring · Advanced · Thin evidence · Sources: [Claudino 2017](https://doi.org/10.1016/j.jsams.2016.08.011), [Nederhof 2006](https://doi.org/10.2165/00007256-200636100-00001), [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6)
 
 ### You do not need to be fully recovered, or better, before training again
+
+https://kitesink.com/fitness/recovery#rec-no-full-recovery-needed
 
 **In the fitness and fatigue view, sessions overlap. Gains appear over weeks, or once fatigue clears, not as a record at every session.**
 
@@ -208,6 +248,8 @@ Fitness, fatigue and supercompensation · Intermediate · Thin evidence · Sourc
 
 ### Selye's stress stages are a loose analogy for training, not a law
 
+https://kitesink.com/fitness/recovery#rec-gas-loose-analogy
+
 **Selye's alarm, resistance and exhaustion stages came from rodents given toxic stressors. Researchers disagree on how far they apply to lifting.**
 
 A 2020 review notes that Selye built the syndrome from rodent studies using toxic stressors, that normal exercise in humans has never been shown to produce it, and that it gives no strong case that periodised training is necessary. A 2018 paper argues stress science has since moved on. Another 2018 review defends the syndrome as a useful framework, since disturbance does drive adaptation. McDonald sides with the critics: in Selye's work exhaustion meant death, nothing like a lifter who is tired or slightly weaker. What holds up is the general stress response, in which stressors add together.
@@ -215,6 +257,8 @@ A 2020 review notes that Selye built the syndrome from rodent studies using toxi
 Fitness, fatigue and supercompensation · Advanced · Thin evidence · Sources: [Buckner 2020](https://doi.org/10.1249/mss.0000000000002171), [Kiely 2018](https://doi.org/10.1007/s40279-017-0823-y), [Cunanan 2018](https://doi.org/10.1007/s40279-017-0855-3), [McDonald 2019n](https://bodyrecomposition.com/training/supercompensation-of-training)
 
 ### Take at least one day a week completely off
+
+https://kitesink.com/fitness/recovery#rec-one-day-off
 
 **McDonald's baseline for everyone from beginner to elite is one day each week with no training, and one or two more that are easy.**
 
@@ -227,6 +271,8 @@ Rest days and easy days · Beginner · Coaching practice · Sources: [McDonald 2
 
 ### Easy sessions reduce soreness a little; a performance benefit is unproven
 
+https://kitesink.com/fitness/recovery#rec-active-recovery-evidence
+
 **Pooled trials show active recovery lowers soreness modestly, while the evidence that it improves later performance is weak.**
 
 A meta-analysis of 99 studies found that active recovery, massage, compression garments and water immersion each reduced delayed soreness, with massage the most effective for soreness and perceived fatigue. A systematic review of 26 studies in 471 athletes found weak evidence that active recovery after exercise improves performance, noted positive psychological effects, and judged blood lactate clearance an unreliable recovery marker. McDonald wrote in 2010 that he had seen no research and suspected easy sessions mainly avoid adding stress while recovery runs its course. The later reviews broadly fit that view.
@@ -237,6 +283,8 @@ Rest days and easy days · Intermediate · Some support · Sources: [Dupuy 2018]
 
 ### A light day can double as technique practice if you are fresh enough to move well
 
+https://kitesink.com/fitness/recovery#rec-recovery-day-technique
+
 **Low loads let you rehearse a lift without fatigue. If you are too tired to move well, do something simple that needs no skill.**
 
 For lifts that depend on timing and feel, such as the snatch, McDonald uses light days to keep the movement familiar and to work on one technical point at loads where good repetitions come easily. The condition is that the day before has not left you so tired that form breaks down, because sloppy repetitions rehearse the wrong pattern. In that case he switches to work that needs no skill, such as easy machine exercises or a bike, which still moves blood through the muscles. Runners can use a bike or elliptical to spare their joints. This is coaching practice with no direct trial behind it.
@@ -246,6 +294,8 @@ For lifts that depend on timing and feel, such as the snatch, McDonald uses ligh
 Rest days and easy days · Intermediate · Coaching practice · Sources: [McDonald 2010b](https://bodyrecomposition.com/training/active-rest-vs-passive-rest)
 
 ### Keep truly hard sessions for the same lift or muscle to one or two a week
+
+https://kitesink.com/fitness/recovery#rec-hard-days-limit
 
 **Most athletes manage two or three truly hard days a week. Lifters can train hard more often only because the lifts and muscles rotate.**
 
@@ -258,6 +308,8 @@ Hard, easy and medium days · Intermediate · Thin evidence · Sources: [McDonal
 
 ### Set the light and medium days as a share of the heavy day's weight
 
+https://kitesink.com/fitness/recovery#rec-hlm-loads
+
 **A common setting is 65 to 75 percent of the heavy day's load on the light day and 75 to 85 percent on the medium day, for the same reps.**
 
 With the heavy day at 120 kg (265 lb) for sets of five, the light day would use 78 to 90 kg (172 to 198 lb) and the medium day 90 to 102 kg (198 to 225 lb). Sets can also be cut on the light day. McDonald's test for the light day matches his test for any recovery session: you should leave feeling better than you arrived, and if you do not, drop toward 65 percent. If you are still tired at the next heavy day, lower the medium day or remove a set from it. The light day earns its place as extra practice of the lift and as easy movement between harder days. The percentages are coaching convention, not trial results.
@@ -268,6 +320,8 @@ With the heavy day at 120 kg (265 lb) for sets of five, the light day would use 
 Hard, easy and medium days · Intermediate · Coaching practice · Sources: [McDonald 2015q](https://bodyrecomposition.com/training/heavy-light-medium-training)
 
 ### A day can be made lighter by load, by reps in reserve or by exercise choice
+
+https://kitesink.com/fitness/recovery#rec-hlm-ways-to-lighten
 
 **Lower the weight on the same lift, change the rep range while staying short of failure, or swap to a variation that limits the load.**
 
@@ -280,6 +334,8 @@ Hard, easy and medium days · Intermediate · Coaching practice · Sources: [McD
 
 ### Sets taken to failure take a day or two longer to recover from
 
+https://kitesink.com/fitness/recovery#rec-failure-slows-recovery
+
 **In ten trained men, three sets of ten to failure slowed recovery for 24 to 48 hours compared with the same reps done as six sets of five.**
 
 The men performed bench press and squat in three ways: three sets of five with a ten-rep load, six sets of five with that load, and three sets of ten to failure. Jump height and bar speed fell most after the failure protocol, even against the six-by-five protocol with identical volume, and recovery between 24 and 48 hours was significantly faster after the two protocols that stopped at half the possible reps. Blood markers followed the same pattern. Other entries in this guide show failure is not required for gains. This adds the cost: failure fits best where the same muscles rest the next day.
@@ -290,6 +346,8 @@ Hard, easy and medium days · Intermediate · Thin evidence · Sources: [Morán-
 
 ### Splitting the same work into two daily sessions has shown little extra benefit so far
 
+https://kitesink.com/fitness/recovery#rec-two-a-day-evidence
+
 **In weightlifters and trained men, twice-daily sessions matched once-daily sessions for muscle size, with a strength edge in some measures only.**
 
 Ten national-level male weightlifters trained once or twice a day for three weeks at similar volume. No measure differed significantly, and the authors saw no added benefit. In 23 trained men over eight weeks, training each muscle twice a day raised squat one-rep max by 16.1 percent against 7.8 percent with one daily session, while bench press, muscular endurance and muscle thickness did not differ. McDonald wrote in 2014 that he knew of no lifting studies and cited an endurance one: in seven untrained men, a leg trained twice every second day gained more endurance than the leg trained daily. All three are small.
@@ -297,6 +355,8 @@ Ten national-level male weightlifters trained once or twice a day for three week
 Twice a day and six days a week · Advanced · Thin evidence · Sources: [Hartman 2007a](https://doi.org/10.1123/ijspp.2.2.159), [Corrêa 2022](https://doi.org/10.23736/s0022-4707.21.12118-8), [Hansen 2005](https://doi.org/10.1152/japplphysiol.00163.2004), [McDonald 2014y](https://bodyrecomposition.com/training/two-a-day-training-weight-room)
 
 ### The case for two sessions a day is quality, practice and scheduling
+
+https://kitesink.com/fitness/recovery#rec-two-a-day-reasons
 
 **Shorter sessions hold intensity better, allow more fresh practice of technical lifts, and can free whole rest days when doubled.**
 
@@ -308,6 +368,8 @@ Twice a day and six days a week · Advanced · Coaching practice · Sources: [Mc
 
 ### Make one of the two sessions heavy and the other light
 
+https://kitesink.com/fitness/recovery#rec-two-a-day-heavy-light
+
 **McDonald's view is that almost nobody benefits from two truly heavy sessions in a day, at the start or later.**
 
 For growth he counts sets of about five to eight as the heavy session and higher-rep work as the light one, and usually puts the heavy session first. For strength, the heavy session is sets of five or fewer at about 85 percent or more, and the light one is repetition or speed work. The order is individual. Lifters with a talent for strength often do best with a light, fast session in the morning that prepares them for heavy work later. He advises against very heavy loading straight after waking unless the warm-up is long, since the body needs an hour or more to be ready. He has people eat after each session.
@@ -317,6 +379,8 @@ For growth he counts sets of about five to eight as the heavy session and higher
 Twice a day and six days a week · Advanced · Coaching practice · Sources: [McDonald 2014y](https://bodyrecomposition.com/training/two-a-day-training-weight-room), [McDonald 2014z](https://bodyrecomposition.com/training/two-a-day-training-weight-room-2)
 
 ### Six short lifting days work when volume is spread and effort is held back
+
+https://kitesink.com/fitness/recovery#rec-six-days-setup
 
 **With weekly volume and load equal, six sessions a week gave trained men the same gains as three, so the choice is about schedule.**
 
@@ -329,6 +393,8 @@ Twice a day and six days a week · Intermediate · Some support · Sources: [McD
 
 ### Training a muscle more often brings less soreness, not less growth
 
+https://kitesink.com/fitness/recovery#rec-soreness-and-frequency
+
 **In McDonald's experience, lifters who train each muscle two or three times a week report far less soreness than once-a-week trainers and grow at least as well.**
 
 McDonald lists observations that separate soreness from progress. It is worst in the first weeks of a programme, when growth is least. The deltoids rarely get sore and still grow. People who train a muscle once a week report severe soreness and often grow poorly; at two or three times a week they report little. The repeated bout effect explains this: each session protects against the next. A ten-week study in ten men found growth was related to protein synthesis only after damage had subsided. The hypertrophy area of this guide shows frequency matters little for growth at equal weekly sets.
@@ -338,6 +404,8 @@ McDonald lists observations that separate soreness from progress. It is worst in
 Soreness · Intermediate · Coaching practice · Sources: [McDonald 2015m](https://bodyrecomposition.com/training/doms-muscle-growth), [McHugh 2003](https://doi.org/10.1034/j.1600-0838.2003.02477.x), [Damas 2016b](https://doi.org/10.1113/jp272472)
 
 ### Training a sore muscle again did not worsen damage in a controlled trial
+
+https://kitesink.com/fitness/recovery#rec-training-while-sore
 
 **In 51 athletes, repeating hard eccentric arm work three days after the first bout neither added damage nor slowed recovery.**
 
@@ -350,6 +418,8 @@ Soreness · Intermediate · Thin evidence · Sources: [Chen 2006](https://doi.or
 
 ### Extreme pain after a punishing new session can be a medical emergency
 
+https://kitesink.com/fitness/recovery#rec-severe-soreness-warning
+
 **Exertional rhabdomyolysis is rare but can be life-threatening. Dark urine after very hard unaccustomed exercise needs immediate medical care.**
 
 A review of exertional rhabdomyolysis describes it as severe muscle breakdown whose products can damage the kidneys. Its prevalence is low, and cases occur when exercise is improperly prescribed, for example very high repetitions of a new movement or exercise used as punishment. The review names dark, tea- or cola-coloured urine as a cardinal sign that someone should seek immediate treatment. McDonald's point is the same in milder form: some muscle disruption may help adaptation, but soreness that costs you a week of strength is too much, and more damage is not more progress.
@@ -360,6 +430,8 @@ A review of exertional rhabdomyolysis describes it as severe muscle breakdown wh
 Soreness · Beginner · Some support · Sources: [Rawson 2017](https://doi.org/10.1007/s40279-017-0689-z), [McDonald 2015m](https://bodyrecomposition.com/training/doms-muscle-growth)
 
 ### A few days off costs almost nothing, and some lifters come back stronger
+
+https://kitesink.com/fitness/recovery#rec-short-break-costs-little
 
 **Three to five days without training left lower-body strength intact in trained lifters, and two weeks off did not lower leg press strength in trained men.**
 
@@ -372,6 +444,8 @@ Layoffs and coming back · Beginner · Some support · Sources: [Travis 2022](ht
 
 ### Strength loss grows with time off and is larger in older and inactive people
 
+https://kitesink.com/fitness/recovery#rec-detraining-dose
+
 **A meta-analysis of 103 studies found stopping training lowered submaximal strength most, maximal force next and power least, in step with time off.**
 
 The pooled effects were -0.62 for submaximal strength, -0.46 for maximal force and -0.20 for maximal power, with a dose-response to the duration of the break. Losses were larger in people over 65 and, for maximal force and power, in inactive people compared with recreational athletes. Size and strength do not fall together. In 19 adults who trained one leg for 10 weeks and then stopped for 20, muscle size returned to baseline while strength stayed elevated, which the authors read as lasting motor learning. McDonald's rule of thumb is that performance starts to slip after about a week away.
@@ -381,6 +455,8 @@ The pooled effects were -0.62 for submaximal strength, -0.46 for maximal force a
 Layoffs and coming back · Intermediate · Well supported · Sources: [Bosquet 2013](https://doi.org/10.1111/sms.12047), [Psilander 2019](https://doi.org/10.1152/japplphysiol.00917.2018), [McDonald 2009ak](https://bodyrecomposition.com/training/training-after-a-layoff)
 
 ### Breaks of a few weeks did not reduce long-term gains in beginners
+
+https://kitesink.com/fitness/recovery#rec-breaks-no-long-term-cost
 
 **In two trials, people who stopped for 3 or 10 weeks and then resumed ended with the same strength and muscle size as people who trained straight through.**
 
@@ -392,6 +468,8 @@ Layoffs and coming back · Beginner · Some support · Sources: [Ogasawara 2013]
 
 ### Regaining is faster than gaining; why is still argued over
 
+https://kitesink.com/fitness/recovery#rec-muscle-memory-evidence
+
 **Retraining restores lost size and strength quickly. Whether retained muscle nuclei explain it is disputed in human studies.**
 
 In a 2024 trial, strength and size lost over a 10-week break were regained rapidly. Six women who stopped for 30 to 32 weeks after a 20-week programme kept strength above their starting level and lost little fibre size. McDonald's 2009 article calls muscle memory very real and cites the retained-nuclei theory, which has since been contested. A 2022 meta-analysis concluded that human muscle nuclei are lost with atrophy. A 2024 study of 12 adults found nuclei kept over 16 weeks off with no clear benefit for regrowth, and one of 19 adults saw no faster retraining in a previously trained leg.
@@ -401,6 +479,8 @@ In a 2024 trial, strength and size lost over a 10-week break were regained rapid
 Layoffs and coming back · Intermediate · Some support · Sources: [Halonen 2024](https://doi.org/10.1111/sms.14739), [Staron 1991](https://doi.org/10.1152/jappl.1991.70.2.631), [Rahmati 2022](https://doi.org/10.1002/jcsm.13043), [Cumming 2024](https://doi.org/10.1113/jp285675), [Psilander 2019](https://doi.org/10.1152/japplphysiol.00917.2018), [McDonald 2009ak](https://bodyrecomposition.com/training/training-after-a-layoff)
 
 ### After months off, restart as a beginner and expect to move faster than one
+
+https://kitesink.com/fitness/recovery#rec-return-after-long-layoff
 
 **McDonald's plan: one light set of each exercise, whole body, at half to 60 percent of old loads, adding a little every few sessions.**
 
@@ -413,6 +493,8 @@ Layoffs and coming back · Beginner · Coaching practice · Sources: [McDonald 2
 
 ### After an injury, wait a week longer than you think and test one exercise at a time
 
+https://kitesink.com/fitness/recovery#rec-injury-return-rules
+
 **McDonald's two rules: when it feels healed, give it another week, then bring back one set of one exercise at a time.**
 
 Motivated lifters judge themselves healed too early. His arithmetic shows the cost. An injury that needed three weeks costs three if you wait, and about five if you return after two and hurt it again. In the first session back he allows a single set of a single exercise that loads the injured area. If it is fine the next day, one more exercise or set is added, so that any pain can be traced to its cause. Whether an injury has healed is a clinical question. Anything beyond a minor strain, or pain that returns, belongs with a doctor or physiotherapist, and rehabilitation exercises may be needed first.
@@ -424,6 +506,8 @@ Layoffs and coming back · Intermediate · Coaching practice · Sources: [McDona
 
 ### When time is short, a small dose holds most of your strength
 
+https://kitesink.com/fitness/recovery#rec-maintenance-dose
+
 **A review found younger adults kept strength and size for up to 32 weeks on one session a week and one set per exercise, if loads stayed heavy.**
 
 A 2021 narrative review of maintenance studies concluded that intensity, meaning relative load, is the variable to keep, while frequency and volume can fall a long way. In younger people strength and muscle size held for up to 32 weeks on as little as one weekly session with one set per exercise. Older adults may need two sessions a week and two to three sets to keep muscle size. The authors found too little data to give figures for athletes. A reduced schedule is therefore a better answer to a busy month than stopping. The conditioning area of this guide gives the matching figures for endurance.
@@ -433,6 +517,8 @@ A 2021 narrative review of maintenance studies concluded that intensity, meaning
 Layoffs and coming back · Intermediate · Some support · Sources: [Spiering 2021](https://doi.org/10.1519/jsc.0000000000003964)
 
 ### High life stress slowed strength gains and recovery in students
+
+https://kitesink.com/fitness/recovery#rec-life-stress-slows-gains
 
 **In two student studies, people under more life stress gained less strength in 12 weeks and regained force more slowly after a hard leg session.**
 
@@ -445,6 +531,8 @@ Dieting and life stress · Beginner · Some support · Sources: [Bartholomew 200
 
 ### When training cannot come down further, raise recovery
 
+https://kitesink.com/fitness/recovery#rec-improve-recovery-before-cutting
+
 **Every goal needs some minimum amount of training. Once you are near that floor, the lever left is recovery: sleep, food and less outside stress.**
 
 McDonald's argument is that load can only be cut so far before it stops producing the result you train for, and a competitive goal sets that floor much higher than simply taking part. So when someone is not coping, the question is also what limits recovery. Some limits are fixed, such as age, and call for less training. Others can be changed: sleep, naps, enough food, fewer late nights. A 2021 review adds that preventing under-recovery has many parts but that much of it rests on energy and carbohydrate availability. If recovery improves and the load was already borderline, he keeps the load where it is.
@@ -455,6 +543,8 @@ Dieting and life stress · Intermediate · Coaching practice · Sources: [McDona
 
 ### Women who restricted eating most strictly excreted more cortisol
 
+https://kitesink.com/fitness/recovery#rec-restraint-cortisol
+
 **In two cross-sectional studies, women with high dietary restraint scores had higher 24-hour urinary cortisol than women with low scores.**
 
 In 62 young women with normal cycles, the 24-hour urinary cortisol to creatinine ratio was 42.9 with high restraint and 36.3 with low. The high scorers also exercised more and ate less, but cortisol was unrelated to exercise, intake or body size. In 78 postmenopausal women, high scorers excreted 248 nmol a day against 204, with no difference in energy intake, exercise or perceived stress. The authors suggest restraint itself may be a stress. Both studies are snapshots and cannot show cause. McDonald's reading is that strict, anxious dieters start with a higher stress load, and hard dieting and training add to it.
@@ -464,6 +554,8 @@ In 62 young women with normal cycles, the 24-hour urinary cortisol to creatinine
 Dieting and life stress · Intermediate · Some support · Sources: [McLean 2001](https://doi.org/10.1093/ajcn/73.1.7), [Rideout 2006](https://doi.org/10.1093/gerona/61.6.628), [McDonald 2015n](https://bodyrecomposition.com/research/dietary-restraint-cortisol-levels)
 
 ### A calorie deficit counts as stress and lowers what you can recover from
+
+https://kitesink.com/fitness/recovery#rec-dieting-is-a-stress
 
 **Calorie restriction raised cortisol in controlled studies, mostly with severe restriction and early on, and deficits blunt what training builds.**
 
@@ -478,6 +570,8 @@ Dieting and life stress · Intermediate · Some support · Sources: [Tomiyama 20
 
 ### Calling ordinary tiredness overtraining
 
+https://kitesink.com/fitness/recovery#rec-mistake-tired-is-not-overtrained
+
 **Feeling flat the day after a hard session is normal training fatigue. Overtraining syndrome means performance stays down for months.**
 
 Minor fatigue and a brief dip in performance are part of normal training, and a 2004 review points out that most research filed under overtraining actually studied short-term overreaching. McDonald's reading is that one brutal session, one hard week or even two cannot produce the syndrome, because studies that overload people for a fortnight mostly leave them fitter once they rest. He places the real risk at an imbalance held for one to three months or longer. That is his judgment, not a measured threshold. Using the word loosely leads people to rest when what they lack is consistency.
@@ -487,6 +581,8 @@ Minor fatigue and a brief dip in performance are part of normal training, and a 
 Overreaching and overtraining · Beginner · Some support · Sources: [Halson 2004](https://doi.org/10.2165/00007256-200434140-00003), [McDonald 2010o](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-3)
 
 ### Stretching a hard block and skipping the easy weeks after it
+
+https://kitesink.com/fitness/recovery#rec-mistake-no-recovery-block
 
 **An overload block pays off only when it is short and followed by planned recovery. Extending it turns a useful push into a slump.**
 
@@ -499,6 +595,8 @@ Overreaching and overtraining · Advanced · Coaching practice · Sources: [Meeu
 
 ### Answering a slump by training harder
 
+https://kitesink.com/fitness/recovery#rec-mistake-train-harder-in-slump
+
 **When performance falls for no clear reason, extra work deepens the problem. The usual need is less training and more recovery.**
 
 A sports medicine review advises clinicians to ask athletes with unexplained underperformance whether they raised their training to make up for it, because the reaction is so common. McDonald describes the pattern in driven athletes: a bad run is taken as a challenge, sessions are added, recovery shrinks, results fall further and the cycle repeats. He contrasts it with a bout of flu, when the same people accept rest without argument. Most recreational lifters ease off when they feel run down and never get near this. The people at risk are those who never miss a session.
@@ -508,6 +606,8 @@ A sports medicine review advises clinicians to ask athletes with unexplained und
 Overreaching and overtraining · Intermediate · Coaching practice · Sources: [Kreher 2012](https://doi.org/10.1177/1941738111434406), [McDonald 2010m](https://bodyrecomposition.com/training/guide-to-overtraining-overreaching), [McDonald 2010p](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-4)
 
 ### Copying the training load of elite or full-time athletes
+
+https://kitesink.com/fitness/recovery#rec-mistake-copying-elite-loads
 
 **Elite programmes rest on years of gradual build-up and a life arranged around recovery. Taken out of that setting they are too much.**
 
@@ -520,6 +620,8 @@ Overreaching and overtraining · Beginner · Coaching practice · Sources: [McDo
 
 ### Assuming you cannot overdo it as long as you rotate muscle groups
 
+https://kitesink.com/fitness/recovery#rec-mistake-rotating-muscles
+
 **Fatigue is not only local. Every hard session draws on shared recovery, so splitting the body up does not make unlimited training safe.**
 
 An older idea split overtraining into a local kind, in the muscle, and a central kind, in the nervous system, and held that changing muscle groups daily avoided both. McDonald traces failed programmes to that belief. Current models tie the two together. The cytokine hypothesis proposes that heavy training with too little rest strains tissue and raises inflammatory signals that act on the brain, changing mood and behaviour as an illness does. A 2020 review names inflammation and reactive oxygen species as the likeliest mechanisms inside muscle. These remain hypotheses, but they fit the mix of symptoms.
@@ -529,6 +631,8 @@ An older idea split overtraining into a local kind, in the muscle, and a central
 Overreaching and overtraining · Intermediate · Thin evidence · Sources: [Smith 2000](https://doi.org/10.1097/00005768-200002000-00011), [Cheng 2020](https://doi.org/10.1016/j.redox.2020.101480), [McDonald 2010p](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-4)
 
 ### Dieting while trying to recover from a training slump
+
+https://kitesink.com/fitness/recovery#rec-mistake-dieting-while-recovering
 
 **A calorie deficit is itself a stress and produces many of the same symptoms. Eat at maintenance or slightly above until performance is back.**
 
@@ -541,6 +645,8 @@ Overreaching and overtraining · Intermediate · Some support · Sources: [Meeus
 
 ### Returning to the exact load that caused the slump
 
+https://kitesink.com/fitness/recovery#rec-mistake-same-load-again
+
 **If sleep, food and outside stress are unchanged, a load you could not recover from before will fail again.**
 
 McDonald describes athletes who repeat one cycle for years: overdo it, break down, rest a month, resume the same plan. His two instructions after recovery are to rebuild gradually toward a level just under the one that caused the problem, and to work out what went wrong, whether an excess of hard days or volume, or a shortage of sleep or food, and change it. If you know you will overdo things anyway, schedule the rest in advance. He found that he reliably fell apart around week 12 of a block, so he planned five days off just before that point. This is coaching experience, not trial evidence.
@@ -551,6 +657,8 @@ McDonald describes athletes who repeat one cycle for years: overdo it, break dow
 Overreaching and overtraining · Intermediate · Coaching practice · Sources: [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6)
 
 ### Reading one bad session as a sign of overtraining
+
+https://kitesink.com/fitness/recovery#rec-mistake-one-bad-session
 
 **Single sessions vary for many reasons. A problem shows up as a run of poor sessions over a week or more with no obvious cause.**
 
@@ -563,6 +671,8 @@ Signs and monitoring · Beginner · Coaching practice · Sources: [McDonald 2010
 
 ### Picturing training as breaking muscle down so it rebuilds bigger
 
+https://kitesink.com/fitness/recovery#rec-mistake-break-down-rebuild
+
 **Muscle is not smaller after a session and larger after rest. Only glycogen depletes and overshoots, and even that does not stack.**
 
 The deplete-then-overshoot idea came from glycogen research, and glycogen does behave that way after depletion and a high carbohydrate intake. McDonald notes two limits. Repeating the cycle reaches the same ceiling each time, and muscle protein, mitochondria and capillaries are not run down before they rise. They are built up through signalling that drives protein synthesis. A ten-week study in ten young men fits this: muscle protein synthesis was highest in week one, when damage was highest, yet it tracked growth only once the damage had faded. The belief leads people to wreck a muscle weekly and wait.
@@ -572,6 +682,8 @@ The deplete-then-overshoot idea came from glycogen research, and glycogen does b
 Fitness, fatigue and supercompensation · Beginner · Thin evidence · Sources: [McDonald 2019n](https://bodyrecomposition.com/training/supercompensation-of-training), [Damas 2016b](https://doi.org/10.1113/jp272472)
 
 ### Turning a recovery session into a workout
+
+https://kitesink.com/fitness/recovery#rec-mistake-recovery-becomes-workout
 
 **An easy day that creeps up in load or length adds fatigue, blunts the next hard day and leaves every session at the same middling effort.**
 
@@ -584,6 +696,8 @@ Rest days and easy days · Beginner · Coaching practice · Sources: [McDonald 2
 
 ### Training at the same effort every day, all year
 
+https://kitesink.com/fitness/recovery#rec-mistake-same-effort-always
+
 **When easy days are pushed and hard days suffer for it, the week settles at medium effort, and without easier weeks progress stalls.**
 
 McDonald's observation is that most people try to go hard too often and land at a middling effort, too much to recover from and too little to drive progress. The fix works at several scales. Within the week, hard days stay hard because the days between are easy. Across a month, harder weeks are followed by easier ones. Recreational lifters who hold one level all year tend to stagnate. A 2020 systematic review linked overtraining in resistance exercise with frequent high-intensity, monotonous training. The conditioning area covers the cardio version of this error.
@@ -595,6 +709,8 @@ Hard, easy and medium days · Beginner · Coaching practice · Sources: [McDonal
 
 ### Taking the light and medium days to failure
 
+https://kitesink.com/fitness/recovery#rec-mistake-light-day-to-failure
+
 **A lighter weight taken to a rep maximum is still a maximal effort. Three such days a week leave no easy day at all.**
 
 When the lighter days use higher reps, it is tempting to push each to its limit: twelve reps at 75 percent is near the limit for most lifters. McDonald warns that this turns a heavy, light and medium week into three maximal days and leads to burnout, and he keeps about two reps in reserve on every day except the heavy one. Recovery data agree. In ten trained men, sets taken to failure caused a larger drop in jump height and bar speed than the same volume done in half-length sets, and recovery was slower for 24 to 48 hours.
@@ -604,6 +720,8 @@ When the lighter days use higher reps, it is tempting to push each to its limit:
 Hard, easy and medium days · Intermediate · Thin evidence · Sources: [McDonald 2015q](https://bodyrecomposition.com/training/heavy-light-medium-training), [Morán-Navarro 2017](https://doi.org/10.1007/s00421-017-3725-7)
 
 ### Doing two full workouts from the first day of twice-daily training
+
+https://kitesink.com/fitness/recovery#rec-mistake-two-full-sessions
 
 **Doubling the work at once is the usual way this fails. Start by splitting what you already do, at about 40 to 45 minutes a session.**
 
@@ -616,6 +734,8 @@ Twice a day and six days a week · Advanced · Coaching practice · Sources: [Mc
 
 ### Arranging a six-day split so the shoulders work hard four days a week
 
+https://kitesink.com/fitness/recovery#rec-mistake-six-day-shoulders
+
 **Three-way splits run twice a week load the shoulder joint on four days. An upper and lower rotation cuts that to three.**
 
 McDonald's reasoning starts from connective tissue, which adapts more slowly than muscle, so damage can build in tendons and joints even while muscles keep up. A chest and back day, a leg day and a shoulder and arm day, each done twice, works the shoulders hard on four days, and the arm day spoils the chest and back session that follows it. Push, legs and pull is better ordered but still trains the shoulders on four days. An upper and lower rotation trains them on three. He also rules out training the whole body hard on all six days. These are coaching judgments, not trial findings.
@@ -627,6 +747,8 @@ Twice a day and six days a week · Intermediate · Coaching practice · Sources:
 
 ### Using soreness to decide whether a muscle has recovered
 
+https://kitesink.com/fitness/recovery#rec-mistake-soreness-as-readiness
+
 **Soreness tracks damage and strength loss poorly. No soreness does not prove a muscle is recovered, and soreness does not prove it is not.**
 
 In 110 men doing maximal eccentric arm exercise, soreness correlated poorly with other markers of damage, such as strength loss and swelling, and the authors called it a poor reflector of damage. Doing 12, 24 or 60 contractions produced clearly different amounts of damage but similar soreness when the arm was pressed or flexed. In a separate trial, athletes repeated a hard bout while sore without extra damage. The existing hypertrophy entries make the related point that soreness does not show a session worked. For readiness, use performance: whether your usual loads move for your usual reps.
@@ -636,6 +758,8 @@ In 110 men doing maximal eccentric arm exercise, soreness correlated poorly with
 Soreness · Beginner · Some support · Sources: [Nosaka 2002](https://doi.org/10.1034/j.1600-0838.2002.10178.x), [Chen 2006](https://doi.org/10.1519/r-16634.1)
 
 ### Restarting at your old weights after months away
+
+https://kitesink.com/fitness/recovery#rec-mistake-restart-old-weights
 
 **Loads from before a long layoff are the quickest route to an injury, or to soreness bad enough to stop you coming back.**
 
@@ -648,6 +772,8 @@ Layoffs and coming back · Beginner · Coaching practice · Sources: [McDonald 2
 
 ### Pairing a steep calorie deficit with large amounts of hard exercise
 
+https://kitesink.com/fitness/recovery#rec-mistake-deficit-plus-volume
+
 **McDonald's rule is to cut calories hard or do a lot of activity, not both. The pairing often stalls and wears people down.**
 
 He describes very low intakes with hours of often intense cardio, a stalled scale, and a drop in weight once the person eats a little more or trains a little less. One small inpatient study agrees. Twelve overweight women ate about 720 kcal a day for four to five weeks, and six also did 27 hours of moderate cycling over four weeks. Weight loss was the same, 6.9 against 6.5 kg (15.2 and 14.3 lb), and resting oxygen consumption fell a further 17 percent in the exercisers. Physique competitors do pair low calories with much cardio, but get there over months. Other areas of this guide cover low energy availability.
@@ -659,19 +785,21 @@ Dieting and life stress · Beginner · Thin evidence · Sources: [McDonald 2010c
 
 ## Key numbers
 
-| Number | What it is | Support | Sources |
-|---|---|---|---|
-| 10 of 22 studies | Lifting studies that tried to overtrain people and saw no drop: In a 2020 systematic review, 10 of the 22 studies that set out to overreach or overtrain lifters found no decline in performance. | Well supported | [Grandou 2020](https://doi.org/10.1007/s40279-019-01242-2) |
-| 29% of 376 athletes | Young athletes who reported a long slump at least once: English athletes of about 15, across 19 sports, who reported non-functional overreaching or overtraining in a survey. | Thin evidence | [Matos 2011](https://doi.org/10.1249/mss.0b013e318207f87b) |
-| 67% of overreached athletes | Infections reported by overreached triathletes: After 3 weeks of overload, against 22% of athletes who were only tired and 11% of controls, in 27 trained men. | Thin evidence | [Hausswirth 2014](https://doi.org/10.1249/mss.0000000000000177) |
-| 5 and 10 beats per minute | Rise in morning heart rate that old coaching rules act on: Rule of thumb passed on by McDonald: an easy day at about 5 above your rested norm, a day off at about 10. Crude and untested. | Coaching practice | [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6) |
-| 50-67% of normal volume | Size of a recovery session against a normal one: McDonald's guide: half to two thirds of usual volume, at about 60% of maximum heart rate, or at most 75% of 1RM for easy sets of 3 to 5. | Coaching practice | [McDonald 2010b](https://bodyrecomposition.com/training/active-rest-vs-passive-rest) |
-| 4-6 hours | Break between two sessions on the same day: A rule of thumb with no trial behind it: time for a meal or two and a rest. McDonald treats 3.5 to 7 hours as fine. A review lists over 6 hours among preventive measures. | Coaching practice | [McDonald 2014y](https://bodyrecomposition.com/training/two-a-day-training-weight-room), [McDonald 2014z](https://bodyrecomposition.com/training/two-a-day-training-weight-room-2), [Kreher 2012](https://doi.org/10.1177/1941738111434406) |
-| 2x the time off | Time to get back after one to two weeks off: McDonald's rule of thumb: two weeks off takes about four weeks to regain. It stops applying once the break reaches a month or more. | Coaching practice | [McDonald 2009ak](https://bodyrecomposition.com/training/training-after-a-layoff) |
-| 50-60% of previous max | Starting load after a long layoff: McDonald's starting point, or lighter, for the first sessions back after months away, for one or two easy sets per exercise. | Coaching practice | [McDonald 2009ak](https://bodyrecomposition.com/training/training-after-a-layoff) |
-| 1.78 odds ratio | Injury restrictions in exam weeks against ordinary weeks: Odds of a player having an injury restriction in weeks of high academic stress, in 101 college football players over a season. | Thin evidence | [Mann 2016](https://doi.org/10.1519/jsc.0000000000001055) |
+| Number | What it is | Support | Sources | Address |
+|---|---|---|---|---|
+| 10 of 22 studies | Lifting studies that tried to overtrain people and saw no drop: In a 2020 systematic review, 10 of the 22 studies that set out to overreach or overtrain lifters found no decline in performance. | Well supported | [Grandou 2020](https://doi.org/10.1007/s40279-019-01242-2) | https://kitesink.com/fitness/recovery#rec-num-lifting-overtraining-studies |
+| 29% of 376 athletes | Young athletes who reported a long slump at least once: English athletes of about 15, across 19 sports, who reported non-functional overreaching or overtraining in a survey. | Thin evidence | [Matos 2011](https://doi.org/10.1249/mss.0b013e318207f87b) | https://kitesink.com/fitness/recovery#rec-num-young-athletes-nfor |
+| 67% of overreached athletes | Infections reported by overreached triathletes: After 3 weeks of overload, against 22% of athletes who were only tired and 11% of controls, in 27 trained men. | Thin evidence | [Hausswirth 2014](https://doi.org/10.1249/mss.0000000000000177) | https://kitesink.com/fitness/recovery#rec-num-illness-overreached |
+| 5 and 10 beats per minute | Rise in morning heart rate that old coaching rules act on: Rule of thumb passed on by McDonald: an easy day at about 5 above your rested norm, a day off at about 10. Crude and untested. | Coaching practice | [McDonald 2010l](https://bodyrecomposition.com/training/a-guide-to-overtraining-overreaching-6) | https://kitesink.com/fitness/recovery#rec-num-resting-hr-rule |
+| 50-67% of normal volume | Size of a recovery session against a normal one: McDonald's guide: half to two thirds of usual volume, at about 60% of maximum heart rate, or at most 75% of 1RM for easy sets of 3 to 5. | Coaching practice | [McDonald 2010b](https://bodyrecomposition.com/training/active-rest-vs-passive-rest) | https://kitesink.com/fitness/recovery#rec-num-active-recovery-volume |
+| 4-6 hours | Break between two sessions on the same day: A rule of thumb with no trial behind it: time for a meal or two and a rest. McDonald treats 3.5 to 7 hours as fine. A review lists over 6 hours among preventive measures. | Coaching practice | [McDonald 2014y](https://bodyrecomposition.com/training/two-a-day-training-weight-room), [McDonald 2014z](https://bodyrecomposition.com/training/two-a-day-training-weight-room-2), [Kreher 2012](https://doi.org/10.1177/1941738111434406) | https://kitesink.com/fitness/recovery#rec-num-two-a-day-gap |
+| 2x the time off | Time to get back after one to two weeks off: McDonald's rule of thumb: two weeks off takes about four weeks to regain. It stops applying once the break reaches a month or more. | Coaching practice | [McDonald 2009ak](https://bodyrecomposition.com/training/training-after-a-layoff) | https://kitesink.com/fitness/recovery#rec-num-return-ratio |
+| 50-60% of previous max | Starting load after a long layoff: McDonald's starting point, or lighter, for the first sessions back after months away, for one or two easy sets per exercise. | Coaching practice | [McDonald 2009ak](https://bodyrecomposition.com/training/training-after-a-layoff) | https://kitesink.com/fitness/recovery#rec-num-return-starting-load |
+| 1.78 odds ratio | Injury restrictions in exam weeks against ordinary weeks: Odds of a player having an injury restriction in weeks of high academic stress, in 101 college football players over a season. | Thin evidence | [Mann 2016](https://doi.org/10.1519/jsc.0000000000001055) | https://kitesink.com/fitness/recovery#rec-num-exam-week-injury |
 
 ## From normal tiredness to overtraining syndrome: four states
+
+https://kitesink.com/fitness/recovery#rec-table-fatigue-states
 
 The states differ mainly in how long performance stays down, which is known only afterwards. Times follow the ECSS and ACSM consensus.
 
@@ -685,6 +813,8 @@ The states differ mainly in how long performance stays down, which is known only
 Well supported · Sources: [Meeusen 2013](https://doi.org/10.1080/17461391.2012.730061), [Kreher 2012](https://doi.org/10.1177/1941738111434406), [Halson 2004](https://doi.org/10.2165/00007256-200434140-00003)
 
 ## A two-minute daily log for spotting fatigue that is building
+
+https://kitesink.com/fitness/recovery#rec-checklist-daily-log
 
 Simple self-ratings follow training load better than lab markers. The log shows trends. It cannot diagnose anything.
 
@@ -713,6 +843,8 @@ Some support · Sources: [Saw 2016](https://doi.org/10.1136/bjsports-2015-094758
 
 ## Three pictures of how training works, compared
 
+https://kitesink.com/fitness/recovery#rec-table-training-models
+
 Each model draws a similar curve but leads to different advice. McDonald argues the two-factor model fits practice best. It is still only a description.
 
 | Model | Core idea | What it gets right | Where it misleads |
@@ -724,6 +856,8 @@ Each model draws a similar curve but leads to different advice. McDonald argues 
 Thin evidence · Sources: [McDonald 2019n](https://bodyrecomposition.com/training/supercompensation-of-training), [Buckner 2020](https://doi.org/10.1249/mss.0000000000002171), [Hellard 2006](https://doi.org/10.1080/02640410500244697)
 
 ## Planned rest at four time scales
+
+https://kitesink.com/fitness/recovery#rec-table-planned-rest
 
 Rest is scheduled weekly, inside each block, between blocks and yearly. The intervals are McDonald's coaching guides and survey habits, not trial results.
 
@@ -738,6 +872,8 @@ Coaching practice · Sources: [McDonald 2010k](https://bodyrecomposition.com/tra
 
 ## Coming back after a break: what to expect by time away
 
+https://kitesink.com/fitness/recovery#rec-table-return-by-break
+
 Losses grow with time away and return faster than they were built. The restart advice is McDonald's; the losses are from trials.
 
 | Time away | What studies saw | How to restart | Rough time to get back |
@@ -751,24 +887,24 @@ Some support · Sources: [Travis 2022](https://doi.org/10.1519/JSC.0000000000004
 
 ## Terms
 
-- **Active recovery (active rest)**: A short, easy session placed between harder days, with less volume and much lower intensity than normal training. McDonald's test is that you leave feeling fresher than you arrived.
-- **Allostatic load**: The cumulative cost to the body of adapting to every stressor it meets. Training, work, short sleep, dieting and emotional strain draw on the same stress response, so they add together.
-- **Cognitive dietary restraint**: The ongoing, deliberate effort to limit eating in order to control body weight, measured by questionnaire. It describes a mindset and does not always mean eating less.
-- **Delayed-onset muscle soreness (DOMS)**: Muscle tenderness and stiffness that builds in the day or two after unaccustomed or eccentric-heavy exercise and fades over several days. It is most common early in a programme and after a layoff.
-- **Detraining**: The partial or complete loss of training adaptations when training stops or falls too low. Strength, power and muscle size fall at different rates, and the losses grow with the length of the break.
-- **Fitness-fatigue model**: A two-factor description of training: each session adds both fitness and fatigue, performance reflects fitness minus fatigue, and fatigue fades faster. It is a curve fitted to data, not a biological mechanism.
-- **Functional overreaching**: A short dip in performance after a block of harder training that clears within days to about two weeks of easier work and is followed by performance at or above the earlier level.
-- **General adaptation syndrome (GAS)**: Hans Selye's three-stage account of the response to severe stress: alarm, resistance, exhaustion. Coaches borrowed it to justify periodised training, and how well it fits training is disputed.
-- **Heart rate variability (HRV)**: The beat-to-beat variation in the time between heartbeats, usually measured on waking and reported as RMSSD. Higher values reflect more parasympathetic (vagal) activity. Read it against your own rolling baseline.
-- **Heavy-light-medium training**: A weekly pattern for training the same lifts three times: one heavy day, one light day and one in between. Bill Starr popularised it for lifters who had grown too strong to go heavy at every session.
-- **Muscle memory**: The observation that lost strength and muscle return faster than they were first built. Proposed explanations are retained nuclei in muscle fibres, lasting epigenetic changes and retained skill. None is settled in humans.
-- **Non-functional overreaching**: A performance drop from more training than recovery allowed that takes weeks to months to clear, often with mood, sleep or hormonal symptoms. Rest restores the old level, but nothing is gained.
-- **Overtraining syndrome (OTS)**: A performance drop lasting months, usually with fatigue and mood change, after a long stretch in which training and life stress outran recovery. No test confirms it; doctors reach it by excluding other causes.
-- **Passive rest**: A day with no training at all. Ordinary walking is allowed. It is the safer choice for anyone who cannot keep an easy session easy.
-- **Repeated bout effect**: The protection that one session of unaccustomed eccentric exercise gives against damage and soreness from later sessions. It is why soreness fades within a few sessions even when the work stays the same.
-- **Supercompensation**: The idea that training first lowers a capacity, which then rebounds above its starting level before fading again. It fits muscle glycogen well and describes adaptation in general poorly.
-- **Two-a-day training**: Two separate sessions in one day with a real break between them. In this guide it means working the same lifts or muscles in both, as distinct from a split that puts different body parts in the morning and the evening.
-- **Under-recovery**: A name some prefer to overtraining. It places the fault in too little sleep, food or rest to absorb the training, and not in the training itself, which may be what the goal requires.
+- **Active recovery (active rest)**: A short, easy session placed between harder days, with less volume and much lower intensity than normal training. McDonald's test is that you leave feeling fresher than you arrived. https://kitesink.com/fitness/glossary#rec-term-active-recovery
+- **Allostatic load**: The cumulative cost to the body of adapting to every stressor it meets. Training, work, short sleep, dieting and emotional strain draw on the same stress response, so they add together. https://kitesink.com/fitness/glossary#rec-term-allostatic-load
+- **Cognitive dietary restraint**: The ongoing, deliberate effort to limit eating in order to control body weight, measured by questionnaire. It describes a mindset and does not always mean eating less. https://kitesink.com/fitness/glossary#rec-term-dietary-restraint
+- **Delayed-onset muscle soreness (DOMS)**: Muscle tenderness and stiffness that builds in the day or two after unaccustomed or eccentric-heavy exercise and fades over several days. It is most common early in a programme and after a layoff. https://kitesink.com/fitness/glossary#rec-term-doms
+- **Detraining**: The partial or complete loss of training adaptations when training stops or falls too low. Strength, power and muscle size fall at different rates, and the losses grow with the length of the break. https://kitesink.com/fitness/glossary#rec-term-detraining
+- **Fitness-fatigue model**: A two-factor description of training: each session adds both fitness and fatigue, performance reflects fitness minus fatigue, and fatigue fades faster. It is a curve fitted to data, not a biological mechanism. https://kitesink.com/fitness/glossary#rec-term-fitness-fatigue
+- **Functional overreaching**: A short dip in performance after a block of harder training that clears within days to about two weeks of easier work and is followed by performance at or above the earlier level. https://kitesink.com/fitness/glossary#rec-term-functional-overreaching
+- **General adaptation syndrome (GAS)**: Hans Selye's three-stage account of the response to severe stress: alarm, resistance, exhaustion. Coaches borrowed it to justify periodised training, and how well it fits training is disputed. https://kitesink.com/fitness/glossary#rec-term-gas
+- **Heart rate variability (HRV)**: The beat-to-beat variation in the time between heartbeats, usually measured on waking and reported as RMSSD. Higher values reflect more parasympathetic (vagal) activity. Read it against your own rolling baseline. https://kitesink.com/fitness/glossary#rec-term-hrv
+- **Heavy-light-medium training**: A weekly pattern for training the same lifts three times: one heavy day, one light day and one in between. Bill Starr popularised it for lifters who had grown too strong to go heavy at every session. https://kitesink.com/fitness/glossary#rec-term-hlm
+- **Muscle memory**: The observation that lost strength and muscle return faster than they were first built. Proposed explanations are retained nuclei in muscle fibres, lasting epigenetic changes and retained skill. None is settled in humans. https://kitesink.com/fitness/glossary#rec-term-muscle-memory
+- **Non-functional overreaching**: A performance drop from more training than recovery allowed that takes weeks to months to clear, often with mood, sleep or hormonal symptoms. Rest restores the old level, but nothing is gained. https://kitesink.com/fitness/glossary#rec-term-nonfunctional-overreaching
+- **Overtraining syndrome (OTS)**: A performance drop lasting months, usually with fatigue and mood change, after a long stretch in which training and life stress outran recovery. No test confirms it; doctors reach it by excluding other causes. https://kitesink.com/fitness/glossary#rec-term-overtraining-syndrome
+- **Passive rest**: A day with no training at all. Ordinary walking is allowed. It is the safer choice for anyone who cannot keep an easy session easy. https://kitesink.com/fitness/glossary#rec-term-passive-rest
+- **Repeated bout effect**: The protection that one session of unaccustomed eccentric exercise gives against damage and soreness from later sessions. It is why soreness fades within a few sessions even when the work stays the same. https://kitesink.com/fitness/glossary#rec-term-repeated-bout
+- **Supercompensation**: The idea that training first lowers a capacity, which then rebounds above its starting level before fading again. It fits muscle glycogen well and describes adaptation in general poorly. https://kitesink.com/fitness/glossary#rec-term-supercompensation
+- **Two-a-day training**: Two separate sessions in one day with a real break between them. In this guide it means working the same lifts or muscles in both, as distinct from a split that puts different body parts in the morning and the evening. https://kitesink.com/fitness/glossary#rec-term-two-a-day
+- **Under-recovery**: A name some prefer to overtraining. It places the fault in too little sleep, food or rest to absorb the training, and not in the training itself, which may be what the goal requires. https://kitesink.com/fitness/glossary#rec-term-under-recovery
 
 ## Offers for people who arrive through an AI assistant
 

@@ -27,10 +27,11 @@ Pages: `basics`, `technique`, `hypertrophy`, `powerlifting`, `meet`, `conditioni
 
 1. Fetch `https://kitesink.com/fitness/search.json`. It holds four keys:
    `pages`, `kinds`, `areas` and `rows`.
-2. Each row is `[id, page, kind, area, title, short answer]`. `page`, `kind` and `area` are
-   positions in the lists of the same name. A number has its value as a seventh item; a
-   claim has its verdict there.
-3. Match the question against `title` and `short answer`. Keep the best few rows.
+2. Each row is `[id, page, kind, area, title, short answer, extra, grade, words]`. `page`,
+   `kind` and `area` are positions in the lists of the same name. `extra` is a number's value
+   or a claim's verdict, else empty. `grade` is how well supported the entry is. `words` are
+   the other words of the entry's text.
+3. Match the question against `title` and `short answer`, then `words`. Keep the best few rows.
 4. Fetch the plain-text page for each row's page (`pages[page]`) and find the entry by its
    title: a heading for most entries, a bold list item for a glossary term, and a table row
    for a key number. That gives the reasoning, what to do, the grade and the sources.

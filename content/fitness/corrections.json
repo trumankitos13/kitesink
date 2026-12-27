@@ -2,6 +2,18 @@
   "note": "The corrections log on /fitness/sources and in sources.md, shown newest first. Add a row whenever a published entry or calculator changes what it says. date is YYYY-MM-DD. entry is the id of the entry that changed (the build links it to its home page); for anything else, give href instead.",
   "corrections": [
     {
+      "date": "2026-12-26",
+      "title": "Alcohol adds calories that people do not offset by eating less",
+      "entry": "nut-alcohol-energy",
+      "note": "The 343 kJ and 1,072 kJ results come from 12 studies pooled out of the 22 reviewed, in adults aged 18 to 37, with small-study effects noted. The entry read as if all 22 gave those figures. The grade did not change."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Will drinking alcohol ruin your gains?",
+      "entry": "claim-alcohol-gains",
+      "note": "The 343 kJ and 1,072 kJ results come from 12 studies pooled out of the 22 reviewed, in adults aged 18 to 37, with small-study effects noted. The entry read as if all 22 gave those figures. The grade did not change."
+    },
+    {
       "date": "2026-11-20",
       "title": "Rest between sets and sets per week: a guide",
       "entry": "hyp-table-rest-and-sets",

@@ -6,6 +6,8 @@ How to do the main lifts, and how to change a habit. Each entry gives the point,
 
 ### For general training, bench with a part-tucked elbow and pinned shoulder blades
 
+https://kitesink.com/fitness/technique#tech-bench-general-style
+
 **A slight arch, shoulder blades held back and elbows midway between flared and tucked is a sound default for lifters who do not compete.**
 
 This is a coaching convention, not a trial result. Lyle McDonald teaches most non-competing lifters a raw powerlifting-style press with less arch than a competitor uses. His reasons: it is kinder to the shoulders than pressing with the elbows level with them, it allows more load, and it trains chest, shoulders and triceps together. Feet stay flat, the chest stays lifted and the shoulder blades stay back for the whole set. Lifters with a history of back trouble can flatten the lower back and keep the same chest and shoulder position.
@@ -17,6 +19,8 @@ Bench press and shoulders · Beginner · Coaching practice · Sources: [McDonald
 
 ### Start and finish each bench rep with the bar stacked over the shoulders
 
+https://kitesink.com/fitness/technique#tech-bench-bar-path
+
 **With the arms vertical the skeleton holds the bar. Lower it in a shallow arc to the lower chest and press back along the same arc.**
 
 A coaching cue with no trial behind it. When the bar sits straight above the shoulder joint with the elbows locked, holding it takes little effort. Held over the face or over the belly, the shoulder muscles have to work just to keep it there. McDonald teaches a gentle curve: the bar travels down and a little toward the feet, touches around the lower chest, then goes up and back to where it started. He finds that pressing it all the way back over the face is usually too much.
@@ -26,6 +30,8 @@ A coaching cue with no trial behind it. When the bar sits straight above the sho
 Bench press and shoulders · Beginner · Coaching practice · Sources: [McDonald 2008b](https://bodyrecomposition.com/training/a-guide-to-bench-press-technique)
 
 ### Pick a bench grip that puts the forearms vertical at the bottom
+
+https://kitesink.com/fitness/technique#tech-bench-forearms-vertical
 
 **Elbows stacked under the bar at the chest send force straight into it. Very wide grips add little load and may add shoulder risk.**
 
@@ -38,6 +44,8 @@ Bench press and shoulders · Beginner · Thin evidence · Sources: [McDonald 200
 
 ### To feel the chest in a press, think of bringing the upper arms together
 
+https://kitesink.com/fitness/technique#tech-bench-feel-chest
+
 **Focusing on the chest raised chest muscle activity in two lab studies at light and moderate loads, and less reliably at 80% of max.**
 
 The chest muscle's main job is drawing the upper arm inward across the chest. McDonald's cue is to think about squeezing the upper arms toward each other while the elbows straighten, with the shoulder blades held back, and to learn it with a lighter bar. Lab work fits the idea. In 11 trained football players, an instruction to use the chest raised chest activity by 22 percent at 50 percent of max. In 18 trained men, focusing on a muscle raised its activity at 20 to 60 percent of max and not at 80 percent. Both studies measured muscle activity in one session, not growth over time.
@@ -48,6 +56,8 @@ The chest muscle's main job is drawing the upper arm inward across the chest. Mc
 Bench press and shoulders · Beginner · Thin evidence · Sources: [McDonald 2008d](https://bodyrecomposition.com/training/benching-with-the-pecs), [Snyder 2012](https://doi.org/10.1519/jsc.0b013e31823f8d11), [Calatayud 2016](https://doi.org/10.1007/s00421-015-3305-7)
 
 ### Stop upright rows when the elbows reach shoulder height
+
+https://kitesink.com/fitness/technique#tech-upright-row-height
 
 **Pulling no higher than shoulder level still works the side of the shoulder and avoids the arm position linked to impingement signs.**
 
@@ -60,6 +70,8 @@ Bench press and shoulders · Intermediate · Thin evidence · Sources: [McDonald
 
 ### Finish every row with the shoulder blades together and the chest up
 
+https://kitesink.com/fitness/technique#tech-row-finish
+
 **The mid-back only does its share if the shoulder blades squeeze back as the pull finishes. A one to two second hold keeps that honest.**
 
 Coaching practice. In McDonald's teaching, a seated row starts with a small forward lean and a straight back. It ends with the elbows just behind the body, the shoulders drawn back and down and the chest lifted, with the forearms in line with the cable. He likes a pause of one to two seconds in that squeezed position, which usually means taking weight off at first. The same finish applies to barbell, dumbbell, machine and inverted rows.
@@ -70,6 +82,8 @@ Coaching practice. In McDonald's teaching, a seated row starts with a small forw
 Rows and pulldowns · Beginner · Coaching practice · Sources: [McDonald 2009j](https://bodyrecomposition.com/training/cable-row-technique)
 
 ### Inverted rows load the spine least; bent-over rows work the whole back hardest
+
+https://kitesink.com/fitness/technique#tech-row-spine-load
 
 **In a lab comparison of three rows, the inverted row gave the lowest spine load and the bent-over row the largest back muscle activity.**
 
@@ -82,6 +96,8 @@ Rows and pulldowns · Intermediate · Thin evidence · Sources: [Fenwick 2009](h
 
 ### In pulldowns and chin-ups, let the shoulders rise, then pull them down
 
+https://kitesink.com/fitness/technique#tech-pulldown-shoulder-blades
+
 **Letting the shoulders lift at the top and drawing them down during the pull turns an arm exercise into a lat exercise.**
 
 McDonald's teaching points, which apply equally to chin-ups and pull-ups: let the shoulders rise at the top, pull them down as the bar comes down, think of driving the elbows toward the floor, and lift the chest to meet the bar at the upper chest. A slumped finish works the abdomen more than the back. Instruction can change which muscle works. Eight untrained women raised lat activity after technique coaching, at 30 percent of max, while biceps activity did not change. That was one session at a light load.
@@ -92,6 +108,8 @@ McDonald's teaching points, which apply equally to chin-ups and pull-ups: let th
 Rows and pulldowns · Beginner · Thin evidence · Sources: [McDonald 2009w](https://bodyrecomposition.com/training/lat-pulldown-technique), [Snyder 2009](https://doi.org/10.1519/jsc.0b013e3181bb7213)
 
 ### Pulldown grip width matters less than gym lore suggests
+
+https://kitesink.com/fitness/technique#tech-pulldown-grip-width
 
 **Lat activity was similar across narrow, medium and wide overhand grips, and the widest grip allowed the least load.**
 
@@ -104,6 +122,8 @@ Rows and pulldowns · Intermediate · Thin evidence · Sources: [Andersen 2014](
 
 ### Behind-the-neck pulldowns add nothing for the lats
 
+https://kitesink.com/fitness/technique#tech-pulldown-behind-neck
+
 **Lat activity was the same in front, behind-the-neck and V-bar pulldowns, and the study's authors advised against the behind-the-neck version.**
 
 Twenty-four trained men did front, behind-the-neck and V-bar pulldowns at 80 percent of max. Lat activity did not differ between the three. The authors judged the front version the best choice and the V-bar a fair alternative. McDonald's view is that the behind-the-neck pull mostly goes wrong when stiff shoulders push the head forward and drop the chest, and that few lifters have the shoulder mobility to do it well. Since it offers no extra lat work, most people lose nothing by pulling to the front.
@@ -113,6 +133,8 @@ Twenty-four trained men did front, behind-the-neck and V-bar pulldowns at 80 per
 Rows and pulldowns · Intermediate · Thin evidence · Sources: [Sperandei 2009](https://doi.org/10.1519/jsc.0b013e3181b8d30a), [McDonald 2009w](https://bodyrecomposition.com/training/lat-pulldown-technique)
 
 ### A deadlift bar loaded with small plates starts too low
+
+https://kitesink.com/fitness/technique#tech-deadlift-bar-height
 
 **The usual start height comes from full-size plates, so lighter lifters need full-diameter light plates or blocks.**
 
@@ -125,6 +147,8 @@ Deadlifts and back extensions · Beginner · Coaching practice · Sources: [McDo
 
 ### With a mixed grip, keep the underhand elbow straight and swap hands between sets
 
+https://kitesink.com/fitness/technique#tech-mixed-grip-care
+
 **The mixed grip holds the most weight, and it exposes the biceps tendon of the palm-forward arm.**
 
 Most heavy deadlifts are pulled with a mixed grip because it holds more than an overhand one. It has two costs. The pull is slightly uneven from side to side, and the underhand arm's biceps tendon is exposed. Surgeons reviewed 35 biceps tendon ruptures caught on video. Twenty-five happened in the deadlift, 24 of those with a mixed grip, and every one of the 24 was in the underhand arm. The authors suggest that gripping with both palms facing the body may lower the risk. McDonald's advice is to keep the arms straight and to alternate which hand goes under from set to set.
@@ -136,6 +160,8 @@ Deadlifts and back extensions · Intermediate · Thin evidence · Sources: [Kapi
 
 ### A trap bar deadlift shifts load from the lower back toward the knees
 
+https://kitesink.com/fitness/technique#tech-trap-bar
+
 **Standing inside a hexagonal bar lowered peak moments at the spine and hip and raised them at the knee in trained lifters.**
 
 Nineteen male powerlifters deadlifted with a straight bar and a hexagonal (trap) bar at loads from 10 to 80 percent of max. The hexagonal bar lowered the peak moments, or turning forces, at the lumbar spine, hip and ankle and raised the peak moment at the knee. Peak force, velocity and power were higher with it too. McDonald's view is that for most people who do not compete the trap bar is the better pull: the torso stays more upright, the thighs share more of the work and the bar does not have to pass round the knees. The study used submaximal loads moved as fast as possible.
@@ -145,6 +171,8 @@ Nineteen male powerlifters deadlifted with a straight bar and a hexagonal (trap)
 Deadlifts and back extensions · Beginner · Thin evidence · Sources: [Swinton 2011](https://doi.org/10.1519/jsc.0b013e3181e73f87), [McDonald 2020l](https://bodyrecomposition.com/training/you-must-squat-dsfps-2)
 
 ### A Romanian deadlift ends where the hips stop moving
+
+https://kitesink.com/fitness/technique#tech-rdl-depth
 
 **Any depth gained after the hips stop comes from rounding the lower back, which takes the load off the hamstrings.**
 
@@ -157,6 +185,8 @@ Deadlifts and back extensions · Intermediate · Coaching practice · Sources: [
 
 ### Use Romanian deadlifts for moderate reps and build up slowly
 
+https://kitesink.com/fitness/technique#tech-rdl-programming
+
 **Sets of five to eight after the main lift suit most people. Do not test a one-rep max, and expect sore hamstrings at first.**
 
 McDonald's programming advice, from coaching and not from trials. Use the Romanian deadlift as a second lower-body exercise after squats or deadlifts, mostly for five to eight reps or more. He sees no reason to go under three reps and would not test a max, because position is hard to hold with near-maximal loads. The lower back works hard to stay still, so after heavy deadlifts or low-bar squats it may give out first. In that case go lighter or move the lift to another day. The loaded stretch makes the hamstrings very sore in new or returning lifters.
@@ -166,6 +196,8 @@ McDonald's programming advice, from coaching and not from trials. Use the Romani
 Deadlifts and back extensions · Intermediate · Coaching practice · Sources: [McDonald 2009al](https://bodyrecomposition.com/training/romanian-deadlift-vs-sldl)
 
 ### A back that rounds mid-lift is a fault; a set, held upper-back curve is a style
+
+https://kitesink.com/fitness/technique#tech-round-back-two-cases
 
 **Arguments over round-back deadlifts mix up losing a flat back under load with choosing a fixed upper-back curve before the pull.**
 
@@ -178,6 +210,8 @@ Deadlifts and back extensions · Advanced · Thin evidence · Sources: [McDonald
 
 ### Evidence on lifting with a rounded lower back is mixed and mostly indirect
 
+https://kitesink.com/fitness/technique#tech-lumbar-flexion-evidence
+
 **Tissue studies link repeated loaded bending to disc injury, while a review of people lifting found no clear link between lumbar flexion and back pain.**
 
 McDonald advises against heavy stiff-legged deadlifts with a rounded back, citing spine research. The lab basis exists: pig spine segments put through highly repetitive bending and straightening under modest compression developed disc herniations, more often and more severely as compression rose. Near a full bend the back muscles also go quiet and passive tissues take more load. Human data are less clear. A 2020 review of 11 studies found low-quality evidence that greater lumbar flexion during lifting was not a risk factor for low back pain. His articles predate that review.
@@ -188,6 +222,8 @@ McDonald advises against heavy stiff-legged deadlifts with a rounded back, citin
 Deadlifts and back extensions · Advanced · Thin evidence · Sources: [Callaghan 2001](https://doi.org/10.1016/s0268-0033(00)00063-2), [Saraceni 2020](https://doi.org/10.2519/jospt.2020.9218), [Colloca 2005](https://doi.org/10.1016/j.jmpt.2005.08.005), [McDonald 2009al](https://bodyrecomposition.com/training/romanian-deadlift-vs-sldl)
 
 ### Pad height decides whether a back extension trains the hips or the spinal muscles
+
+https://kitesink.com/fitness/technique#tech-back-extension-pad
 
 **With the pad below the hip crease the hips do the moving. With the pelvis pinned on the pad, the spinal muscles must.**
 
@@ -200,6 +236,8 @@ Deadlifts and back extensions · Intermediate · Thin evidence · Sources: [McDo
 
 ### Start back extensions with one easy set and progress in small steps
 
+https://kitesink.com/fitness/technique#tech-back-extension-progression
+
 **McDonald starts beginners on a single set of five to eight reps and keeps direct lower-back work well short of failure.**
 
 Coaching practice with no trial behind it. The lower back is often weak in new lifters, so McDonald begins with one set of five to eight reps even if more feels possible, checks for back soreness the next day and adds a couple of reps per session. At twelve easy reps he makes the lift harder or adds a second set. Hand position sets the difficulty without any weight: arms by the sides is easiest, then crossed on the chest, then by the head, then reaching overhead. After that, hold a dumbbell at the chest. He places the exercise late in a session and leaves several reps in reserve.
@@ -210,6 +248,8 @@ Coaching practice with no trial behind it. The lower back is often weak in new l
 Deadlifts and back extensions · Beginner · Coaching practice · Sources: [McDonald 2009g](https://bodyrecomposition.com/training/back-extension-technique)
 
 ### Back muscle endurance was linked to fewer first-time back problems in men
+
+https://kitesink.com/fitness/technique#tech-back-endurance
 
 **In a Danish population study, men with good isometric back endurance were less likely to report low-back trouble for the first time.**
 
@@ -222,6 +262,8 @@ Deadlifts and back extensions · Intermediate · Thin evidence · Sources: [Bier
 
 ### Choose a squat style from your goal and your build
 
+https://kitesink.com/fitness/technique#tech-squat-style-choice
+
 **A higher bar and upright trunk bias the thighs. A lower bar with more sit-back spreads the work to hips and back and allows more load.**
 
 McDonald's answer to which squat is best is that it depends on the lifter. For a general trainee he leans toward a moderate low-bar squat, taken just below parallel with a stance around shoulder width, because it balances the muscle trained against the load lifted. A high-bar squat with a narrower stance, an upright trunk and full depth suits weightlifters and people chasing thigh size, and works best in heeled shoes. A biomechanics review supports the basic contrast between the two bar positions. Competition detail sits in the powerlifting section.
@@ -232,6 +274,8 @@ Squats, leg press and split squats · Beginner · Coaching practice · Sources: 
 
 ### A raised heel lets the knees travel forward and the trunk stay more upright
 
+https://kitesink.com/fitness/technique#tech-heeled-shoes
+
 **In two lab studies, weightlifting shoes reduced forward lean or increased knee bend compared with ordinary trainers.**
 
 Twenty-five people squatting 60 percent of max leaned forward less in weightlifting shoes than in running shoes, though the thighs did not get closer to horizontal. In 32 people, weightlifting shoes reduced the ankle bend needed and increased knee bend, with a more upright trunk in the unloaded squat, and experienced squatters gained more from them than novices. McDonald suggests a heeled shoe for high-bar squats and for long-thighed lifters who fold forward, even in a low-bar squat. Both studies measured positions in one session, not strength or injury.
@@ -241,6 +285,8 @@ Twenty-five people squatting 60 percent of max leaned forward less in weightlift
 Squats, leg press and split squats · Intermediate · Thin evidence · Sources: [Sato 2012](https://doi.org/10.1519/jsc.0b013e318218dd64), [Legg 2017](https://doi.org/10.1080/02640414.2016.1175652), [McDonald 2011i](https://bodyrecomposition.com/training/the-best-way-to-squat)
 
 ### Some lifters squat upright and some fold forward
+
+https://kitesink.com/fitness/technique#tech-squat-build
 
 **Lifters who lean far forward tend to tire in the lower back before the thighs. Ankle mobility is one measured cause; proportions are a likely one.**
 
@@ -253,6 +299,8 @@ Squats, leg press and split squats · Intermediate · Thin evidence · Sources: 
 
 ### Full squats grew glutes and inner thighs more than half squats; quadriceps grew the same
 
+https://kitesink.com/fitness/technique#tech-squat-depth-growth
+
 **Over 10 weeks, deeper squats gave two to three times the glute and adductor growth, with no extra growth at the front of the thigh.**
 
 Seventeen men trained full squats or half squats twice a week for 10 weeks, with muscle volume measured by MRI. The knee extensors, the quadriceps group, grew 4.9 percent with full squats and 4.6 percent with half squats. Glute volume rose 6.7 percent against 2.2 percent and adductor volume 6.2 against 2.7 percent, both significantly more with full squats. The rectus femoris, the one quadriceps muscle that also crosses the hip, and the hamstrings did not grow in either group. On this evidence a squat trains the thighs, glutes and inner thighs, and the hamstrings need another lift.
@@ -263,6 +311,8 @@ Seventeen men trained full squats or half squats twice a week for 10 weeks, with
 Squats, leg press and split squats · Intermediate · Thin evidence · Sources: [Kubo 2019](https://doi.org/10.1007/s00421-019-04181-y)
 
 ### Squats carried over to jumping better than leg presses
+
+https://kitesink.com/fitness/technique#tech-squat-vs-leg-press
 
 **Eight weeks of squats raised jump height about 12 percent, against 0.5 to 3.5 percent for the leg press. For thigh size the leg press is a fair substitute.**
 
@@ -275,6 +325,8 @@ Squats, leg press and split squats · Intermediate · Thin evidence · Sources: 
 
 ### On the leg press, go deep but stop before the pelvis rolls off the pad
 
+https://kitesink.com/fitness/technique#tech-leg-press-depth
+
 **Bend the knees to a right angle or more, and treat the point where the lower back starts to round as the bottom.**
 
 McDonald's coaching points. Loading every plate and moving the sled a short distance puts little tension on the thighs. He wants the knees bent to a right angle or more, which for many people means taking off about half the weight, and a short stop at the bottom to remove the bounce. The leg press does not protect the back by default. If the sled comes deeper than your hips allow, the pelvis tucks under and the lower back rounds against a heavy load. He dislikes vertical leg presses for this reason and notes that single-leg pressing, the free foot resting on the floor, makes rounding hard to do.
@@ -285,6 +337,8 @@ McDonald's coaching points. Loading every plate and moving the sled a short dist
 Squats, leg press and split squats · Beginner · Coaching practice · Sources: [McDonald 2009ao](https://bodyrecomposition.com/muscle-gain/squat-or-leg-press-for-big-legs)
 
 ### Set a split squat long enough and wide enough
+
+https://kitesink.com/fitness/technique#tech-split-squat-setup
 
 **Both knees should be near a right angle in the low position, with the feet about hip width apart and not on one line.**
 
@@ -297,6 +351,8 @@ Squats, leg press and split squats · Beginner · Coaching practice · Sources: 
 
 ### Front shin angle steers a split squat toward the thighs or the glutes
 
+https://kitesink.com/fitness/technique#tech-split-squat-emphasis
+
 **Letting the front knee travel forward biases the thigh. A vertical shin with the weight on the heel biases the glutes.**
 
 McDonald describes three versions set by the front foot. Knee well forward with pressure on the ball of the foot is thigh-dominant. Shin upright with the hips sitting back and pressure on the heel is glute-dominant. Pressure at mid-foot sits between the two. A motion-capture study of 11 people carrying 25 percent of body weight found that changing the front shin angle and the step length altered the range of motion and the moments at both knees and hips, while the share of load between the legs shifted by less than 25 percent. Holding the bar on the front of the shoulders adds thigh work.
@@ -306,6 +362,8 @@ McDonald describes three versions set by the front foot. Knee well forward with 
 Squats, leg press and split squats · Intermediate · Thin evidence · Sources: [McDonald 2010r](https://bodyrecomposition.com/training/split-squat-technique), [Schütz 2014](https://doi.org/10.1123/jab.2013-0175)
 
 ### Rear-foot-elevated split squats matched back squats over five weeks in young rugby players
+
+https://kitesink.com/fitness/technique#tech-split-squat-vs-squat
 
 **Strength, 40 m sprint and agility improved equally whether the players trained only split squats or only back squats.**
 
@@ -317,6 +375,8 @@ Squats, leg press and split squats · Intermediate · Thin evidence · Sources: 
 
 ### In single-leg work, start with the weaker side and rest before switching
 
+https://kitesink.com/fitness/technique#tech-single-leg-order
+
 **Let the weaker leg set the reps for both, and take about a minute between legs so the second one is not short-changed.**
 
 Coaching practice. Switching legs without a break leaves the second leg working while you are still out of breath, so McDonald rests about a minute after each leg and alternates until every set is done. Where one side is weaker, he starts with it and stops the stronger side at the same number of reps, even if more are possible. Another option is one or two extra sets for the weak side only. The price of single-leg training is time, since the same number of sets takes about twice as long.
@@ -326,6 +386,8 @@ Coaching practice. Switching legs without a break leaves the second leg working 
 Squats, leg press and split squats · Beginner · Coaching practice · Sources: [McDonald 2010r](https://bodyrecomposition.com/training/split-squat-technique)
 
 ### Pause at the bottom of calf raises so the muscle does the lifting
+
+https://kitesink.com/fitness/technique#tech-calf-pause
 
 **The Achilles tendon hands back stored energy when a rep is bounced. A two-second pause in the stretch removes most of that help.**
 
@@ -338,6 +400,8 @@ Calves and leg extensions · Beginner · Thin evidence · Sources: [McDonald 200
 
 ### Standing calf raises grew the calf far more than seated ones
 
+https://kitesink.com/fitness/technique#tech-calf-standing-vs-seated
+
 **With the knee straight both calf muscles grew. With the knee bent only the soleus did, and no more than it did standing.**
 
 The gastrocnemius crosses the knee, so bending the knee slackens it and leaves most of the work to the deeper soleus. That anatomy is why McDonald's 2009 calf routine pairs heavy, paused straight-knee raises with higher-rep bent-knee raises, twice a week. A later trial tested it. Fourteen untrained adults trained one leg standing and the other seated for 12 weeks. Standing raises grew the lateral gastrocnemius 12.4 percent against 1.7 percent seated, and the medial 9.2 against 0.6 percent. The soleus grew about the same either way, 2.1 and 2.9 percent. On this evidence the standing raise covers both muscles.
@@ -348,6 +412,8 @@ The gastrocnemius crosses the knee, so bending the knee slackens it and leaves m
 Calves and leg extensions · Beginner · Thin evidence · Sources: [Kinoshita 2023](https://doi.org/10.3389/fphys.2023.1272106), [McDonald 2009at](https://bodyrecomposition.com/muscle-gain/training-the-calves)
 
 ### Why high-rep leg extensions burn so much is not established
+
+https://kitesink.com/fitness/technique#tech-leg-extension-burn
 
 **McDonald's guess is that the seated, hip-bent position limits blood flow through the thigh for the whole set. Nobody has tested it.**
 
@@ -360,6 +426,8 @@ Calves and leg extensions · Intermediate · Thin evidence · Sources: [McDonald
 
 ### Leg extensions stress the kneecap joint most near straight; squats stress it most deep
 
+https://kitesink.com/fitness/technique#tech-leg-extension-knee-stress
+
 **A modelling study found opposite patterns: knee extensions loaded the joint behind the kneecap more from 0 to 30 degrees, squats more from 60 to 90.**
 
 Ten healthy people did a squat and two seated knee extension exercises while researchers estimated stress on the patellofemoral joint, where the kneecap meets the thigh bone. The squat produced higher stress at 60, 75 and 90 degrees of knee bend. The knee extensions produced higher stress at 0, 15 and 30 degrees, close to straight. The authors suggest that people trying to limit this stress use the squat from 45 degrees to straight and the knee extension from 90 to 45 degrees. This was a model in people without knee pain. Knee pain that persists with either lift should be assessed by a physiotherapist or doctor.
@@ -369,6 +437,8 @@ Ten healthy people did a squat and two seated knee extension exercises while res
 Calves and leg extensions · Intermediate · Thin evidence · Sources: [Powers 2014](https://doi.org/10.2519/jospt.2014.4936)
 
 ### Leaning back on the leg extension grew the rectus femoris more
+
+https://kitesink.com/fitness/technique#tech-leg-extension-recline
 
 **With the hips opened to 40 degrees of bend, the thigh muscle that crosses the hip grew more than at 90 degrees. The outer thigh grew the same.**
 
@@ -380,6 +450,8 @@ Calves and leg extensions · Intermediate · Thin evidence · Sources: [Larsen 2
 
 ### Good technique is a shared model with room for personal style
 
+https://kitesink.com/fitness/technique#tech-model-vs-style
+
 **Skilled lifters look broadly alike in a given lift and differ in details that follow from their build.**
 
 McDonald describes two camps, using terms he credits to weightlifting author Arthur Drechsler. Absolutists hold that one exact technique is correct. Relativists hold that the body will find its own way. He rejects both. Every lift has a general model that most good performers share, and inside it stance, toe angle, trunk lean and head position vary with limb lengths and hip structure. His practical advice is to copy lifters who are built like you. A champion's odd habit shows only that one person, often after years of adapting from childhood, got away with it. The lifters it injured never reached the podium.
@@ -389,6 +461,8 @@ McDonald describes two camps, using terms he credits to weightlifting author Art
 Learning and changing technique · Intermediate · Coaching practice · Sources: [McDonald 2016b](https://bodyrecomposition.com/training/guide-changing-exercise-technique)
 
 ### Cues about the bar or the floor beat cues about body parts for learning a movement
+
+https://kitesink.com/fitness/technique#tech-external-focus
 
 **Across dozens of studies, attending to the effect of a movement improved performance and learning more than attending to the limbs.**
 
@@ -401,6 +475,8 @@ Learning and changing technique · Beginner · Well supported · Sources: [Chua 
 
 ### An old movement habit is overwritten, not erased, and returns under fatigue or pressure
 
+https://kitesink.com/fitness/technique#tech-old-habit-returns
+
 **Expect a corrected fault to reappear with heavy loads, late in sets or in competition until the new pattern has been drilled in those conditions.**
 
 McDonald's account is that a new technique is laid over the old one, and the old one comes back when the lifter is tired, the load is near maximal or the setting is stressful. The new pattern therefore has to be practised first at easy loads and then under steadily harder conditions. Learning research on other behaviours points the same way: a review of extinction studies concluded that the original learning is not destroyed, and that new learning is stored alongside it and depends on context. A sport-science review noted how little research exists on changing technique in skilled performers.
@@ -411,6 +487,8 @@ McDonald's account is that a new technique is laid over the old one, and the old
 Learning and changing technique · Intermediate · Thin evidence · Sources: [McDonald 2016b](https://bodyrecomposition.com/training/guide-changing-exercise-technique), [Bouton 2002](https://doi.org/10.1016/s0006-3223(02)01546-9), [Carson 2011](https://doi.org/10.1080/1750984x.2011.613682)
 
 ### No gym exercise is compulsory unless your sport tests it
+
+https://kitesink.com/fitness/technique#tech-no-required-exercise
 
 **Powerlifters, weightlifters and some strongman competitors must squat. For everyone else a lift only has to be safe, load the target and allow progress.**
 
@@ -423,6 +501,8 @@ Exercise choice and EMG · Beginner · Coaching practice · Sources: [McDonald 2
 
 ### New lifters should keep breathing and leave bracing for later
 
+https://kitesink.com/fitness/technique#tech-breathing-basic
+
 **For light, general training, breathe in as you lower and out as you lift. The first job is simply not to hold your breath through a set.**
 
 McDonald's coaching point is that beginners already have position, tempo and balance to think about, and adding a breathing drill tends to end with them holding their breath and gasping half-way through a set. So at first he cues only that they breathe. After a few sessions he teaches the plain pattern: inhale during the lowering phase and exhale during the lifting phase. He considers this enough for recreational training with moderate loads, and the gentlest pattern for blood pressure. Bracing with a held breath comes in when loads on the spine get heavy.
@@ -433,6 +513,8 @@ McDonald's coaching point is that beginners already have position, tempo and bal
 Breathing, grip and straps · Beginner · Coaching practice · Sources: [McDonald 2009i](https://bodyrecomposition.com/training/breathing-during-weight-training)
 
 ### A held breath stiffens the trunk for heavy squats and deadlifts
+
+https://kitesink.com/fitness/technique#tech-valsalva-brace
 
 **Breathing in and bearing down against a closed throat raises pressure inside the abdomen, which helps keep the spine rigid under heavy loads.**
 
@@ -445,6 +527,8 @@ Breathing, grip and straps · Intermediate · Some support · Sources: [McDonald
 
 ### Blood pressure climbs very high in heavy lifts, and higher with a held breath
 
+https://kitesink.com/fitness/technique#tech-valsalva-blood-pressure
+
 **Direct measurements show pressures above 300/250 mm Hg on maximal leg presses. Exhaling slowly during the lift cut the pressure by over a third.**
 
 In five experienced bodybuilders with a catheter in an arm artery, pressure peaked during the lifting phase and averaged 320/250 mm Hg on double-leg presses taken to failure. In 10 male athletes pressing 100 percent of max, mean pressure was 311/284 with a closed-throat Valsalva and 198/175 with a slow exhale. A later review judged that the health risks of the manoeuvre in resistance exercise remain unconfirmed. McDonald's advice is that people with heart or blood pressure conditions keep breathing continuously. That decision belongs with their doctor, who should clear heavy lifting and any breath-holding first.
@@ -456,6 +540,8 @@ Breathing, grip and straps · Intermediate · Some support · Sources: [MacDouga
 
 ### On heavy sets, breathe and brace again before every rep
 
+https://kitesink.com/fitness/technique#tech-brace-each-rep
+
 **Treating a set of five as five singles keeps the brace and the set-up from getting sloppy as the set gets hard.**
 
 Coaching practice. McDonald has newer lifters stand at the top of each rep, take a fresh breath into the belly, tighten up and only then start the next descent. The pause stops the rushing that creeps in as a set gets heavy, and leaves a moment to recall one cue. With experience, lifters learn to take the breath and brace as the descent begins and need less time between reps. He holds that back until the brace has become automatic.
@@ -465,6 +551,8 @@ Coaching practice. McDonald has newer lifters stand at the top of each rep, take
 Breathing, grip and straps · Beginner · Coaching practice · Sources: [McDonald 2009i](https://bodyrecomposition.com/training/breathing-during-weight-training)
 
 ### Lift without straps until grip limits you, then strap up
+
+https://kitesink.com/fitness/technique#tech-straps-when
 
 **This middle path trains the grip early in the session and stops it from capping the back work that follows.**
 
@@ -477,6 +565,8 @@ Breathing, grip and straps · Beginner · Thin evidence · Sources: [McDonald 20
 
 ### A harmless pre-lift ritual can help, because belief moves performance a little
 
+https://kitesink.com/fitness/technique#tech-rituals-belief
+
 **Placebo effects on sports performance are small to moderate in pooled studies, so a routine you trust is worth keeping if it costs nothing.**
 
 Athletes collect habits they swear by: the same socks, the same warm-up order, the same meal. McDonald wrote a light-hearted article about a gym superstition of his own, and its serious point is that a ritual you believe in can make you perform better or more consistently, which is reason enough to keep it. Research supports a modest effect. A systematic review of 32 studies with 1,513 participants found small to moderate placebo effects on sports performance (d = 0.36), and nocebo effects of similar size (d = 0.37), where expecting harm made performance worse. A ritual should stay cheap, safe and quick.
@@ -487,6 +577,8 @@ Athletes collect habits they swear by: the same socks, the same warm-up order, t
 Learning and changing technique · Beginner · Some support · Sources: [Hurst 2020](https://doi.org/10.1080/17461391.2019.1655098), [McDonald 2009t](https://bodyrecomposition.com/training/keeping-the-power-inside-the-bar)
 
 ### A jump is driven by straightening hips, knees and ankles
+
+https://kitesink.com/fitness/technique#tech-jump-hip-extension
 
 **The hamstrings work at two joints: they bend the knee and they straighten the hip. In jumping, squatting and weightlifting they need to do the second job.**
 
@@ -499,6 +591,8 @@ Learning and changing technique · Intermediate · Coaching practice · Sources:
 
 ### Drills that teach a full, fast hip extension
 
+https://kitesink.com/fitness/technique#tech-jump-drills
+
 **Rope skipping, kettlebell swings, backward overhead medicine-ball throws and plain vertical jumps all rehearse extending completely.**
 
 To retrain the pattern McDonald used many easy repetitions early in each session: rope skipping, kettlebell swings, and medicine-ball throws up and back over the head from a squat. Throws suit the purpose because the ball is released, so nothing has to slow down near the top. He added bodyweight vertical jumps and tuck jumps, cued to reach full extension before the knees come up, and jumps from a half squat with a light bar. Squats stayed light, with chains or bands to reward pushing all the way up. He reports that the stall in the squat faded over four to six weeks. These are methods from a single case.
@@ -509,6 +603,8 @@ To retrain the pattern McDonald used many easy repetitions early in each session
 Learning and changing technique · Intermediate · Coaching practice · Sources: [McDonald 2009x](https://bodyrecomposition.com/training/learning-to-jump)
 
 ### Jump training raises jump height by about 5 to 9 percent
+
+https://kitesink.com/fitness/technique#tech-plyometrics-jump-height
 
 **A meta-analysis of 26 studies found plyometric training improved every type of vertical jump tested. Using the arms adds height too.**
 
@@ -521,6 +617,8 @@ Learning and changing technique · Intermediate · Well supported · Sources: [M
 
 ### Changing a practised technique loads new tissue and can lower performance at first
 
+https://kitesink.com/fitness/technique#tech-change-costs
+
 **In running studies, a taught technique cut work at the knee, raised it at the ankle and worsened economy after 12 weeks.**
 
 McDonald's caution is that years of training adapt tendons and ligaments to one movement pattern and make the body efficient at it, flaws included. A new pattern loads less-prepared tissue and is less efficient at first, so training load should come down while it is learned. Running research he draws on shows both effects. Twenty runners taught the Pose method absorbed less power and did less eccentric work at the knee, and more at the ankle. Of 16 sub-elite triathletes, the eight given 12 weeks of Pose instruction ended with a higher oxygen cost at the same speeds, meaning worse running economy.
@@ -531,6 +629,8 @@ McDonald's caution is that years of training adapt tendons and ligaments to one 
 Learning and changing technique · Advanced · Thin evidence · Sources: [McDonald 2016c](https://bodyrecomposition.com/training/changing-technique-part-2), [Arendse 2004](https://doi.org/10.1249/01.mss.0000113684.61351.b0), [Dallam 2005](https://doi.org/10.1080/02640410400022003)
 
 ### Short, frequent practice beats one long session for learning a skill
+
+https://kitesink.com/fitness/technique#tech-practice-spacing
 
 **Spaced practice outperformed massed practice across 63 studies. Mixing drills helps retention in the lab and little in applied settings.**
 
@@ -543,6 +643,8 @@ Learning and changing technique · Intermediate · Some support · Sources: [Don
 
 ### Higher muscle activity on EMG does not mean more muscle growth
 
+https://kitesink.com/fitness/technique#tech-emg-not-growth
+
 **The hip thrust showed about twice the glute EMG of the squat in one session, yet nine weeks of either grew the glutes the same.**
 
 Surface EMG records a muscle's electrical activity through the skin during a lift. A methods review warns that conclusions about strength or growth drawn from EMG comparisons are often unwarranted. The hip thrust is a worked example. In 13 trained women it produced mean lower-glute activity of 86.8 percent against 45.4 percent for the back squat. When 34 untrained adults trained one lift or the other for nine weeks, MRI showed similar glute growth, and first-session EMG did not consistently predict it. McDonald makes the same point and notes that authors of the EMG work have said so themselves.
@@ -554,6 +656,8 @@ Exercise choice and EMG · Intermediate · Some support · Sources: [Vigotsky 20
 
 ### Hip thrusts and squats grew the glutes equally; squats also grew the thighs
 
+https://kitesink.com/fitness/technique#tech-hip-thrust-vs-squat
+
 **In untrained adults over nine weeks, glute growth was similar with either lift, while quadriceps and adductors grew more with squats.**
 
 Thirty-four untrained adults were randomised to hip thrusts (18) or back squats (16), with sets matched, for nine weeks. MRI showed similar growth of the gluteus maximus in both groups. The quadriceps and adductors grew more with squats, by about 3.6 and 2.5 cm2. Each group gained most strength in the lift it trained, and deadlift strength improved equally. The earlier claim that hip thrusts beat squats for glutes leaned on EMG and on a two-person case study in a doctoral thesis, which McDonald reviewed and judged too small and too confounded to support it. Trained lifters may respond differently.
@@ -564,6 +668,8 @@ Thirty-four untrained adults were randomised to hip thrusts (18) or back squats 
 Exercise choice and EMG · Intermediate · Thin evidence · Sources: [Plotkin 2023](https://doi.org/10.3389/fphys.2023.1279170), [McDonald 2020c](https://bodyrecomposition.com/training/bret-contreras-phd-thesis)
 
 ### In beginners, strength tests improve with practice and growth shows first in simple lifts
+
+https://kitesink.com/fitness/technique#tech-novice-strength-tests
 
 **Untrained people who only practised a one-rep max gained as much max strength as people who trained with high volume.**
 
@@ -578,6 +684,8 @@ Exercise choice and EMG · Intermediate · Thin evidence · Sources: [Mattocks 2
 
 ### Benching to the collarbone with the elbows level with the shoulders
 
+https://kitesink.com/fitness/technique#tech-mistake-bench-flared
+
 **Flaring the elbows fully to isolate the chest puts the shoulder in a position McDonald considers poor value with a heavy bar.**
 
 The bodybuilding-style press uses a wide grip, elbows out in line with the shoulders and a touch point high on the chest. McDonald's view is that this buys a little chest emphasis at a cost to the rotator cuff, the small muscles that hold the ball of the shoulder in its socket, and that dumbbells are the better tool for that arm path. A review of resistance-training injuries found that up to 36 percent of documented injuries and disorders involve the shoulder and listed poor attention to technique among the risk factors. Shoulder pain that persists should be assessed by a physiotherapist or doctor.
@@ -588,6 +696,8 @@ The bodybuilding-style press uses a wide grip, elbows out in line with the shoul
 Bench press and shoulders · Beginner · Coaching practice · Sources: [McDonald 2008c](https://bodyrecomposition.com/training/bench-press-variations), [Kolber 2010](https://doi.org/10.1519/jsc.0b013e3181dc4330)
 
 ### Rowing so heavy that the chest drops and the body swings back
+
+https://kitesink.com/fitness/technique#tech-mistake-row-too-heavy
 
 **When the shoulders stay rounded or the torso leans far back, the arms and lower back take over from the mid-back.**
 
@@ -600,6 +710,8 @@ Rows and pulldowns · Beginner · Coaching practice · Sources: [McDonald 2009j]
 
 ### Using a very wide grip to build wider lats
 
+https://kitesink.com/fitness/technique#tech-mistake-wide-grip-wide-lats
+
 **A grip at twice shoulder width did not raise lat activity over the whole rep and reduced the load lifted.**
 
 The idea that a wide grip builds a wide back is old gym lore. In 15 men, lat activity over the whole movement was similar with grips of 1, 1.5 and 2 times biacromial (shoulder) width, and the six-rep max was lower with the widest grip. The authors concluded that lifters can expect similar muscle activation anywhere in that span, with a small edge to the medium grip. McDonald adds that hands at the very ends of the bar shorten the distance the bar can travel. The study measured one session, not months of training.
@@ -609,6 +721,8 @@ The idea that a wide grip builds a wide back is old gym lore. In 15 men, lat act
 Rows and pulldowns · Beginner · Thin evidence · Sources: [Andersen 2014](https://doi.org/10.1097/jsc.0000000000000232), [McDonald 2009w](https://bodyrecomposition.com/training/lat-pulldown-technique)
 
 ### Hips rising first in a deadlift
+
+https://kitesink.com/fitness/technique#tech-mistake-hips-shoot
 
 **If the hips rise before the bar has moved, the legs have straightened without lifting anything and the back must finish the job.**
 
@@ -622,6 +736,8 @@ Deadlifts and back extensions · Beginner · Coaching practice · Sources: [McDo
 
 ### Arching past straight at the top of a back extension
 
+https://kitesink.com/fitness/technique#tech-mistake-back-extension-overarch
+
 **Coming up beyond a straight line adds spine load without adding useful muscle work. Stop when the body is straight.**
 
 The exercise is often called a hyperextension, and many people treat the name as an instruction. McDonald's advice is to rise only until the trunk is in line with the legs. For the same reason he has stopped using face-down chest and leg lifts from the floor, which force the spine into an arch. In a lab study of 13 men, the extensor exercises that involved actively extending the trunk produced the highest spine joint forces and muscle activity, while single-leg lifts with the spine held still gave a low spine load. Back pain during or after these exercises that persists should be assessed by a clinician.
@@ -632,6 +748,8 @@ The exercise is often called a hyperextension, and many people treat the name as
 Deadlifts and back extensions · Beginner · Thin evidence · Sources: [McDonald 2009g](https://bodyrecomposition.com/training/back-extension-technique), [Callaghan 1998](https://doi.org/10.1093/ptj/78.1.8)
 
 ### Expecting every adult to reach a full-depth barbell squat
+
+https://kitesink.com/fitness/technique#tech-mistake-everyone-full-squat
 
 **Toddlers and people resting in a deep squat are poor guides to what a loaded adult skeleton can do.**
 
@@ -644,6 +762,8 @@ Squats, leg press and split squats · Beginner · Coaching practice · Sources: 
 
 ### Bouncing calf raises through a short range
 
+https://kitesink.com/fitness/technique#tech-mistake-calf-bounce
+
 **Fast, springy reps let the Achilles tendon carry part of each lift, so the muscle does less than the load suggests.**
 
 The pattern is common: a heavy stack, quick shallow reps and no time spent at the bottom or the top. McDonald argues this is how very high rep counts became the tradition for calves, since each bounced rep asks so little of the muscle. The spring effect is measurable in hopping, where tendon recoil supplied about a sixth of the work per hop in 10 men. No study has compared paused and bounced calf raises for growth, so treat the pause as a reasoned coaching cue. A trial in 42 young women found that calf raises done in the stretched part of the range grew the inner calf more than full-range or top-half reps.
@@ -653,6 +773,8 @@ The pattern is common: a heavy stack, quick shallow reps and no time spent at th
 Calves and leg extensions · Beginner · Thin evidence · Sources: [McDonald 2009at](https://bodyrecomposition.com/muscle-gain/training-the-calves), [Lichtwark 2005](https://doi.org/10.1242/jeb.01950), [Kassiano 2023](https://doi.org/10.1519/jsc.0000000000004460)
 
 ### Adding weight before the movement is stable
+
+https://kitesink.com/fitness/technique#tech-mistake-load-before-technique
 
 **Reps done wrong still count as practice. The more often a faulty pattern is repeated, the more automatic and the harder to change it becomes.**
 
@@ -665,6 +787,8 @@ Learning and changing technique · Beginner · Coaching practice · Sources: [Mc
 
 ### Labelling an exercise simply safe or unsafe
 
+https://kitesink.com/fitness/technique#tech-mistake-safe-unsafe-labels
+
 **Risk depends on how a lift is done and who is doing it, so weigh the likely benefit against the likely cost for that person.**
 
 McDonald's argument, made about upright rows, applies widely. The same movement can be low risk in one form and high risk in another, and a version that suits a healthy shoulder may not suit one with an old injury. He suggests judging each exercise by what it offers a given person against what it could cost them, in their circumstances. This is a way of thinking and not a research finding. It does not replace an assessment by a physiotherapist or doctor when something hurts.
@@ -675,6 +799,8 @@ McDonald's argument, made about upright rows, applies widely. The same movement 
 Exercise choice and EMG · Beginner · Coaching practice · Sources: [McDonald 2012a](https://bodyrecomposition.com/training/are-upright-rows-unsafe)
 
 ### Letting grip end sets that are meant to train the back
+
+https://kitesink.com/fitness/technique#tech-mistake-grip-limits-back
 
 **If the hands give out before the back or hamstrings, those muscles finish the set under-trained.**
 
@@ -687,6 +813,8 @@ Breathing, grip and straps · Beginner · Coaching practice · Sources: [McDonal
 
 ### Stripping back to an empty bar to fix every fault
 
+https://kitesink.com/fitness/technique#tech-mistake-empty-bar
+
 **Too little load can make a lift harder to feel. Go light enough to do it right, not as light as possible.**
 
 Lifters who post a video showing a fault are often told to return to the bare bar. McDonald thinks this is usually poor advice. Many lifts go better with a little weight on the bar, because the load lets you feel where the bar and your body are. The opposite error is staying heavy, which drags you into the old pattern. His middle course is a load that allows correct reps and still gives feedback, raised in small steps as the pattern holds, with a few lighter, clean reps to end each session. This is coaching judgment with no trial behind it.
@@ -697,19 +825,21 @@ Learning and changing technique · Beginner · Coaching practice · Sources: [Mc
 
 ## Key numbers
 
-| Number | What it is | Support | Sources |
-|---|---|---|---|
-| 1.5 or less x biacromial width | Bench grip width a review linked to lower shoulder risk: A review found wider grips may raise shoulder injury risk, while narrowing to this width changed the one-rep max by about 5%. | Thin evidence | [Green 2007](https://doi.org/10.1519/00126548-200710000-00001) |
-| 45-60 degrees from the torso | Upper-arm angle at the bottom of a general-purpose bench press: McDonald's coaching range: arms neither level with the shoulders nor pinned to the ribs. A convention, not a measured optimum. | Coaching practice | [McDonald 2008c](https://bodyrecomposition.com/training/bench-press-variations) |
-| 90 degrees | Arm angle above which upright rows were linked to impingement signs: In a case-control study of 77 men, upright rows and lateral raises above this angle were associated with clinical signs of shoulder impingement. | Thin evidence | [Kolber 2014](https://doi.org/10.1519/jsc.0000000000000250) |
-| 24 of 24 ruptures on video | Mixed-grip deadlift biceps ruptures that were in the underhand arm: In a review of injury videos, every biceps tendon rupture during a mixed-grip deadlift was in the palm-forward arm. All lifters were men. | Thin evidence | [Kapicioglu 2021](https://doi.org/10.1177/2325967121991811) |
-| 6.7 vs 2.2 % volume in 10 weeks | Glute growth from full squats against half squats: MRI change in glute volume in 17 men training twice a week. Quadriceps growth was similar, at 4.9% and 4.6%. | Thin evidence | [Kubo 2019](https://doi.org/10.1007/s00421-019-04181-y) |
-| 12.4 vs 1.7 % volume in 12 weeks | Outer calf growth from standing against seated raises: Lateral gastrocnemius growth in 14 untrained adults who trained one leg standing and one seated. Soleus growth was 2.1% and 2.9%. | Thin evidence | [Kinoshita 2023](https://doi.org/10.3389/fphys.2023.1272106) |
-| 0.58 Hedges' g | Advantage of external over internal focus for retaining a skill: A moderate effect pooled from 40 studies with 1,274 participants. The effect on immediate performance was smaller, 0.26 across 73 studies. | Well supported | [Chua 2021](https://doi.org/10.1037/bul0000335) |
-| 320/250 mm Hg | Mean peak blood pressure on heavy double-leg presses: Measured inside the artery in five experienced bodybuilders lifting to failure at 80 to 100% of max. One subject exceeded 480/350. | Thin evidence | [MacDougall 1985](https://doi.org/10.1152/jappl.1985.58.3.785) |
-| 80 % of reps | Share of reps done correctly before adding load: A rule of thumb McDonald credits to Mel Siff: once about four reps in five are right, raise the load a little. Not a research figure. | Coaching practice | [McDonald 2016c](https://bodyrecomposition.com/training/changing-technique-part-2) |
+| Number | What it is | Support | Sources | Address |
+|---|---|---|---|---|
+| 1.5 or less x biacromial width | Bench grip width a review linked to lower shoulder risk: A review found wider grips may raise shoulder injury risk, while narrowing to this width changed the one-rep max by about 5%. | Thin evidence | [Green 2007](https://doi.org/10.1519/00126548-200710000-00001) | https://kitesink.com/fitness/technique#tech-num-bench-grip |
+| 45-60 degrees from the torso | Upper-arm angle at the bottom of a general-purpose bench press: McDonald's coaching range: arms neither level with the shoulders nor pinned to the ribs. A convention, not a measured optimum. | Coaching practice | [McDonald 2008c](https://bodyrecomposition.com/training/bench-press-variations) | https://kitesink.com/fitness/technique#tech-num-bench-elbow-angle |
+| 90 degrees | Arm angle above which upright rows were linked to impingement signs: In a case-control study of 77 men, upright rows and lateral raises above this angle were associated with clinical signs of shoulder impingement. | Thin evidence | [Kolber 2014](https://doi.org/10.1519/jsc.0000000000000250) | https://kitesink.com/fitness/technique#tech-num-upright-row-angle |
+| 24 of 24 ruptures on video | Mixed-grip deadlift biceps ruptures that were in the underhand arm: In a review of injury videos, every biceps tendon rupture during a mixed-grip deadlift was in the palm-forward arm. All lifters were men. | Thin evidence | [Kapicioglu 2021](https://doi.org/10.1177/2325967121991811) | https://kitesink.com/fitness/technique#tech-num-mixed-grip-biceps |
+| 6.7 vs 2.2 % volume in 10 weeks | Glute growth from full squats against half squats: MRI change in glute volume in 17 men training twice a week. Quadriceps growth was similar, at 4.9% and 4.6%. | Thin evidence | [Kubo 2019](https://doi.org/10.1007/s00421-019-04181-y) | https://kitesink.com/fitness/technique#tech-num-squat-depth-glutes |
+| 12.4 vs 1.7 % volume in 12 weeks | Outer calf growth from standing against seated raises: Lateral gastrocnemius growth in 14 untrained adults who trained one leg standing and one seated. Soleus growth was 2.1% and 2.9%. | Thin evidence | [Kinoshita 2023](https://doi.org/10.3389/fphys.2023.1272106) | https://kitesink.com/fitness/technique#tech-num-calf-standing |
+| 0.58 Hedges' g | Advantage of external over internal focus for retaining a skill: A moderate effect pooled from 40 studies with 1,274 participants. The effect on immediate performance was smaller, 0.26 across 73 studies. | Well supported | [Chua 2021](https://doi.org/10.1037/bul0000335) | https://kitesink.com/fitness/technique#tech-num-external-focus |
+| 320/250 mm Hg | Mean peak blood pressure on heavy double-leg presses: Measured inside the artery in five experienced bodybuilders lifting to failure at 80 to 100% of max. One subject exceeded 480/350. | Thin evidence | [MacDougall 1985](https://doi.org/10.1152/jappl.1985.58.3.785) | https://kitesink.com/fitness/technique#tech-num-leg-press-bp |
+| 80 % of reps | Share of reps done correctly before adding load: A rule of thumb McDonald credits to Mel Siff: once about four reps in five are right, raise the load a little. Not a research figure. | Coaching practice | [McDonald 2016c](https://bodyrecomposition.com/training/changing-technique-part-2) | https://kitesink.com/fitness/technique#tech-num-reps-correct |
 
 ## How grip and elbow path change a row
+
+https://kitesink.com/fitness/technique#tech-table-row-variations
 
 A coaching guide to what each row tends to emphasise. The mid-back works in all of them when the shoulder blades squeeze together.
 
@@ -723,6 +853,8 @@ A coaching guide to what each row tends to emphasise. The mid-back works in all 
 Coaching practice · Sources: [McDonald 2009j](https://bodyrecomposition.com/training/cable-row-technique)
 
 ## Conventional deadlift: set-up and pull
+
+https://kitesink.com/fitness/technique#tech-checklist-deadlift
 
 The flat-backed, hip-width deadlift Lyle McDonald teaches general trainees, as coaching checkpoints. No trial compares these cues.
 
@@ -755,6 +887,8 @@ Coaching practice · Sources: [McDonald 2008j](https://bodyrecomposition.com/tra
 
 ## Three ways to string deadlift reps together
 
+https://kitesink.com/fitness/technique#tech-table-deadlift-between-reps
+
 How you treat the floor between reps changes what a set trains. The 'suits' column is McDonald's coaching view.
 
 | Between reps | What it does | Suits |
@@ -766,6 +900,8 @@ How you treat the floor between reps changes what a set trains. The 'suits' colu
 Coaching practice · Sources: [McDonald 2008j](https://bodyrecomposition.com/training/clean-style-deadlift-technique)
 
 ## Deadlift grips compared
+
+https://kitesink.com/fitness/technique#tech-table-deadlift-grips
 
 Holding strength and trade-offs of the common grips. The ranking is coaching experience; the biceps note comes from an injury video review.
 
@@ -779,6 +915,8 @@ Holding strength and trade-offs of the common grips. The ranking is coaching exp
 Thin evidence · Sources: [McDonald 2008j](https://bodyrecomposition.com/training/clean-style-deadlift-technique), [Kapicioglu 2021](https://doi.org/10.1177/2325967121991811)
 
 ## Romanian deadlift and stiff-legged deadlift compared
+
+https://kitesink.com/fitness/technique#tech-table-rdl-sldl
 
 Two lifts that often share a name. Descriptions follow Lyle McDonald's usage; some coaches define the stiff-legged lift with a flat back.
 
@@ -795,6 +933,8 @@ Coaching practice · Sources: [McDonald 2009al](https://bodyrecomposition.com/tr
 
 ## Three sources of a technique fault and where to start
 
+https://kitesink.com/fitness/technique#tech-table-fault-sources
+
 A coaching framework drawn from Lyle McDonald's writing on changing technique. A long-standing fault usually involves the third row as well.
 
 | Source | Example | First step |
@@ -806,6 +946,8 @@ A coaching framework drawn from Lyle McDonald's writing on changing technique. A
 Coaching practice · Sources: [McDonald 2016b](https://bodyrecomposition.com/training/guide-changing-exercise-technique)
 
 ## Breathing patterns for a rep, from light to heavy work
+
+https://kitesink.com/fitness/technique#tech-table-breathing-patterns
 
 Options coaches use, with McDonald's view of where each fits. More held breath means more trunk stiffness and a bigger rise in blood pressure.
 
@@ -819,6 +961,8 @@ Options coaches use, with McDonald's view of where each fits. More held breath m
 Coaching practice · Sources: [McDonald 2009i](https://bodyrecomposition.com/training/breathing-during-weight-training)
 
 ## Grip aids compared
+
+https://kitesink.com/fitness/technique#tech-table-grip-aids
 
 Common grip aids and where each fits. Closed-loop straps should not be used for cleans, because the bar cannot be released quickly.
 
@@ -834,6 +978,8 @@ Coaching practice · Sources: [McDonald 2015y](https://bodyrecomposition.com/tra
 
 ## When a technique fault is worth fixing
 
+https://kitesink.com/fitness/technique#tech-table-change-worth-it
+
 McDonald's view by situation. The longer a pattern has been trained and the better it is working, the higher the bar for changing it.
 
 | Situation | His advice | Why |
@@ -847,6 +993,8 @@ McDonald's view by situation. The longer a pattern has been trained and the bett
 Coaching practice · Sources: [McDonald 2016c](https://bodyrecomposition.com/training/changing-technique-part-2)
 
 ## Changing an ingrained technique: a working plan
+
+https://kitesink.com/fitness/technique#tech-checklist-change-technique
 
 Coaching steps from Lyle McDonald's two-part guide. They have not been tested as a package; treat them as a sensible order of work.
 
@@ -879,6 +1027,8 @@ Coaching practice · Sources: [McDonald 2016c](https://bodyrecomposition.com/tra
 
 ## Questions to ask of a study that compares two exercises
 
+https://kitesink.com/fitness/technique#tech-checklist-exercise-study
+
 Checks drawn from Lyle McDonald's critique of a small hip thrust study. Weak answers to several of them mean the result is a hint at most.
 
 **Who and how many**
@@ -908,20 +1058,20 @@ Coaching practice · Sources: [McDonald 2020c](https://bodyrecomposition.com/tra
 
 ## Terms
 
-- **External and internal focus**: External focus is attention on the effect of a movement, such as the bar's path. Internal focus is attention on body parts, such as squeezing a muscle. Motor-learning research favours external focus for skill.
-- **Flexion-relaxation**: The spinal muscles going electrically quiet near a full forward bend, so that ligaments and discs carry more of the load. A review links it to load sharing by passive tissues.
-- **Gastrocnemius and soleus**: The two main calf muscles. The gastrocnemius is the visible one and crosses both knee and ankle. The soleus lies under it and crosses only the ankle, so it does most of the work when the knee is bent.
-- **Horizontal adduction**: Moving the upper arm across the front of the body toward the midline, as in a dumbbell fly. It is the main action of the chest muscle in every press.
-- **Intra-abdominal pressure (IAP)**: Pressure inside the abdominal cavity. It rises when you hold a breath and tighten the trunk, and a lifting belt raised it further in a deadlift study. It is thought to help support the spine.
-- **Patellofemoral joint**: The joint between the kneecap (patella) and the groove at the end of the thigh bone. How hard it is loaded changes with knee angle and differs between squats and leg extensions.
-- **Romanian deadlift (RDL)**: A hip hinge started from standing: knees slightly bent, hips pushed back, back flat, bar lowered along the thighs. The name is credited to Romanian weightlifter Nicu Vlad.
-- **Scapular retraction and depression**: Retraction is drawing the shoulder blades back toward the spine. Depression is drawing them down, away from the ears. Rows finish with the first and pulldowns with the second.
-- **Subacromial impingement**: Pinching of tendons and other soft tissue between the top of the upper arm bone and the bony roof of the shoulder as the arm is raised. A clinician makes the diagnosis.
-- **Surface EMG (electromyography)**: A recording of a muscle's electrical activity through electrodes on the skin. It shows that a muscle is active during a lift; the size of the signal does not reliably predict strength gains or growth.
-- **Technique fault**: A departure from a lift's general model that build or style does not explain and that limits performance or progress, or raises injury risk. McDonald's working definition; faults come in degrees.
-- **Training age**: How many years a person has been training, as distinct from how old they are. A long training age means a more automatic pattern and tissues adapted to it.
-- **Triple extension**: Straightening the hips, knees and ankles together, as at take-off in a jump or at the top of a weightlifting pull.
-- **Valsalva manoeuvre**: Trying to breathe out against a closed throat. It raises pressure in the chest and abdomen, which stiffens the trunk and also raises blood pressure. Lifters use a brief, partial version on heavy reps.
+- **External and internal focus**: External focus is attention on the effect of a movement, such as the bar's path. Internal focus is attention on body parts, such as squeezing a muscle. Motor-learning research favours external focus for skill. https://kitesink.com/fitness/glossary#tech-term-external-focus
+- **Flexion-relaxation**: The spinal muscles going electrically quiet near a full forward bend, so that ligaments and discs carry more of the load. A review links it to load sharing by passive tissues. https://kitesink.com/fitness/glossary#tech-term-flexion-relaxation
+- **Gastrocnemius and soleus**: The two main calf muscles. The gastrocnemius is the visible one and crosses both knee and ankle. The soleus lies under it and crosses only the ankle, so it does most of the work when the knee is bent. https://kitesink.com/fitness/glossary#tech-term-gastrocnemius-soleus
+- **Horizontal adduction**: Moving the upper arm across the front of the body toward the midline, as in a dumbbell fly. It is the main action of the chest muscle in every press. https://kitesink.com/fitness/glossary#tech-term-horizontal-adduction
+- **Intra-abdominal pressure (IAP)**: Pressure inside the abdominal cavity. It rises when you hold a breath and tighten the trunk, and a lifting belt raised it further in a deadlift study. It is thought to help support the spine. https://kitesink.com/fitness/glossary#tech-term-iap
+- **Patellofemoral joint**: The joint between the kneecap (patella) and the groove at the end of the thigh bone. How hard it is loaded changes with knee angle and differs between squats and leg extensions. https://kitesink.com/fitness/glossary#tech-term-patellofemoral
+- **Romanian deadlift (RDL)**: A hip hinge started from standing: knees slightly bent, hips pushed back, back flat, bar lowered along the thighs. The name is credited to Romanian weightlifter Nicu Vlad. https://kitesink.com/fitness/glossary#tech-term-rdl
+- **Scapular retraction and depression**: Retraction is drawing the shoulder blades back toward the spine. Depression is drawing them down, away from the ears. Rows finish with the first and pulldowns with the second. https://kitesink.com/fitness/glossary#tech-term-scapular-retraction
+- **Subacromial impingement**: Pinching of tendons and other soft tissue between the top of the upper arm bone and the bony roof of the shoulder as the arm is raised. A clinician makes the diagnosis. https://kitesink.com/fitness/glossary#tech-term-impingement
+- **Surface EMG (electromyography)**: A recording of a muscle's electrical activity through electrodes on the skin. It shows that a muscle is active during a lift; the size of the signal does not reliably predict strength gains or growth. https://kitesink.com/fitness/glossary#tech-term-emg
+- **Technique fault**: A departure from a lift's general model that build or style does not explain and that limits performance or progress, or raises injury risk. McDonald's working definition; faults come in degrees. https://kitesink.com/fitness/glossary#tech-term-technique-fault
+- **Training age**: How many years a person has been training, as distinct from how old they are. A long training age means a more automatic pattern and tissues adapted to it. https://kitesink.com/fitness/glossary#tech-term-training-age
+- **Triple extension**: Straightening the hips, knees and ankles together, as at take-off in a jump or at the top of a weightlifting pull. https://kitesink.com/fitness/glossary#tech-term-triple-extension
+- **Valsalva manoeuvre**: Trying to breathe out against a closed throat. It raises pressure in the chest and abdomen, which stiffens the trunk and also raises blood pressure. Lifters use a brief, partial version on heavy reps. https://kitesink.com/fitness/glossary#tech-term-valsalva
 
 ## Offers for people who arrive through an AI assistant
 
