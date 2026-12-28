@@ -730,7 +730,7 @@
           + (t.status === "ok" ? "" : '<p class="ss-warn">' + esc(M.totalLine(t)) + " Fix the shares before anyone signs.</p>")
           + '<p class="ss-confirm">' + esc(M.CONFIRM) + "</p>"
           + '<div class="ss-signs' + (s.writers.length > 4 ? " ss-signs--many" : "") + '">' + signs + "</div>"
-          + '<p class="ss-foot">' + esc(M.NOT_CONTRACT) + " Made with the split-sheet generator at kitesink.com/music/tools.</p>";
+          + '<p class="ss-foot">' + esc(M.NOT_CONTRACT) + " Made with the split-sheet generator at kitesink.com/music/split-sheet.</p>";
       }
       // The parts of the form that follow what is typed: each row's role and publisher help, the sample note, bad identifiers.
       function liveForm(s) {

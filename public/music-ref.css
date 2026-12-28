@@ -304,3 +304,7 @@ a.kt-card .kt-n::after { content: " \2193"; }
   html.ss-print .ss-foot { margin-top: 12px; }
   html.ss-print .ss-table tr, html.ss-print .ss-sign { break-inside: avoid; }
 }
+
+/* A tool with its own page: its card leaves /music/tools, and the band links there too. */
+a.kt-card--own .kt-n::after { content: " \2192"; }
+.tp-own { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font: 600 14px/1.3 var(--k-sans); color: var(--k-green); text-decoration: underline; text-underline-offset: 3px; }

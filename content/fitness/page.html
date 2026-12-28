@@ -53,8 +53,9 @@
   window.addEventListener("pageswap", function (e) { if (e.viewTransition && root.classList.contains("fwd")) e.viewTransition.skipTransition(); });
 })();
 </script>
-<link rel="stylesheet" href="/ks.css?v=2027.31">
+<link rel="stylesheet" href="/ks.css?v=2027.32">
 <style>
+  .tp-own { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 0 8px; font: 600 14px/1.3 var(--k-sans); color: var(--k-green); text-decoration: underline; text-underline-offset: 3px; }
   .hero-note { margin-top: clamp(20px, 3vw, 30px); max-width: 72ch; font: 500 max(11.5px,var(--fs-min,0px))/1.6 var(--k-mono); color: var(--k-mute); }
 
   /* ---------- hero: the goal picker, the bar, the week ----------
@@ -100,17 +101,18 @@
     border: 1.5px solid var(--k-rule-strong); border-radius: 18px; background: var(--k-raised); box-shadow: var(--k-shadow); padding: 16px; display: grid; gap: 12px; }
   html[data-theme="dark"] .fx-rig { --fx-bar: #9d8d69; --fx-bar-hi: #c9b991; --fx-iron: #4a4131; --fx-edge: rgba(242,234,214,.28); }
   .fx-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 10px; }
-  .fx-kg { font: 800 clamp(24px, 3vw, 30px)/1 var(--k-sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--k-ink); }
+  .fx-kg { font: 800 clamp(24px, 3vw, 30px)/1 var(--k-sans); white-space: nowrap; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--k-ink); }
   .fx-max { display: flex; align-items: center; gap: 6px; }
   .fx-max label { font: 600 max(10px,var(--fs-min,0px))/1.2 var(--k-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--k-mute); text-align: right; max-width: 7ch; }
   .fx-max .with-unit { position: relative; }
-  .fx-max .with-unit .k-input { width: 92px; min-height: 40px; padding: 0 28px 0 10px; font: 600 14px var(--k-mono); font-variant-numeric: tabular-nums; }
+  .fx-max .with-unit .k-input { width: 92px; min-height: 40px; padding: 0 26px 0 9px; font: 600 14px var(--k-mono); font-variant-numeric: tabular-nums; }
   .fx-max .with-unit span { right: 9px; font-size: max(11px,var(--fs-min,0px)); }
   .fx-pause { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--k-rule-strong); background: transparent; color: var(--k-ink); cursor: pointer; display: grid; place-items: center; }
   .fx-pause:hover { border-color: var(--k-green); color: var(--k-green); }
   .fx-pause svg { width: 14px; height: 14px; }
   .fx-sub { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .fx-sub .fx-units { flex: none; }
+  @media (max-width: 359px) { .fx-top { grid-template-columns: minmax(0, 1fr); } .fx-max { justify-content: space-between; } }
   .fx-plates { flex: 1; min-width: 0; font: 500 max(11px,var(--fs-min,0px))/1.4 var(--k-mono); color: var(--k-mute); }
   .fx-bar { display: block; width: 100%; height: auto; overflow: visible; }
   .fx-plate { stroke: var(--fx-edge); stroke-width: 1; }
@@ -246,7 +248,7 @@
   /* a field-guide entry as a small card, and a guide table: scripts/build_fitness.py writes both */
   .te { display: grid; gap: 4px; align-content: start; padding: 10px 12px; border-radius: 12px; background: var(--k-tint); }
   .te p { margin: 0; }
-  .te-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font: 600 max(10px,var(--fs-min,0px))/1.3 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--k-mute); }
+  .te-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font: 600 max(10px,var(--fs-min,0px))/1.3 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--k-mute); }
   .te-t { font: 600 14px/1.3 var(--k-sans); letter-spacing: -.01em; color: var(--k-ink); }
   .te-t a { color: inherit; text-decoration: none; } .te-t a:hover { color: var(--k-green); text-decoration: underline; }
   .te-s { font-size: 13px; line-height: 1.45; color: var(--k-copy); }
@@ -549,12 +551,12 @@
   .te-list.te-list--one { grid-template-columns: minmax(0, 1fr); }
 
   /* meet attempt planner */
-  .wc { margin-top: 18px; display: grid; gap: 18px; }
+  .wc { margin-top: 18px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
   @media (min-width: 920px) { .wc { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 24px; } .wc-cards { grid-column: 1 / -1; } }
   .wc-in { display: grid; gap: 14px; }
   .wc-h { margin: 0; font: 700 19px/1.25 var(--k-sans); letter-spacing: -.02em; color: var(--k-ink); }
   .wc .tool-out { position: static; }
-  .wc-cards { display: grid; gap: 8px; }
+  .wc-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .te-list { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
   .k-check { display: flex; align-items: flex-start; gap: 10px; min-height: 44px; padding: 10px 0; font-size: 14.5px; line-height: 1.4; color: var(--k-ink); cursor: pointer; }
   .k-check input { width: 20px; height: 20px; margin: 0; flex: none; accent-color: var(--k-green-fill); }
@@ -948,6 +950,7 @@
 
       <!-- ---------- coming back after a break: the guide's return table ---------- -->
       <div class="tool" id="comeback" role="tabpanel" aria-labelledby="tab-comeback">
+        <a class="tp-own" href="/fitness/return-to-lifting">Open on its own page <span aria-hidden="true">→</span></a>
         <p class="k-copy tool-intro">Time off training: what studies saw over a break that long, how to restart and roughly how long getting back takes, from the guide’s {{e:rec-table-return-by-break|return table}}. After a long break it also works out starting loads from your old bests.</p>
         <div class="tool-grid">
           <div class="k-card tool-in">
@@ -1039,6 +1042,7 @@
 
       <!-- ---------- 5. meet attempts ---------- -->
       <div class="tool" id="attempts" role="tabpanel" aria-labelledby="tab-attempts">
+        <a class="tp-own" href="/fitness/attempt-calculator">Open on its own page <span aria-hidden="true">→</span></a>
         <p class="k-copy tool-intro">For a powerlifting meet. Enter the best single you could hit today on each lift. It suggests an opener, a second and a third attempt, rounded to what a meet loads, and a warm-up ladder to reach each opener.</p>
         <div class="tool-grid">
           <div class="k-card tool-in">
@@ -1328,7 +1332,7 @@
 
 <div data-ks="footer"></div>
 
-<script src="/ks.js?v=2027.31"></script>
-<script src="/fitness.js?v=2027.31"></script>
+<script src="/ks.js?v=2027.32"></script>
+<script src="/fitness.js?v=2027.32"></script>
 </body>
 </html>

@@ -805,6 +805,7 @@
     if (!el) return;
     el.hidden = !names.length;
     el.textContent = names.length ? "Built on example inputs: " + names.join(", ") + ". " + (local ? "Put in your own for your number." : "Put in your own here or in My numbers for your numbers.") : "";
+    if (names.length && !$("mine")) el.textContent = "Example numbers. Type your own.";   // a tool on its own page
   }
 
   /* My numbers: the shared `me` (see F.meSet). ME.val(field, example) is the visitor's value or the
@@ -1048,6 +1049,7 @@
      them (here, in My numbers or in another tool), else the examples below, and saved to ME only
      when typed here. Goal, activity and the sliders are this tool's own. */
   boot(function () {
+    if (!$("m-units")) return;
     var EX = { kg: 75, cm: 175, age: 30, sex: "m" };   // the examples the fields start with
     var units = seg($("m-units"), saved.units || ME.units(), "metric", function () { showBody(); paintUnits(); calc(); });
     var sex = seg($("m-sex"), ME.val("sex", EX.sex), EX.sex, calc);
@@ -1188,6 +1190,7 @@
 
   /* ---------- 2. effective reps ---------- */
   boot(function () {
+    if (!$("r-reps")) return;
     var log = [];
     function paint() {
       var reps = val("r-reps"), rir = val("r-rir"), eff = F.effective(reps, rir), html = "";
@@ -1271,6 +1274,7 @@
      failure); it starts at 0, which is the estimate as it always was. Effort reads as reps in
      reserve or as RPE, from the guide's chart in #tool-data. */
   boot(function () {
+    if (!$("l-units")) return;
     var RPE = withWords("rpe", { rir: 1, feel: 2, use: 3 });
     var units = seg($("l-units"), saved.loadUnits || (ME.units() === "imperial" ? "lb" : ""), "kg", function () { showLift(); calc(); });
     var fx = seg($("l-fx"), saved.loadFx, "rir", function () { options(); calc(); });
@@ -1445,6 +1449,7 @@
 
   /* ---------- 4. travel workout ---------- */
   boot(function () {
+    if (!$("t-time")) return;
     var time = seg($("t-time"), saved.tMin, "20", build), level = seg($("t-level"), saved.tLevel, "2", build), format = seg($("t-format"), saved.tFormat, "circuit", build);
     var seed = Math.floor(Math.random() * 1e9), last = null;
     var toggles = [].slice.call($("t-equip").querySelectorAll("button[value]"));
