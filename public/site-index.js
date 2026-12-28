@@ -161,6 +161,8 @@ window.KS_INDEX = [
     d: "A mechanical rate calculator, an unclaimed-money checklist, an identifier checker, a split-sheet generator and a checked directory.", w: "calculator mechanical rate checklist isrc iswc isni ipi check digit split sheet directory" },
   { t: "Split sheet generator", h: "/music/split-sheet", s: "music", k: "Tool", shelf: "tools", now: true,
     d: "Who wrote a song and each writer's share, ready to print and sign.", w: "split sheet template songwriter co-writer shares percentage printable" },
+  { t: "Band press kit maker", h: "/music/band-press-kit", s: "music", k: "Tool", shelf: "tools", now: true,
+    d: "One clean press kit page for weddings and private events, printed or saved as a PDF.", w: "band press kit epk wedding band one sheet printable lineup set list booking" },
   { t: "AI tools for music rights work", h: "/music/ai-tools", s: "music", k: "Tool", shelf: "tools",
     d: "AI tools for music rights work, with what each does with your files and data, and its output terms.", w: "ai detection generator voice likeness metadata terms training data directory" },
   { t: "Song of the Day", h: "/song-of-the-day", s: "music", k: "Project", shelf: "current", now: true, status: "Coming soon",

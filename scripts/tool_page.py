@@ -1,7 +1,7 @@
 """The shell of a tool that has its own page: the tool first, then the answer in plain text.
 
 build_fitness.py writes /fitness/attempt-calculator and /fitness/return-to-lifting with it, build_music.py
-writes /music/split-sheet. These pages are not rows of routes.json: they are tools, not areas of a field
+writes /music/split-sheet and /music/band-press-kit. These pages are not rows of routes.json: they are tools, not areas of a field
 guide, so they are not counted with the guide's pages."""
 import html
 import json
@@ -15,17 +15,18 @@ def esc(text):
     return html.escape(str(text), quote=True)
 
 
-def byline(slug, url, h1, dates, ids, corrections=()):
-    """(byline, Article ld+json). dates are the retrieved dates of the sources the page's facts come from."""
-    data = {"sources": [{"retrieved": d} for d in dates], "entries": [{"id": i} for i in ids]}
+def byline(slug, url, h1, dates, ids, corrections=(), rows=None):
+    """(byline, Article ld+json). dates are the retrieved dates of the sources the page's facts come from;
+    a page with no sources passes rows with the date it was checked instead."""
+    data = {"sources": [{"retrieved": d} for d in dates], "entries": [{"id": i} for i in ids], "rows": rows or []}
     line, ld = article.blocks(slug, url, h1, data, corrections, "Sources")
     return line.strip().replace('class="k-small" style="margin-top:12px"', 'class="tp-by"'), ld
 
 
 def render(*, area, path, title, description, h1, crumbs, classes, tool, lead, detail, by, ld, back, links,
-           hub, subnav, n_pages, styles=(), head="", scripts=(), foot=""):
+           hub, subnav, n_pages, styles=(), head="", scripts=(), foot="", intro=""):
     """One whole page. area is 'fitness' or 'music'; path is the page's address; crumbs is
-    [(label, href)] with the page itself last (href None); hub and back are (label, href)."""
+    [(label, href)] with the page itself last (href None); hub and back are (label, href); intro goes under the h1."""
     url = SITE + path
     breadcrumb = json.dumps({
         "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -85,7 +86,7 @@ def render(*, area, path, title, description, h1, crumbs, classes, tool, lead, d
 
 <main id="main">
 <div class="k-wrap tp-wrap" id="tools">
-<div class="tp-head"><nav class="k-crumb fr-crumb tp-crumb" aria-label="Breadcrumb"><ol>{crumb}</ol></nav><h1 class="tp-h1">{h1}</h1></div>
+<div class="tp-head"><nav class="k-crumb fr-crumb tp-crumb" aria-label="Breadcrumb"><ol>{crumb}</ol></nav><h1 class="tp-h1">{h1}</h1>{intro}</div>
 {tool}
 <section class="tp-answer">
 <div class="tp-short"><p class="tp-lead">{esc(lead)}</p></div>
