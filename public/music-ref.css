@@ -280,7 +280,7 @@ a.kt-card .kt-n::after { content: " \2193"; }
   .is-stacked .ss-table, .is-stacked .ss-table tbody, .is-stacked .ss-table tr, .is-stacked .ss-table th, .is-stacked .ss-table td, .is-stacked .ss-table tfoot { display: block; }
   .is-stacked .ss-table tbody tr { padding: 8px 0; border-bottom: 1px solid var(--ss-rule); }
   .is-stacked .ss-table tbody th, .is-stacked .ss-table tbody td, .is-stacked .ss-table tbody .ss-num { padding: 2px 0; border: 0; text-align: left; }
-  .is-stacked .ss-table tbody td::before { content: attr(data-l); display: inline-block; min-width: 118px; font: 600 max(10px,var(--fs-min,0px))/1.6 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ss-mute); }
+  .is-stacked .ss-table tbody td::before { content: attr(data-l); display: inline-block; min-width: 11.5em; font: 600 max(10px,var(--fs-min,0px))/1.6 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ss-mute); }
   .is-stacked .ss-table tfoot tr { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 2px solid var(--ss-ink); }
   .is-stacked .ss-table tfoot th, .is-stacked .ss-table tfoot td { border: 0; padding: 0; }
 }
