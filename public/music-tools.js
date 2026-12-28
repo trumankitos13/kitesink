@@ -730,7 +730,7 @@
           + (t.status === "ok" ? "" : '<p class="ss-warn">' + esc(M.totalLine(t)) + " Fix the shares before anyone signs.</p>")
           + '<p class="ss-confirm">' + esc(M.CONFIRM) + "</p>"
           + '<div class="ss-signs' + (s.writers.length > 4 ? " ss-signs--many" : "") + '">' + signs + "</div>"
-          + '<p class="ss-foot">' + esc(M.NOT_CONTRACT) + " Made with the split-sheet generator at kitesink.com/music/tools.</p>";
+          + '<p class="ss-foot">' + esc(M.NOT_CONTRACT) + " Made with the split-sheet generator at kitesink.com/music/split-sheet.</p>";
       }
       // The parts of the form that follow what is typed: each row's role and publisher help, the sample note, bad identifiers.
       function liveForm(s) {
@@ -756,9 +756,18 @@
         issuesEl.innerHTML = issues.length ? "<li>" + issues.map(esc).join("</li><li>") + "</li>" : "";
         issuesEl.hidden = !issues.length;
         liveForm(s);
-        sheetEl.innerHTML = sheetHtml(s);
+        sheetEl.innerHTML = sheetHtml(s); fit();
         return s;
       }
+      // The preview's table, or one block per writer when it is narrow or a name would not fit whole (music-ref.css).
+      function fit() {
+        var table = sheetEl.querySelector(".ss-table"), css = getComputedStyle(sheetEl);
+        if (!table) return;
+        sheetEl.classList.remove("is-stacked");
+        var room = sheetEl.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
+        sheetEl.classList.toggle("is-stacked", room < 460 || table.offsetWidth > room + 1);
+      }
+      if (window.ResizeObserver) new ResizeObserver(fit).observe(sheetEl); else window.addEventListener("resize", fit);
       function load(s) {
         s = M.splitMigrate(s) || M.splitMigrate({ date: today() });
         SONG.forEach(function (k) { if (song[k]) song[k].value = s[k] || ""; });

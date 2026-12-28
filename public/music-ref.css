@@ -272,15 +272,17 @@ a.kt-card .kt-n::after { content: " \2193"; }
 .ss-line span { padding-bottom: 3px; font: 500 max(10.5px,var(--fs-min,0px))/1 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ss-mute); }
 .ss-line--date { width: 60%; height: 32px; }
 .ss-foot { margin: 18px 0 0; padding-top: 8px; border-top: 1px solid var(--ss-rule); font-size: 12px; color: var(--ss-mute); }
-/* a phone: each writer's row becomes a small block with its labels */
-@media screen and (max-width: 640px) {
-  .ss-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .ss-table, .ss-table tbody, .ss-table tr, .ss-table th, .ss-table td, .ss-table tfoot { display: block; }
-  .ss-table tbody tr { padding: 8px 0; border-bottom: 1px solid var(--ss-rule); }
-  .ss-table tbody th, .ss-table tbody td, .ss-table tbody .ss-num { padding: 2px 0; border: 0; text-align: left; }
-  .ss-table tbody td::before { content: attr(data-l); display: inline-block; min-width: 118px; font: 600 max(10px,var(--fs-min,0px))/1.6 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ss-mute); }
-  .ss-table tfoot tr { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 2px solid var(--ss-ink); }
-  .ss-table tfoot th, .ss-table tfoot td { border: 0; padding: 0; }
+/* on screen a word in the table is never cut: when the table does not fit (/music-tools.js measures it), as on a
+   phone, each writer's row becomes a small block with its labels */
+@media screen {
+  .ss-sheet:not(.is-stacked) .ss-table { overflow-wrap: normal; }
+  .is-stacked .ss-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .is-stacked .ss-table, .is-stacked .ss-table tbody, .is-stacked .ss-table tr, .is-stacked .ss-table th, .is-stacked .ss-table td, .is-stacked .ss-table tfoot { display: block; }
+  .is-stacked .ss-table tbody tr { padding: 8px 0; border-bottom: 1px solid var(--ss-rule); }
+  .is-stacked .ss-table tbody th, .is-stacked .ss-table tbody td, .is-stacked .ss-table tbody .ss-num { padding: 2px 0; border: 0; text-align: left; }
+  .is-stacked .ss-table tbody td::before { content: attr(data-l); display: inline-block; min-width: 11.5em; font: 600 max(10px,var(--fs-min,0px))/1.6 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ss-mute); }
+  .is-stacked .ss-table tfoot tr { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 2px solid var(--ss-ink); }
+  .is-stacked .ss-table tfoot th, .is-stacked .ss-table tfoot td { border: 0; padding: 0; }
 }
 
 /* printing the split sheet: "Print or save as PDF" marks the page, and only the sheet prints, on A4 or Letter */
@@ -289,6 +291,7 @@ a.kt-card .kt-n::after { content: " \2193"; }
   html.ss-print, html.ss-print body { background: #fff !important; }
   html.ss-print body > *:not(main), html.ss-print main > *:not(.ss-print-host),
   html.ss-print .ss-print-host .k-shead, html.ss-print .ss-print-host .ss > *:not(.ss-out), html.ss-print .ss-out-h { display: none !important; }
+  html.ss-print .ss-print-host p:has(> .tp-own) { display: none !important; }
   html.ss-print .ss-print-host, html.ss-print .ss-print-host .k-wrap { margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; border: 0 !important; }
   html.ss-print .ss, html.ss-print .ss-out { display: block; max-width: none; }
   html.ss-print .ss-sheet { padding: 0; border: 0; border-radius: 0; background: #fff; color: #000; --ss-ink: #000; --ss-mute: #444; --ss-rule: #999; font-size: 11pt; }
@@ -304,3 +307,7 @@ a.kt-card .kt-n::after { content: " \2193"; }
   html.ss-print .ss-foot { margin-top: 12px; }
   html.ss-print .ss-table tr, html.ss-print .ss-sign { break-inside: avoid; }
 }
+
+/* A tool with its own page: its card leaves /music/tools, and the band links there too. */
+a.kt-card--own .kt-n::after { content: " \2192"; }
+.tp-own { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font: 600 14px/1.3 var(--k-sans); color: var(--k-green); text-decoration: underline; text-underline-offset: 3px; }
