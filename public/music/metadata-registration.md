@@ -147,7 +147,7 @@ GEMA says each creator must register a work with their own society, so a SACEM m
 
 - Share the ISWC and splits with every co-writer.
 
-Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany, Canada, International · Sources: [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [SOCAN n.d.-a](https://www.socan.com/frequently-asked-questions/)
+Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany, Canada, International · Sources: [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [SOCAN n.d.-a](https://www.socan.com/frequently-asked-questions/)
 
 ### GEMA: shares add to 100 percent per role, and late registrations are not paid
 
@@ -157,7 +157,7 @@ GEMA says performing and mechanical shares, if entered, must add to 100 percent 
 
 - Register new works as soon as the split is agreed.
 
-Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany · As of 20 November 2026 · Sources: [GEMA n.d.-e](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/how-register-works), [GEMA n.d.-b](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/by-when-do-i-have-to-submit-a-work-notification), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
+Society registration · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Germany · As of 20 November 2026 · Sources: [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-ar-and-vr-shares), [GEMA n.d.-b](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/by-when-do-i-have-to-submit-a-work-notification), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
 
 ### A society's own work number is not the ISWC
 
@@ -233,7 +233,7 @@ CISAC says registration needs complete metadata, including the IPI name number a
 
 - Collect each co-writer's society and IPI number at the writing session.
 
-ISWC · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISACISWCIA n.d.-d](https://www.iswc.org/creators-publishers), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [GEMA n.d.-h](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc)
+ISWC · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISACISWCIA n.d.-d](https://www.iswc.org/creators-publishers), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [GEMA n.d.-h](https://web.archive.org/web/20260809190459/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc)
 
 ### Mistake: giving a base number where a form asks for an IPI name number
 
@@ -243,7 +243,7 @@ The MLC notes that people usually mean the base number when they say IPI, yet th
 
 - Ask your society for the name number of each name you write under.
 
-IPI and ISNI · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISAC n.d.-b](https://www.cisac.org/services/information-services/ipi), [TMLC n.d.-c](https://www.themlc.com/identifiers), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
+IPI and ISNI · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: International, Germany · Sources: [CISAC n.d.-b](https://www.cisac.org/services/information-services/ipi), [TMLC n.d.-c](https://www.themlc.com/identifiers), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
 
 ### Mistake: sending a CWR registration that omits owners or does not reach 100 percent
 
@@ -263,7 +263,7 @@ The MLC's CWR guide says a publisher sending files must give its name as the IPI
 
 - Copy names from your society's record, not from memory.
 
-Credits and hygiene · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: US, Germany, International · Sources: [TMLC n.d.-e](https://www.themlc.com/hubfs/CWR%20User%20Guide_May%202024_FINAL.pdf), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
+Credits and hygiene · Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: US, Germany, International · Sources: [TMLC n.d.-e](https://www.themlc.com/hubfs/CWR%20User%20Guide_May%202024_FINAL.pdf), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries)
 
 ## Key numbers
 
@@ -361,7 +361,7 @@ Tick what applies. The registers differ, so check each one separately, and use t
 - Each co-writer registered with their own society
 - A decision on Copyright Office registration for the song and the recording
 
-Beginner · Sourced (official) · For: songwriters, artists, producers, publishers and labels, administrators · Where: US, International · As of 20 November 2026 · Sources: [IISRCRAIFPI n.d.-h](https://isrc.ifpi.org/en/why-use-isrc/when-to-assign), [IISRCRAIFPI n.d.-g](https://isrc.ifpi.org/en/why-use-isrc/when-not-to-assign), [IISRCRAIFPI n.d.-f](https://isrc.ifpi.org/en/why-use-isrc/using-isrc), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-d](https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [U.S. Copyright Office n.d.-f](https://www.copyright.gov/circs/circ56a.pdf)
+Beginner · Sourced (official) · For: songwriters, artists, producers, publishers and labels, administrators · Where: US, International · As of 20 November 2026 · Sources: [IISRCRAIFPI n.d.-h](https://isrc.ifpi.org/en/why-use-isrc/when-to-assign), [IISRCRAIFPI n.d.-g](https://isrc.ifpi.org/en/why-use-isrc/when-not-to-assign), [IISRCRAIFPI n.d.-f](https://isrc.ifpi.org/en/why-use-isrc/using-isrc), [TMLC n.d.-b](https://help.themlc.com/en/support/how-to-register-works-in-the-mlc-portal), [GEMA n.d.-e](https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries), [CISACISWCIA n.d.-a](https://www.iswc.org/get-iswc), [U.S. Copyright Office n.d.-f](https://www.copyright.gov/circs/circ56a.pdf)
 
 ## Identifier checker
 

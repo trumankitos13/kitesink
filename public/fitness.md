@@ -27,7 +27,7 @@ Free training and nutrition reference by Truman Kitos-Lindsey. The field guide h
 
 ## Reference
 
-- [Claims, checked](https://kitesink.com/fitness/claims.md): 69 common claims, each with a verdict, who was studied, and the source.
+- [Claims, checked](https://kitesink.com/fitness/claims.md): 69 common claims, each with a verdict and the source, plus who was studied where it rests on a study.
 - [Glossary](https://kitesink.com/fitness/glossary.md): the 190 terms the areas use, in plain words. Each term is defined here once.
 - [Key numbers and tables, indexed](https://kitesink.com/fitness/reference.md): 131 key numbers and 63 reference tables, each with a link to the page that holds it.
 - [Sources and corrections](https://kitesink.com/fitness/sources.md): how entries are graded, the corrections log, and all 1021 sources.
@@ -51,7 +51,7 @@ The 1RM calculator also takes how hard the set was (reps in reserve or RPE), and
 
 ## Vantix
 
-Vantix is a periodization app for lifters. Its free core (v1.0) is in progress, with a target of 31 December 2026. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
+Vantix is a periodization app for lifters. Its free core (v1.0) is in progress. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. Details and the waiting list: https://kitesink.com/vantix
 
 ## How sources are handled
 

@@ -62,6 +62,15 @@ for (let kg = 20; kg <= 350; kg += 2.5) for (const c of [false, true]) {
   if (Math.abs(sum - kg) > 1e-9 || p.some((x, i) => i && x > p[i - 1])) { off++; console.log('BAD plates', kg, c, p); }
 }
 eq('plates: every load from 20 to 350 kg adds up, biggest first', off, 0);
+// in pounds: a 45 lb bar, 5 lb steps, pound plates and 5 lb collars, which go on only when they fit
+eq('heroLoad lb rounds to 5', F.heroLoad(315, 72, 'lb'), 225); eq('heroLoad lb never under the bar', F.heroLoad(50, 60, 'lb'), 45);
+same('plates 225 lb', F.plates(225, false, 'lb').join(' '), '45 45');
+let offLb = 0;
+for (let w = 45; w <= 770; w += 5) for (const c of [false, true]) {
+  const p = F.plates(w, c, 'lb'), sum = 45 + (F.collared(w, c, 'lb') ? 10 : 0) + 2 * p.reduce((a, b) => a + b, 0);
+  if (sum !== w) { offLb++; console.log('BAD lb plates', w, c, p); }
+}
+eq('plates: every load from 45 to 770 lb adds up', offLb, 0);
 // navy body fat (Hodgdon & Beckett 1984, inch form), worked by hand:
 //   man 70 in tall, neck 15, abdomen 34: 86.010·log10(19) − 70.041·log10(70) + 36.76 = 17.51
 //   woman 65 in, neck 13, waist 28, hip 38: 163.205·log10(53) − 97.684·log10(65) − 78.387 = 25.93
@@ -131,6 +140,12 @@ for (const style of ['first', 'standard', 'bold']) for (const best of [42.5, 60,
   if (!climbing) { fail++; console.log(`FAIL warm-ups to ${a[0]}: ${JSON.stringify(w)}`); }
 }
 console.log('ok   meet attempts and warm-up ladders (21 cases)');
+// /fitness/attempt-calculator prints the shares of today's best as text: they must be what the calculator gives (of 1000 kg, so no rounding)
+const own = fs.readFileSync(require('path').join(__dirname, '..', 'public', 'fitness', 'attempt-calculator.html'), 'utf8');
+[['First meet', 'first'], ['Standard', 'standard'], ['Chasing PRs', 'bold']].forEach(([name, style]) => {
+  const m = own.match(new RegExp('<th scope="row">' + name + '</th><td>([\\d.]+)%</td><td>([\\d.]+)%</td><td>([\\d.]+)%</td>'));
+  F.attempts(1000, style).forEach((kg, i) => eq('printed share ' + name + ' ' + (i + 1), m ? Number(m[i + 1]) * 10 : NaN, kg, 1e-9));
+});
 eq('standard third attempt is the best single', F.attempts(180, 'standard')[2], 180, 1e-9);
 eq('unknown style falls back to standard', F.attempts(180, 'nope')[0], F.attempts(180, 'standard')[0], 1e-9);
 
@@ -165,7 +180,16 @@ ok('index: every row has a title and a short answer', index.rows.every(x => x[4]
 ok('index and map send every entry to the same page', index.rows.every(x => homeOf(x[0]) === index.pages[x[1]]));
 ok('index: terms are on the glossary and claims on the claims page', index.rows.every(x => index.kinds[x[2]] !== 'Term' || index.pages[x[1]] === 'glossary') && index.rows.every(x => index.kinds[x[2]] !== 'Claim' || index.pages[x[1]] === 'claims'));
 r = F.search(index, 'protein');
-ok('real search: "protein" finds entries, each with the word in its title or answer', r.total > 5 && r.hits.every(h => (h.title + ' ' + h.take).toLowerCase().includes('protein')), r.total);
+const rowOf = new Map(index.rows.map(x => [x[0], x]));
+ok('real search: "protein" finds entries, each with the word in its title, answer or other words', r.total > 5 && r.hits.every(h => (h.title + ' ' + h.take + ' ' + rowOf.get(h.id)[8]).toLowerCase().includes('protein')), r.total);
+const sauna = F.search(index, 'sauna');
+ok('real search: a word that is only in the body text is found', sauna.total > 0, sauna.total);
+const firstBodyOnly = r.hits.findIndex(h => !(h.title + ' ' + h.take).toLowerCase().includes('protein'));
+ok('real search: hits found only by body text come after the others', firstBodyOnly < 0 || r.hits.slice(firstBodyOnly).every(h => !(h.title + ' ' + h.take).toLowerCase().includes('protein')));
+ok('index: every row carries an evidence grade', index.rows.every(x => ['Well supported', 'Rulebook', 'Some support', 'Thin evidence', 'Coaching practice'].includes(x[7])));
+const twins = Object.fromEntries(index.pages.map(p => [p, fs.existsSync(pub + '/fitness/' + p + '.md') ? fs.readFileSync(pub + '/fitness/' + p + '.md', 'utf8') : '']));
+const unaddressed = index.rows.filter(x => !new RegExp('https://kitesink\\.com/fitness/' + index.pages[x[1]] + '#' + x[0] + '(?![a-z0-9-])').test(twins[index.pages[x[1]]]));
+ok('plain text: every entry has its own address on its home page', !unaddressed.length, unaddressed.slice(0, 3).map(x => x[0]).join());
 ok('real search: the hits are in more than one area', new Set(r.hits.map(h => h.area)).size > 1);
 ok('real search: every hit address is /fitness/<page>#<id> for a page in the map', F.search(index, 'a').hits.every(h => { const m = /^\/fitness\/([a-z0-9-]+)#(.+)$/.exec(h.href); return m && homeOf(m[2]) === m[1]; }));
 

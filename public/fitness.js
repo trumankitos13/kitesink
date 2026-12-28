@@ -305,10 +305,11 @@
 
   /* ---------- search over the field guide ----------
      index is /fitness/search.json, written by scripts/build_fitness.py:
-       { pages, kinds, areas, rows: [[id, page, kind, area, title, short answer, extra?], …] }
-     where page, kind and area are positions in the three lists, and extra is a number's
-     value or a claim's verdict. Every word of the query has to be in a row's title or short
-     answer. A word in the title counts for more than one in the answer, the start of a word
+       { pages, kinds, areas, rows: [[id, page, kind, area, title, short answer, extra, grade, words], …] }
+     where page, kind and area are positions in the three lists, extra is a number's value
+     or a claim's verdict, and words are the rest of the entry's text. Every word of the query
+     has to be in a row's title or short answer, or start one of its other words, which counts
+     least. A word in the title counts for more than one in the answer, the start of a word
      for more than the middle of one, and a title that is the query comes first.
      Returns { total, hits: [{ id, href, title, take, kind, area, extra }] }, best first. */
   function wordHit(text, w) {   // 2: w starts a word of text, 1: w is inside one, 0: not there
@@ -323,13 +324,13 @@
     var text = String(query == null ? "" : query).toLowerCase().replace(/\s+/g, " ").replace(/^ | $/g, "");
     var words = text ? text.split(" ") : [], rows = (index && index.rows) || [], scored = [];
     if (!words.length) return { total: 0, hits: [] };
-    if (!index.lower) index.lower = rows.map(function (r) { return [String(r[4]).toLowerCase(), String(r[5]).toLowerCase()]; });
+    if (!index.lower) index.lower = rows.map(function (r) { return [String(r[4]).toLowerCase(), String(r[5]).toLowerCase(), String(r[8] || "")]; });
     rows.forEach(function (r, n) {
       var title = index.lower[n][0], take = index.lower[n][1], score = 0;
       for (var i = 0; i < words.length; i++) {
         var t = wordHit(title, words[i]), a = t ? 0 : wordHit(take, words[i]);
-        if (!t && !a) return;
-        score += t === 2 ? 8 : t === 1 ? 4 : a === 2 ? 2 : 1;
+        if (!t && !a && wordHit(index.lower[n][2], words[i]) !== 2) return;
+        score += t === 2 ? 8 : t === 1 ? 4 : a === 2 ? 2 : a === 1 ? 1 : 0.5;
       }
       if (title === text) score += 20; else if (title.indexOf(text) === 0) score += 10; else if (title.indexOf(text) > 0) score += 3;
       scored.push([score, n]);
@@ -597,17 +598,25 @@
   };
 
   /* ---------- the hero's bar ----------
-     heroLoad: the load for a share of a max, to the nearest 2.5 kg and never below the 20 kg bar.
-     plates: what goes on each side, biggest first (so innermost), from 25, 20, 15, 10, 5, 2.5 and
-     1.25 kg plates; with collars, 2.5 kg a side of the load is theirs. */
-  F.HERO_PLATES = [25, 20, 15, 10, 5, 2.5, 1.25];
-  F.heroLoad = function (max, pct) {
-    if (!(max > 0) || !(pct > 0)) return 20;
-    return Math.max(20, Math.round(max * pct / 100 / 2.5) * 2.5);
+     In kilograms or pounds; max and load are in that unit.
+     heroLoad: the load for a share of a max, to the nearest 2.5 kg (5 lb), never below the bar
+     (20 kg, 45 lb).
+     plates: what goes on each side, biggest first (so innermost); with collars, 2.5 kg (5 lb) a
+     side of the load is theirs. collared: pound collars go on only when the load has room for them. */
+  F.HERO_PLATES = { kg: [25, 20, 15, 10, 5, 2.5, 1.25], lb: [45, 35, 25, 10, 5, 2.5] };
+  F.HERO_BAR = { kg: { bar: 20, step: 2.5, collar: 2.5 }, lb: { bar: 45, step: 5, collar: 5 } };
+  F.heroLoad = function (max, pct, unit) {
+    var u = F.HERO_BAR[unit || "kg"];
+    if (!(max > 0) || !(pct > 0)) return u.bar;
+    return Math.max(u.bar, Math.round(max * pct / 100 / u.step) * u.step);
   };
-  F.plates = function (kg, collars) {
-    var per = (kg - 20 - (collars ? 5 : 0)) / 2, out = [];
-    F.HERO_PLATES.forEach(function (p) { while (per >= p - 1e-9) { out.push(p); per -= p; } });
+  F.collared = function (load, collars, unit) {
+    var u = F.HERO_BAR[unit || "kg"];
+    return !!collars && (unit !== "lb" || load >= u.bar + 2 * u.collar);
+  };
+  F.plates = function (load, collars, unit) {
+    var u = F.HERO_BAR[unit || "kg"], per = (load - u.bar - (F.collared(load, collars, unit) ? 2 * u.collar : 0)) / 2, out = [];
+    F.HERO_PLATES[unit || "kg"].forEach(function (p) { while (per >= p - 1e-9) { out.push(p); per -= p; } });
     return out;
   };
 
@@ -796,6 +805,7 @@
     if (!el) return;
     el.hidden = !names.length;
     el.textContent = names.length ? "Built on example inputs: " + names.join(", ") + ". " + (local ? "Put in your own for your number." : "Put in your own here or in My numbers for your numbers.") : "";
+    if (names.length && !$("mine")) el.textContent = "Example numbers. Type your own.";   // a tool on its own page
   }
 
   /* My numbers: the shared `me` (see F.meSet). ME.val(field, example) is the visitor's value or the
@@ -1039,6 +1049,7 @@
      them (here, in My numbers or in another tool), else the examples below, and saved to ME only
      when typed here. Goal, activity and the sliders are this tool's own. */
   boot(function () {
+    if (!$("m-units")) return;
     var EX = { kg: 75, cm: 175, age: 30, sex: "m" };   // the examples the fields start with
     var units = seg($("m-units"), saved.units || ME.units(), "metric", function () { showBody(); paintUnits(); calc(); });
     var sex = seg($("m-sex"), ME.val("sex", EX.sex), EX.sex, calc);
@@ -1179,6 +1190,7 @@
 
   /* ---------- 2. effective reps ---------- */
   boot(function () {
+    if (!$("r-reps")) return;
     var log = [];
     function paint() {
       var reps = val("r-reps"), rir = val("r-rir"), eff = F.effective(reps, rir), html = "";
@@ -1262,6 +1274,7 @@
      failure); it starts at 0, which is the estimate as it always was. Effort reads as reps in
      reserve or as RPE, from the guide's chart in #tool-data. */
   boot(function () {
+    if (!$("l-units")) return;
     var RPE = withWords("rpe", { rir: 1, feel: 2, use: 3 });
     var units = seg($("l-units"), saved.loadUnits || (ME.units() === "imperial" ? "lb" : ""), "kg", function () { showLift(); calc(); });
     var fx = seg($("l-fx"), saved.loadFx, "rir", function () { options(); calc(); });
@@ -1371,11 +1384,11 @@
       if (long && L) LIFTS.forEach(function (l) {
         if (!(kg[l[0]] > 0)) return;
         var best = lb() ? F.lb(kg[l[0]]) : kg[l[0]], s = F.startLoads(best, L.pct, step);
-        got.push("<tr><th scope=\"row\">" + l[1] + "</th><td>" + wt(Math.round(best * 10) / 10) + " " + units.get() + "</td><td>" + wt(s[0]) + "\u2013" + wt(s[1]) + " " + units.get() + "</td></tr>");
+        got.push("<tr><th scope=\"row\">" + l[1] + "</th><td>" + wt(Math.round(best * 10) / 10) + "\u00a0" + units.get() + "</td><td>" + wt(s[0]) + "\u2013" + wt(s[1]) + "\u00a0" + units.get() + "</td></tr>");
       });
       $("cb-loads-wrap").hidden = !long;
       $("cb-loads").innerHTML = got.join("") || '<tr><td colspan="3">Enter an old best to see where to start.</td></tr>';
-      $("cb-loads-note").innerHTML = long && L ? esc(L.pct[0] + " to " + L.pct[1] + "% of each old best, rounded to " + step + " " + units.get() + ": ") + '<a href="' + esc(L.href) + '">the guide’s starting point, or lighter</a>.' : "";
+      $("cb-loads-note").innerHTML = long && L ? esc(L.pct[0] + " to " + L.pct[1] + "% of each old best, rounded to " + step + "\u00a0" + units.get() + ": ") + '<a href="' + esc(L.href) + '">the guide’s starting point, or lighter</a>.' : "";
       say("cb-say", span(n, u) + " away: " + T.rows[row][0] + ". " + T.rows[row][2] + "." + (back ? " " + back : ""));
     }
     show(); calc();
@@ -1436,6 +1449,7 @@
 
   /* ---------- 4. travel workout ---------- */
   boot(function () {
+    if (!$("t-time")) return;
     var time = seg($("t-time"), saved.tMin, "20", build), level = seg($("t-level"), saved.tLevel, "2", build), format = seg($("t-format"), saved.tFormat, "circuit", build);
     var seed = Math.floor(Math.random() * 1e9), last = null;
     var toggles = [].slice.call($("t-equip").querySelectorAll("button[value]"));
@@ -1505,7 +1519,8 @@
       [].forEach.call(document.querySelectorAll(".a-unit"), function (el) { el.textContent = u; });
     }
     // A meet loads kilograms, so kilograms always lead; pounds follow when that is the chosen unit.
-    function cell(v) { return wt(v) + " kg" + (units.get() === "lb" ? "<small>" + num(F.lb(v)) + " lb</small>" : ""); }
+    function cell(v) { return wt(v) + "\u00a0kg" + (units.get() === "lb" ? " <small>" + num(F.lb(v)) + "\u00a0lb</small>" : ""); }
+    function rung(v) { return "<span>" + wt(v) + "\u00a0kg" + (units.get() === "lb" ? " <small><i>\u00b7 </i>" + num(F.lb(v)) + "\u00a0lb</small>" : "") + "</span>"; }
     function calc() {
       var st = style.get(), sets = {}, valid = 0;
       LIFTS.forEach(function (l) { kg[l[0]] = box[l[0]].get(); });
@@ -1523,8 +1538,8 @@
       var w = warm.get(), name = LIFTS.filter(function (l) { return l[0] === w; })[0][1];
       $("a-warm-h").textContent = name + " warm-up ladder";
       $("a-ladder").innerHTML = sets[w] ? F.warmups(sets[w][0]).map(function (x) {
-        return "<li><span>" + wt(x.kg) + " kg" + (units.get() === "lb" ? " · " + num(F.lb(x.kg)) + " lb" : "") + "</span><span>× " + x.reps + "</span></li>";
-      }).join("") + "<li><span>" + wt(sets[w][0]) + " kg" + (units.get() === "lb" ? " · " + num(F.lb(sets[w][0])) + " lb" : "") + "</span><span>opener, on the platform</span></li>" : "";
+        return "<li>" + rung(x.kg) + "<span>× " + x.reps + "</span></li>";
+      }).join("") + "<li>" + rung(sets[w][0]) + "<span>opener, on the platform</span></li>" : "";
       say("a-say", allIn ? "Suggested openers: squat " + wt(sets.squat[0]) + ", bench " + wt(sets.bench[0]) + ", deadlift " + wt(sets.dead[0]) + " kilograms. Total if every third goes: " + wt(sum(2)) + " kilograms."
         : "Enter your best single for each lift.");
       store.set({ att: { units: units.get(), style: st, warm: w, squat: kg.squat, bench: kg.bench, dead: kg.dead, junior: !!(store.get().att || {}).junior } });
@@ -1545,7 +1560,7 @@
     // body weight: My numbers' (example: what the box starts with), to 0.01 kg or 0.1 lb
     var kgBox = unitField($("wc-kg"), { kind: "mass", imp: lb, per: [100, 10], me: "kg", example: val("wc-kg"), input: function () { calc(); } });
     function show() { kgBox.show(); $("wc-u").textContent = lb() ? "lb" : "kg"; }
-    function both(v) { var d = F.places(v); return num(v, d) + " kg" + (lb() ? " (" + num(F.lb(v), d) + " lb)" : ""); }
+    function both(v) { var d = F.places(v); return num(v, d) + "\u00a0kg" + (lb() ? " (" + num(F.lb(v), d) + "\u00a0lb)" : ""); }
     $("wc-jr").addEventListener("change", function () { jr = $("wc-jr").checked; store.set({ att: Object.assign({}, store.get().att, { junior: jr }) }); calc(); });
     $("a-units").addEventListener("click", function () { setTimeout(function () { show(); calc(); }, 0); });
     onMe(function (keys) {
@@ -1556,13 +1571,13 @@
       var kg = kgBox.get(), r = kg >= 30 && kg <= 300 ? F.ipfClass(kg, sex.get(), jr, T) : null, out = $("wc-out");
       out.classList.toggle("is-empty", !r);
       exampleNote($("wc-ex"), r ? [["sex", "sex"], ["kg", "body weight"]].filter(function (f) { return !ME.has(f[0]); }).map(function (f) { return f[1]; }) : []);
-      if (!r) { $("wc-class").textContent = "\u2014"; $("wc-sub").textContent = "Enter a body weight between 30 and 300 kg."; $("wc-below").textContent = ""; say("wc-say", $("wc-sub").textContent); return; }
-      $("wc-class").textContent = r.name + " kg";
-      $("wc-sub").textContent = r.open ? "Over " + num(r.floor, 1) + " kg: the open class, with no upper limit." :
-        both(kg) + " is " + both(r.under) + " under the " + r.name + " kg limit" + (r.floor != null ? " (over " + num(r.floor, 1) + ", up to " + num(r.limit, 1) + " kg)." : " (up to " + num(r.limit, 1) + " kg).");
+      if (!r) { $("wc-class").textContent = "\u2014"; $("wc-sub").textContent = "Enter a body weight between 30 and 300\u00a0kg."; $("wc-below").textContent = ""; say("wc-say", $("wc-sub").textContent); return; }
+      $("wc-class").textContent = r.name + "\u00a0kg";
+      $("wc-sub").textContent = r.open ? "Over " + num(r.floor, 1) + "\u00a0kg: the open class, with no upper limit." :
+        both(kg) + " is " + both(r.under) + " under the " + r.name + "\u00a0kg limit" + (r.floor != null ? " (over " + num(r.floor, 1) + ", up to " + num(r.limit, 1) + "\u00a0kg)." : " (up to " + num(r.limit, 1) + "\u00a0kg).");
       var junior = T[sex.get() === "f" ? "f" : "m"].filter(function (c) { return c.junior; })[0];   // the build fails without one
-      $("wc-below").textContent = r.below ? "The class below is " + r.below.name + " kg. Making it means weighing " + both(r.below.cut) + " less at weigh-in: " + num(r.below.pct, r.below.pct < 0.1 ? 2 : 1) + "% of your body weight."
-        : "There is no lighter class " + (jr || !junior ? "in the IPF." : "for you: the " + junior.name + " kg class is for sub-juniors and juniors only.");
+      $("wc-below").textContent = r.below ? "The class below is " + r.below.name + "\u00a0kg. Making it means weighing " + both(r.below.cut) + " less at weigh-in: " + num(r.below.pct, r.below.pct < 0.1 ? 2 : 1) + "% of your body weight."
+        : "There is no lighter class " + (jr || !junior ? "in the IPF." : "for you: the " + junior.name + "\u00a0kg class is for sub-juniors and juniors only.");
       say("wc-say", "IPF class " + r.name + " kilograms." + (r.below ? " The class below is " + r.below.name + ", " + num(r.below.cut, 1) + " kilograms lighter." : ""));
     }
     show(); calc();
@@ -1903,35 +1918,58 @@
     var days = $("fx-days"), dayEl = $("fx-day"), rx = $("fx-rx"), ent = $("fx-ent"), then = $("fx-then");
     var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     var DN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+    // drawn width, height, colour; a pound plate takes the look of the kg plate nearest its size
     var PLATE = { 25: [15, 118, "var(--k-brass-fill)"], 20: [13, 118, "var(--k-green-fill)"], 15: [11, 118, "var(--k-tan)"], 10: [9, 118, "var(--fx-iron)"], 5: [7, 72, "var(--fx-bar)"], 2.5: [6, 54, "var(--k-copy)"], 1.25: [5, 44, "var(--k-mute)"] };
+    var PLATE_LB = { 45: PLATE[25], 35: PLATE[20], 25: PLATE[15], 10: PLATE[5], 5: PLATE[2.5], 2.5: PLATE[1.25] };
     var mine = saved.hero || {}, goal = D.goals[mine.goal] ? mine.goal : null, today = (new Date().getDay() + 6) % 7, sel = today;
     var level = seg(lvEl, mine.level, "mid", function () { paint(true); keep(); });
     var load = 20, shown = "", impulse = 0, t0 = 0, moving = !RM, onScreen = true, frame = 0;
     // the best squat is My numbers' squat: the visitor's once typed here or in any tool, else the example
     // saved from 20 to 350 kg only, the range the bar draws; empty clears it
-    unitField(maxIn, { kind: "mass", per: [10, 10], me: "squat", example: D.max, accept: function (v, raw) { return raw === "" || (v >= 20 && v <= 350); },
-      input: function () { paint(false); keep(); } }).show();
-    onMe(function (keys) { if (hits(keys, ["squat"])) { paint(false); keep(); } });
+    // It is kept in kg and only shown in pounds, so switching units never changes it.
+    var units = seg($("fx-units"), mine.units || (ME.units() === "imperial" ? "lb" : ""), "kg", function () { showUnit(); });
+    function lb() { return units.get() === "lb"; }
+    function inUnit(kg) { return lb() ? Math.round(F.lb(kg) * 10) / 10 : kg; }
+    var squat = unitField(maxIn, { kind: "mass", imp: lb, per: [10, 10], me: "squat", example: D.max,
+      accept: function (v, raw) { var kg = lb() ? F.kg(v) : v; return raw === "" || (kg >= 20 && kg <= 350); },
+      input: function () { paint(false); keep(); } });
+    function dress() {   // the box's limits and unit, in the unit shown
+      maxIn.min = lb() ? "45" : "20"; maxIn.max = String(inUnit(350)); maxIn.step = lb() ? "5" : "2.5";
+      if ($("fx-u")) $("fx-u").textContent = units.get();
+    }
+    function showUnit() {
+      if (document.activeElement === maxIn) maxIn.blur();   // a box being typed in is never rewritten
+      dress(); squat.show(); paint(false); keep();
+    }
+    dress(); squat.show();
+    onMe(function (keys) {
+      if (hits(keys, ["units"]) && ME.units()) { units.set(ME.units() === "imperial" ? "lb" : "kg"); showUnit(); }
+      else if (hits(keys, ["squat"])) { paint(false); keep(); }
+    });
     $("fx-pick").hidden = false; rig.hidden = false;
 
     var k = ""; for (var x = 128; x <= 232; x += 4) if (x < 172 || x > 188) k += '<line x1="' + x + '" y1="71" x2="' + x + '" y2="79"/>';
     knurl.innerHTML = k;
-    function keep() { store.set({ hero: { goal: goal, level: level.get(), max: maxOf() } }); }
-    function maxOf() { var v = parseFloat(maxIn.value); return isFinite(v) ? Math.max(20, Math.min(350, v)) : D.max; }
+    function keep() { store.set({ hero: { goal: goal, level: level.get(), max: lb() ? F.kg(maxOf()) : maxOf(), units: units.get() } }); }
+    function maxOf() { var v = parseFloat(maxIn.value); return isFinite(v) ? Math.max(inUnit(20), Math.min(inUnit(350), v)) : inUnit(D.max); }
     function side(g, plates, dir, collars, animate) {
       var x = dir < 0 ? 88 : 272, cls = animate && !RM ? (dir < 0 ? " in-l" : " in-r") : "";
       var h = '<rect x="' + (dir < 0 ? 8 : 272) + '" y="70" width="80" height="10" rx="3" fill="var(--fx-bar)"/><rect x="' + (dir < 0 ? 88 : 266) + '" y="60" width="6" height="30" rx="2" fill="var(--fx-bar-hi)"/>';
+      var set = lb() ? PLATE_LB : PLATE;
+      var long = plates.reduce(function (n, p) { return n + set[p][0] + 1.5; }, collars ? 10 : 0);
+      var fit = lb() ? Math.min(1, 86 / long) : 1;
       plates.forEach(function (p, i) {
-        var d = PLATE[p];
-        h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (i * 70) + 'ms" x="' + (dir < 0 ? x - d[0] : x) + '" y="' + (75 - d[1] / 2) + '" width="' + d[0] + '" height="' + d[1] + '" rx="2.5" fill="' + d[2] + '"/>';
-        x += dir * (d[0] + 1.5);
+        var d = set[p], w = d[0] * fit;
+        h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (i * 70) + 'ms" x="' + (dir < 0 ? x - w : x) + '" y="' + (75 - d[1] / 2) + '" width="' + w + '" height="' + d[1] + '" rx="2.5" fill="' + d[2] + '"/>';
+        x += dir * (d[0] + 1.5) * fit;
       });
-      if (collars) h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (plates.length * 70) + 'ms" x="' + (dir < 0 ? x - 10 : x) + '" y="61" width="10" height="28" rx="2" fill="var(--k-brass)"/>';
+      if (collars) h += '<rect class="fx-plate' + cls + '" style="animation-delay:' + (plates.length * 70) + 'ms" x="' + (dir < 0 ? x - 10 * fit : x) + '" y="61" width="' + (10 * fit) + '" height="28" rx="2" fill="var(--k-brass)"/>';
       g.innerHTML = h;
     }
     function swap(el, html, animate) {
-      if (!animate || RM || !el.innerHTML) { el.innerHTML = html; return; }
-      el.classList.add("swap"); setTimeout(function () { el.innerHTML = html; el.classList.remove("swap"); }, 180);
+      clearTimeout(el.swapT);   // the newest text wins over one still fading in
+      if (!animate || RM || !el.innerHTML) { el.innerHTML = html; el.classList.remove("swap"); return; }
+      el.classList.add("swap"); el.swapT = setTimeout(function () { el.innerHTML = html; el.classList.remove("swap"); }, 180);
     }
     function entryHTML(id) {
       var e = D.entries[id]; if (!e) return "";
@@ -1963,13 +2001,15 @@
     }
     function paint(animate) {
       var g = goal && D.goals[goal], lv = g && g.levels[level.get()], max = maxOf();
-      load = lv ? F.heroLoad(max, lv.pct) : 20;
-      var plates = lv ? F.plates(load, lv.collars) : [], sig = (goal || "") + load + (lv && lv.collars);
-      if (sig !== shown) { shown = sig; side(L, plates, -1, lv && lv.collars, animate); side(R, plates, 1, lv && lv.collars, animate); if (animate) { impulse = 1; t0 = now(); } }
-      $("fx-kg").textContent = num(load, load % 1 ? 1 : 0) + " kg";
-      $("fx-plates").textContent = !lv ? "The empty bar. Pick a goal to load it." : (plates.length ? plates.join(" · ") + " kg a side" : "Just the bar") + (lv.collars ? ", 2.5 kg collars" : "");
+      var u = units.get(), collars = false;
+      load = lv ? F.heroLoad(max, lv.pct, u) : F.HERO_BAR[u].bar;
+      if (lv) collars = F.collared(load, lv.collars, u);
+      var plates = lv ? F.plates(load, lv.collars, u) : [], sig = (goal || "") + u + load + collars;
+      if (sig !== shown) { shown = sig; side(L, plates, -1, collars, animate); side(R, plates, 1, collars, animate); if (animate) { impulse = 1; t0 = now(); } }
+      $("fx-kg").textContent = num(load, load % 1 ? 1 : 0) + " " + u;
+      $("fx-plates").textContent = !lv ? "The empty bar. Pick a goal to load it." : (plates.length ? plates.join(" · ") + " " + u + " a side" : "Just the bar") + (collars ? ", " + F.HERO_BAR[u].collar + " " + u + " collars" : "");
       swap(rx, !lv ? "Pick what you’re after. The bar loads a share of your best squat, and the week below lays out the training."
-        : "<span>" + num(lv.pct, lv.pct % 1 ? 1 : 0) + "%</span> of " + num(max, max % 1 ? 1 : 0) + " kg, for " + esc(lv.how) +
+        : "<span>" + num(lv.pct, lv.pct % 1 ? 1 : 0) + "%</span> of " + num(max, max % 1 ? 1 : 0) + " " + u + ", for " + esc(lv.how) +
           "<small>" + (lv.rest ? "Rest " + esc(lv.rest) + " · " : "") + (/\d/.test(lv.days) ? "Lifting days: " + esc(lv.days) : esc(lv.days.charAt(0).toUpperCase() + lv.days.slice(1))) + (lv.example ? ' · <span>an example load, not a figure from the guide</span>' : "") + "</small>", animate);
       swap(ent, entryHTML(lv ? lv.entry : D.daysFrom), animate);
       then.innerHTML = !lv ? "" : lv.tools.map(function (t) { return '<a class="fx-chip" href="' + esc(D.tools[t].href) + '"><small>Tool</small>' + esc(D.tools[t].label) + "</a>"; }).join("") +
@@ -1989,12 +2029,12 @@
       clear.hidden = !goal;
       headline(g ? g.h1 : "lift.", animate);
       ring(lv);
-      if (lv) say("fx-say", g.label + ": " + num(load, load % 1 ? 1 : 0) + " kg on the bar, " + lv.pct + "% of " + max + " kg, for " + lv.how + ". " + (goal === "meet" ? "A meet week." : "Lifting days a week: " + lv.days + "."));
+      say("fx-say", !lv ? "" : g.label + ": " + num(load, load % 1 ? 1 : 0) + " " + u + " on the bar, " + lv.pct + "% of " + max + " " + u + ", for " + lv.how + ". " + (goal === "meet" ? "A meet week." : "Lifting days a week: " + lv.days + "."));
     }
     function now() { return window.performance ? performance.now() : Date.now(); }
     function step(t) {
       frame = 0;
-      var kk = 1.5 + load / 220 * 4, b = Math.sin(t / 1600) * kk * .22;
+      var kk = 1.5 + (lb() ? F.kg(load) : load) / 220 * 4, b = Math.sin(t / 1600) * kk * .22;
       if (impulse) { var s = (t - t0) / 1000; b += kk * 1.1 * Math.exp(-s * 3.2) * Math.sin(s * 11); if (s > 2) impulse = 0; }
       shaft.setAttribute("d", "M8 " + (75 + b) + " Q180 " + (75 - b) + " 352 " + (75 + b));
       L.setAttribute("transform", "translate(0 " + (b * .8).toFixed(2) + ") rotate(" + (-b * .25).toFixed(2) + " 92 75)");

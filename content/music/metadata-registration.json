@@ -1209,10 +1209,10 @@
     "gema-countries": {
       "type": "collective",
       "publisher": "GEMA",
-      "title": "How do I register works whose creators are from various countries?",
-      "url": "https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries",
+      "title": "How do I register works whose creators are from various countries? (GEMA page, archived copy of 14 August 2026)",
+      "url": "https://web.archive.org/web/20260814085210/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-works-creators-various-countries",
       "jurisdiction": "DE",
-      "retrieved": "2026-11-20",
+      "retrieved": "2026-12-24",
       "support": "Co-creators give IP name numbers; creator search; each creator registers with their own society; ISWC and GEMA work number given at registration status 1, pass the ISWC to co-creators."
     },
     "gema-deadline": {
@@ -1227,20 +1227,20 @@
     "gema-iswc": {
       "type": "collective",
       "publisher": "GEMA",
-      "title": "What is an ISWC? Why does my work not have an ISWC?",
-      "url": "https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc",
+      "title": "What is an ISWC? Why does my work not have an ISWC? (GEMA page, archived copy of 9 August 2026)",
+      "url": "https://web.archive.org/web/20260809190459/https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/what-is-an-iswc-why-does-my-work-not-have-an-iswc",
       "jurisdiction": "DE",
-      "retrieved": "2026-11-20",
+      "retrieved": "2026-12-24",
       "support": "ISWCs issued only when all contributors are in the IPI database; a contributor outside any society means no ISWC at first."
     },
     "gema-register": {
       "type": "collective",
       "publisher": "GEMA",
-      "title": "How you can register your works at GEMA",
-      "url": "https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/how-register-works",
+      "title": "How are AR and VR shares registered for authors and publishers?",
+      "url": "https://www.gema.de/en/w/help/creators/works-repertoire/submit-a-notification-for-your-works/register-ar-and-vr-shares",
       "jurisdiction": "DE",
-      "retrieved": "2026-11-20",
-      "support": "Portal steps; AR and VR shares mandatory only for publishers; if entered, they total 100 per role; blank creator shares split evenly."
+      "retrieved": "2026-12-24",
+      "support": "AR and VR shares mandatory only for publishers, optional for authors; blank shares split equally within a role; entered shares total 100 per role."
     },
     "ifpi-faq": {
       "type": "standard",

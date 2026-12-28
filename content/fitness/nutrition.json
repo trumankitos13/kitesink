@@ -273,7 +273,7 @@
     "fao-2003"
    ],
    "take": "Across 22 studies, people did not eat less after drinking, so total energy for the day rose.",
-   "body": "A meta-analysis of 22 studies with 701 participants found no compensation for alcoholic energy: food intake rose by 343 kJ (about 82 kcal), and total energy intake rose by 1,072 kJ (about 256 kcal). Alcohol itself provides 7 kcal per gram on the standard Atwater scale, between carbohydrate and fat. Counting drinks in your log is the only way to see this.",
+   "body": "A systematic review of 22 studies with 701 participants found no compensation for alcoholic energy. Pooling 12 of those studies, food energy intake rose by 343 kJ (about 82 kcal) and total energy intake by 1,072 kJ (about 256 kcal). The participants were adults aged 18 to 37, and the authors noted differences between studies and small-study effects for some pooled results. Alcohol itself provides 7 kcal per gram on the standard Atwater scale, between carbohydrate and fat. Counting drinks in your log is the only way to see this.",
    "do": [
     "Log drinks like food, and count mixers."
    ]
@@ -2393,7 +2393,7 @@
    "pmid": "30630543",
    "n_studies": 22,
    "n_participants": 701,
-   "support": "22 studies involving 701 participants; no compensation for alcoholic beverage energy; food energy intake rose 343 kJ and total energy 1072 kJ."
+   "support": "Systematic review of 22 studies, 701 participants: no compensation for alcoholic beverage energy. Meta-analyses of 12 of them: food energy intake rose 343 kJ and total energy 1072 kJ. Adults 18 to 37; heterogeneity or small-study effects for some outcomes."
   },
   "thomas-2016": {
    "type": "position",

@@ -48,7 +48,7 @@ const tie = M.perCopy({ per_work_cents: 12, per_minute_cents: 2.4 }, 300); eq('t
 eq('unknown year', at(3, 0, 1, 2019), null); eq('years', JSON.stringify(M.years(rates)), '[2024,2026]');
 eq('default year when present', M.defaultYear(rates, 2026), 2026); eq('default year falls back to the latest', M.defaultYear(rates, 2031), 2026);
 // bad input gives no answer rather than a wrong one
-eq('zero time', at(0, 0), null); eq('negative seconds', Number.isNaN(M.seconds(3, -1)), true);
+eq('zero time', at(0, 0), null); eq('seconds over 59', Number.isNaN(M.seconds(3, 75)), true); eq('seconds 59', M.seconds(3, 59), 239); eq('negative seconds', Number.isNaN(M.seconds(3, -1)), true);
 eq('fractional minutes', Number.isNaN(M.seconds(2.5, 0)), true); eq('no copies', at(3, 0, 0), null); eq('part copies', at(3, 0, 1.5), null);
 eq('parse 3:30', M.parseTime('3:30'), 210); eq('parse 4', M.parseTime('4'), 240); eq('parse bad', Number.isNaN(M.parseTime('3:75')), true);
 // formatting

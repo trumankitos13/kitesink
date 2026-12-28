@@ -5,7 +5,7 @@
    TWO kinds of entry:
 
    1) MINE — an essay I wrote. Also needs its own page under /blog/
-      (copy public/blog/_template.html). Fields:
+      (copy content/blog/_template.html). Fields:
         cat, date "YYYY.MM.DD", read "N min", title, dek (one-line summary),
         href "/blog/slug", featured (optional; true = big card on top).
 

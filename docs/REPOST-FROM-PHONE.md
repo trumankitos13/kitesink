@@ -24,7 +24,7 @@ own essay) — the fields, the live preview, and the generated snippet change to
 
 **Original (your own essay):** flip the toggle to **✍ Original**. The **slug** auto-fills from the
 title (→ `/blog/<slug>.html`), and you get a **New post page ↗** button that opens GitHub to create
-that file — paste the contents of `public/blog/_template.html`, write the post, commit. Then Copy
+that file — paste the contents of `content/blog/_template.html`, write the post, commit. Then Copy
 the snippet and paste it into `posts.js` as above (two commits: the page, then the index entry).
 On a phone the writing is the slow part, so long essays are still easier on a laptop.
 

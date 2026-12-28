@@ -149,11 +149,11 @@ Registering · Intermediate · Sourced (official) · For: songwriters, publisher
 
 **A composer, songwriter, producer or lyricist can join SOCAN free if a work is published, recorded or performed where SOCAN licenses it. Publishers need five qualifying works.**
 
-Per the sign-up page, publishers need signed contracts showing they own, or are entitled to the publisher's share of, at least five works by a SOCAN member or a Canadian, alone or with others. Reproduction rights can be assigned separately. Terms as read in November 2026.
+Per SOCAN's join page, publishers need signed contracts showing they own, or are entitled to the publisher's share of, at least five works by a SOCAN member or a Canadian, alone or with others. Reproduction rights can be assigned separately. Terms as read in December 2026.
 
-- Read the SOCAN sign-up page and agreement before applying.
+- Read SOCAN's join page and agreement before applying.
 
-Joining · Beginner · Sourced (official) · For: songwriters, publishers and labels · Where: Canada · As of 20 November 2026 · Sources: [SOCAN n.d.-f](https://www.socan.com/sign-up-for-performing-rights/)
+Joining · Beginner · Sourced (official) · For: songwriters, publishers and labels · Where: Canada · As of 24 December 2026 · Sources: [SOCAN n.d.-c](https://www.socan.com/join-socan/)
 
 ### GEMA charges an admission fee and a yearly fee, and waives the first for younger creators
 
@@ -226,7 +226,7 @@ WIPO says a society cannot distribute properly without knowing what works were u
 - Keep date, venue and set list for each show.
 - Find where your society takes live reports.
 
-Live · Beginner · Directional (industry practice) · For: songwriters, artists · Where: International, Canada · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/about/music-creator/)
+Live · Beginner · Directional (industry practice) · For: songwriters, artists · Where: International, Canada · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/join-socan/)
 
 ## Key numbers
 
@@ -259,7 +259,7 @@ Eligibility and cost differ sharply: SOCAN is free to writers, GEMA charges fees
 | GEMA publisher | Music publisher | EUR 180 once (net), EUR 100 a year |
 | GMR | Select clients by invitation | Not stated on the page |
 
-Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Canada, Germany, US · As of 20 November 2026 · Sources: [SOCAN n.d.-f](https://www.socan.com/sign-up-for-performing-rights/), [GEMA n.d.-a](https://www.gema.de/en/music-creators/become-a-member), [Global Music Rights n.d.-a](https://globalmusicrights.com/about)
+Intermediate · Sourced (official) · For: songwriters, publishers and labels, administrators · Where: Canada, Germany, US · As of 20 November 2026 · Sources: [SOCAN n.d.-c](https://www.socan.com/join-socan/), [GEMA n.d.-a](https://www.gema.de/en/music-creators/become-a-member), [Global Music Rights n.d.-a](https://globalmusicrights.com/about)
 
 ## Setting up for performance royalties
 
@@ -278,7 +278,7 @@ A short order of work: pick a society, register each work with its shares, then 
 - Keep date, venue and set list for each show
 - Send cue sheets for screen uses
 
-Beginner · Directional (industry practice) · For: songwriters, artists, administrators · Where: US, International · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/about/music-creator/)
+Beginner · Directional (industry practice) · For: songwriters, artists, administrators · Where: US, International · Sources: [WIPO 2012](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_emat_2014_2.pdf), [SOCAN n.d.-c](https://www.socan.com/join-socan/)
 
 ## Terms
 

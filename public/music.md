@@ -74,7 +74,7 @@ General information on how music rights and royalties work, not legal advice. Fo
 - [Claims, checked](https://kitesink.com/music/claims.md): 14 common claims, each with a verdict, what it rests on, and the source.
 - [Glossary](https://kitesink.com/music/glossary.md): the 34 terms the areas use, in plain words.
 - [Key numbers and tables, indexed](https://kitesink.com/music/reference.md): 23 dated key numbers and 19 reference tables.
-- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 172 sources.
+- [Sources and grading](https://kitesink.com/music/sources.md): how entries are graded, and all 171 sources.
 - [Claimable royalties](https://kitesink.com/music/claimable.md): 7 places where royalties can sit unclaimed, and how to claim. As data: https://kitesink.com/music/claimable.json
 - [Tools](https://kitesink.com/music/tools.md): a mechanical rate calculator, an unclaimed-money checklist, an identifier checker, a split-sheet generator and a checked directory of other tools.
 - [AI tools](https://kitesink.com/music/ai-tools.md): 13 AI tools that touch music rights work, with what each one does with your files and your data, its output terms, and the date it was checked.

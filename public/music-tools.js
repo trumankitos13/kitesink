@@ -33,10 +33,10 @@
   var M = {
     hundredths: hundredths,
 
-    // Seconds from minutes and seconds; NaN when either is not a whole number >= 0 or the time is zero.
+    // Seconds from minutes and seconds; NaN when either is not a whole number >= 0, the seconds are over 59 or the time is zero.
     seconds: function (min, sec) {
       min = Number(min); sec = Number(sec);
-      if (!isFinite(min) || !isFinite(sec) || min < 0 || sec < 0 || Math.floor(min) !== min || Math.floor(sec) !== sec) return NaN;
+      if (!isFinite(min) || !isFinite(sec) || min < 0 || sec < 0 || sec > 59 || Math.floor(min) !== min || Math.floor(sec) !== sec) return NaN;
       var s = min * 60 + sec;
       return s > 0 ? s : NaN;
     },
@@ -493,12 +493,15 @@
       }
       function render() {
         setYear();
-        var s = M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
+        // A half-typed time such as "3e" reads as empty, so it must not count as 0.
+        var half = (min.validity || {}).badInput || (sec.validity || {}).badInput;
+        var s = half ? NaN : M.seconds(min.value === "" ? 0 : min.value, sec.value === "" ? 0 : sec.value);
         var r = M.calc(rates, year.value, s, copies.value), row = M.yearRow(rates, year.value);
         store.set({ rc: { picked: picked, min: min.value, sec: sec.value, copies: copies.value } });
         if (!r) {
-          o("cents").textContent = "–"; o("total").textContent = "–";
-          o("rule").textContent = !(s > 0) ? "Enter a playing time: whole minutes and seconds, more than zero."
+          o("cents").textContent = "–"; o("total").textContent = "–"; o("total-note").textContent = "";
+          if (o("stream")) o("stream").textContent = "";
+          o("rule").textContent = !(s > 0) ? "Enter a playing time: whole minutes, and seconds from 0 to 59, more than zero."
             : "Enter the number of copies: a whole number, 1 or more.";
           o("src").innerHTML = row ? srcLine(row) : "";
           return;
@@ -727,7 +730,7 @@
           + (t.status === "ok" ? "" : '<p class="ss-warn">' + esc(M.totalLine(t)) + " Fix the shares before anyone signs.</p>")
           + '<p class="ss-confirm">' + esc(M.CONFIRM) + "</p>"
           + '<div class="ss-signs' + (s.writers.length > 4 ? " ss-signs--many" : "") + '">' + signs + "</div>"
-          + '<p class="ss-foot">' + esc(M.NOT_CONTRACT) + " Made with the split-sheet generator at kitesink.com/music/tools.</p>";
+          + '<p class="ss-foot">' + esc(M.NOT_CONTRACT) + " Made with the split-sheet generator at kitesink.com/music/split-sheet.</p>";
       }
       // The parts of the form that follow what is typed: each row's role and publisher help, the sample note, bad identifiers.
       function liveForm(s) {
@@ -753,9 +756,18 @@
         issuesEl.innerHTML = issues.length ? "<li>" + issues.map(esc).join("</li><li>") + "</li>" : "";
         issuesEl.hidden = !issues.length;
         liveForm(s);
-        sheetEl.innerHTML = sheetHtml(s);
+        sheetEl.innerHTML = sheetHtml(s); fit();
         return s;
       }
+      // The preview's table, or one block per writer when it is narrow or a name would not fit whole (music-ref.css).
+      function fit() {
+        var table = sheetEl.querySelector(".ss-table"), css = getComputedStyle(sheetEl);
+        if (!table) return;
+        sheetEl.classList.remove("is-stacked");
+        var room = sheetEl.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
+        sheetEl.classList.toggle("is-stacked", room < 460 || table.offsetWidth > room + 1);
+      }
+      if (window.ResizeObserver) new ResizeObserver(fit).observe(sheetEl); else window.addEventListener("resize", fit);
       function load(s) {
         s = M.splitMigrate(s) || M.splitMigrate({ date: today() });
         SONG.forEach(function (k) { if (song[k]) song[k].value = s[k] || ""; });

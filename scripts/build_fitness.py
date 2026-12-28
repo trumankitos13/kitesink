@@ -46,7 +46,9 @@ from contextlib import contextmanager
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import article  # noqa: E402
 import nojs  # noqa: E402
+import tool_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 # The two environment variables exist for tests: build sample data into a scratch folder.
@@ -449,6 +451,10 @@ def md_footer(meta, path=""):
             f"General information, not medical advice. Last updated {meta['updated']}.\n")
 
 
+def entry_url(pages, entry_id):
+    return f"{SITE}/fitness/{pages.home[entry_id]}#{entry_id}"
+
+
 def md_domain(lib, meta, dom, d, pages):
     label, blurb = DOMAINS[dom]
     topics = OrderedDict((t["id"], t["label"]) for t in d.get("topics", []))
@@ -463,7 +469,7 @@ def md_domain(lib, meta, dom, d, pages):
             es.sort(key=lambda e: list(WHEN).index(e["when"]))
         for e in es:
             where = WHEN[e["when"]] if kind == "step" else topics.get(e.get("topic"), "")
-            out += [f"### {e['title']}", "", f"**{e['take']}**", "", e["body"], ""]
+            out += [f"### {e['title']}", "", entry_url(pages, e["id"]), "", f"**{e['take']}**", "", e["body"], ""]
             out += [f"- {x}" for x in e.get("do", [])] + ([""] if e.get("do") else [])
             line = f"{where} · {LEVELS[e['level']]} · {CONF[e['confidence']]}"
             if e.get("sources"):
@@ -471,28 +477,28 @@ def md_domain(lib, meta, dom, d, pages):
             out += [line, ""]
     nums = [e for e in d["entries"] if e["type"] == "number"]
     if nums:
-        out += ["## Key numbers", "", "| Number | What it is | Support | Sources |", "|---|---|---|---|"]
-        out += [f"| {e['value']} {e.get('unit', '')} | {e['title']}: {e['take']} | {CONF[e['confidence']]} | {lib.cite_md(dom, e.get('sources', []))} |" for e in nums]
+        out += ["## Key numbers", "", "| Number | What it is | Support | Sources | Address |", "|---|---|---|---|---|"]
+        out += [f"| {e['value']} {e.get('unit', '')} | {e['title']}: {e['take']} | {CONF[e['confidence']]} | {lib.cite_md(dom, e.get('sources', []))} | {entry_url(pages, e['id'])} |" for e in nums]
         out.append("")
     for e in d["entries"]:
         if e["type"] == "table":
-            out += [f"## {e['title']}", "", e["take"], "", "| " + " | ".join(e["columns"]) + " |", "|" + "---|" * len(e["columns"])]
+            out += [f"## {e['title']}", "", entry_url(pages, e["id"]), "", e["take"], "", "| " + " | ".join(e["columns"]) + " |", "|" + "---|" * len(e["columns"])]
             out += ["| " + " | ".join(str(c) for c in r) + " |" for r in e["rows"]]
             out += ["", f"{CONF[e['confidence']]}" + (" · Sources: " + lib.cite_md(dom, e["sources"]) if e.get("sources") else ""), ""]
         if e["type"] == "checklist":
-            out += [f"## {e['title']}", "", e["take"], ""]
+            out += [f"## {e['title']}", "", entry_url(pages, e["id"]), "", e["take"], ""]
             for g in e["groups"]:
                 out += [f"**{g['name']}**", ""] + [f"- {i}" for i in g["items"]] + [""]
             out += [f"{CONF[e['confidence']]}" + (" · Sources: " + lib.cite_md(dom, e["sources"]) if e.get("sources") else ""), ""]
     terms = sorted((e for e in d["entries"] if e["type"] == "term"), key=lambda e: e["title"].lower())
     if terms:
-        out += ["## Terms", ""] + [f"- **{e['title']}**: {e['take']}" for e in terms] + [""]
+        out += ["## Terms", ""] + [f"- **{e['title']}**: {e['take']} {entry_url(pages, e['id'])}" for e in terms] + [""]
     return "\n".join(out) + md_footer(meta, "/" + pages.slug[dom])
 
 
 def md_claims(lib, meta, claims, pages):
     out = ["# Fitness claims, checked: KiteSink", "",
-           "Common things people say about training, eating and health. Each has a verdict, the reason, who was studied, and the source.",
+           "Common things people say about training, eating and health. Each has a verdict, the reason and the source, plus who was studied where it rests on a study.",
            "Verdicts: Holds up, Mostly holds, Depends, Overstated, Not supported.", ""]
     for dom, (label, _) in DOMAINS.items():
         cs = [c for c in claims if c["domain"] == dom]
@@ -500,7 +506,7 @@ def md_claims(lib, meta, claims, pages):
             continue
         out += [f"## {label}", ""]
         for c in cs:
-            out += [f"### {c['title']}", "", f"**Verdict: {VERDICTS[c['verdict']][0]}.** {c['take']}", "", c["body"], "",
+            out += [f"### {c['title']}", "", entry_url(pages, c["id"]), "", f"**Verdict: {VERDICTS[c['verdict']][0]}.** {c['take']}", "", c["body"], "",
                     f"Who was studied: {c['studied']}", ""]
             out += [f"- {x}" for x in c.get("do", [])] + ([""] if c.get("do") else [])
             out += [f"Evidence: {EVIDENCE[c['evidence']]} · {CONF[c['confidence']]}" + (" · Sources: " + lib.cite_md("claims", c["sources"]) if c.get("sources") else ""), ""]
@@ -520,7 +526,7 @@ def md_glossary(lib, meta, data, pages):
         line = f"- **{e['title']}** ({DOMAINS[dom][0]}): {e['take']}"
         if e.get("sources"):
             line += " Sources: " + lib.cite_md(dom, e["sources"])
-        out.append(line)
+        out.append(f"{line} {entry_url(pages, e['id'])}")
     out += ["", "## Read the areas", ""]
     out += [f"- [{l}]({SITE}/fitness/{d}.md): {b}" for d, (l, b) in DOMAINS.items()]
     return "\n".join(out) + "\n" + md_footer(meta, "/" + pages.slug["glossary"])
@@ -594,7 +600,7 @@ def md_index(meta, numbers, counts, pages):
         out += [f"- [{DOMAINS[d][0]}]({twin(d)}): {DOMAINS[d][1]} {count_of(counts[d], 'entry', 'entries')}." for d in doms]
         out.append("")
     out += ["## Reference", "",
-            f"- [Claims, checked]({twin('claims')}): {numbers['n:claims']} common claims, each with a verdict, who was studied, and the source.",
+            f"- [Claims, checked]({twin('claims')}): {numbers['n:claims']} common claims, each with a verdict and the source, plus who was studied where it rests on a study.",
             f"- [Glossary]({twin('glossary')}): the {numbers['n:terms']} terms the areas use, in plain words. Each term is defined here once.",
             f"- [Key numbers and tables, indexed]({twin('reference')}): {numbers['n:numbers']} key numbers and {numbers['n:tables']} reference tables, "
             "each with a link to the page that holds it.",
@@ -614,7 +620,7 @@ def md_index(meta, numbers, counts, pages):
             "The 1RM calculator also takes how hard the set was (reps in reserve or RPE), and the meet attempt planner finds an IPF weight class. "
             "A shared My numbers panel holds weight, height, age, body fat, best lifts and heart rates once for every tool, in the browser only.", "",
             "## Vantix", "",
-            "Vantix is a periodization app for lifters. Its free core (v1.0) is in progress, with a target of 31 December 2026. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. "
+            "Vantix is a periodization app for lifters. Its free core (v1.0) is in progress. Paid tiers (Plus, and Pro for coaches) are planned with no prices set. "
             f"Details and the waiting list: {SITE}/vantix", "",
             "## How sources are handled", "",
             "Every entry names the sources it rests on, and each source was checked against its record. "
@@ -1255,7 +1261,12 @@ def render_sub(template, route, pages, sections, numbers, legacy=(), card=None):
     if len(sections) > 1 and route["kind"] not in ("claims", "glossary"):   # those two are one list each; the rest have sections to move between
         jump = ('<nav class="fr-jump" aria-label="On this page"><p class="k-label">On this page</p>'
                 + "".join(f'<a href="#{sid}">{esc(name)}' + (f" <b>{n}</b>" if n is not None else "") + "</a>" for sid, name, n, _ in sections) + "</nav>")
+    byline, article_ld = "", ""
+    if route.get("article"):
+        data = json.loads((SRC / f"{slug}.json").read_text(encoding="utf-8"))
+        byline, article_ld = article.blocks(slug, f"{SITE}/fitness/{slug}", filled(route["h1"]), data, load_corrections(pages), "Web sources")
     fills = {
+        "byline": byline, "article": article_ld,
         "slug": slug, "title": esc(filled(route["title"])), "description": esc(filled(route["description"])),
         "h1": filled(route["h1"]), "lead": esc(filled(route["lead"])), "breadcrumb": breadcrumb, "crumb": crumb,
         "subnav": subnav_html(pages, slug), "subnav_here": subnav_here_html(pages, slug), "n:pages": str(len(pages.routes)), "areas": " ".join(DOMAINS),
@@ -1344,7 +1355,7 @@ def check_subpages(built, pages, lib):
 # What the hub says on the cards of the pages that are not areas: a blurb and what to count.
 # The card's title is the page's own name, as in the navigation.
 REFERENCE_CARDS = OrderedDict([
-    ("claims", ("Things people say, each with a verdict, who was studied, and the source.", "{n:claims} claims")),
+    ("claims", ("Things people say, each with a verdict and the source.", "{n:claims} claims")),
     ("glossary", ("Every term the areas use, defined once in plain words.", "{n:terms} terms")),
     ("reference", ("The key numbers and the look-up tables, each linked to the page that holds it.", "{n:numbers} numbers, {n:tables} tables")),
     ("sources", ("How entries are graded, what has been corrected, and every source.", "{n:sources} sources")),
@@ -1384,20 +1395,38 @@ SEARCH_KINDS = OrderedDict([
 ])
 
 
+def body_words(e):
+    """The words of an entry that are not already in its title or short answer, each once."""
+    def strings(v):
+        if isinstance(v, str):
+            yield v
+        elif isinstance(v, (list, dict)):
+            for x in (v.values() if isinstance(v, dict) else v):
+                yield from strings(x)
+
+    def words(texts):
+        return [w for t in texts for w in re.findall(r"[^\W_]+", t.lower())]
+    said = set(words([e["title"], e["take"]]))
+    rest = words(s for k in ("body", "do", "studied", "columns", "rows", "groups") for s in strings(e.get(k)))
+    return " ".join(w for w in OrderedDict.fromkeys(rest) if w not in said)
+
+
 def search_index(data, pages):
     """What the hub's search box reads, loaded when the box is first used. One row per entry:
-    [id, page, kind, area, title, short answer] and, for a number its value, for a claim its
-    verdict. page, kind and area are positions in the three lists at the top."""
+    [id, page, kind, area, title, short answer, extra, grade, words]. extra is a number's value
+    or a claim's verdict, else empty; grade is how well supported the entry is; words are the
+    other words of its text, each once. page, kind and area are positions in the three lists
+    at the top."""
     slugs, kinds, areas = [r["slug"] for r in pages.routes], list(SEARCH_KINDS), list(DOMAINS)
     rows = []
     for dom in DOMAINS:
         for e in data[dom]["entries"]:
-            row = [e["id"], slugs.index(pages.home[e["id"]]), kinds.index(e["type"]), areas.index(dom), e["title"], e["take"]]
-            if e["type"] == "number":
-                row.append(f'{e["value"]} {e.get("unit", "")}'.strip())
-            rows.append(row)
+            extra = f'{e["value"]} {e.get("unit", "")}'.strip() if e["type"] == "number" else ""
+            rows.append([e["id"], slugs.index(pages.home[e["id"]]), kinds.index(e["type"]), areas.index(dom), e["title"], e["take"],
+                         extra, CONF[e["confidence"]], body_words(e)])
     for c in data["claims"]["entries"]:
-        rows.append([c["id"], slugs.index(pages.home[c["id"]]), kinds.index("claim"), areas.index(c["domain"]), c["title"], c["take"], VERDICTS[c["verdict"]][0]])
+        rows.append([c["id"], slugs.index(pages.home[c["id"]]), kinds.index("claim"), areas.index(c["domain"]), c["title"], c["take"],
+                     VERDICTS[c["verdict"]][0], CONF[c["confidence"]], body_words(c)])
     return {"pages": slugs, "kinds": list(SEARCH_KINDS.values()), "areas": [DOMAINS[d][0] for d in DOMAINS], "rows": rows}
 
 
@@ -1977,6 +2006,141 @@ def fill_tools(page, data, pages):
     return page, tabs
 
 
+# ----------------------------------------------------------------- the tools with their own pages
+# Share of today's best for (opener, second, third), as /fitness.js sets them; scripts/test_fitness.js checks the two agree.
+ATTEMPT_SHARES = [("First meet", (85, 90, 95)), ("Standard", (91, 96, 100)), ("Chasing PRs", (92, 97.5, 102.5))]
+ATTEMPT_IDS = ["meet-table-attempts", "meet-num-opener", "meet-num-second", "meet-num-third", "meet-num-increment"]
+WARMUP_LINE = ("Share of your best today. Warm-ups: the empty bar for 8, then 40% × 5, 55% × 3, 70% × 2, 80% × 1 and 90% × 1 "
+               "of the opener.")
+ATTEMPT_NOTE = ("These percentages are a common coaching convention, not a rule or a study result: an opener you could lift for a "
+                "triple, a second that sets up the third, and a third near your best. Meets load in kilograms in 2.5 kg steps, so "
+                "every attempt is rounded to that. Change a later attempt on the day by how the last one moved.")
+RETURN_EDGES = ("The rows’ edges are KiteSink’s: up to 5 days, 6 days to under a month, 1 to under 4 months, and 4 months or "
+                "more, with a month counted as 30 days.")
+CARE_NOTE = "Working notes from someone who trains, not a coach or a dietitian. General information, not medical advice."
+RETURN_TABLE, RETURN_CARDS = "rec-table-return-by-break", ["rec-injury-return-rules", "rec-severe-soreness-warning"]
+RETURN_IDS = [RETURN_TABLE] + RETURN_CARDS + ["rec-num-return-ratio", "rec-num-return-starting-load"]
+
+
+def _seg(eid, label, options):
+    return (f'<div class="k-seg" id="{eid}" role="group" {label}>'
+            + "".join(f'<button type="button" value="{v}">{t}</button>' for v, t in options) + "</div>")
+
+
+def _lift(eid, label, unit_class, extra):
+    return (f'<label class="k-field"><span class="k-label">{label}</span><span class="with-unit"><input class="k-input" id="{eid}" '
+            f'type="number" inputmode="decimal" min="1" step="0.5" {extra}><span class="{unit_class}">kg</span></span></label>')
+
+
+NOSCRIPT = '<noscript><p class="k-small tp-noscript">The calculator needs JavaScript. The short answer is below.</p></noscript>'
+UNITS = [("kg", "kg"), ("lb", "lb")]
+
+
+def attempts_tool():
+    lifts = "".join(_lift(i, l, "a-unit", f'value="{v}"') for i, l, v in (("a-squat", "Squat", 140), ("a-bench", "Bench", 90), ("a-dead", "Deadlift", 170)))
+    return (f'<div class="tool-grid tp-grid" id="attempts">{NOSCRIPT}<div class="k-card tool-in">'
+            '<div class="tp-bar"><span class="k-label">Best you could lift today</span><div class="k-field">' + _seg("a-units", 'aria-label="Units"', UNITS) + "</div></div>"
+            f'<div class="row3">{lifts}</div>'
+            '<div class="k-field"><span class="k-label" id="a-style-l">How bold</span>'
+            + _seg("a-style", 'aria-labelledby="a-style-l"', [("first", "First meet"), ("standard", "Standard"), ("bold", "Chasing PRs")])
+            + '</div></div><div class="k-card tool-out" id="a-out"><p class="k-vh" id="a-say" role="status"></p>'
+            '<p class="k-small ex-note" id="a-ex" hidden></p>'
+            '<table class="att"><caption class="k-vh">Suggested attempts for each lift</caption><thead><tr><th scope="col">Lift</th>'
+            '<th scope="col">Opener</th><th scope="col">Second</th><th scope="col">Third</th></tr></thead><tbody id="a-rows"></tbody></table>'
+            '<p class="k-small tp-note" id="a-style-note"></p>'
+            '<div class="kv hide-empty"><div><span class="k-label">Total if every third goes</span><b id="a-total">—</b></div>'
+            '<div><span class="k-label">Total on seconds</span><b id="a-total2">—</b></div></div>'
+            '<div class="wk hide-empty"><h3 id="a-warm-h">Warm-up ladder</h3><div class="k-field">'
+            + _seg("a-warm", 'aria-label="Warm-up ladder for"', [("squat", "Squat"), ("bench", "Bench"), ("dead", "Deadlift")])
+            + '</div><ol class="wu" id="a-ladder"></ol></div></div></div>')
+
+
+def return_tool():
+    lifts = "".join(_lift(i, l, "cb-u", 'placeholder="—"') for i, l in (("cb-squat", "Squat"), ("cb-bench", "Bench"), ("cb-dead", "Deadlift")))
+    return (f'<div class="tool-grid tp-grid" id="comeback">{NOSCRIPT}<div class="k-card tool-in"><div class="row2 tp-away">'
+            '<label class="k-field"><span class="k-label">Time away</span><input class="k-input" id="cb-n" type="number" inputmode="numeric" min="1" max="999" value="2"></label>'
+            '<div class="k-field"><span class="k-label" id="cb-unit-l">In</span>'
+            + _seg("cb-unit", 'aria-labelledby="cb-unit-l"', [("d", "Days"), ("w", "Weeks"), ("m", "Months")]) + "</div></div>"
+            '<div class="tp-bar"><span class="k-label">Old bests, optional</span><div class="k-field">' + _seg("cb-units", 'aria-label="Units"', UNITS) + "</div></div>"
+            f'<div class="row3">{lifts}</div>'
+            '<p class="k-small tp-note">Optional, and used only after many months away.</p></div>'
+            '<div class="k-card tool-out" id="cb-out"><p class="k-vh" id="cb-say" role="status"></p>'
+            '<div class="tp-break"><p class="k-label">Your break</p><p class="k-stat"><span id="cb-big">—</span></p><p class="k-small" id="cb-sub">Enter how long you were away.</p></div>'
+            '<ol class="cb-rows hide-empty" id="cb-rows" aria-label="The guide\'s row for your break"></ol>'
+            '<p class="k-small hide-empty" id="cb-back"></p>'
+            '<div class="hide-empty" id="cb-loads-wrap" hidden><p class="k-label">Starting loads</p><table class="ltable"><caption class="k-vh">Starting loads from your old bests</caption>'
+            '<thead><tr><th scope="col">Lift</th><th scope="col">Old best</th><th scope="col">Start at</th></tr></thead><tbody id="cb-loads"></tbody></table><p class="k-small" id="cb-loads-note"></p></div>'
+            '<div class="te-wrap hide-empty" id="cb-long" hidden></div></div></div>')
+
+
+def tool_pages(lib, meta, data, pages, hub):
+    """{path: text} of the two calculators that have their own page, with their plain-text twins.
+    hub is the filled /fitness page: the pages take its tool styles and its #tool-data."""
+    idx, out = guide_index(data), OrderedDict()
+    style = re.search(r"<style>.*?</style>", hub, re.S).group(0)
+    blob = re.search(r'<script type="application/json" id="tool-data">.*?</script>', hub, re.S).group(0)
+
+    def dates(ids):
+        return sorted({data[idx[i][0]]["sources"][k]["retrieved"] for i in ids for k in idx[i][1].get("sources", [])
+                       if data[idx[i][0]]["sources"].get(k, {}).get("retrieved")})
+
+    def page(slug, label, h1, title, description, lead, tool, detail, links, ids):
+        path = f"/fitness/{slug}"
+        by, ld = tool_page.byline(slug, SITE + path, h1, dates(ids), ids, load_corrections(pages))
+        return tool_page.render(
+            area="fitness", path=path, title=title, description=description, h1=h1,
+            crumbs=[("Home", "/"), ("Fitness", "/fitness"), (label, None)],
+            classes="tp tp-a tp-is-" + ("attempts" if slug == "attempt-calculator" else "return"), tool=tool, lead=lead,
+            detail=detail, by=by, ld=ld, back=("All calculators", "/fitness#tools"), links=links,
+            hub=("All calculators", "/fitness#tools"), subnav=subnav_html(pages, slug), n_pages=len(pages.routes),
+            styles=("/ks.css?v=2027.33", "/fitness.css?v=2027.33", "/tool-page.css?v=2027.33"), head="\n" + style,
+            foot=blob + "\n", scripts=("/ks.js?v=2027.33", "/fitness.js?v=2027.33"))
+
+    def twin(title, lead, body, slug):
+        return "\n".join([f"# {title}: KiteSink", "", lead, ""] + body + ["", f"The calculator itself: {SITE}/fitness/{slug}", ""]) + md_footer(meta, "/" + slug)
+
+    # attempts
+    pct = lambda v: f"{v:g}%"
+    rows = "".join(f'<tr><th scope="row">{name}</th>' + "".join(f"<td>{pct(v)}</td>" for v in shares) + "</tr>" for name, shares in ATTEMPT_SHARES)
+    detail = ('<h2 class="tp-h2">How the numbers are set</h2>\n<table class="tp-table"><caption class="k-vh">Share of your best today, by style</caption>'
+              '<thead><tr><th scope="col">Style</th><th scope="col">Opener</th><th scope="col">Second</th><th scope="col">Third</th></tr></thead>'
+              f'<tbody>{rows}</tbody></table>\n<p>{WARMUP_LINE}</p>\n<p>{ATTEMPT_NOTE}</p>\n<p class="tp-care">{CARE_NOTE}</p>')
+    lead = ("Enter the best single you could lift today on squat, bench and deadlift. You get an opener, second, third and "
+            "warm-up ladder, rounded for meet plates.")
+    out[PUBLIC / "fitness" / "attempt-calculator.html"] = page(
+        "attempt-calculator", "Attempt calculator", "Attempt calculator <em>with warm-ups.</em>",
+        "Free Powerlifting Attempt Calculator with Warm-ups",
+        "Free powerlifting attempt calculator: opener, second and third for squat, bench and deadlift, with a warm-up ladder, rounded for meet plates.",
+        lead, attempts_tool(), detail, [("Meet day guide", "/fitness/meet"), ("Powerlifting guide", "/fitness/powerlifting")], ATTEMPT_IDS)
+    out[PUBLIC / "fitness" / "attempt-calculator.md"] = twin(
+        "Powerlifting attempt calculator", lead,
+        ["## How the numbers are set", "", "| Style | Opener | Second | Third |", "| --- | --- | --- | --- |"]
+        + [f"| {name} | " + " | ".join(pct(v) for v in shares) + " |" for name, shares in ATTEMPT_SHARES]
+        + ["", WARMUP_LINE, "", ATTEMPT_NOTE], "attempt-calculator")
+
+    # return to lifting
+    cards = "".join(entry_card(i, idx, pages, True) for i in RETURN_CARDS)
+    detail = (f'<div class="tp-rt">{tool_table(RETURN_TABLE, idx, pages)}</div>\n<p>{RETURN_EDGES}</p>\n'
+              f'<h2 class="tp-h2">Before you start again</h2><div class="te-list te-list--one">{cards}</div>\n<p class="tp-care">{CARE_NOTE}</p>')
+    lead = ("Enter how long you have been away. You see what studies found over a similar break, how to restart and, after a "
+            "long one, starting loads.")
+    out[PUBLIC / "fitness" / "return-to-lifting.html"] = page(
+        "return-to-lifting", "Return to lifting", "Returning to lifting <em>after a break.</em>",
+        "Returning to Lifting After a Break: Calculator",
+        "Time away from lifting? See what studies found over a similar break, how to restart and, after a long one, starting loads from your old bests.",
+        lead, return_tool(), detail, [("Recovery guide", "/fitness/recovery"), ("Training basics", "/fitness/basics")], RETURN_IDS)
+    table = idx[RETURN_TABLE][1]
+    body = [f"## {table['title']}", "", "| " + " | ".join(md_cell(c) for c in table["columns"]) + " |",
+            "|" + " --- |" * len(table["columns"])]
+    body += ["| " + " | ".join(md_cell(c) for c in r) + " |" for r in table["rows"]]
+    body += ["", RETURN_EDGES, "", "## Before you start again", ""]
+    for i in RETURN_CARDS:
+        e = idx[i][1]
+        body += [f"### {e['title']}", "", e["take"], ""] + [f"- {x}" for x in e.get("do", [])] + [""]
+    out[PUBLIC / "fitness" / "return-to-lifting.md"] = twin("Returning to lifting after a break", lead, body + [CARE_NOTE], "return-to-lifting")
+    return out
+
+
 # ----------------------------------------------------------------- assemble
 def build():
     meta, lib, data = load()
@@ -2044,6 +2208,7 @@ def build():
     if clash:
         raise SystemExit("routes.json would overwrite: " + ", ".join(clash))
     out.update(sub)
+    out.update(tool_pages(lib, meta, data, pages, page))
     return out, {"entries": total, "pages": len(pages.routes), "sources": len(lib.by_id), "claims": n_claims, "numbers": kinds["number"],
                  "tables": kinds["table"], "terms": kinds["term"], "steps": kinds["step"], "old ids": len(where)}
 
