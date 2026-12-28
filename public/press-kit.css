@@ -1,0 +1,311 @@
+/* Band press kit page (/music/band-press-kit). Uses only kitesink tokens (ks.css) and the
+   shared tool-page classes (.tp-*). Everything new is prefixed .bpk- (screen) or .o- (paper). */
+
+/* ---------- page head ---------- */
+.bpk .tp-head { display: grid; gap: 10px; }
+.bpk-sub { margin: 0; max-width: 72ch; font: 500 14.5px/1.5 var(--k-sans); color: var(--k-copy); }
+.bpk-headbtns { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.bpk-headbtns[hidden] { display: none; }
+.bpk .bpk-jump { display: none; }
+
+/* ---------- grid: form card left, paper right ---------- */
+.bpk-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.bpk-side { display: none; }
+.bpk-phone { min-width: 0; }
+@media (min-width: 920px) {
+  .bpk-grid { grid-template-columns: minmax(0, 500px) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .bpk-side { display: grid; gap: 12px; position: sticky; top: calc(var(--ks-hd-h, 64px) + 14px); min-width: 0; }
+  .bpk-phone { display: none; }
+}
+
+.bpk .bpk-card { display: block; gap: 0; padding: clamp(16px, 2.6vw, 26px); container-type: inline-size; }
+.bpk-ready { margin: 0 0 18px; padding: 10px 14px; border: 1px solid var(--k-rule-strong); border-radius: 10px; background: var(--k-tint); font: 500 14px/1.45 var(--k-sans); color: var(--k-ink); }
+.bpk-ready[data-ok] { border-color: var(--k-green); }
+.bpk-sec { display: grid; gap: 14px; min-width: 0; }
+.bpk-sec + .bpk-sec { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--k-rule-strong); }
+.bpk-h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 0; font: 800 21px/1.2 var(--k-sans); letter-spacing: -.03em; color: var(--k-ink); }
+.bpk-opt { font: 600 max(11px, var(--fs-min, 0px))/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--k-mute); }
+.bpk-hint { margin: -6px 0 0; font: 500 13px/1.45 var(--k-sans); color: var(--k-mute); }
+.bpk .k-input { font-size: 16px; }               /* stops iPhones zooming on focus */
+.bpk .k-input::placeholder { font-weight: 400; letter-spacing: 0; color: var(--k-mute); opacity: 1; }
+.bpk .k-input[aria-invalid="true"] { border-color: var(--k-brass); border-width: 2px; }
+.bpk textarea.k-input { min-height: 0; field-sizing: content; max-height: 50vh; }
+.bpk-name .k-input { min-height: 56px; font: 800 clamp(22px, 2.6vw, 28px)/1.2 var(--k-sans); letter-spacing: -.035em; }
+.bpk-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+
+/* lineups */
+.bpk-sec, .bpk-line, .bpk-folds, .bpk-fold, .bpk-fold-in, .bpk .bpk-card { grid-template-columns: minmax(0, 1fr); }
+.bpk-line { display: grid; gap: 10px; margin: 0; padding: 14px 0 0; border: 0; border-top: 3px solid var(--k-ink); min-width: 0; }
+.bpk-line legend { float: left; width: 100%; padding: 0; }
+.bpk-l1 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 140px); gap: 12px; }
+.bpk-l1 .k-input { font-weight: 700; font-size: 18px; }
+.bpk-rowfoot { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0 14px; }
+.bpk-rowfoot > .bpk-fold { flex: 1 1 150px; min-width: 0; max-width: 100%; }
+.bpk-rowfoot > .bpk-fold[open] { flex-basis: 100%; }
+.bpk-rowfoot > .bpk-text, .bpk-rowfoot > .bpk-confirm { margin-left: auto; }
+
+/* text buttons and disclosures */
+.bpk-text { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 2px; border: 0; background: none; cursor: pointer; font: 600 13px/1.3 var(--k-mono); color: var(--k-green); text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.bpk-text:hover { text-decoration-thickness: 2px; }
+.bpk-text--quiet { color: var(--k-mute); }
+.bpk-add { justify-self: start; }
+.bpk-fold > summary { min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font: 600 14.5px/1.3 var(--k-sans); color: var(--k-green); }
+.bpk-fold > summary::-webkit-details-marker { display: none; }
+.bpk-fold > summary::before { content: "+"; flex: none; width: 12px; font: 600 16px var(--k-mono); }
+.bpk-fold[open] > summary::before { content: "\2212"; }
+.bpk-fold > summary { flex-wrap: wrap; row-gap: 0; }
+.bpk-fold > summary b { font-weight: 600; flex: 0 1 auto; }
+.bpk-fold > summary i { flex: 1 1 10ch; font: 500 13px/1.3 var(--k-mono); font-style: normal; color: var(--k-mute); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bpk-rowfoot > .bpk-fold > summary { align-content: center; }
+.bpk-rowfoot > .bpk-fold > summary i { flex-basis: 100%; padding-left: 20px; }
+@container (max-width: 430px) { .bpk-rowfoot > .bpk-fold { flex-basis: 100%; } }
+.bpk-fold[open] > summary i { display: none; }
+.bpk-fold-in { display: grid; gap: 12px; padding: 4px 0 12px; }
+.bpk-folds { display: grid; }
+.bpk-folds > .bpk-fold + .bpk-fold { border-top: 1px solid var(--k-rule); }
+
+/* the day: one short row per moment on a green line */
+.bpk-day { list-style: none; margin: 0; padding: 0; }
+.bpk-day li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 104px 104px; grid-template-areas: "name len btn" "songs songs songs"; align-items: center; column-gap: 8px; padding: 0 0 10px 20px; border-left: 3px solid var(--k-green); }
+.bpk-day li:last-child { padding-bottom: 0; }
+.bpk-day li::before { content: ""; position: absolute; left: -7px; top: 17px; width: 11px; height: 11px; box-sizing: border-box; border-radius: 50%; background: var(--k-raised); border: 3px solid var(--k-green); }
+.bpk-day h3 { grid-area: name; margin: 0; font: 800 17px/1.25 var(--k-sans); letter-spacing: -.02em; color: var(--k-ink); }
+.bpk-len { grid-area: len; }
+.bpk .bpk-len .k-input { min-height: 44px; padding-inline: 9px; font: 600 16px/1.2 var(--k-mono); letter-spacing: -.03em; color: var(--k-brass); }
+.bpk .bpk-len .k-input::placeholder { font-weight: 400; color: var(--k-mute); }
+.bpk-songsbtn { grid-area: btn; justify-self: start; white-space: nowrap; }
+.bpk-songsbtn::before { content: "+"; font-size: 15px; }
+.bpk-songsbtn[aria-expanded="true"]::before { content: "\2212"; }
+.bpk-songs { grid-area: songs; padding-top: 8px; }
+.bpk-songs[hidden] { display: none; }
+@container (max-width: 390px) {
+  .bpk-day li { grid-template-columns: minmax(0, 1fr) 78px 92px; column-gap: 6px; padding-left: 16px; }
+}
+@container (max-width: 300px) {
+  .bpk-day li { grid-template-columns: minmax(0, 1fr) 80px; grid-template-areas: "name len" "btn btn" "songs songs"; }
+  .bpk-l1 { grid-template-columns: minmax(0, 1fr) minmax(0, 96px); gap: 8px; }
+}
+
+/* actions, messages, confirm */
+.bpk-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--k-rule-strong); }
+.bpk-status { font: 500 13px/1.4 var(--k-mono); color: var(--k-green); }
+.bpk-status:empty { display: none; }
+.bpk-back { margin: -12px 0 10px; }
+.bpk-back[hidden] { display: none; }
+.bpk-err { margin: 6px 0 0; font: 600 13px/1.4 var(--k-sans); color: var(--k-brass); }
+.bpk-read { justify-self: start; }
+.bpk-phone .bpk-read { margin-bottom: 10px; }
+.bpk-fitmsg { margin: 10px 0 0; font: 500 13px/1.45 var(--k-mono); color: var(--k-copy); }
+.bpk-fitmsg:empty { display: none; }
+.bpk-fitmsg[data-long] { padding: 10px 14px; border: 1.5px solid var(--k-brass); border-radius: 10px; color: var(--k-ink); }
+.bpk-end { display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; margin-top: 4px; }
+.bpk-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 8px 0; font: 600 14px/1.4 var(--k-sans); color: var(--k-ink); min-width: 0; overflow-wrap: anywhere; }
+.bpk-confirm .k-btn { min-height: 44px; padding: 8px 16px; font-size: 13.5px; }
+.bpk-warn { margin: 0 0 14px; padding: 10px 14px; border: 1.5px solid var(--k-brass); border-radius: 10px; font: 500 14px/1.45 var(--k-sans); color: var(--k-ink); }
+.bpk-warn[hidden] { display: none; }
+
+.bpk-cap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
+.bpk-cap h2 { margin: 0; font: 600 11px/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--k-mute); }
+.bpk-pages { display: grid; gap: 14px; justify-items: center; min-width: 0; width: 100%; }
+.bpk-side .bpk-pages { max-height: calc(100vh - var(--ks-hd-h, 64px) - 150px); overflow: auto; overscroll-behavior: contain; padding: 2px; }
+.bpk-side .bpk-page { width: min(100%, calc((100vh - var(--ks-hd-h, 64px) - 160px) * .75)); }
+.bpk-page { width: 100%; min-width: 0; }
+.bpk-pageno { margin: 0; justify-self: start; font: 600 11px/1.4 var(--k-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--k-mute); }
+
+/* ---------- example dialog ---------- */
+.bpk-dialog { width: min(860px, calc(100vw - 20px)); max-height: calc(100dvh - 24px); box-sizing: border-box; padding: 0; border: 1px solid var(--k-rule-strong); border-radius: var(--k-r); background: var(--k-raised); color: var(--k-ink); overflow: auto; overscroll-behavior: contain; }
+.bpk-dialog::backdrop { background: rgba(20, 16, 8, .62); }
+.bpk-dhead { position: sticky; top: 0; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 14px 18px; background: var(--k-raised); border-bottom: 1px solid var(--k-rule-strong); }
+.bpk-dhead h2 { margin: 0 0 2px; font: 800 20px/1.2 var(--k-sans); letter-spacing: -.03em; color: var(--k-ink); }
+.bpk-dhead p { margin: 0; font: 500 13.5px/1.45 var(--k-sans); color: var(--k-copy); }
+.bpk-dhead .k-btn { flex: none; }
+.bpk-dbody { padding: 18px; background: var(--k-sunk); }
+
+/* ---------- phone ---------- */
+@media (max-width: 919px) {
+  .bpk .bpk-jump { display: inline-flex; }
+}
+@media (max-width: 699px) {
+  .bpk .tp-head { padding-block: 10px 14px; }
+  .bpk .tp-h1 { font-size: 29px; }
+  .bpk-sub { font-size: 14px; }
+  .bpk-confirm { width: 100%; }
+}
+#see { scroll-margin-top: 90px; }
+@media (prefers-reduced-motion: reduce) { .bpk .k-btn { transition: none; translate: none; } }
+
+/* ================= THE PAPER =================
+   Always white, never branded, same on screen and in print. 794 x 1056 CSS px fits
+   both US Letter and A4. */
+.sheet { width: 794px; min-height: 1056px; box-sizing: border-box; display: flex; flex-direction: column; padding: 46px 48px 32px;
+  background: #fff; color: #141414; text-align: left; overflow-wrap: anywhere; font: 400 13px/1.5 'Geist', system-ui, sans-serif;
+  box-shadow: 0 1px 2px rgba(34,28,16,.18), 0 14px 30px rgba(34,28,16,.14); }
+.sheet * { box-sizing: border-box; }
+.sheet :is(h1, h2, h3, p, ul, ol) { margin: 0; padding: 0; }
+.sheet ol { list-style: none; }
+.sheet a { color: inherit; text-decoration: none; }
+.sheet h1 { font-weight: 800; font-size: 52px; line-height: 1.02; letter-spacing: -.045em; text-wrap: balance; }
+.sheet h1.len-m { font-size: 44px; }
+.sheet h1.len-l { font-size: 34px; line-height: 1.08; letter-spacing: -.035em; }
+.sheet h1.len-xl { font-size: 27px; line-height: 1.12; letter-spacing: -.025em; }
+.sheet h2 { font-weight: 800; font-size: 14px; line-height: 1.25; letter-spacing: -.01em; margin-bottom: 4px; }
+.sheet h3 { margin: 0 0 6px; font-weight: 800; font-size: 20px; line-height: 1.25; letter-spacing: -.02em; }
+.o-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 24px; padding-bottom: 16px; border-bottom: 4px solid #141414; }
+.o-top .o-line { margin-top: 10px; font-size: 15px; max-width: 46ch; }
+.o-from { text-align: right; max-width: 260px; }
+.o-from b { font: 600 32px/1.1 'Geist Mono', ui-monospace, monospace; letter-spacing: -.05em; color: #7a4f10; }
+.o-lineups { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); border-bottom: 1px solid #141414; }
+.o-lineups section { padding: 12px 12px 14px; border-left: 1px solid #c4c4c4; }
+.o-lineups section:nth-child(3n+1) { padding-left: 0; border-left: 0; }
+.o-lineups[style*="--cols:4"] section:nth-child(n) { padding-left: 12px; border-left: 1px solid #c4c4c4; }
+.o-lineups[style*="--cols:4"] section:nth-child(4n+1) { padding-left: 0; border-left: 0; }
+.o-lineups h2 { font-size: 18px; }
+.o-price { font: 600 20px/1.35 'Geist Mono', ui-monospace, monospace; letter-spacing: -.04em; margin-bottom: 2px !important; }
+.o-price small { font: 400 11px 'Geist', system-ui, sans-serif; letter-spacing: 0; margin-right: 4px; }
+.o-need { margin-top: 6px !important; font: 500 12px/1.5 'Geist Mono', ui-monospace, monospace; }
+.o-day { padding-top: 24px !important; }
+.o-day li { display: grid; grid-template-columns: 128px minmax(0, 1fr); }
+.o-len { text-align: right; padding: 0 18px 22px 0; color: #7a4f10; font-family: 'Geist Mono', ui-monospace, monospace; }
+.o-len b { white-space: nowrap; display: block; font-weight: 600; font-size: 34px; line-height: 1.05; letter-spacing: -.07em; }
+.o-len b.wordy { white-space: normal; font-size: 18px; line-height: 1.2; letter-spacing: -.03em; padding-top: 2px; }
+.o-len span { font-size: 12px; }
+.o-what { position: relative; padding: 0 0 22px 22px; border-left: 3px solid #7a4f10; min-width: 0; }
+.o-what::before { content: ""; position: absolute; left: -7px; top: 5px; width: 11px; height: 11px; border-radius: 50%; background: #fff; border: 3px solid #7a4f10; }
+.o-day li:last-child :is(.o-what, .o-len) { padding-bottom: 4px; }
+.o-songs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 18px; }   /* not CSS columns: Safari does not print them */
+.o-songs span { display: block; break-inside: avoid; }
+.o-songs > span { break-inside: auto; }
+.o-more { margin: 14px 0 0 128px !important; padding-left: 25px !important; font-weight: 700; }
+.o-foot { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 20px; margin-top: auto; padding-top: 12px; border-top: 4px solid #141414; }
+.o-foot p { margin-bottom: 6px !important; font-size: 13.5px; }
+.o-foot .o-book p { font-weight: 700; font-size: 15px; }
+.sheet > .o-day { flex: 1 0 auto; display: flex; flex-direction: column; }
+.sheet > .o-day li { flex: 1 0 auto; }
+.o-foot--top { margin-top: 20px; }
+.sheet > .o-day ~ .o-foot, .sheet > .o-lineups ~ .o-foot { margin-top: auto; }
+.o-spacer { height: 14px; flex: none; }
+
+/* little to show (no songs at all): larger type, one lineup per row, so it looks meant */
+.sheet.roomy h1 { font-size: 72px; }
+.sheet.roomy h1.len-m { font-size: 58px; }
+.sheet.roomy h1.len-l { font-size: 44px; }
+.sheet.roomy h1.len-xl { font-size: 32px; }
+.roomy .o-top { padding-bottom: 26px; }
+.roomy .o-top .o-line { font-size: 19px; }
+.roomy .o-from b { font-size: 40px; }
+.roomy .o-lineups { display: block; border-bottom: 0; }
+.roomy .o-lineups section { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-content: start; padding: 24px 0 !important; border: 0 !important; border-bottom: 1px solid #141414 !important; }
+.roomy .o-lineups h2 { grid-column: 1; font-size: 30px; letter-spacing: -.03em; }
+.roomy .o-lineups p { grid-column: 1; font-size: 17px; }
+.roomy .o-lineups .o-price { grid-column: 2; grid-row: 1 / span 3; font-size: 40px; text-align: right; align-self: start; }
+.roomy .o-lineups .o-price small { font-size: 15px; }
+.roomy .o-lineups .o-need { font-size: 13px; }
+.roomy .o-day { padding-top: 34px !important; }
+.roomy .o-day li { grid-template-columns: 150px minmax(0, 1fr); }
+.roomy .o-len { padding-bottom: 30px; }
+.roomy .o-what { padding-bottom: 30px; }
+.roomy .o-len b { font-size: 40px; }
+.roomy .o-len b.wordy { font-size: 21px; }
+.roomy .o-what h3 { font-size: 27px; }
+.roomy .o-songs { font-size: 16px; line-height: 1.6; }
+.roomy .o-foot { padding-top: 20px; }
+.roomy .o-foot h2 { font-size: 17px; margin-bottom: 8px; }
+.roomy .o-foot p { font-size: 15px; }
+.roomy .o-foot .o-book p { font-size: 18px; }
+.roomy .o-foot--only { display: block; }
+.roomy .o-foot--only h2 { font-size: 22px; margin-bottom: 10px; }
+.roomy .o-foot--only .o-book p { font-size: 30px; letter-spacing: -.025em; line-height: 1.3; }
+
+/* no day at all (only the basics): the name becomes the poster, sized to fit its longest word */
+.sheet.poster h1 { line-height: .96; letter-spacing: -.04em; }
+.poster .o-top { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 12px 0 32px; border-bottom-width: 8px; }
+.poster .o-from { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 22px; max-width: none; text-align: left; font-size: 17px; }
+.poster .o-foot { border-top-width: 8px; }
+.poster .o-foot .o-book p { font-weight: 800; letter-spacing: -.02em; }
+.poster .o-foot--only .o-book p { font-size: inherit; }
+/* lineups sit in the middle of the page, between the name and the contacts */
+.poster .o-lineups { margin: auto 0; }
+.sheet.poster > .o-lineups ~ .o-foot { margin-top: 0; }
+.poster .o-lineups section:last-child { border-bottom: 0 !important; }
+.poster .o-lineups h2 { font-size: 40px; }
+.poster .o-lineups p { font-size: 21px; }
+.poster .o-lineups .o-price { font-size: 52px; }
+.poster .o-lineups .o-need { font-size: 14px; }
+/* name and a contact only: one centred block between heavy rules */
+.sheet.solo { justify-content: center; }
+.solo .o-top { border-top: 8px solid #141414; padding: 44px 0 40px; }
+.solo .o-spacer { display: none; }
+.sheet.solo > .o-foot { margin-top: 0; border-top: 0; border-bottom: 8px solid #141414; padding: 40px 0 44px; }
+
+/* long: tighten before shrinking */
+.dense h3 { font-size: 17px; margin-bottom: 3px; }
+.dense .o-songs { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 12px; font-size: 12px; line-height: 1.4; }
+.dense .o-day { padding-top: 16px !important; }
+.dense .o-len, .dense .o-what { padding-bottom: 12px; }
+.dense .o-len b { font-size: 27px; }
+.dense .o-len b.wordy { font-size: 15px; }
+.dense .o-lineups section { padding-block: 9px 10px; }
+.dense .o-lineups h2 { font-size: 15px; }
+.dense .o-need { font-size: 11px; }
+.dense .o-foot p { font-size: 12px; }
+.dense .o-foot .o-book p { font-size: 14px; }
+
+/* page 2: the song list */
+.o-p2 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; padding-bottom: 10px; margin-bottom: 18px !important; border-bottom: 4px solid #141414; }
+.o-p2 h2 { font-size: 26px; letter-spacing: -.035em; margin: 0; }
+.o-set { margin-bottom: 18px !important; }
+.o-set h3 { display: flex; gap: 10px; align-items: baseline; border-bottom: 1px solid #141414; padding-bottom: 4px; break-after: avoid; }
+.o-set h3 i { font: 600 15px 'Geist Mono', ui-monospace, monospace; letter-spacing: -.03em; color: #7a4f10; }
+
+/* screen only: hints on an empty sheet, stamp on the example */
+.o-ghost { color: #767676; }
+.o-blankmid { flex: 1; display: grid; place-content: center; padding: 40px; text-align: center; color: #6b6b6b; font-size: 24px; line-height: 1.6; }
+.o-stamp { margin: -22px 0 18px !important; padding: 7px 12px !important; background: #141414; color: #fff; font: 600 13px/1.3 'Geist Mono', ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; text-align: center; }
+
+/* the example reflows on a phone so it can be read */
+@media screen and (max-width: 699px) {
+  .bpk-dialog { width: calc(100vw - 12px); }
+  .bpk-dhead { padding: 12px 14px; }
+  .bpk-dbody { padding: 8px; }
+  .bpk-dialog .bpk-page > div { zoom: 1 !important; }
+  .bpk-dialog .sheet { width: 100% !important; min-height: 0 !important; zoom: 1 !important; padding: 24px 18px; }
+  .bpk-dialog .o-stamp { margin: -10px 0 16px !important; font-size: 11px; }
+  .bpk-dialog .sheet h1 { font-size: 34px !important; }
+  .bpk-dialog .sheet.solo { justify-content: flex-start; }
+  .bpk-dialog .sheet .o-lineups h2 { font-size: 20px; }
+  .bpk-dialog .sheet .o-lineups p { font-size: 14px; }
+  .bpk-dialog .sheet .o-lineups .o-price { font-size: 22px; }
+  .bpk-dialog .sheet .o-what h3 { font-size: 18px; }
+  .bpk-dialog .sheet .o-songs { font-size: 14px; }
+  .bpk-dialog .sheet .o-book { font-size: inherit !important; }
+  .bpk-dialog .sheet .o-foot p { font-size: 14px; }
+  .bpk-dialog .sheet .o-foot .o-book p { font-size: 17px; }
+  .bpk-dialog .o-top { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .bpk-dialog .o-from { text-align: left; }
+  .bpk-dialog .o-lineups { grid-template-columns: minmax(0, 1fr); }
+  .bpk-dialog .o-lineups section { padding: 12px 0 !important; border: 0 !important; border-top: 1px solid #c4c4c4 !important; }
+  .bpk-dialog .o-lineups section:first-child { border-top: 0 !important; }
+  .bpk-dialog .o-day li { grid-template-columns: 82px minmax(0, 1fr); }
+  .bpk-dialog .o-len { padding-right: 12px; white-space: nowrap; }
+  .bpk-dialog .o-len b { font-size: 20px; }
+  .bpk-dialog .o-songs { display: block; }
+  .bpk-dialog .o-what { padding-left: 16px; }
+  .bpk-dialog .o-foot { grid-auto-flow: row; margin-top: 8px; }
+  .bpk-dialog .o-need { font-size: 12px; }
+}
+
+/* ---------- print ---------- */
+#print-root { display: none; }
+@media print {
+  /* 1000px, not a full page: Safari's US Letter page is only 1027px tall at this width */
+  @page { margin: 0; }                       /* also keeps the browser's address and date lines off */
+  html.bpk-live, html.bpk-live body { background: #fff !important; background-image: none !important; margin: 0 !important; padding: 0 !important; min-height: 0 !important; height: auto !important; }
+  html.bpk-live body::before, html.bpk-live body::after { display: none !important; }
+  html.bpk-live body > *:not(#print-root) { display: none !important; }
+  html.bpk-live #print-root { display: block !important; }
+  html.bpk-live #print-root > .sheet { width: calc(794px / var(--fit, 1)) !important; margin: 0 auto !important; zoom: var(--fit, 1) !important; min-height: calc(1000px / var(--fit, 1)) !important; box-shadow: none;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  html.bpk-live #print-root > .sheet + .sheet { break-before: page; }
+  html.bpk-live #print-root :is(section, .o-foot, .o-day li, .o-top) { break-inside: avoid; }
+  html.bpk-live #print-root .o-set { break-inside: auto; }
+}

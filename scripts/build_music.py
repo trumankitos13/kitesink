@@ -1895,6 +1895,59 @@ def split_pages(meta, data, pages):
     return out
 
 
+# ----------------------------------------------------------------- the band press kit
+PRESSKIT_CHECKED = "2026-12-28"
+PRESSKIT_PRIVACY = "Free, no account: what you type stays in this browser and is never sent anywhere."
+PRESSKIT_LEAD = ("A press kit for weddings and private events is one page: who plays, what you play, where prices start, "
+                 "what you need from the room, and how to reach you.")
+PRESSKIT_TIPS = ["Use a real live clip, one for each size of band if you can.",
+                 "Check that every link opens without signing in.",
+                 "Ask each venue about power and sound limits. Your numbers are a request, not a promise."]
+PRESSKIT_HOLDS = ["Band name, one line about you and where you play",
+                  "Each lineup: who plays, the price it starts from, and the space and power it needs",
+                  "Set lengths and songs for the ceremony, drinks, dinner, first dance and dance floor",
+                  "Load-in, what you need outdoors and what you bring",
+                  "Video links, and an email, phone or website to book you"]
+PRESSKIT_OFF = "The press kit maker needs JavaScript. A press kit can also be written by hand, on one page:"
+
+
+def presskit_pages(meta, pages):
+    """{path: text} of /music/band-press-kit and its plain-text twin. /press-kit.js draws the form and the sheet."""
+    path, h1 = "/music/band-press-kit", "Band press kit <em>maker.</em>"
+    items = lambda xs: "".join(f"<li>{esc(x)}</li>" for x in xs)
+    by, ld = tool_page.byline("band-press-kit", SITE + path, h1, [], [], rows=[{"id": "band-press-kit", "as_of": PRESSKIT_CHECKED}])
+    intro = (f'<p class="bpk-sub">{esc(PRESSKIT_PRIVACY)}</p><div class="bpk-headbtns" hidden>'
+             '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-act="example" aria-haspopup="dialog">See an example</button>'
+             '<a class="bpk-text bpk-jump" href="#see"><span>See your sheet <span aria-hidden="true">↓</span></span></a></div>')
+    tool = f'<div id="tool"><noscript><p>{esc(PRESSKIT_OFF)}</p><ul class="tp-list">{items(PRESSKIT_HOLDS)}</ul></noscript></div>'
+    foot = ('<dialog id="example" class="bpk-dialog" aria-labelledby="example-title" aria-describedby="example-note">'
+            '<div class="bpk-dhead"><div><h2 id="example-title">A made-up example</h2><p id="example-note">Not a real band. '
+            'Your form has not changed, and printing still prints your own sheet.</p></div>'
+            '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-act="close-example" autofocus>Close</button></div>'
+            '<div class="bpk-dbody"><div class="bpk-pages" id="example-pages"></div></div></dialog>\n'
+            '<div id="print-root"></div>')
+    tools = f"/music/{pages.slug['tools']}"
+    out = OrderedDict()
+    out[PUBLIC / "music" / "band-press-kit.html"] = tool_page.render(
+        area="music", path=path, title="Free Band Press Kit Maker for Weddings and Events",
+        description="Free one-page press kit maker for wedding and private-event bands: lineups, songs, prices and contact, printed clean as a PDF. No account.",
+        h1=h1, crumbs=[("Home", "/"), ("Music", "/music"), ("Tools", tools), ("Band press kit", None)],
+        classes="mr tp tp-a bpk", intro=intro, tool=tool, lead=PRESSKIT_LEAD,
+        detail=f'<h2 class="tp-h2">Before you send it</h2>\n<ul class="tp-list">{items(PRESSKIT_TIPS)}</ul>',
+        by=by, ld=ld, back=("All music tools", tools),
+        links=[("Split sheet", "/music/split-sheet")]
+              + [(route_label(r), f"/music/{r['slug']}") for r in pages.routes if r["slug"] == "royalty-basics"],
+        hub=("All music tools", tools), subnav=subnav_html(pages, "band-press-kit"), n_pages=len(pages.routes),
+        styles=("/ks.css?v=2027.33", "/fitness.css?v=2027.33", "/music-ref.css?v=2027.33", "/tool-page.css?v=2027.33",
+                "/press-kit.css?v=2027.33"),
+        foot=foot + "\n", scripts=("/ks.js?v=2027.33", "/press-kit.js?v=2027.33"))
+    out[PUBLIC / "music" / "band-press-kit.md"] = "\n".join(
+        ["# Band press kit maker: KiteSink", "", PRESSKIT_LEAD, "", f"The maker: {SITE}{path}. {PRESSKIT_PRIVACY}", "",
+         "## What goes on the page", ""] + [f"- {x}" for x in PRESSKIT_HOLDS]
+        + ["", "## Before you send it", ""] + [f"- {x}" for x in PRESSKIT_TIPS] + [""]) + md_footer(meta, "/band-press-kit")
+    return out
+
+
 # KiteSink's own tools, as cards at the top of /music/tools: (anchor, name, blurb, data file it needs or None).
 # A tool with no anchor is not built yet and shows as in preparation.
 KS_TOOLS = [
@@ -1902,8 +1955,12 @@ KS_TOOLS = [
     ("checklist", "Unclaimed-money checklist", "The places that may hold royalties for you, for who you are and where your music earns, to tick off one by one.", "claimable"),
     ("identifiers", "Identifier checker", "Says whether an ISRC, ISWC, ISNI or IPI number is in the right form, and checks the check digit where there is one.", None),
     ("split-sheet", "Split-sheet generator", "Records who wrote a song, in what role, and each writer's share, checks the shares make 100 percent and the codes are well formed, and prints a sheet to sign.", None),
+    ("band-press-kit", "Band press kit maker", "One clean page for weddings and private events: lineups, songs, prices and contact, printed or saved as a PDF.", None),
     (None, "Society directory", "Collecting societies by territory, and the rights each one collects.", None),
 ]
+
+
+OWN_PAGES = ("split-sheet", "band-press-kit")   # tools with their own page under /music/
 
 
 def ks_tool_live(data, anchor, needs):
@@ -1915,8 +1972,8 @@ def ks_tool_cards(data):
     for anchor, name, blurb, needs in KS_TOOLS:
         live = ks_tool_live(data, anchor, needs)
         inner = f'<span class="kt-t">{esc(name)}</span><span class="kt-b">{esc(blurb)}</span><span class="kt-n">{"Open" if live else "In preparation"}</span>'
-        href = f"/music/{anchor}" if anchor == "split-sheet" else f"#{anchor}"   # the split sheet has its own page
-        own = " kt-card--own" if anchor == "split-sheet" else ""
+        href = f"/music/{anchor}" if anchor in OWN_PAGES else f"#{anchor}"
+        own = " kt-card--own" if anchor in OWN_PAGES else ""
         out.append(f'<li><a class="kt-card{own}" href="{href}">{inner}</a></li>' if live else
                    f'<li><div class="kt-card kt-card--soon">{inner}</div></li>')
     return '<ul class="kt-cards" aria-label="KiteSink tools">' + "".join(out) + "</ul>"
@@ -2232,6 +2289,7 @@ def md_tools(lib, meta, data, pages):
     out += md_rates(lib, data["rates"]) if "rates" in data else ["## Mechanical rate calculator", "", "In preparation.", ""]
     out += md_checklist(data, pages) if pages.has("claimable") else ["## Unclaimed-money checklist", "", "In preparation.", ""]
     out += md_identifiers(here) + md_split(f"{SITE}/music/split-sheet")
+    out += ["## Band press kit maker", "", f"One clean page for weddings and private events, printed or saved as a PDF: {SITE}/music/band-press-kit.md", ""]
     out += ["## In preparation", ""] + [f"- {name}: {blurb}" for anchor, name, blurb, _ in KS_TOOLS if not anchor] + [""]
     out += ["## Other tools worth knowing", ""]
     tools = verified_tools(data)
@@ -2332,7 +2390,7 @@ def hub_tools(meta, pages):
     for t in meta.get("tools", []):
         href = t.get("href")
         if href and href.startswith("/music/"):
-            href = href if href[len("/music/"):].split("#")[0] in written else None   # linked when this build writes the page, else shown as in preparation
+            href = href if href[len("/music/"):].split("#")[0] in written + ["band-press-kit"] else None   # linked when this build writes the page, else shown as in preparation
         elif not t.get("live"):
             href = None
         cards.append(hub_card(href, t["title"], t["blurb"], "Open" if href else "In preparation"))
@@ -2484,6 +2542,7 @@ def build():
     out.update(sub)
     if pages.has("tools"):
         out.update(split_pages(meta, data, pages))
+        out.update(presskit_pages(meta, pages))
     if HUB_LIVE:
         out[PUBLIC / "music.html"] = build_hub(meta, data, numbers, counts, pages, built)
         out[PUBLIC / "music.md"] = md_index(meta, data, numbers, counts, pages)

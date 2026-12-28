@@ -100,6 +100,10 @@ Publisher roles:
 
 The generator itself: https://kitesink.com/music/split-sheet
 
+## Band press kit maker
+
+One clean page for weddings and private events, printed or saved as a PDF: https://kitesink.com/music/band-press-kit.md
+
 ## In preparation
 
 - Society directory: Collecting societies by territory, and the rights each one collects.
