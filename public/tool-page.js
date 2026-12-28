@@ -7,7 +7,10 @@
   if (!list || !preview) return;
 
   var wide = window.matchMedia("(min-width: 920px)");
-  function openWide() { if (wide.matches) preview.open = true; }
+  var summary = preview.querySelector("summary");
+  // on a wide screen the summary is only a heading: out of the tab order, and it never closes the sheet
+  function openWide() { if (wide.matches) preview.open = true; summary.tabIndex = wide.matches ? -1 : 0; }
+  summary.addEventListener("click", function (e) { if (wide.matches) e.preventDefault(); });
   openWide();
   if (wide.addEventListener) wide.addEventListener("change", openWide);
   window.addEventListener("beforeprint", function () { preview.open = true; });   // a closed preview prints blank
@@ -39,7 +42,10 @@
     var btn = e.target.closest && e.target.closest("[data-ss]"); if (!btn) return;
     var what = btn.getAttribute("data-ss");
     if (what === "remove") open.splice(rows().indexOf(btn.closest(".ss-row")), 1);
-    if (what === "clear") open = [];
+    if (what === "clear") {
+      var was = open, row = rows()[0]; open = [];
+      setTimeout(function () { if (row && row.isConnected) open = was; }, 0);   // cancelled: the rows were not redrawn
+    }
   }, true);
   new MutationObserver(fold).observe(list, { childList: true });
   fold();

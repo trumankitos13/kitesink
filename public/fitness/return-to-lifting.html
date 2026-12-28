@@ -306,6 +306,14 @@
   .with-unit { position: relative; }
   .with-unit .k-input { padding-right: 44px; }
   .with-unit span { position: absolute; right: 12px; top: 50%; translate: 0 -50%; font: 500 12px var(--k-mono); color: var(--k-mute); pointer-events: none; z-index: 2; }   /* above the input: ks.css lifts inputs in a card to z-index 1 */
+  /* three number boxes in a row: no step arrows and, on a phone, less padding, so 232.5 shows whole */
+  .row3 .with-unit input { -moz-appearance: textfield; appearance: textfield; }
+  .row3 .with-unit input::-webkit-inner-spin-button, .row3 .with-unit input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  @media (max-width: 519px) {
+    .row3 { gap: 8px; }
+    .row3 .with-unit .k-input { padding-left: 6px; padding-right: 20px; }
+    .row3 .with-unit span { right: 4px; }
+  }
   .tool-out { background: #23402b; color: #f0e8d6; border-color: transparent; gap: 16px; }
   .tool-out .k-label { color: #a9b9a3; }
   .tool-out .k-stat, .tool-out .k-h3 { color: #f0e8d6; }
@@ -540,11 +548,14 @@
   .k-check small { color: var(--k-mute); font-size: 12.5px; }
   .att { width: 100%; border-collapse: collapse; font: 500 14px/1.3 var(--k-mono); font-variant-numeric: tabular-nums; }
   .att th, .att td { padding: 10px 6px 10px 0; text-align: left; border-top: 1px solid rgba(240,232,214,.16); }
+  .att td:not([colspan]), .ltable td:not([colspan]) { white-space: nowrap; }   /* a weight stays with its unit */
+  @media (max-width: 374px) { .att, .ltable { font-size: 12px; } .att th, .att td { padding-right: 4px; } .att thead th, .ltable thead th { letter-spacing: .04em; } }
   .att thead th { border-top: 0; font: 600 max(10px,var(--fs-min,0px))/1.4 var(--k-mono); letter-spacing: .12em; text-transform: uppercase; color: #a9b9a3; }
   .att tbody th { color: #d8b07a; font-weight: 600; }
   .att td small { display: block; margin-top: 2px; font-size: max(11px,var(--fs-min,0px)); color: #a9b9a3; }
   .wu { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; font: 500 13px/1.3 var(--k-mono); }
   .wu li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid rgba(240,232,214,.14); color: #f0e8d6; }
+  .wu li span:first-child { white-space: nowrap; } .wu small { font-size: inherit; } .wu i { font-style: normal; }
   .wu li span:last-child { color: #c2ceb9; }
   .tool-grp { display: inline-flex; align-items: center; min-height: 24px; }
 </style>
