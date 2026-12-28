@@ -12,7 +12,8 @@ The blog holds **two kinds of entry**, both driven by the `KS_POSTS` list in `pu
 
 The index makes the difference obvious at a glance (legend: `✍ Mine` vs `↗ External link`) and adds
 a **↗ Reposts** filter chip automatically once at least one repost exists. The rest is plain static
-HTML — no build step.
+HTML. One build step: after any change to `posts.js`, run `python3 scripts/build_agent_files.py` (needs node), which writes
+the list into `blog.html` and `library.html` for readers without scripts.
 
 ---
 
@@ -157,6 +158,8 @@ Check the index shows the post, the link opens the page, and the reading bar mov
 
 ```bash
 git switch -c blog-my-post-slug    # put the change on a new branch
+python3 scripts/build_agent_files.py   # redraw the lists that show without scripts
+python3 scripts/check_site.py
 git add -A
 git commit -m "Blog: add 'Your title'"
 git push -u origin HEAD            # push that branch

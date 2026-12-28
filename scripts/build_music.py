@@ -58,8 +58,10 @@ from collections import Counter, OrderedDict
 from contextlib import contextmanager
 from pathlib import Path
 
-import article
-import tool_page
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import article  # noqa: E402
+import nojs  # noqa: E402
+import tool_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SRC = ROOT / "content" / "music"
@@ -1271,7 +1273,7 @@ def render_sub(template, route, pages, sections, numbers, meta, head=""):
         "head": head, "foot": "",
     }
     if any(hook in fills["body"] for hook in ("data-rate-calc", "data-unclaimed", "data-id-check", "data-split-sheet")):
-        fills["foot"] = '<script src="/music-tools.js?v=2027.32"></script>'
+        fills["foot"] = '<script src="/music-tools.js?v=2027.33"></script>'
 
     def fill(m):
         if m.group(1) not in fills:
@@ -1886,8 +1888,8 @@ def split_pages(meta, data, pages):
         links=[(route_label(r), f"/music/{r['slug']}") for s in ("producer-royalties", "royalty-basics", "metadata-registration")
                for r in pages.routes if r["slug"] == s],
         hub=("All music tools", tools), subnav=subnav_html(pages, "split-sheet"), n_pages=len(pages.routes),
-        styles=("/ks.css?v=2027.32", "/fitness.css?v=2027.32", "/music-ref.css?v=2027.32", "/tool-page.css?v=2027.32"),
-        scripts=("/ks.js?v=2027.32", "/music-tools.js?v=2027.32", "/tool-page.js?v=2027.32"))
+        styles=("/ks.css?v=2027.33", "/fitness.css?v=2027.33", "/music-ref.css?v=2027.33", "/tool-page.css?v=2027.33"),
+        scripts=("/ks.js?v=2027.33", "/music-tools.js?v=2027.33", "/tool-page.js?v=2027.33"))
     out[PUBLIC / "music" / "split-sheet.md"] = "\n".join(["# Split sheet generator: KiteSink", "", SPLIT_LEAD, ""]
                                                         + md_split(SITE + path)[2:]) + md_footer(meta, "/split-sheet")
     return out
@@ -2490,6 +2492,8 @@ def build():
 
 def main():
     out, stats = build()
+    for p in [p for p in out if p.suffix == ".html"]:
+        out[p] = nojs.add(out[p])
     if "--check" in sys.argv:
         stale = [p.relative_to(PUBLIC).as_posix() for p, text in out.items() if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if stale:
