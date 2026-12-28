@@ -112,7 +112,9 @@ posts have their own pages.
 ## 8. Ship it
 
 ```bash
+git switch -c update-links     # put the change on a new branch
 git add -A && git commit -m "Update real links, contact email, and add screenshots"
-git push                       # to dev, then PR → main
+git push -u origin HEAD        # push that branch
 ```
-The `kitesink` Worker redeploys on merge to `main`. Verify with `curl -I https://kitesink.com`.
+Then open a pull request. Atlas merges it, and the `kitesink` Worker redeploys once it is
+merged. Verify with `curl -I https://kitesink.com`.
