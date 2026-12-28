@@ -1918,7 +1918,7 @@ def presskit_pages(meta, pages):
     by, ld = tool_page.byline("band-press-kit", SITE + path, h1, [], [], rows=[{"id": "band-press-kit", "as_of": PRESSKIT_CHECKED}])
     intro = (f'<p class="bpk-sub">{esc(PRESSKIT_PRIVACY)}</p><div class="bpk-headbtns" hidden>'
              '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-act="example" aria-haspopup="dialog">See an example</button>'
-             '<a class="bpk-text bpk-jump" href="#see">See your sheet <span aria-hidden="true">↓</span></a></div>')
+             '<a class="bpk-text bpk-jump" href="#see"><span>See your sheet <span aria-hidden="true">↓</span></span></a></div>')
     tool = f'<div id="tool"><noscript><p>{esc(PRESSKIT_OFF)}</p><ul class="tp-list">{items(PRESSKIT_HOLDS)}</ul></noscript></div>'
     foot = ('<dialog id="example" class="bpk-dialog" aria-labelledby="example-title" aria-describedby="example-note">'
             '<div class="bpk-dhead"><div><h2 id="example-title">A made-up example</h2><p id="example-note">Not a real band. '

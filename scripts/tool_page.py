@@ -93,7 +93,7 @@ def render(*, area, path, title, description, h1, crumbs, classes, tool, lead, d
 <div class="tp-detail">
 {detail}
 </div>
-<div class="tp-end">{by}<nav class="tp-links" aria-label="Related pages"><a class="tp-back" href="{back[1]}"><span aria-hidden="true">←</span> {esc(back[0])}</a>{related}</nav></div>
+<div class="tp-end">{by}<nav class="tp-links" aria-label="Related pages"><a class="tp-back" href="{back[1]}"><span><span aria-hidden="true">←</span> {esc(back[0])}</span></a>{related}</nav></div>
 </section>
 </div>
 </main>

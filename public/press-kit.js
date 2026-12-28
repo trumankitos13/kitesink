@@ -5,7 +5,7 @@
   "use strict";
   var KEY = "ksPressKit", BACK = "ksPressKit.cleared", DAMAGED = "ksPressKit.damaged";
   var MOMENTS = ["Ceremony", "Drinks", "Dinner", "First dance", "Dance floor"];
-  var LIMIT = 1040;                       /* usable height of one printed page, in px at 794 wide */
+  var LIMIT = 1020;                       /* usable height of one printed page, in px at 794 wide; Safari's US Letter page is 1027 */
 
   function lineup() { return { name: "", price: "", players: "", space: "", power: "" }; }
   function video() { return { label: "", url: "" }; }
@@ -91,14 +91,32 @@
   /* "from" is added by the sheet: not twice, and not before words such as "Ask us" */
   function amount(p) { return t(p).replace(/^from\s+/i, ""); }
   function fromTag(p) { return /\d/.test(p) ? "<small>from</small>" : ""; }
-  function priceNumber(p) { var m = String(p).match(/\d{1,3}(?:[ ,.]\d{3})+|\d+/); return m ? +m[0].replace(/\D/g, "") : NaN; }
+  /* One plain price: a number ("1,400", "1 400", "1’400", "1.400,50", "1.5k") with an optional currency or a short
+     word on either side. Anything else, such as a range or "Ask us", is null. */
+  var PRICE = /^((?:\p{L}{1,3}\.?\s?)?\p{Sc}?)\s*(\d{1,3}(?:([\s,.'’ʼ])\d{3})(?:\3\d{3})*|\d+)([.,]\d{1,2})?(?:[.,][-–—]+)?(?:\s*(k)(?!\p{L}))?\s*(\p{Sc}|\p{L}{1,7}\.?)?\s*\+?$/iu;
+  function readPrice(p) {
+    var m = amount(p).match(PRICE);
+    if (!m || (m[3] && (m[5] || m[4] && m[4][0] === m[3]))) return null;       /* "1.400k" could be two prices */
+    return { n: +(m[2].replace(/\D/g, "") + (m[4] || "").replace(",", ".")) * (m[5] ? 1000 : 1), unit: (m[1] + (m[6] || "")).replace(/[\s.]/g, "").toLowerCase() };
+  }
+  /* The lowest price, for the top of the sheet. Empty unless two or more lineups have a price and every price
+     can be read and compared: the same currency, or no currency beside a plain one. */
   function fromPrice(L) {
-    var best = "", n = Infinity;
-    L.forEach(function (l) { var x = priceNumber(l.price); if (x < n) { n = x; best = amount(l.price); } });
-    return best;
+    var priced = L.filter(function (l) { return t(l.price); }), best = "", n = Infinity, unit = "";
+    if (priced.length < 2) return "";
+    for (var i = 0; i < priced.length; i++) {
+      var x = readPrice(priced[i].price);
+      if (!x) return "";
+      if (x.unit && unit && x.unit !== unit) return "";
+      unit = unit || x.unit;
+      if (x.n < n) { n = x.n; best = amount(priced[i].price); }
+    }
+    var bare = priced.some(function (l) { return !readPrice(l.price).unit; });
+    return bare && unit && !/^\p{L}{0,3}\p{Sc}$/u.test(unit) ? "" : best;
   }
   /* links print without the clutter; the PDF link keeps the full address */
   function shownUrl(u) {
+    if (!href(u)) return t(u);
     var s = t(u).replace(/^https?:\/\//i, "").replace(/^www\./i, ""), hash = "", at = s.indexOf("#");
     if (at >= 0) { hash = s.slice(at); s = s.slice(0, at); }
     var q = s.indexOf("?"), path = q < 0 ? s : s.slice(0, q);
@@ -106,16 +124,45 @@
     return (path + (kept.length ? "?" + kept.join("&") : "") + hash).replace(/\/$/, "");
   }
   function breakable(s) { return esc(s).replace(/(@|\/|\?|&amp;)/g, "$1<wbr>"); }
-  function href(u) { u = t(u); return /^https?:\/\//i.test(u) ? u : "https://" + u; }
+  /* Links are made only from one real address each; "" means print it as plain text. */
+  var HOST = /^(?!www\.[^.]*$)(?:[\p{L}\p{N}](?:[\p{L}\p{M}\p{N}-]*[\p{L}\p{M}\p{N}])?\.)+(?:\p{L}[\p{L}\p{M}]+|xn--[a-z0-9-]+)(?::\d{1,5})?$/iu;
+  function href(u) {
+    u = t(u);
+    var bare = u.replace(/^https?:\/\//i, "");
+    if (/\s/.test(u) || !HOST.test(bare.split(/[\/?#]/)[0])) return "";                          /* "@ourband", "IG: ourband", "soon" */
+    if (/[,;|]$|[^\/=:]https?:\/\/|[,;|](?:https?:|@|[^\/?#&=,;|]+\.\p{L}{2,}(?:[\/?#:,;|]|$))/iu.test(bare)) return "";    /* "a.com/x,b.com/y" */
+    return bare === u ? "https://" + u : u;
+  }
+  function mailto(v) { v = t(v); return /^[^\s@,;:<>()]+@[^\s@,;:<>()]+\.[^\s@,;:<>().]+$/.test(v) ? "mailto:" + v : ""; }
+  function tel(v) { v = t(v); return /^\+?[\d\s().-]+$/.test(v) && /\d{3}/.test(v) && v.replace(/\D/g, "").length < 16 ? "tel:" + (v[0] === "+" ? v.replace(/\(0\)/, "") : v).replace(/[^\d+]/g, "") : ""; }
 
   /* ---------- the paper ---------- */
-  /* largest type size at which the longest of these words still fits the 698px measure */
+  /* a first guess, from the letter count, at the largest type the longest of these words fits the 698px measure in;
+     fitWords then measures the real words */
   function fitted(words, max) {
     var n = words.reduce(function (m, w) { return Math.max(m, w.length); }, 1);
     return Math.max(18, Math.min(max, Math.floor(690 / (n * 0.62))));
   }
+  /* Makes names and large contacts smaller until no word is broken in the middle. force: also over the sizes the
+     phone dialog sets. */
+  function fitWords(root, force) {
+    root.querySelectorAll("h1, .o-p2 h2, .o-lineups h2, .o-book[style]").forEach(function (el) {
+      var s = el.style, room = (el.closest(".o-p2") || el).getBoundingClientRect().width, size = parseFloat(getComputedStyle(el).fontSize);
+      var least = Math.min(size, force || el.matches(".o-lineups h2") ? 11 : 18), wide = function () {
+        s.overflowWrap = "normal"; s.width = "min-content";
+        var w = el.getBoundingClientRect().width;
+        s.overflowWrap = s.width = "";
+        return w;
+      };
+      for (var w = wide(); w > room - 1 && size > least; w = wide()) {
+        size = Math.max(least, Math.min(size - 1, Math.floor(size * (room - 1) / w)));
+        s.setProperty("font-size", size + "px", force ? "important" : "");
+      }
+      if (!s.length) el.removeAttribute("style");
+    });
+  }
   function topHTML(d, L, o) {
-    var from = L.filter(function (l) { return !isNaN(priceNumber(l.price)); }).length > 1 ? fromPrice(L) : "", n = t(d.name);
+    var from = fromPrice(L), n = t(d.name);
     var size = n.length > 64 ? "len-xl" : n.length > 40 ? "len-l" : n.length > 22 ? "len-m" : "";
     var big = o.poster && n ? ' style="font-size:' + fitted(n.split(/[\s-]+/), n.length > 64 ? 52 : n.length > 40 ? 68 : n.length > 22 ? 92 : 128) + 'px"' : "";
     return (o.stamp ? '<p class="o-stamp">Made-up example. Not a real band.</p>' : "") +
@@ -142,18 +189,23 @@
     if (m) return "<b>" + esc(m[1]) + "</b><span>" + esc(m[2]) + "</span>";
     return '<b class="' + (v.length > 7 ? "wordy" : "") + '">' + esc(v) + "</b>";
   }
-  function songSpans(list) { return '<p class="o-songs" dir="auto">' + list.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") + "</p>"; }
-  function dayHTML(M, withSongs) {
+  /* Songs read down each column. The columns are built here because Safari does not print CSS columns. */
+  function songCols(list, cols) {
+    var each = Math.ceil(list.length / cols), out = "";
+    for (var i = 0; i < list.length; i += each) out += "<span>" + list.slice(i, i + each).map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") + "</span>";
+    return '<p class="o-songs" dir="auto">' + out + "</p>";
+  }
+  function dayHTML(M, cols) {
     if (!M.length) return "";
     return '<ol class="o-day">' + M.map(function (m) {
-      return '<li><div class="o-len">' + lenHTML(m.length) + '</div><div class="o-what"><h3>' + esc(m.name) + "</h3>" + (withSongs && m.songs.length ? songSpans(m.songs) : "") + "</div></li>";
+      return '<li><div class="o-len">' + lenHTML(m.length) + '</div><div class="o-what"><h3>' + esc(m.name) + "</h3>" + (cols && m.songs.length ? songCols(m.songs, cols) : "") + "</div></li>";
     }).join("") + "</ol>";
   }
   function footHTML(d, o) {
     var room = [t(d.loadin) && "Load-in: " + d.loadin, t(d.outdoor) && "Outdoors: " + d.outdoor, t(d.bring) && "We bring: " + d.bring].filter(Boolean);
     var V = d.videos.filter(function (v) { return t(v.url); });
-    var link = function (text, url) { var shown = /^mailto:/.test(url) ? breakable(text).replace(/\./g, ".<wbr>") : breakable(text); return o.links ? '<a href="' + esc(url) + '">' + shown + "</a>" : shown; };
-    var book = [t(d.email) && link(t(d.email), "mailto:" + t(d.email)), t(d.phone) && link(t(d.phone), "tel:" + t(d.phone).replace(/[^\d+]/g, "")), t(d.web) && link(shownUrl(d.web), href(d.web))].filter(Boolean);
+    var link = function (text, url) { var shown = /^mailto:/.test(url) ? breakable(text).replace(/\./g, ".<wbr>") : breakable(text); return o.links && url ? '<a href="' + esc(url) + '">' + shown + "</a>" : shown; };
+    var book = [t(d.email) && link(t(d.email), mailto(d.email)), t(d.phone) && link(t(d.phone), tel(d.phone)), t(d.web) && link(shownUrl(d.web), href(d.web))].filter(Boolean);
     if (!room.length && !V.length && !book.length) return o.ghost ? '<footer class="o-foot"><section class="o-book o-ghost"><h2>Book us</h2><p>Your email, phone or website</p></section></footer>' : "";
     return '<div class="o-spacer"></div><footer class="o-foot' + (!room.length && !V.length ? " o-foot--only" : "") + '">' +
       (room.length ? "<section><h2>For the venue</h2>" + room.map(function (r) { return '<p dir="auto">' + esc(r) + "</p>"; }).join("") + "</section>" : "") +
@@ -163,27 +215,29 @@
   function songPageHTML(d, sets, n) {
     return '<header class="o-p2"><h2 dir="auto">' + esc(t(d.name) || "Our") + (n ? ": more songs" : ": songs") + "</h2><p>" + esc(t(d.email) || t(d.phone) || shownUrl(d.web)) + "</p></header>" +
       sets.map(function (m) {
-        return '<div class="o-set"><h3>' + esc(m.name) + (m.cont ? ", continued" : "") + (m.length && !m.cont ? " <i>" + esc(m.length) + "</i>" : "") + "</h3>" + songSpans(m.songs) + "</div>";
+        return '<div class="o-set"><h3>' + esc(m.name) + (m.cont ? ", continued" : "") + (m.length && !m.cont ? " <i>" + esc(m.length) + "</i>" : "") + "</h3>" + songCols(m.songs, 3) + "</div>";
       }).join("");
   }
 
   var ruler;
-  function height(html, cls, f) {
+  /* one page as it will print: its words fitted, and its height */
+  function lay(html, cls, f) {
     if (!ruler) { ruler = document.createElement("div"); ruler.setAttribute("aria-hidden", "true"); ruler.style.cssText = "position:absolute;left:-12000px;top:0;visibility:hidden"; document.body.appendChild(ruler); }
     ruler.innerHTML = '<div class="sheet ' + cls + '" style="min-height:0;width:' + 794 / f + 'px">' + html + "</div>";
-    var h = ruler.firstChild.offsetHeight * f;
+    fitWords(ruler);
+    var p = { html: ruler.firstChild.innerHTML, cls: cls, f: f, h: ruler.firstChild.offsetHeight * f };
     ruler.innerHTML = "";
-    return h;
+    return p;
   }
   function shrink(html, cls) {
-    for (var f = 1; f >= 0.839; f = Math.round((f - 0.02) * 100) / 100) if (height(html, cls, f) <= LIMIT) return { html: html, cls: cls, f: f };
+    for (var f = 1; f >= 0.839; f = Math.round((f - 0.02) * 100) / 100) { var p = lay(html, cls, f); if (p.h <= LIMIT) return p; }
     return null;
   }
   /* fills one song page at a time, so every page carries the band's name and a contact */
   function songPages(d, M) {
     var left = M.filter(function (m) { return m.songs.length; }), pages = [], cur = [];
     var part = function (m, from, to, cont) { return { name: m.name, length: m.length, songs: m.songs.slice(from, to), cont: cont }; };
-    var fits = function (sets) { return height(songPageHTML(d, sets, pages.length), "", 1) <= LIMIT; };
+    var fits = function (sets) { return lay(songPageHTML(d, sets, pages.length), "", 1).h <= LIMIT; };
     while (left.length) {
       var m = left.shift();
       if (fits(cur.concat([m]))) { cur.push(m); continue; }
@@ -194,7 +248,7 @@
       pages.push(cur); cur = [];
     }
     if (cur.length) pages.push(cur);
-    return pages.map(function (sets, i) { return { html: songPageHTML(d, sets, i), cls: "", f: 1 }; });
+    return pages.map(function (sets, i) { return lay(songPageHTML(d, sets, i), "", 1); });
   }
 
   /* The whole long-sheet rule lives here:
@@ -205,21 +259,24 @@
       return { pages: [{ cls: "", f: 1, html: o.ghost ? topHTML(d, L, o) + '<div class="o-blankmid">Your lineups, your day and your songs<br>appear here as you type.</div>' + footHTML(d, o)
         : '<p style="font-size:18px">Nothing to print yet. Add your band name and one way to reach you, then print again.</p>' }], kind: "blank", count: 1 };
     }
-    var body = function (withSongs) { return topHTML(d, L, o) + lineupsHTML(L) + dayHTML(M, withSongs); };
-    var full = body(true) + footHTML(d, o), p;
+    var body = function (cols) { return topHTML(d, L, o) + lineupsHTML(L) + dayHTML(M, cols); };
+    var full = body(3) + footHTML(d, o), p;
     if (!M.length) {
       var po = Object.assign({ poster: true, solo: !L.length }, o), big = topHTML(d, L, po) + lineupsHTML(L) + footHTML(d, po), pc = "roomy poster" + (po.solo ? " solo" : "");
-      if (height(big, pc, 1) <= LIMIT) return { pages: [{ html: big, cls: pc, f: 1 }], kind: "fits", count: 1 };
+      p = lay(big, pc, 1);
+      if (p.h <= LIMIT) return { pages: [p], kind: "fits", count: 1 };
     }
-    if (height(full, "roomy", 1) <= LIMIT) return { pages: [{ html: full, cls: "roomy", f: 1 }], kind: "fits", count: 1 };
-    if (height(full, "", 1) <= LIMIT) return { pages: [{ html: full, cls: "", f: 1 }], kind: "fits", count: 1 };
+    p = lay(full, "roomy", 1);
+    if (p.h > LIMIT) p = lay(full, "", 1);
+    if (p.h <= LIMIT) return { pages: [p], kind: "fits", count: 1 };
+    full = body(4) + footHTML(d, o);
     p = shrink(full, "dense");
     if (p) return { pages: [p], kind: "tight", count: 1 };
-    if (!hasSongs) return { pages: [{ html: full, cls: "dense", f: 0.84 }], kind: "over", count: Math.ceil(height(full, "dense", 0.84) / LIMIT) };
-    var first = body(false) + '<p class="o-more">Song list starts on the next page.</p>' + footHTML(d, o);
-    var p1 = shrink(first, "") || shrink(first, "dense") || { html: first, cls: "dense", f: 0.84 };
+    if (!hasSongs) { p = lay(full, "dense", 0.84); return { pages: [p], kind: "over", count: Math.ceil(p.h / LIMIT) }; }
+    var first = body(0) + '<p class="o-more">Song list starts on the next page.</p>' + footHTML(d, o);
+    var p1 = shrink(first, "") || shrink(first, "dense") || lay(first, "dense", 0.84);
     var rest = songPages(d, M);
-    return { pages: [p1].concat(rest), kind: "two", count: Math.max(1, Math.ceil(height(p1.html, p1.cls, p1.f) / LIMIT)) + rest.length };
+    return { pages: [p1].concat(rest), kind: "two", count: Math.max(1, Math.ceil(p1.h / LIMIT)) + rest.length };
   }
   function sheetTag(p, extra) { return '<div class="sheet ' + p.cls + '" style="--fit:' + p.f + ";zoom:" + p.f + ";width:" + (794 / p.f) + "px;min-height:" + (1056 / p.f) + 'px"' + (extra || "") + ">" + p.html + "</div>"; }
   function message(r) {
@@ -265,8 +322,17 @@
     return '<div class="k-field ' + (o.cls || "") + '"><label class="k-label' + (o.hide ? " k-vh" : "") + '" for="' + id + '">' + esc(label) + "</label>" + ctl + "</div>";
   }
   function isOpen(key) { return !!open[key]; }
-  function fold(key, title, note, inner) {
-    return '<details class="bpk-fold" data-fold="' + key + '"' + (isOpen(key) ? " open" : "") + "><summary><b>" + title + "</b>" + (note ? " <i>" + esc(note) + "</i>" : "") + '</summary><div class="bpk-fold-in">' + inner + "</div></details>";
+  /* what a closed group holds; refresh() writes it into the group's summary */
+  function foldNote(key) {
+    var l = S.lineups[key.slice(4)], n;
+    if (/^need/.test(key)) return l ? [t(l.space), t(l.power)].filter(Boolean).join(", ") : "";
+    if (key === "about") return [t(S.line), t(S.area)].filter(Boolean).join(", ");
+    if (key === "venue") { n = [S.loadin, S.outdoor, S.bring].filter(t).length; return n ? n + " filled" : ""; }
+    if (key === "videos") { n = S.videos.filter(any).length; return n ? n + (n === 1 ? " link" : " links") : ""; }
+    return "";
+  }
+  function fold(key, title, inner) {
+    return '<details class="bpk-fold" data-fold="' + key + '"' + (isOpen(key) ? " open" : "") + "><summary><b>" + title + '</b></summary><div class="bpk-fold-in">' + inner + "</div></details>";
   }
   function confirmBox(question, yes, act, i) {
     return '<div class="bpk-confirm" role="group" aria-label="' + esc(question) + '"><span>' + esc(question) + '</span><button type="button" class="k-btn k-btn--ghost" data-act="' + act + '" data-i="' + i + '">' + yes + '</button><button type="button" class="k-btn" data-act="keep" data-from="' + act + '" data-i="' + i + '">Keep it</button></div>';
@@ -286,11 +352,11 @@
       '<p class="bpk-hint">One way to reach you is enough.</p></section>';
 
     h += '<section class="bpk-sec" aria-labelledby="h-who"><h2 class="bpk-h2" id="h-who">Who can play <span class="bpk-opt">optional</span></h2>' + S.lineups.map(function (l, i) {
-      var p = "lineups." + i + ".", extra = [t(l.space), t(l.power)].filter(Boolean).join(", ");
+      var p = "lineups." + i + ".";
       var head = '<legend class="k-vh">Lineup ' + (i + 1) + "</legend>" +
         '<div class="bpk-l1">' + field("Lineup", p + "name", { ph: "e.g. Trio" }) + field("From price", p + "price", { ph: "e.g. $900" }) + "</div>" +
         field("Who plays", p + "players", { ph: "e.g. voice, guitar, bass", rows: 1 });
-      var need = fold("need" + i, "Space and power", extra, '<div class="bpk-2">' + field("Space needed", p + "space", { ph: "e.g. 8 × 6 ft" }) + field("Power needed", p + "power", { ph: "e.g. 1 outlet" }) + "</div>");
+      var need = fold("need" + i, "Space and power", '<div class="bpk-2">' + field("Space needed", p + "space", { ph: "e.g. 8 × 6 ft" }) + field("Power needed", p + "power", { ph: "e.g. 1 outlet" }) + "</div>");
       return '<fieldset class="bpk-line">' + head + '<div class="bpk-rowfoot">' + need + (S.lineups.length > 1 ? removeBtn("lineup", i, t(l.name) || "lineup " + (i + 1)) : "") + "</div></fieldset>";
     }).join("") + '<button type="button" class="k-btn k-btn--ghost k-btn--sm bpk-add" data-act="add-lineup">Add a lineup</button></section>';
 
@@ -302,13 +368,10 @@
           '<div class="bpk-songs" id="songs-' + i + '"' + (on ? "" : " hidden") + ">" + field(MOMENTS[i] + " songs", p + "songs", { rows: 4, hide: true, ph: "One song per line. You can paste a whole list." }) + "</div></li>";
       }).join("") + "</ol></section>";
 
-    var about = [t(S.line), t(S.area)].filter(Boolean).join(", ");
-    var venue = [S.loadin, S.outdoor, S.bring].filter(t).length;
-    var vids = S.videos.filter(any).length;
     h += '<section class="bpk-sec" aria-labelledby="h-more"><h2 class="bpk-h2" id="h-more">More <span class="bpk-opt">optional</span></h2><div class="bpk-folds">' +
-      fold("about", "About you", about, field("One line about you", "line", { rows: 2, ph: "What you play, and for whom" }) + field("Where you play", "area", { ph: "e.g. up to 90 miles" })) +
-      fold("venue", "What the venue should know", venue ? venue + " filled" : "", field("Load-in", "loadin", { rows: 1, ph: "e.g. 90 minutes before guests" }) + field("Outdoors we need", "outdoor", { rows: 1, ph: "e.g. a roof and a dry floor" }) + field("We bring", "bring", { rows: 1, ph: "e.g. our own PA and lights" })) +
-      fold("videos", "Videos", vids ? vids + (vids === 1 ? " link" : " links") : "", S.videos.map(function (v, i) {
+      fold("about", "About you", field("One line about you", "line", { rows: 2, ph: "What you play, and for whom" }) + field("Where you play", "area", { ph: "e.g. up to 90 miles" })) +
+      fold("venue", "What the venue should know", field("Load-in", "loadin", { rows: 1, ph: "e.g. 90 minutes before guests" }) + field("Outdoors we need", "outdoor", { rows: 1, ph: "e.g. a roof and a dry floor" }) + field("We bring", "bring", { rows: 1, ph: "e.g. our own PA and lights" })) +
+      fold("videos", "Videos", S.videos.map(function (v, i) {
         return '<div class="bpk-2">' + field("What it shows", "videos." + i + ".label", { ph: "e.g. full band, live" }) + field("Link", "videos." + i + ".url", { ph: "example.com/video", attr: ' inputmode="url" spellcheck="false"' }) + "</div>" + (S.videos.length > 1 ? removeBtn("video", i, "video " + (i + 1)) : "");
       }).join("") + '<button type="button" class="k-btn k-btn--ghost k-btn--sm bpk-add" data-act="add-video">Add a video</button>') + "</div></section>";
 
@@ -327,6 +390,12 @@
     if (r.textContent !== msg) r.textContent = msg;
     r.toggleAttribute("data-ok", name && reach);
     S.moments.forEach(function (m, i) { var b = document.querySelector('[data-act="songs"][data-i="' + i + '"]'); if (b) { b.textContent = songsLabel(i); b.setAttribute("aria-label", songsLabel(i) + ", " + MOMENTS[i]); } });
+    document.querySelectorAll("#form [data-fold]").forEach(function (f) {
+      var note = foldNote(f.getAttribute("data-fold")), sum = f.querySelector("summary"), el = sum.querySelector("i");
+      if (!note) { if (el) el.remove(); return; }
+      if (!el) { el = document.createElement("i"); sum.append(" ", el); }
+      if (el.textContent !== note) el.textContent = note;
+    });
     var empty = isBlank(S);
     if ($("clearbtn")) $("clearbtn").hidden = empty;
     if ($("backbtn")) $("backbtn").hidden = !(empty && backup);
@@ -355,7 +424,7 @@
     var room = [t(S.loadin) && "Load-in: " + t(S.loadin), t(S.outdoor) && "Outdoors: " + t(S.outdoor), t(S.bring) && "We bring: " + t(S.bring)].filter(Boolean);
     if (room.length) o.push.apply(o, ["", "FOR THE VENUE"].concat(room));
     var V = S.videos.filter(function (v) { return t(v.url); });
-    if (V.length) { o.push("", "WATCH"); V.forEach(function (v) { o.push([t(v.label), href(v.url)].filter(Boolean).join(": ")); }); }
+    if (V.length) { o.push("", "WATCH"); V.forEach(function (v) { o.push([t(v.label), href(v.url) || t(v.url)].filter(Boolean).join(": ")); }); }
     var book = [t(S.email), t(S.phone), t(S.web)].filter(Boolean);
     if (book.length) o.push.apply(o, ["", "BOOK US"].concat(book));
     return o.join("\n").trim();
@@ -367,7 +436,7 @@
     $("example-title").textContent = own ? "Your sheet" : "A made-up example";
     $("example-note").textContent = own ? "Check every word and link before you send it." : "Not a real band. Your form has not changed, and printing still prints your own sheet.";
     $("example-pages").innerHTML = pagesHTML(plan(own ? S : EXAMPLE, own ? { ghost: true, links: false } : { stamp: true, links: false }));
-    dlg.showModal(); dlg.scrollTop = 0; scalePages(dlg);
+    dlg.showModal(); dlg.scrollTop = 0; scalePages(dlg); fitWords(dlg, true);
     dlg.onclose = function () { btn.focus(); };
   }
 
@@ -446,7 +515,7 @@
   var TITLE = document.title;
   window.addEventListener("beforeprint", function () { paint(); document.title = (t(S.name) || "Band") + " - press kit"; });
   window.addEventListener("afterprint", function () { document.title = TITLE; });
-  window.addEventListener("resize", function () { scalePages(); });
+  window.addEventListener("resize", function () { scalePages(); if ($("example").open) fitWords($("example"), true); });
 
   $("tool").innerHTML = '<div class="bpk-grid"><div><form id="form" class="k-card bpk-card" onsubmit="return false" novalidate></form>' +
     '<div class="bpk-phone"><details class="bpk-fold" id="see" data-fold="see"><summary>See the sheet as it will print</summary><button type="button" class="k-btn k-btn--ghost k-btn--sm bpk-read" data-act="read" aria-haspopup="dialog">Read it larger</button><div class="bpk-pages" data-mine></div><p class="bpk-fitmsg" aria-hidden="true"></p></details></div></div>' +
