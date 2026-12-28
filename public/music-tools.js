@@ -767,7 +767,8 @@
         var room = sheetEl.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
         sheetEl.classList.toggle("is-stacked", room < 460 || table.offsetWidth > room + 1);
       }
-      if (window.ResizeObserver) new ResizeObserver(fit).observe(sheetEl); else window.addEventListener("resize", fit);
+      // Next frame, not inside the observer: a layout change there makes Safari report a ResizeObserver loop.
+      if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(fit); }).observe(sheetEl); else window.addEventListener("resize", fit);
       function load(s) {
         s = M.splitMigrate(s) || M.splitMigrate({ date: today() });
         SONG.forEach(function (k) { if (song[k]) song[k].value = s[k] || ""; });
