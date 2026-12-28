@@ -18,6 +18,7 @@ engines are told not to index them. Anyone with the address can read them.
 | `/music/royalty-basics`, `pros-performance`, `mechanicals-mlc`, `recorded-neighboring`, `metadata-registration`, `unclaimed-recovery`, `ai-rights`, `producer-royalties` (the areas written so far) | `/music/<area>.md`, one file per area |
 | `/music/claims`, `glossary`, `reference`, `sources`, `claimable`, `tools`, `ai-tools` | `/music/claims.md`, `glossary.md`, `reference.md`, `sources.md`, `claimable.md`, `tools.md`, `ai-tools.md` |
 | `/listening-club` | `/listening-club.md` |
+| `/fitness/attempt-calculator`, `/fitness/return-to-lifting`, `/music/split-sheet` (the tools with their own pages) | the `.md` file beside each, linked from the page and listed in `llms.txt`. Not in the Worker's list, so no markdown negotiation or `Link` header yet |
 | `/about` | `/about.md` |
 
 `/llms.txt` lists them all. The fitness twins are generated from the same data as the

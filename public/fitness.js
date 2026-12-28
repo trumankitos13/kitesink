@@ -805,6 +805,7 @@
     if (!el) return;
     el.hidden = !names.length;
     el.textContent = names.length ? "Built on example inputs: " + names.join(", ") + ". " + (local ? "Put in your own for your number." : "Put in your own here or in My numbers for your numbers.") : "";
+    if (names.length && !$("mine")) el.textContent = "Example numbers. Type your own.";   // a tool on its own page
   }
 
   /* My numbers: the shared `me` (see F.meSet). ME.val(field, example) is the visitor's value or the
@@ -1048,6 +1049,7 @@
      them (here, in My numbers or in another tool), else the examples below, and saved to ME only
      when typed here. Goal, activity and the sliders are this tool's own. */
   boot(function () {
+    if (!$("m-units")) return;
     var EX = { kg: 75, cm: 175, age: 30, sex: "m" };   // the examples the fields start with
     var units = seg($("m-units"), saved.units || ME.units(), "metric", function () { showBody(); paintUnits(); calc(); });
     var sex = seg($("m-sex"), ME.val("sex", EX.sex), EX.sex, calc);
@@ -1188,6 +1190,7 @@
 
   /* ---------- 2. effective reps ---------- */
   boot(function () {
+    if (!$("r-reps")) return;
     var log = [];
     function paint() {
       var reps = val("r-reps"), rir = val("r-rir"), eff = F.effective(reps, rir), html = "";
@@ -1271,6 +1274,7 @@
      failure); it starts at 0, which is the estimate as it always was. Effort reads as reps in
      reserve or as RPE, from the guide's chart in #tool-data. */
   boot(function () {
+    if (!$("l-units")) return;
     var RPE = withWords("rpe", { rir: 1, feel: 2, use: 3 });
     var units = seg($("l-units"), saved.loadUnits || (ME.units() === "imperial" ? "lb" : ""), "kg", function () { showLift(); calc(); });
     var fx = seg($("l-fx"), saved.loadFx, "rir", function () { options(); calc(); });
@@ -1380,11 +1384,11 @@
       if (long && L) LIFTS.forEach(function (l) {
         if (!(kg[l[0]] > 0)) return;
         var best = lb() ? F.lb(kg[l[0]]) : kg[l[0]], s = F.startLoads(best, L.pct, step);
-        got.push("<tr><th scope=\"row\">" + l[1] + "</th><td>" + wt(Math.round(best * 10) / 10) + " " + units.get() + "</td><td>" + wt(s[0]) + "\u2013" + wt(s[1]) + " " + units.get() + "</td></tr>");
+        got.push("<tr><th scope=\"row\">" + l[1] + "</th><td>" + wt(Math.round(best * 10) / 10) + "\u00a0" + units.get() + "</td><td>" + wt(s[0]) + "\u2013" + wt(s[1]) + "\u00a0" + units.get() + "</td></tr>");
       });
       $("cb-loads-wrap").hidden = !long;
       $("cb-loads").innerHTML = got.join("") || '<tr><td colspan="3">Enter an old best to see where to start.</td></tr>';
-      $("cb-loads-note").innerHTML = long && L ? esc(L.pct[0] + " to " + L.pct[1] + "% of each old best, rounded to " + step + " " + units.get() + ": ") + '<a href="' + esc(L.href) + '">the guide’s starting point, or lighter</a>.' : "";
+      $("cb-loads-note").innerHTML = long && L ? esc(L.pct[0] + " to " + L.pct[1] + "% of each old best, rounded to " + step + "\u00a0" + units.get() + ": ") + '<a href="' + esc(L.href) + '">the guide’s starting point, or lighter</a>.' : "";
       say("cb-say", span(n, u) + " away: " + T.rows[row][0] + ". " + T.rows[row][2] + "." + (back ? " " + back : ""));
     }
     show(); calc();
@@ -1445,6 +1449,7 @@
 
   /* ---------- 4. travel workout ---------- */
   boot(function () {
+    if (!$("t-time")) return;
     var time = seg($("t-time"), saved.tMin, "20", build), level = seg($("t-level"), saved.tLevel, "2", build), format = seg($("t-format"), saved.tFormat, "circuit", build);
     var seed = Math.floor(Math.random() * 1e9), last = null;
     var toggles = [].slice.call($("t-equip").querySelectorAll("button[value]"));
@@ -1514,7 +1519,8 @@
       [].forEach.call(document.querySelectorAll(".a-unit"), function (el) { el.textContent = u; });
     }
     // A meet loads kilograms, so kilograms always lead; pounds follow when that is the chosen unit.
-    function cell(v) { return wt(v) + " kg" + (units.get() === "lb" ? "<small>" + num(F.lb(v)) + " lb</small>" : ""); }
+    function cell(v) { return wt(v) + "\u00a0kg" + (units.get() === "lb" ? " <small>" + num(F.lb(v)) + "\u00a0lb</small>" : ""); }
+    function rung(v) { return "<span>" + wt(v) + "\u00a0kg" + (units.get() === "lb" ? " <small><i>\u00b7 </i>" + num(F.lb(v)) + "\u00a0lb</small>" : "") + "</span>"; }
     function calc() {
       var st = style.get(), sets = {}, valid = 0;
       LIFTS.forEach(function (l) { kg[l[0]] = box[l[0]].get(); });
@@ -1532,8 +1538,8 @@
       var w = warm.get(), name = LIFTS.filter(function (l) { return l[0] === w; })[0][1];
       $("a-warm-h").textContent = name + " warm-up ladder";
       $("a-ladder").innerHTML = sets[w] ? F.warmups(sets[w][0]).map(function (x) {
-        return "<li><span>" + wt(x.kg) + " kg" + (units.get() === "lb" ? " · " + num(F.lb(x.kg)) + " lb" : "") + "</span><span>× " + x.reps + "</span></li>";
-      }).join("") + "<li><span>" + wt(sets[w][0]) + " kg" + (units.get() === "lb" ? " · " + num(F.lb(sets[w][0])) + " lb" : "") + "</span><span>opener, on the platform</span></li>" : "";
+        return "<li>" + rung(x.kg) + "<span>× " + x.reps + "</span></li>";
+      }).join("") + "<li>" + rung(sets[w][0]) + "<span>opener, on the platform</span></li>" : "";
       say("a-say", allIn ? "Suggested openers: squat " + wt(sets.squat[0]) + ", bench " + wt(sets.bench[0]) + ", deadlift " + wt(sets.dead[0]) + " kilograms. Total if every third goes: " + wt(sum(2)) + " kilograms."
         : "Enter your best single for each lift.");
       store.set({ att: { units: units.get(), style: st, warm: w, squat: kg.squat, bench: kg.bench, dead: kg.dead, junior: !!(store.get().att || {}).junior } });
@@ -1554,7 +1560,7 @@
     // body weight: My numbers' (example: what the box starts with), to 0.01 kg or 0.1 lb
     var kgBox = unitField($("wc-kg"), { kind: "mass", imp: lb, per: [100, 10], me: "kg", example: val("wc-kg"), input: function () { calc(); } });
     function show() { kgBox.show(); $("wc-u").textContent = lb() ? "lb" : "kg"; }
-    function both(v) { var d = F.places(v); return num(v, d) + " kg" + (lb() ? " (" + num(F.lb(v), d) + " lb)" : ""); }
+    function both(v) { var d = F.places(v); return num(v, d) + "\u00a0kg" + (lb() ? " (" + num(F.lb(v), d) + "\u00a0lb)" : ""); }
     $("wc-jr").addEventListener("change", function () { jr = $("wc-jr").checked; store.set({ att: Object.assign({}, store.get().att, { junior: jr }) }); calc(); });
     $("a-units").addEventListener("click", function () { setTimeout(function () { show(); calc(); }, 0); });
     onMe(function (keys) {
@@ -1565,13 +1571,13 @@
       var kg = kgBox.get(), r = kg >= 30 && kg <= 300 ? F.ipfClass(kg, sex.get(), jr, T) : null, out = $("wc-out");
       out.classList.toggle("is-empty", !r);
       exampleNote($("wc-ex"), r ? [["sex", "sex"], ["kg", "body weight"]].filter(function (f) { return !ME.has(f[0]); }).map(function (f) { return f[1]; }) : []);
-      if (!r) { $("wc-class").textContent = "\u2014"; $("wc-sub").textContent = "Enter a body weight between 30 and 300 kg."; $("wc-below").textContent = ""; say("wc-say", $("wc-sub").textContent); return; }
-      $("wc-class").textContent = r.name + " kg";
-      $("wc-sub").textContent = r.open ? "Over " + num(r.floor, 1) + " kg: the open class, with no upper limit." :
-        both(kg) + " is " + both(r.under) + " under the " + r.name + " kg limit" + (r.floor != null ? " (over " + num(r.floor, 1) + ", up to " + num(r.limit, 1) + " kg)." : " (up to " + num(r.limit, 1) + " kg).");
+      if (!r) { $("wc-class").textContent = "\u2014"; $("wc-sub").textContent = "Enter a body weight between 30 and 300\u00a0kg."; $("wc-below").textContent = ""; say("wc-say", $("wc-sub").textContent); return; }
+      $("wc-class").textContent = r.name + "\u00a0kg";
+      $("wc-sub").textContent = r.open ? "Over " + num(r.floor, 1) + "\u00a0kg: the open class, with no upper limit." :
+        both(kg) + " is " + both(r.under) + " under the " + r.name + "\u00a0kg limit" + (r.floor != null ? " (over " + num(r.floor, 1) + ", up to " + num(r.limit, 1) + "\u00a0kg)." : " (up to " + num(r.limit, 1) + "\u00a0kg).");
       var junior = T[sex.get() === "f" ? "f" : "m"].filter(function (c) { return c.junior; })[0];   // the build fails without one
-      $("wc-below").textContent = r.below ? "The class below is " + r.below.name + " kg. Making it means weighing " + both(r.below.cut) + " less at weigh-in: " + num(r.below.pct, r.below.pct < 0.1 ? 2 : 1) + "% of your body weight."
-        : "There is no lighter class " + (jr || !junior ? "in the IPF." : "for you: the " + junior.name + " kg class is for sub-juniors and juniors only.");
+      $("wc-below").textContent = r.below ? "The class below is " + r.below.name + "\u00a0kg. Making it means weighing " + both(r.below.cut) + " less at weigh-in: " + num(r.below.pct, r.below.pct < 0.1 ? 2 : 1) + "% of your body weight."
+        : "There is no lighter class " + (jr || !junior ? "in the IPF." : "for you: the " + junior.name + "\u00a0kg class is for sub-juniors and juniors only.");
       say("wc-say", "IPF class " + r.name + " kilograms." + (r.below ? " The class below is " + r.below.name + ", " + num(r.below.cut, 1) + " kilograms lighter." : ""));
     }
     show(); calc();
