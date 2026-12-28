@@ -157,14 +157,15 @@ cd public && python3 -m http.server 8000     # open http://localhost:8000/blog.h
 Check the index shows the post, the link opens the page, and the reading bar moves. Then:
 
 ```bash
+git switch -c blog-my-post-slug    # put the change on a new branch
 python3 scripts/build_agent_files.py   # redraw the lists that show without scripts
 python3 scripts/check_site.py
 git add -A
 git commit -m "Blog: add 'Your title'"
-git push          # to dev → PR → main, or push main directly
+git push -u origin HEAD            # push that branch
 ```
 
-The Cloudflare Worker redeploys and the post is live at `https://kitesink.com/blog/my-post-slug.html`.
+Then open a pull request. Atlas merges it. Once it is merged, the Cloudflare Worker redeploys and the post is live at `https://kitesink.com/blog/my-post-slug.html`.
 
 ---
 
