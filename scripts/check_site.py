@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import json
+import html
+import calendar
 import re
 import sys
 from collections import Counter
@@ -330,10 +332,11 @@ def audit_skill_search(label: str, skill: str, section: str, subpages: tuple[str
     twins: dict[str, str] = {}
     lost = []
     for row in search["rows"]:
-        ok = (isinstance(row, list) and 6 <= len(row) <= 7 and all(isinstance(row[i], int) for i in (1, 2, 3))
+        shortest, longest = (9, 9) if section == "fitness" else (6, 7)
+        ok = (isinstance(row, list) and shortest <= len(row) <= longest and all(isinstance(row[i], int) for i in (1, 2, 3))
               and all(isinstance(row[i], str) for i in (0, 4, 5)))
         if not ok:
-            issues.append(f"{label}: a search.json row is not [id, page, kind, area, title, short answer(, extra)]: {str(row)[:80]}")
+            issues.append(f"{label}: a search.json row is not [id, page, kind, area, title, short answer(, extra(, grade, words))]: {str(row)[:80]}")
             break
         page = search["pages"][row[1]]
         if page not in twins:
@@ -513,6 +516,55 @@ def audit(path: Path) -> list[str]:
     return issues
 
 
+ARTICLE_PAGES = ("fitness/meet", "fitness/claims", "music/producer-royalties", "music/claimable", "music/unclaimed-recovery")
+
+
+def audit_articles() -> list[str]:
+    """The five pages with a byline: one Article block that names the author at /about, carries
+    the page's own heading and address, and is dated no earlier than the date the page shows.
+    The opening of two of them states counts and a date, which must still match the data."""
+    issues: list[str] = []
+    for name in ARTICLE_PAGES:
+        label = f"public/{name}.html"
+        page = (PUBLIC / f"{name}.html").read_text(encoding="utf-8")
+        blocks = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)]
+        articles = [b for b in blocks if b.get("@type") == "Article"]
+        if len(articles) != 1:
+            issues.append(f"{label}: expected one Article block, found {len(articles)}")
+            continue
+        doc = articles[0]
+        author = doc.get("author") or {}
+        if not author.get("name") or author.get("url") != "https://kitesink.com/about":
+            issues.append(f"{label}: the Article author needs a name and the url https://kitesink.com/about")
+        heading = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+        if not heading or doc.get("headline") != html.unescape(re.sub(r"<[^>]+>", "", heading.group(1))):
+            issues.append(f"{label}: the Article headline must be the page's h1")
+        if doc.get("url") != f"https://kitesink.com/{name}":
+            issues.append(f"{label}: the Article url must be the page's address")
+        shown = re.findall(r'<p class="k-small"[^>]*>By <a href="/about">[^<]+</a>\..*?</p>', page)
+        dates = re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})">', shown[0]) if len(shown) == 1 else []
+        modified = str(doc.get("dateModified", ""))
+        if not dates:
+            issues.append(f"{label}: needs a byline that links to /about and shows a checked date")
+        elif not re.fullmatch(r"\d{4}-\d{2}-\d{2}", modified) or modified < max(dates):
+            issues.append(f"{label}: Article dateModified {modified!r} is not a date on or after the one the page shows")
+    claims = json.loads((ROOT / "content" / "fitness" / "claims.json").read_text(encoding="utf-8"))["entries"]
+    by = Counter(c["verdict"] for c in claims)
+    counts = (f"checks {len(claims)} common claims", f"{by['true']} hold up, {by['mostly']} mostly hold, {by['depends']} depend, "
+              f"{by['overstated']} are overstated and {by['false']} are not supported")
+    text = (PUBLIC / "fitness" / "claims.html").read_text(encoding="utf-8")
+    if not all(c in text for c in counts):
+        issues.append(f"content/fitness/routes.json: the claims opening no longer matches claims.json: {'; '.join(counts)}")
+    rows = json.loads((ROOT / "content" / "music" / "claimable.json").read_text(encoding="utf-8"))["rows"]
+    oldest = min(r["as_of"] for r in rows)
+    year, month, date = (int(x) for x in oldest.split("-"))
+    said = (f"lists {len(rows)} places", f"(Last checked: {date} {calendar.month_name[month]} {year}.)")
+    text = (PUBLIC / "music" / "claimable.html").read_text(encoding="utf-8")
+    if not all(c in text for c in said):
+        issues.append(f"content/music/routes.json: the claimable opening no longer matches claimable.json: {'; '.join(said)}")
+    return issues
+
+
 def main() -> int:
     pages = sorted(PUBLIC.rglob("*.html"))
     issues = [issue for page in pages for issue in audit(page)]
@@ -524,6 +576,7 @@ def main() -> int:
     issues += audit_music_build()
     issues += audit_llms_full()
     issues += audit_agent_files()
+    issues += audit_articles()
 
     deployed_text = "\n".join(
         path.read_text(encoding="utf-8")

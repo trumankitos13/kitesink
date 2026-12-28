@@ -174,7 +174,16 @@ ok('index: every row has a title and a short answer', index.rows.every(x => x[4]
 ok('index and map send every entry to the same page', index.rows.every(x => homeOf(x[0]) === index.pages[x[1]]));
 ok('index: terms are on the glossary and claims on the claims page', index.rows.every(x => index.kinds[x[2]] !== 'Term' || index.pages[x[1]] === 'glossary') && index.rows.every(x => index.kinds[x[2]] !== 'Claim' || index.pages[x[1]] === 'claims'));
 r = F.search(index, 'protein');
-ok('real search: "protein" finds entries, each with the word in its title or answer', r.total > 5 && r.hits.every(h => (h.title + ' ' + h.take).toLowerCase().includes('protein')), r.total);
+const rowOf = new Map(index.rows.map(x => [x[0], x]));
+ok('real search: "protein" finds entries, each with the word in its title, answer or other words', r.total > 5 && r.hits.every(h => (h.title + ' ' + h.take + ' ' + rowOf.get(h.id)[8]).toLowerCase().includes('protein')), r.total);
+const sauna = F.search(index, 'sauna');
+ok('real search: a word that is only in the body text is found', sauna.total > 0, sauna.total);
+const firstBodyOnly = r.hits.findIndex(h => !(h.title + ' ' + h.take).toLowerCase().includes('protein'));
+ok('real search: hits found only by body text come after the others', firstBodyOnly < 0 || r.hits.slice(firstBodyOnly).every(h => !(h.title + ' ' + h.take).toLowerCase().includes('protein')));
+ok('index: every row carries an evidence grade', index.rows.every(x => ['Well supported', 'Rulebook', 'Some support', 'Thin evidence', 'Coaching practice'].includes(x[7])));
+const twins = Object.fromEntries(index.pages.map(p => [p, fs.existsSync(pub + '/fitness/' + p + '.md') ? fs.readFileSync(pub + '/fitness/' + p + '.md', 'utf8') : '']));
+const unaddressed = index.rows.filter(x => !new RegExp('https://kitesink\\.com/fitness/' + index.pages[x[1]] + '#' + x[0] + '(?![a-z0-9-])').test(twins[index.pages[x[1]]]));
+ok('plain text: every entry has its own address on its home page', !unaddressed.length, unaddressed.slice(0, 3).map(x => x[0]).join());
 ok('real search: the hits are in more than one area', new Set(r.hits.map(h => h.area)).size > 1);
 ok('real search: every hit address is /fitness/<page>#<id> for a page in the map', F.search(index, 'a').hits.every(h => { const m = /^\/fitness\/([a-z0-9-]+)#(.+)$/.exec(h.href); return m && homeOf(m[2]) === m[1]; }));
 

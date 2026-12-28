@@ -1,11 +1,13 @@
 # Fitness claims, checked: KiteSink
 
-Common things people say about training, eating and health. Each has a verdict, the reason, who was studied, and the source.
+Common things people say about training, eating and health. Each has a verdict, the reason and the source, plus who was studied where it rests on a study.
 Verdicts: Holds up, Mostly holds, Depends, Overstated, Not supported.
 
 ## Hypertrophy
 
 ### Do you have to train to failure to grow muscle?
+
+https://kitesink.com/fitness/claims#claim-train-to-failure
 
 **Verdict: Overstated.** Getting close to failure helps muscle growth, but reaching failure itself showed no clear extra benefit over stopping a little short.
 
@@ -20,6 +22,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Refalo 2023](https://doi.
 
 ### Do only the last five reps of a set count?
 
+https://kitesink.com/fitness/claims#claim-effective-reps
+
 **Verdict: Overstated.** Research on closeness to failure shows a gradual trend, not a cut-off at five reps.
 
 The 'effective reps' idea says only the final reps before failure build muscle. It draws on muscle-activation work: in 15 untrained women doing lateral raises, activity in a set of about 15 reps climbed and then levelled off over the last 3 to 5 reps before failure. That was activation in one session, not growth. The meta-analyses cited here did not test a five-rep cut-off. They found growth tended to rise as sets ended closer to failure, and one concluded the relationship may not be a straight line. Both rely on rough estimates of reps in reserve.
@@ -31,6 +35,8 @@ Who was studied: Refalo 2023: 15 studies in healthy adults. Robinson 2024: explo
 Evidence: Meta-analysis · Thin evidence · Sources: [Robinson 2024](https://doi.org/10.1007/s40279-024-02069-2), [Refalo 2023](https://doi.org/10.1007/s40279-022-01784-y), [Sundstrup 2012](https://doi.org/10.1519/JSC.0b013e318239c38e)
 
 ### Do light weights build as much muscle as heavy ones?
+
+https://kitesink.com/fitness/claims#claim-light-vs-heavy
 
 **Verdict: Mostly holds.** For muscle size, yes when sets are hard; heavier loads still build more one-rep-max strength.
 
@@ -44,6 +50,8 @@ Who was studied: Lopez 2021: 28 studies, 747 healthy adults. Refalo 2021: 45 stu
 Evidence: Meta-analysis · Well supported · Sources: [Lopez 2021](https://doi.org/10.1249/mss.0000000000002585), [Refalo 2021](https://doi.org/10.1080/02640414.2021.1898094), [Currier 2023](https://doi.org/10.1136/bjsports-2023-106807)
 
 ### Does every muscle need training twice a week?
+
+https://kitesink.com/fitness/claims#claim-twice-a-week
 
 **Verdict: Depends.** For size, weekly sets matter more than how they are split; for strength, training more often may help, though findings differ.
 
@@ -59,6 +67,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Pelland 2026](https://doi
 
 ### Is muscle soreness a sign of a good workout?
 
+https://kitesink.com/fitness/claims#claim-soreness-good-workout
+
 **Verdict: Overstated.** Soreness is a poor guide to muscle damage, and muscle growth does not need it.
 
 In 110 male students doing maximal eccentric arm exercise, soreness correlated weakly or not at all with other markers of damage, and the authors called it a poor reflector of damage. In an eight-week trial, people who ramped up gradually and showed little damage gained the same muscle size and strength as people who started with a damaging bout. A review concluded damage does not mediate growth.
@@ -72,6 +82,8 @@ Evidence: Mixed · Some support · Sources: [Nosaka 2002](https://doi.org/10.103
 
 ### Does cardio kill your muscle gains?
 
+https://kitesink.com/fitness/claims#claim-cardio-kills-gains
+
 **Verdict: Overstated.** Adding cardio did not reduce overall muscle growth in a 43-study review, though a small effect showed at fibre level, mainly with running.
 
 A meta-analysis of 43 studies found adding aerobic work to the same lifting program did not compromise muscle hypertrophy (effect -0.01) or maximal strength, with no significant influence of cardio type (cycling or running) or weekly frequency. Explosive strength gains were reduced (effect -0.28), more so when cardio and lifting shared a session than when they were 3 hours or more apart. A second meta-analysis of 15 studies measuring muscle fibre size found a small negative effect overall (-0.23); for type I fibres it was seen with running but not cycling. The fibre data are preliminary.
@@ -83,6 +95,8 @@ Who was studied: Schumann 2022: 43 studies in healthy adults, at least 4 weeks o
 Evidence: Meta-analysis · Well supported · Sources: [Schumann 2022](https://doi.org/10.1007/s40279-021-01587-7), [Lundberg 2022](https://doi.org/10.1007/s40279-022-01688-x)
 
 ### Do you need to change your exercises often to keep growing?
+
+https://kitesink.com/fitness/claims#claim-change-exercises
 
 **Verdict: Depends.** Two small trials gave mixed results: varied exercises may help strength a little, and muscle growth was similar with or without variety.
 
@@ -96,6 +110,8 @@ Evidence: Randomised trial · Thin evidence · Sources: [Fonseca 2014](https://d
 
 ### Do you need a deload every fourth week?
 
+https://kitesink.com/fitness/claims#claim-deload-fourth-week
+
 **Verdict: Depends.** Deloads are common coaching practice, but outcome trials are few; one found reduced-volume weeks did not cost muscle gain in beginners.
 
 A Delphi panel of expert coaches (34 in round one, 21 in round three) agreed a definition: a period of reduced training stress meant to lower fatigue and prepare for later training. In a survey of 246 competitive strength and physique athletes, all deloaded, on average every 5.6 weeks for about 6 days, mostly planned in advance. Both are opinion and practice, not outcome trials. In one trial, 19 untrained young men trained with or without reduced weeks at weeks 4 and 8; muscle thickness and strength-endurance rose similarly. No study here tests a fixed fourth-week rule in trained lifters.
@@ -108,6 +124,8 @@ Who was studied: Bell 2023: 34 expert coaches in round one, 21 in round three. R
 Evidence: Mixed · Thin evidence · Sources: [Bell 2023](https://doi.org/10.1186/s40798-023-00633-0), [Pancar 2026](https://doi.org/10.1038/s41598-026-40612-5), [Rogerson 2024](https://doi.org/10.1186/s40798-024-00691-y)
 
 ### Do you gain less muscle and strength if you lift in the morning?
+
+https://kitesink.com/fitness/claims#claim-morning-lifting
 
 **Verdict: Not supported.** Morning and evening training built similar strength and muscle, though strength is on average higher in the evening at the start.
 
@@ -124,6 +142,8 @@ Evidence: Meta-analysis · Some support · Sources: [Grgic 2019](https://doi.org
 
 ### Is a calculated one-rep max as good as a tested one?
 
+https://kitesink.com/fitness/claims#claim-calculated-1rm
+
 **Verdict: Mostly holds.** A set of about 5 reps predicted a max well on two exercises; accuracy fell as reps rose, and the tested lifts were not squat or deadlift.
 
 In 70 adults tested at 1, 5, 10 and 20 reps, a 5-rep test gave the best prediction of a one-rep max on the chest press and the leg press (R2 of 0.993 and 0.974). Typical error was about 3 kg (6.6 lb) on the chest press and 16 kg (36 lb) on the leg press. The authors advise using no more than 10 reps in these equations. Squat and deadlift were not tested.
@@ -137,6 +157,8 @@ Evidence: Cohort study · Thin evidence · Sources: [Reynolds 2006](https://doi.
 
 ### Do lifting belts weaken your core?
 
+https://kitesink.com/fitness/claims#claim-belts-weaken-core
+
 **Verdict: Overstated.** No cited study shows a lifting belt weakening the core; short trials found little change in muscle activity and more reps with a belt.
 
 In 28 men squatting at 75% of predicted max, a belt alone did not change muscle activity, while abdominal bracing raised abdominal activity with or without a belt. In 49 lifters, a belt raised reps with a 6-rep-max load from 6.5 to 8.1. In 9 adults deadlifting 90% of max, a belt raised intra-abdominal pressure, the usual reason given for wearing one. A review of 35 studies of lumbar supports, which are medical braces and not lifting belts, found inconsistent effects on trunk muscles. The belt studies lasted one or two sessions, so months of belt use are not covered.
@@ -148,6 +170,8 @@ Who was studied: Lynch 2025: 28 men, one session. Veltzke 2026: 49 men and women
 Evidence: Mixed · Thin evidence · Sources: [Lynch 2025](https://doi.org/10.1080/02640414.2025.2535048), [Veltzke 2026](https://doi.org/10.1519/JSC.0000000000005426), [Azadinia 2017](https://doi.org/10.1016/j.spinee.2016.12.005), [Harman 1989](https://doi.org/10.1249/00005768-198904000-00012)
 
 ### Do you need to max out in training to get stronger?
+
+https://kitesink.com/fitness/claims#claim-need-to-max-out
 
 **Verdict: Overstated.** Strength gains were similar across a wide range of effort, so regular true maxes are not required, though practising heavy lifts matters.
 
@@ -162,6 +186,8 @@ Evidence: Mixed · Some support · Sources: [Robinson 2024](https://doi.org/10.1
 
 ### Are deep squats bad for your knees?
 
+https://kitesink.com/fitness/claims#claim-deep-squat-knees
+
 **Verdict: Overstated.** One literature review found no good evidence that deep squats harm healthy knees and backs when technique is sound and load is built up gradually.
 
 A review of over 164 articles found the compressive force behind the kneecap peaks around 90 degrees of knee bend and falls with deeper bending as the load spreads across more joint surface. It argued that half and quarter squats with very heavy loads may favour joint wear more than deep squats. It stressed learning the lift accurately under expert supervision and adding load progressively. This was biomechanics and review evidence, not a long trial comparing depths.
@@ -175,6 +201,8 @@ Evidence: Review · Thin evidence · Sources: [Hartmann 2013](https://doi.org/10
 
 ### Is powerlifting dangerous?
 
+https://kitesink.com/fitness/claims#claim-powerlifting-dangerous
+
 **Verdict: Overstated.** Injury rates in powerlifting were similar to other non-contact strength sports and low compared with contact sports, though the studies are weak.
 
 A systematic review of 9 studies found 1.0 to 4.4 injuries per 1,000 hours of powerlifting training, and named the spine, shoulder and knee as the most common sites. A review of 20 studies across weight-training sports also found relatively low injury rates versus common team sports. Most studies were low quality or retrospective, and little is known about risk factors.
@@ -187,6 +215,8 @@ Who was studied: Aasa 2017: 9 studies in weightlifting and powerlifting. Keogh 2
 Evidence: Review · Some support · Sources: [Aasa 2017](https://doi.org/10.1136/bjsports-2016-096037), [Keogh 2017](https://doi.org/10.1007/s40279-016-0575-0)
 
 ### Do you need a periodised program to get stronger?
+
+https://kitesink.com/fitness/claims#claim-periodisation-needed
 
 **Verdict: Mostly holds.** Planned variation in volume and intensity gave a moderate edge for maximal strength in meta-analyses, and no clear edge for muscle size.
 
@@ -202,6 +232,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Williams 2017](https://do
 
 ### Is a sumo deadlift allowed in competition?
 
+https://kitesink.com/fitness/claims#claim-sumo-allowed
+
 **Verdict: Holds up.** Under the IPF rules the deadlift sets no stance, so sumo and conventional are both legal.
 
 The IPF Technical Rules Book (section 4.3) describes the deadlift as the bar laid in front of the feet, gripped with an optional grip and lifted until the lifter stands erect with knees locked. It does not name or restrict stance. Lifts fail for causes such as downward movement of the bar, supporting the bar on the thighs, or stepping or moving the feet laterally. Other federations publish their own books, so check yours.
@@ -214,6 +246,8 @@ Who was studied: Not a study. IPF Technical Rules Book effective 1 March 2026, s
 Evidence: Rulebook · Rulebook · Sources: [IPF 2026a](https://www.powerlifting.sport/rules/codes/info/technical-rules)
 
 ### Do you need a singlet at your first meet?
+
+https://kitesink.com/fitness/claims#claim-singlet-first-meet
 
 **Verdict: Holds up.** Under IPF rules, yes: a non-supportive singlet from the approved list is required in Classic (raw) competition.
 
@@ -228,6 +262,8 @@ Evidence: Rulebook · Rulebook · Sources: [IPF 2026a](https://www.powerlifting.
 
 ### Can you wear any lifting belt you like at an IPF meet?
 
+https://kitesink.com/fitness/claims#claim-belt-rules
+
 **Verdict: Not supported.** No: the belt must come from the approved list and meet size and construction limits, including a maximum width of 10 cm (3.9 in).
 
 Section 3.6 allows a belt, worn outside the suit, only from manufacturers on the approved list. The main body must be non-stretch leather, vinyl or similar, with no added padding, bracing or supports. Maximum width is 10 cm (3.9 in) and maximum thickness 13 mm (0.5 in) along the main length. The buckle may have one or two prongs or a quick-release lever.
@@ -240,6 +276,8 @@ Who was studied: Not a study. IPF Technical Rules Book effective 1 March 2026, s
 Evidence: Rulebook · Rulebook · Sources: [IPF 2026a](https://www.powerlifting.sport/rules/codes/info/technical-rules)
 
 ### Can you change an attempt after you hand it in?
+
+https://kitesink.com/fitness/claims#claim-change-attempts
 
 **Verdict: Depends.** It depends on the attempt: the first can be changed once, second attempts cannot be changed, and the third deadlift can be changed twice.
 
@@ -254,6 +292,8 @@ Evidence: Rulebook · Rulebook · Sources: [IPF 2026a](https://www.powerlifting.
 
 ### Is a water cut a good idea for a first meet?
 
+https://kitesink.com/fitness/claims#claim-water-cut-first-meet
+
 **Verdict: Not supported.** Dehydration cut strength in a meta-analysis, and an IPF weigh-in about two hours before lifting leaves little time to recover, so a first meet is a poor place to try one.
 
 A meta-analysis of 28 papers found dehydration reduced muscle endurance by 8.3%, strength by 5.5% and anaerobic power by 5.8% on average, with smaller drops in trained people. IPF weigh-in takes place no earlier than two hours before the session, over a 90-minute window. Large fluid losses carry health risks, so talk to an experienced coach and a clinician before attempting any cut.
@@ -266,6 +306,8 @@ Who was studied: Savoie 2015: 28 papers on dehydration and muscle performance. I
 Evidence: Mixed · Some support · Sources: [Savoie 2015](https://doi.org/10.1007/s40279-015-0349-0), [IPF 2026a](https://www.powerlifting.sport/rules/codes/info/technical-rules)
 
 ### Will one bad night's sleep before a meet ruin your lifts?
+
+https://kitesink.com/fitness/claims#claim-sleep-before-meet
 
 **Verdict: Depends.** One short night often has little effect on strength, but sleep restricted over several nights, and afternoon sessions after a bad night, showed bigger drops.
 
@@ -282,6 +324,8 @@ Evidence: Mixed · Some support · Sources: [Craven 2022](https://doi.org/10.100
 
 ### Can a fitness watch tell you how many calories you burned?
 
+https://kitesink.com/fitness/claims#claim-watch-calories
+
 **Verdict: Overstated.** Wrist devices track heart rate fairly well, but in a lab test of seven wrist devices, none estimated calories within 20%.
 
 In 60 adults measured against lab equipment while sitting, walking, running and cycling, six of seven wrist devices kept median heart-rate error under 5% on the bike, yet none estimated energy use within 20%. Errors were largest for walking and for men, people with higher BMI and darker skin. A meta-analysis of 60 validation studies found accuracy varied widely with the activity, and adding heart rate to motion sensing helped. Lyle McDonald treats a resting heart rate that drifts down during a diet as a rough sign that energy use is falling, not a measure of how far.
@@ -295,6 +339,8 @@ Evidence: Meta-analysis · Some support · Sources: [Shcherbina 2017](https://do
 
 ### Are muscle cramps during exercise caused by dehydration or low salt?
 
+https://kitesink.com/fitness/claims#claim-cramps-dehydration
+
 **Verdict: Overstated.** In a large race, cramping went with faster pacing and a history of cramps, not with fluid loss or blood salt levels.
 
 In 210 Ironman triathletes, the 43 who cramped did not differ significantly in body-weight or electrolyte changes from the 166 who did not. Faster race times and cramps in earlier races were the only independent risk factors. A 2019 review found the causes still uncertain: evidence from industrial medical records and one large trial links some cases to water and salt loss, while others come from fatigue-driven reflex activity in the spinal cord. Lyle McDonald's answer leans on fluid and electrolytes, especially on very low-carb diets; the evidence suggests that explains only some cases.
@@ -307,6 +353,8 @@ Evidence: Cohort study · Thin evidence · Sources: [Schwellnus 2011](https://do
 
 ### Can you use your running heart rate zones on the bike?
 
+https://kitesink.com/fitness/claims#claim-run-zones-on-bike
+
 **Verdict: Not supported.** Heart rate at threshold on a treadmill did not predict heart rate at threshold on a bike, so each sport needs its own test.
 
 In 371 people who did graded tests on both a treadmill and a bike within three weeks, heart rate at the individual anaerobic threshold, and at a blood lactate of 4 mmol/L, did not correlate between the two. Neither the same numbers nor a fixed offset can be carried across with confidence, and the authors say a sport-specific test seems to be a prerequisite. Lyle McDonald could not confirm the gym rule that threshold sits 10 beats lower on the bike; his view is that people test best in the activity they train most, and that running uses more muscle.
@@ -318,6 +366,8 @@ Who was studied: Roecker 2003: 371 people (304 men, 67 women), incremental tread
 Evidence: Cohort study · Thin evidence · Sources: [Roecker 2003](https://doi.org/10.1055/s-2003-39087), [McDonald 2016g](https://bodyrecomposition.com/mailbag/bodyrecomposition-mailbag-2)
 
 ### Is plain water the best drink after a sweaty session?
+
+https://kitesink.com/fitness/claims#claim-water-best-rehydration
 
 **Verdict: Depends.** In men, restoring fluid after heavy sweating took more drink than was lost, with enough sodium. At rest, milk and rehydration solutions were retained longer than water.
 
@@ -334,6 +384,8 @@ Evidence: Randomised trial · Some support · Sources: [Shirreffs 1996](https://
 
 ### Does training one arm protect the other while it is immobilized?
 
+https://kitesink.com/fitness/claims#claim-train-other-limb
+
 **Verdict: Depends.** Training the free limb reduced strength loss in a limb held still, with a smaller effect on muscle size, in healthy volunteers.
 
 In a 2026 meta-analysis of eight studies (189 healthy people with one arm immobilized), training the other arm limited strength loss in the immobilized arm (effect size 0.53) and gave a small protection of muscle size (0.19), seen only when the immobilized joint was nearer the trunk. Across 31 trials, one-sided training raised strength in the untrained limb by 11.9%. These were healthy volunteers, not injured people, and the risk of bias varied. Lyle McDonald warns that muscles you cannot train during a diet will shrink, and suggests some loading such as isometrics where it is allowed.
@@ -349,6 +401,8 @@ Evidence: Meta-analysis · Some support · Sources: [Rodríguez-Coloma 2026](htt
 
 ### Do you have to eat protein within an hour of training?
 
+https://kitesink.com/fitness/claims#claim-protein-timing
+
 **Verdict: Overstated.** No beneficial effect of a specific protein timing showed up on lean mass or strength, so total daily protein matters more.
 
 A systematic review of 65 trials (2,907 participants) found protein supplementation raised lean mass by 0.62 kg (1.4 lb) in adults, independent of when it was taken, with no beneficial effect of a specific timing on lean mass, handgrip or leg-press strength. The ISSN position stand says the best time is likely a matter of individual tolerance, and that the anabolic effect of exercise lasts at least 24 hours but likely diminishes as time passes after training.
@@ -361,6 +415,8 @@ Who was studied: Wirth 2020: 65 trials with 2,907 healthy adults. Jager 2017: IS
 Evidence: Meta-analysis · Well supported · Sources: [Wirth 2020](https://doi.org/10.1093/jn/nxaa049), [Jäger 2017](https://doi.org/10.1186/s12970-017-0177-8)
 
 ### Can your body only use 30 grams of protein per meal?
+
+https://kitesink.com/fitness/claims#claim-protein-meal-cap
 
 **Verdict: Not supported.** In one tracer study, 100 g of protein gave a bigger and longer muscle response than 25 g, so a fixed per-meal cap is not supported.
 
@@ -375,6 +431,8 @@ Evidence: Randomised trial · Thin evidence · Sources: [Trommelen 2023](https:/
 
 ### Does a high-protein diet harm healthy kidneys?
 
+https://kitesink.com/fitness/claims#claim-protein-kidneys
+
 **Verdict: Not supported.** In 28 trials of adults without kidney disease, higher protein did not change the drop or rise in kidney filtration rate compared with lower protein.
 
 A meta-analysis defined high protein as at least 1.5 g per kg of body weight, at least 20% of energy, or at least 100 g a day. The change in glomerular filtration rate, a measure of kidney filtering, did not differ between higher and lower protein diets, and the authors concluded high intakes did not adversely affect kidney function in healthy adults. It included trials as short as 5 days and noted an unclear risk of selection bias. It says nothing about people with kidney disease.
@@ -386,6 +444,8 @@ Who was studied: Devries 2018: 28 randomised trials, 1,358 adults without kidney
 Evidence: Meta-analysis · Well supported · Sources: [Devries 2018](https://doi.org/10.1093/jn/nxy197)
 
 ### Does a bigger calorie surplus build more muscle?
+
+https://kitesink.com/fitness/claims#claim-bigger-surplus
 
 **Verdict: Overstated.** In one small trial, eating much more mostly added body fat, not muscle, and the best surplus size is still unknown.
 
@@ -399,6 +459,8 @@ Evidence: Mixed · Thin evidence · Sources: [Helms 2023](https://doi.org/10.118
 
 ### Is creatine bad for your kidneys?
 
+https://kitesink.com/fitness/claims#claim-creatine-kidneys
+
 **Verdict: Not supported.** In studies of healthy people, creatine did not damage the kidneys at the amounts and durations tested.
 
 A systematic review and meta-analysis (15 studies in the review, 6 in the pooled analysis) concluded creatine supplementation does not induce renal damage in the studied amounts and durations. The ISSN position stand states that short and long-term supplementation, up to 30 g a day for 5 years, is safe and well tolerated in healthy people. The pooled analysis had only 6 studies, and none of this speaks for people with kidney disease.
@@ -411,6 +473,8 @@ Evidence: Meta-analysis · Well supported · Sources: [de Souza e Silva 2019](ht
 
 ### Does creatine cause hair loss?
 
+https://kitesink.com/fitness/claims#claim-creatine-hair-loss
+
 **Verdict: Overstated.** The worry comes from one small study showing higher DHT; a 12-week trial that measured hair found no difference from placebo.
 
 The concern is that creatine raises dihydrotestosterone (DHT), a hormone linked to hair loss. In 20 rugby players, creatine raised DHT by 56% after a loading week and 40% after maintenance, but hair was not measured. In a 12-week trial of 45 resistance-trained men, 5 g a day made no difference to DHT, hair density, follicle count or thickness. Both studies were in young men, and only one trial measured hair.
@@ -422,6 +486,8 @@ Who was studied: Lak 2025: 45 resistance-trained men (38 finished), 5 g a day or
 Evidence: Randomised trial · Thin evidence · Sources: [Lak 2025](https://doi.org/10.1080/15502783.2025.2495229), [van der Merwe 2009](https://doi.org/10.1097/JSM.0b013e3181b8b52f)
 
 ### Do you need supplements to make progress?
+
+https://kitesink.com/fitness/claims#claim-supplements-needed
 
 **Verdict: Not supported.** The IOC says supplements make a minor contribution and that only a few have good evidence of benefit.
 
@@ -436,6 +502,8 @@ Evidence: Position stand · Well supported · Sources: [Maughan 2018](https://do
 
 ### Does caffeine help you lift more?
 
+https://kitesink.com/fitness/claims#claim-caffeine-strength
+
 **Verdict: Mostly holds.** Caffeine gave a small boost to strength and power in a meta-analysis, clearer for upper-body strength than lower-body.
 
 A meta-analysis of 10 studies on strength and 10 on power found caffeine improved both (effect sizes 0.20 and 0.17). Upper-body strength improved significantly (0.21), but lower-body strength did not reach significance (0.15). The authors noted a shortage of data in women. The IOC lists caffeine among the few supplements with good evidence and advises trying any supplement in training first.
@@ -449,6 +517,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Grgic 2018](https://doi.o
 
 ### Can a calorie calculator tell you exactly how much to eat?
 
+https://kitesink.com/fitness/claims#claim-calculator-exact
+
 **Verdict: Not supported.** No. Even the best equation misses by more than 10 percent for a share of people, so treat it as a starting point.
 
 A systematic review compared four equations for resting metabolic rate, the energy you burn at rest. Mifflin-St Jeor predicted within 10 percent of the measured value for more people than the others, and it still missed for a share of individuals. Daily need is that figure times an activity factor, and FAO/WHO/UNU gives about 1.40 to 2.40 as the range sustained by free-living adults. On a 2,400 kcal day, 10 percent is 240 kcal.
@@ -461,6 +531,8 @@ Who was studied: Frankenfield: systematic review of four equations in healthy ad
 Evidence: Review · Well supported · Sources: [Frankenfield 2005](https://doi.org/10.1016/j.jada.2005.02.005), [FAO/WHO/UNU 2004](https://www.fao.org/4/y5686e/y5686e07.htm)
 
 ### How much protein do you need to build muscle?
+
+https://kitesink.com/fitness/claims#claim-protein-amount
 
 **Verdict: Mostly holds.** About 1.6 g per kg a day covers most lifters, returns shrink above that, and needs may be higher while dieting.
 
@@ -476,11 +548,13 @@ Evidence: Meta-analysis · Well supported · Sources: [Jäger 2017](https://doi.
 
 ### Will drinking alcohol ruin your gains?
 
+https://kitesink.com/fitness/claims#claim-alcohol-gains
+
 **Verdict: Depends.** A very heavy dose after training blunted muscle repair in one small study, and light drinking has not been tested.
 
-Eight active men trained, then drank alcohol at 1.5 g per kg (about 12 standard drinks) with protein or carbohydrate. Muscle protein synthesis was 24 percent lower with alcohol and protein, and 37 percent lower with alcohol and carbohydrate, than with protein alone. A meta-analysis of 22 studies (701 participants) found people did not eat less to offset alcohol: total energy intake rose by 1,072 kJ (about 256 kcal).
+Eight active men trained, then drank alcohol at 1.5 g per kg (about 12 standard drinks) with protein or carbohydrate. Muscle protein synthesis was 24 percent lower with alcohol and protein, and 37 percent lower with alcohol and carbohydrate, than with protein alone. A review of 22 studies (701 participants) found people did not eat less to offset alcohol. Pooling 12 of them, total energy intake rose by 1,072 kJ (about 256 kcal), in adults aged 18 to 37; the authors noted small-study effects for some pooled results.
 
-Who was studied: Parr: 8 active men, one session, 8 hours of measurement. Kwok: 22 studies with 701 participants.
+Who was studied: Parr: 8 active men, one session, 8 hours of measurement. Kwok: 22 studies, 701 adults aged 18 to 37; energy totals pooled from 12.
 
 - Keep heavy drinking away from the days you most want to recover.
 - If you drink after a hard session, eat a protein-containing meal too.
@@ -489,6 +563,8 @@ Who was studied: Parr: 8 active men, one session, 8 hours of measurement. Kwok: 
 Evidence: Mixed · Thin evidence · Sources: [Parr 2014](https://doi.org/10.1371/journal.pone.0088384), [Kwok 2019](https://doi.org/10.1017/S0007114518003677)
 
 ### Can plant protein build as much muscle as animal protein?
+
+https://kitesink.com/fitness/claims#claim-plant-vs-animal
 
 **Verdict: Mostly holds.** When total protein is enough, strength gains match, and soy matched milk protein for muscle in pooled trials. Some other plant proteins fell behind.
 
@@ -503,6 +579,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Lim 2021](https://doi.org
 
 ### Do diet drinks with artificial sweeteners make you gain weight?
 
+https://kitesink.com/fitness/claims#claim-diet-drinks-weight
+
 **Verdict: Not supported.** Swapping sugary drinks for diet drinks led to slightly lower weight in trials; against water, the lower-certainty comparison showed no clear weight difference.
 
 A network meta-analysis of 17 randomized trials in 1,733 adults with overweight or obesity, at risk for or with diabetes, found that replacing sugar-sweetened drinks with low- or no-calorie sweetened drinks lowered weight by 1.06 kg (2.3 lb) and body fat by 0.6 points. Diet drinks against water showed no weight difference. Blood glucose is a separate question: in a two-week trial of 120 healthy adults, all four sweeteners altered gut bacteria, and saccharin and sucralose also worsened glucose responses, varying widely between people. McDonald sees them as a help to dieters; his article predates that trial.
@@ -514,6 +592,8 @@ Who was studied: McGlynn 2022: 17 RCTs, 1,733 adults with overweight or obesity,
 Evidence: Meta-analysis · Some support · Sources: [McGlynn 2022](https://doi.org/10.1001/jamanetworkopen.2022.2092), [Suez 2022](https://doi.org/10.1016/j.cell.2022.07.016), [McDonald 2017e](https://bodyrecomposition.com/mailbag/bodyrecomposition-mailbag-6)
 
 ### Can you build muscle on a ketogenic diet?
+
+https://kitesink.com/fitness/claims#claim-keto-build-muscle
 
 **Verdict: Depends.** People doing resistance training on ketogenic diets lost more fat and more fat-free mass; in trained lifters without planned restriction, no clear difference.
 
@@ -527,6 +607,8 @@ Who was studied: Ashtary-Larky 2022: 13 RCTs, 244 people doing resistance traini
 Evidence: Meta-analysis · Some support · Sources: [Ashtary-Larky 2022](https://doi.org/10.1080/10408398.2021.1890689), [Vargas-Molina 2022](https://doi.org/10.3390/ijerph191912629), [McDonald 2017f](https://bodyrecomposition.com/mailbag/bodyrecomposition-mailbag-7)
 
 ### Is a food labelled zero calories truly calorie-free?
+
+https://kitesink.com/fitness/claims#claim-zero-calorie-label
 
 **Verdict: Not supported.** US labels may show 0 calories for anything under 5 a serving and 0 g fat for under 0.5 g, so large or repeated servings still add energy.
 
@@ -543,6 +625,8 @@ Evidence: Guideline · Rulebook · Sources: [UFDA 2026](https://www.law.cornell.
 
 ### Is low-carb better than low-fat for fat loss?
 
+https://kitesink.com/fitness/claims#claim-low-carb-fat-loss
+
 **Verdict: Not supported.** Trials and pooled analyses found similar weight loss on low-carb and low-fat diets, with differences too small to matter.
 
 In a 12-month trial of 609 adults, weight change was -5.3 kg (11.7 lb) on a healthy low-fat diet and -6.0 kg (13.2 lb) on a healthy low-carb diet, a gap of 0.7 kg that was not significant. A meta-analysis of 32 controlled feeding studies found fat loss slightly greater on lower-fat diets (16 g a day). A network analysis of 48 trials found the largest losses with low-carb and low-fat diets and minimal differences between named diets.
@@ -554,6 +638,8 @@ Who was studied: Gardner 2018: 609 adults, 12 months. Hall 2017: 32 controlled f
 Evidence: Meta-analysis · Well supported · Sources: [Gardner 2018](https://doi.org/10.1001/jama.2018.0245), [Hall 2017](https://doi.org/10.1053/j.gastro.2017.01.052), [Johnston 2014](https://doi.org/10.1001/jama.2014.10397)
 
 ### Does intermittent fasting burn more fat than ordinary dieting?
+
+https://kitesink.com/fitness/claims#claim-fasting-burns-more
 
 **Verdict: Overstated.** With calories matched, trials of time-restricted eating mostly found no significant extra weight loss, though one meta-analysis found a small edge.
 
@@ -568,6 +654,8 @@ Evidence: Meta-analysis · Some support · Sources: [Liu 2022](https://doi.org/1
 
 ### Do six small meals a day speed up your metabolism?
 
+https://kitesink.com/fitness/claims#claim-six-small-meals
+
 **Verdict: Not supported.** Eating more often did not raise energy expenditure, and fewer meals did not hurt; meal count mainly affects hunger.
 
 A network meta-analysis of 22 trials (647 participants) found that, on equal calories, 2 meals a day probably reduced body weight slightly versus 3 meals (-1.02 kg) or 6 meals (-1.29 kg), and energy intake was not affected. The authors saw little robust evidence that reducing meal frequency helps. The ISSN position says more frequent meals do not appear to raise thermogenesis, total energy expenditure or resting metabolic rate, but may reduce hunger.
@@ -579,6 +667,8 @@ Who was studied: Schwingshackl 2020: 22 trials, 647 participants, at least 2 wee
 Evidence: Meta-analysis · Well supported · Sources: [Schwingshackl 2020](https://doi.org/10.1093/advances/nmaa056), [La Bounty 2011](https://doi.org/10.1186/1550-2783-8-4)
 
 ### Is fasted cardio better for fat loss?
+
+https://kitesink.com/fitness/claims#claim-fasted-cardio
 
 **Verdict: Overstated.** Fasted exercise burns slightly more fat during the session, but body-mass and body-fat changes were similar in the small review that tracked them.
 
@@ -592,6 +682,8 @@ Evidence: Meta-analysis · Some support · Sources: [Hackett 2017](https://doi.o
 
 ### Do diet breaks speed up fat loss?
 
+https://kitesink.com/fitness/claims#claim-diet-breaks
+
 **Verdict: Depends.** Results are mixed: one trial found more fat loss with breaks, two syntheses found no difference in fat lost, with less hunger or less metabolic slowing.
 
 In 51 men with obesity, 2-week diet blocks alternating with 2-week breaks gave more fat loss among the 36 who completed the protocol (12.3 versus 8.0 kg). In 61 resistance-trained adults over 12 weeks, 3-week diet blocks with 1-week breaks gave no difference in fat or lean mass but lower hunger. A meta-analysis of 12 trials found no group difference in body measures, and a smaller drop in resting metabolic rate with breaks.
@@ -603,6 +695,8 @@ Who was studied: Byrne 2018: 51 men with obesity randomised, 16 weeks of dieting
 Evidence: Meta-analysis · Some support · Sources: [Byrne 2018](https://doi.org/10.1038/ijo.2017.206), [PEOS 2021](https://doi.org/10.1249/MSS.0000000000002636), [Poon 2025](https://doi.org/10.1093/nutrit/nuad168)
 
 ### If you track everything and cannot lose weight, is your metabolism broken?
+
+https://kitesink.com/fitness/claims#claim-tracking-metabolism
 
 **Verdict: Overstated.** In one careful study, people who said they could not lose weight had normal energy expenditure and were eating more than they reported.
 
@@ -617,6 +711,8 @@ Evidence: Mixed · Thin evidence · Sources: [Lichtman 1992](https://doi.org/10.
 
 ### Does starvation mode stop weight loss?
 
+https://kitesink.com/fitness/claims#claim-starvation-mode
+
 **Verdict: Overstated.** Energy expenditure does fall during a diet, at rest and in non-resting activity. That slows weight loss, but no study here shows it stopping loss.
 
 In 171 overweight women who lost an average of 12 kg, metabolic adaptation was about 54 kcal a day after weight loss and was not present at 1 or 2 years in a subset. In 32 men on a half-calorie diet for 3 weeks, resting energy expenditure fell 266 kcal a day, of which 108 kcal was adaptive thermogenesis (72 kcal after accounting for lean mass). Resting figures miss part of it: in 41 adults held 10 percent or more below their usual weight, total expenditure fell 6 to 8 kcal per kg of fat-free mass a day, about half of it non-resting.
@@ -628,6 +724,8 @@ Who was studied: Martins 2020: 171 overweight women, 2 years. Muller 2015: 32 no
 Evidence: Mixed · Some support · Sources: [Martins 2020](https://doi.org/10.1093/ajcn/nqaa086), [Müller 2015](https://doi.org/10.3945/ajcn.115.109173), [Trexler 2014](https://doi.org/10.1186/1550-2783-11-7), [Leibel 1995](https://doi.org/10.1056/NEJM199503093321001)
 
 ### Does spot reduction work?
+
+https://kitesink.com/fitness/claims#claim-spot-reduction
 
 **Verdict: Not supported.** Training one body part did not reduce fat there in most studies, though one small trial of overweight men found otherwise.
 
@@ -641,6 +739,8 @@ Evidence: Meta-analysis · Some support · Sources: [Ramirez-Campillo 2021](http
 
 ### Is there one best diet for weight loss?
 
+https://kitesink.com/fitness/claims#claim-one-best-diet
+
 **Verdict: Not supported.** Pooled trials found modest weight loss on most diets, with minimal differences between them and effects fading by 12 months.
 
 A network meta-analysis of 48 randomised trials (7,286 people) found the largest weight loss with low-carbohydrate and low-fat diets, and minimal differences between named diets. A larger network analysis of 121 trials (21,942 patients) found low-carb and low-fat diets similar at six months (4.63 versus 4.37 kg), and that at 12 months the effects on weight and cardiovascular risk largely disappeared. These trials cannot say which diet suits one person.
@@ -653,6 +753,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Johnston 2014](https://do
 
 ### Does eating late at night make you gain fat?
 
+https://kitesink.com/fitness/claims#claim-eating-late
+
 **Verdict: Overstated.** Two small crossover trials found late eating changed hunger or energy use, but on matched calories weight loss did not differ in the trial that measured it.
 
 In 16 adults with overweight or obesity eating identical food early or late, late eating raised hunger and lowered waketime energy expenditure. In 30 adults on two 4-week calorie-restricted diets, morning-loaded or evening-loaded meals produced no difference in energy expenditure or weight loss, though the morning-loaded diet reduced hunger. Both studies were small and short, so the effect of meal timing on long-term weight is not settled.
@@ -664,6 +766,8 @@ Who was studied: Vujovic 2022: 16 adults with overweight or obesity, randomised 
 Evidence: Randomised trial · Thin evidence · Sources: [Vujović 2022](https://doi.org/10.1016/j.cmet.2022.09.007), [Ruddick-Collins 2022](https://doi.org/10.1016/j.cmet.2022.08.001)
 
 ### Can you out-train a bad diet?
+
+https://kitesink.com/fitness/claims#claim-out-train-bad-diet
 
 **Verdict: Overstated.** In pooled trials, exercise alone produced modest weight loss, so it is a weak tool for offsetting a poor diet.
 
@@ -678,6 +782,8 @@ Evidence: Review · Some support · Sources: [Bellicha 2021](https://doi.org/10.
 
 ### Can you lose weight fast without losing muscle?
 
+https://kitesink.com/fitness/claims#claim-loss-rate-muscle
+
 **Verdict: Depends.** Slower is safer for muscle: about 0.5 to 1 percent of body weight a week. With hard lifting, lean mass also held in short trials of faster loss or a steep deficit.
 
 A contest-prep review recommends 0.5 to 1 percent a week, and a later review prefers 0.5 percent or less to limit fat-free mass loss. In 24 athletes lifting four times a week, the group losing 0.7 percent a week gained 2.1 percent lean mass, while the faster group, set 1.4 percent and achieving 1.0, kept lean mass unchanged. In 40 young men on a 40 percent deficit with intense training for 4 weeks, lean mass rose 1.2 kg on 2.4 g of protein per kg. These are small, short trials. Leaner people have less to spare, so the safe pace is likely slower for them.
@@ -690,6 +796,8 @@ Who was studied: Garthe: 24 athletes in a controlled weight-loss trial. Longland
 Evidence: Mixed · Thin evidence · Sources: [Garthe 2011](https://doi.org/10.1123/ijsnem.21.2.97), [Helms 2014b](https://doi.org/10.1186/1550-2783-11-20), [Roberts 2020a](https://doi.org/10.2478/hukin-2019-0096), [Longland 2016](https://doi.org/10.3945/ajcn.115.119339)
 
 ### Do you just have to put up with hunger when you diet?
+
+https://kitesink.com/fitness/claims#claim-dieting-hunger
 
 **Verdict: Overstated.** Some hunger comes with a deficit, but protein, water-rich whole foods and enough sleep each lowered it in trials.
 
@@ -705,6 +813,8 @@ Evidence: Mixed · Some support · Sources: [Kohanmoo 2020](https://doi.org/10.1
 
 ### Has your diet stopped working if the scale has not moved in two weeks?
 
+https://kitesink.com/fitness/claims#claim-scale-stalled
+
 **Verdict: Overstated.** Probably not. Two-week weight changes are mostly water, so judge a weekly average over three to four weeks of honest logging.
 
 In 46 adults, two-week weight changes were largely fat-free mass and water: 84 percent of a unit change was fat-free mass. Weight runs higher on Sunday and Monday in 80 adults, and fluid retention peaks at the start of menstrual flow in 62 women. Ten people who reported no loss on under 1,200 kcal had under-reported intake by 47 percent. In a one-year trial of 48 adults, calorie-restricted people stopped losing on weekends.
@@ -718,6 +828,8 @@ Who was studied: Bhutani: 46 adults. Orsama: 80 adults. White: 62 women. Lichtma
 Evidence: Mixed · Some support · Sources: [Bhutani 2017](https://doi.org/10.14814/phy2.13336), [Orsama 2014](https://doi.org/10.1159/000356147), [White 2011](https://doi.org/10.1155/2011/138451), [Lichtman 1992](https://doi.org/10.1056/NEJM199212313272701), [Racette 2008](https://doi.org/10.1038/oby.2008.320)
 
 ### Does your body have a set point it fights to defend?
+
+https://kitesink.com/fitness/claims#claim-set-point
 
 **Verdict: Overstated.** Your body does push back when you lose weight, but a single fixed set point does not explain why body weight has risen across populations.
 
@@ -733,6 +845,8 @@ Evidence: Review · Thin evidence · Sources: [Speakman 2011](https://doi.org/10
 
 ### Does everyone regain the weight after a diet?
 
+https://kitesink.com/fitness/claims#claim-regain-after-diet
+
 **Verdict: Overstated.** Most people regain a lot, but not all of it, and a minority keep most of it off by staying active and weighing themselves.
 
 In 171 women, participants regained 52 percent of the weight lost at one year and 89 percent at two. A meta-analysis of 29 US studies found that five years after a programme the average person was still more than 3 kg lighter. Among 2,886 National Weight Control Registry members, mean loss was 31.3 kg at entry and 23.1 kg at ten years. They report about an hour of activity a day, regular weighing and consistent eating. The registry is self-selected.
@@ -745,6 +859,8 @@ Who was studied: Martins: 171 overweight women. Anderson: 29 US studies. Thomas:
 Evidence: Mixed · Some support · Sources: [Martins 2020](https://doi.org/10.1093/ajcn/nqaa086), [Anderson 2001](https://doi.org/10.1093/ajcn/74.5.579), [Thomas 2014](https://doi.org/10.1016/j.amepre.2013.08.019), [Wing 2005](https://doi.org/10.1093/ajcn/82.1.222S)
 
 ### Can you build muscle and lose fat at the same time?
+
+https://kitesink.com/fitness/claims#claim-recomposition
 
 **Verdict: Depends.** Yes for beginners and people with more fat to lose. It is likely slow or marginal for lean, advanced lifters.
 
@@ -760,6 +876,8 @@ Evidence: Mixed · Thin evidence · Sources: [Longland 2016](https://doi.org/10.
 
 ### Do nuts make you put on weight?
 
+https://kitesink.com/fitness/claims#claim-nuts-weight-gain
+
 **Verdict: Not supported.** In trials, adding nuts did not raise body weight, and people who ate more nuts were slightly less likely to become overweight.
 
 A 2021 meta-analysis of 86 randomized trials (5,873 people) found no effect of nuts on body weight (0.09 kg, interval -0.09 to 0.27). Across six cohorts of about 570,000 people, nut eaters had a 7% lower risk of overweight or obesity. Part of the energy is never absorbed: in 18 adults, almonds yielded 4.6 kcal per gram against 6.0 to 6.1 predicted, so the standard factors overestimated them by 32%. Lyle McDonald’s view is that much of the effect relies on people eating less later in the day, so large amounts eaten on top of a full diet can still add weight.
@@ -773,6 +891,8 @@ Evidence: Meta-analysis · Well supported · Sources: [Nishi 2021](https://doi.o
 
 ### Does keeping your home cold help you burn off fat?
 
+https://kitesink.com/fitness/claims#claim-cold-room-fat-loss
+
 **Verdict: Overstated.** Mild cold raises energy use by a few percent, but studies of people who got used to the cold found little change in body weight.
 
 In 25 adults, 12 hours at 19 °C (66 °F) instead of 24 °C (75 °F) raised energy expenditure by about 6% with no significant change in spontaneous movement. In healthy adults with low brown fat activity, two hours a day at 17 °C (63 °F) for six weeks raised brown fat activity and lowered body fat. A 2020 review found the rise in human energy use consistently small, and cold-acclimation studies produced minimal changes in body weight; only two studies measured how much people ate in the cold. Lyle McDonald doubts most people would stay that cold every day for a small burn, and notes that cold can raise hunger.
@@ -785,6 +905,8 @@ Evidence: Mixed · Thin evidence · Sources: [Celi 2010](https://doi.org/10.1530
 
 ### Does skipping meals or fasting for a day slow your metabolism?
 
+https://kitesink.com/fitness/claims#claim-missed-meal-metabolism
+
 **Verdict: Not supported.** Resting energy use did not fall after a day of very low intake, and it rose over the first three days of a total fast.
 
 In 11 lean, healthy adults on an 84-hour fast, resting energy expenditure rose from 3.97 to 4.53 kJ a minute by day 3; noradrenaline more than doubled by day 4. In 8 men with overweight or obesity, a day at 25% of energy needs did not change energy use over 4 hours after breakfast the next morning, and appetite and the amount eaten in the following two days matched a normal day. The slower metabolism of a long diet builds over weeks (see the starvation mode claim). Lyle McDonald's view is that the body's adjustments lag by days in both directions, so one high-calorie day does not reverse them either.
@@ -796,6 +918,8 @@ Who was studied: Zauner 2000: 11 healthy lean adults, 84-hour fast, measured on 
 Evidence: Mixed · Thin evidence · Sources: [Zauner 2000](https://doi.org/10.1093/ajcn/71.6.1511), [Clayton 2016](https://doi.org/10.1038/ijo.2016.106), [McDonald 2017f](https://bodyrecomposition.com/mailbag/bodyrecomposition-mailbag-7)
 
 ### Is eating extra fat the way to burn body fat?
+
+https://kitesink.com/fitness/claims#claim-eat-fat-burn-fat
 
 **Verdict: Not supported.** Cutting carbohydrate raises the fat you burn, yet on equal calories cutting fat removed more body fat in a ward study.
 
@@ -811,6 +935,8 @@ Evidence: Randomised trial · Thin evidence · Sources: [Hall 2015](https://doi.
 
 ### Does sleep matter for fat loss if your calories are right?
 
+https://kitesink.com/fitness/claims#claim-sleep-fat-loss
+
 **Verdict: Mostly holds.** In one small trial on the same diet, short sleep cut the share of weight lost as fat by 55% and raised the loss of fat-free mass.
 
 In a crossover trial, 10 overweight adults ate a moderate calorie deficit for 14 days with 8.5 or 5.5 hours of sleep opportunity. With less sleep, the share of weight lost as fat fell by 55% (1.4 versus 0.6 kg) and fat-free mass loss rose by 60% (1.5 versus 2.4 kg), with increased hunger. The study was small, short and run in a lab, so treat the size of the effect with care.
@@ -822,6 +948,8 @@ Who was studied: Nedeltcheva 2010: 10 overweight adults (3 women, 7 men), mean a
 Evidence: Randomised trial · Thin evidence · Sources: [Nedeltcheva 2010](https://doi.org/10.7326/0003-4819-153-7-201010050-00006)
 
 ### Is Zone 2 the best cardio intensity for health?
+
+https://kitesink.com/fitness/claims#claim-zone-2-best
 
 **Verdict: Overstated.** Higher fitness is linked to lower risk of death, but that is about being fit, and a 2025 review found evidence does not support Zone 2 as the best intensity.
 
@@ -836,6 +964,8 @@ Evidence: Mixed · Some support · Sources: [Mandsager 2018](https://doi.org/10.
 
 ### Do you need 10,000 steps a day?
 
+https://kitesink.com/fitness/claims#claim-10000-steps
+
 **Verdict: Overstated.** Risk of death fell steeply up to roughly 5,000 to 7,000 steps in a large review, with 10,000 not a threshold; these are observational data.
 
 A review of 57 studies found the link between steps and mortality bending at around 5,000 to 7,000 steps a day. Compared with 2,000, 7,000 steps was associated with 47% lower all-cause mortality. An earlier analysis of 15 cohorts found risk fell until 6,000 to 8,000 steps in adults 60 and over and 8,000 to 10,000 in younger adults. These are observational, so fitter, healthier people may also simply walk more.
@@ -848,6 +978,8 @@ Evidence: Meta-analysis · Some support · Sources: [Ding 2025](https://doi.org/
 
 ### Does lifting weights lower the risk of early death?
 
+https://kitesink.com/fitness/claims#claim-lifting-early-death
+
 **Verdict: Mostly holds.** People who lifted had lower mortality in cohort studies, with the biggest drop at roughly 30 to 60 minutes a week; this shows association, not proof.
 
 A meta-analysis of 10 studies found any resistance training was associated with 15% lower all-cause mortality, with the largest reduction (27%) at about 60 minutes a week. A meta-analysis of 16 cohort studies found muscle-strengthening linked to 10 to 17% lower risk of all-cause mortality, cardiovascular disease and cancer, flattening at 30 to 60 minutes a week. People who lift may differ in other ways. WHO guidelines recommend regular muscle strengthening.
@@ -859,6 +991,8 @@ Who was studied: Shailendra 2022: 10 studies of adults, 6 for all-cause mortalit
 Evidence: Meta-analysis · Some support · Sources: [Shailendra 2022](https://doi.org/10.1016/j.amepre.2022.03.020), [Momma 2022](https://doi.org/10.1136/bjsports-2021-105061), [Bull 2020](https://doi.org/10.1136/bjsports-2020-102955)
 
 ### Does lifting weights stunt growth in teenagers?
+
+https://kitesink.com/fitness/claims#claim-lifting-stunts-growth
 
 **Verdict: Not supported.** A review of 22 youth training programs found no effect on height or weight growth in pre- and early-pubertal youth, with supervised programs relatively safe.
 
@@ -873,6 +1007,8 @@ Evidence: Review · Some support · Sources: [Malina 2006](https://doi.org/10.10
 
 ### Is BMI useless for lifters?
 
+https://kitesink.com/fitness/claims#claim-bmi-useless-lifters
+
 **Verdict: Overstated.** BMI misclassifies some muscular athletes, but it is a rough screen that also misses excess fat in many other people.
 
 In 226 college athletes and 213 non-athletes, BMI had high sensitivity but low specificity for fatness in male athletes, and the authors called for different cut points; football linemen had an optimal cut point of 34.1. A meta-analysis of 25 articles found common BMI obesity cut-offs miss about half of people with excess body fat. A review of 31 papers found waist-to-height ratio discriminated cardiometabolic risk better than BMI.
@@ -882,9 +1018,11 @@ Who was studied: Ode 2007: 226 college athletes and 213 non-athletes. Okorodudu 
 - Track waist circumference, photos and lifts alongside body weight.
 - Ask a clinician to interpret health numbers instead of relying on BMI alone.
 
-Evidence: Mixed · Some support · Sources: [Ode 2007](https://doi.org/10.1249/01.mss.0000247008.19127.3e), [Okorodudu 2010](https://doi.org/10.1038/ijo.2010.5), [Ashwell 2011](https://doi.org/10.1111/j.1467-789x.2011.00952.x)
+Evidence: Mixed · Some support · Sources: [Ode 2007](https://doi.org/10.1249/01.mss.0000247008.19127.3e), [Okorodudu 2010](https://doi.org/10.1038/ijo.2010.5), [Ashwell 2012](https://doi.org/10.1111/j.1467-789x.2011.00952.x)
 
 ### Is it safe to work out when you have a cold?
+
+https://kitesink.com/fitness/claims#claim-exercise-with-cold
 
 **Verdict: Depends.** In young adults, moderate exercise during a mild head cold did not make it worse or longer in a controlled trial. Fever and chest symptoms were not tested.
 

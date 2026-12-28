@@ -43,8 +43,9 @@
       "area": "meet",
       "title": "Your first powerlifting meet, in order · KiteSink Fitness",
       "description": "A first powerlifting meet in order, from signing up to the drive home: a timeline, a bag checklist, the rules that catch people out, and key numbers.",
-      "h1": "Meet day: your first competition, <em>in order.</em>",
-      "lead": "A timeline from signing up to the drive home and a bag list that remembers your ticks, then the guidance, numbers and tables behind them. Rules differ between federations: check yours."
+      "article": true,
+      "h1": "What to do for your first powerlifting meet, <em>in order</em>",
+      "lead": "Choose a federation, register in a weight class you can reach by normal eating, buy legal gear early, plan your nine attempts and taper over the last week or two; then weigh in, pass the equipment check, time your warm-ups from the flight order and wait for the referee's commands. Rules differ between federations, so check your federation's rulebook."
     },
     {
       "slug": "conditioning",
@@ -113,9 +114,10 @@
       "slug": "claims",
       "kind": "claims",
       "title": "Fitness claims, checked against the research · KiteSink",
-      "description": "{{n:claims}} common claims about training, eating and health, each with a verdict, the reason, who was studied and the source. Filter by area or evidence.",
-      "h1": "{{n:claims}} things <em>people say.</em>",
-      "lead": "Common claims about training, eating and health. Each has a verdict, the reason, who was studied, and the paper. Open one to read it."
+      "description": "{{n:claims}} common claims about training, eating and health, each with a verdict, the reason and the source, plus who was studied where it rests on a study. Filter by area or evidence.",
+      "article": true,
+      "h1": "Fitness claims, <em>checked against research and rulebooks</em>",
+      "lead": "This page checks 69 common claims about training, eating and health: 2 hold up, 8 mostly hold, 13 depend, 27 are overstated and 19 are not supported. Each one gives the reason and the source, plus who was studied where it rests on a study."
     },
     {
       "slug": "glossary",
