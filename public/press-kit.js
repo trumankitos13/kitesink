@@ -153,24 +153,53 @@
     return bare === u ? "https://" + u : u;
   }
   function mailto(v) { v = t(v); return /^[^\s@,;:<>()]+@[^\s@,;:<>()]+\.[^\s@,;:<>().]+$/.test(v) ? "mailto:" + v : ""; }
-  function tel(v) { v = t(v); return /^\+?[\d\s().-]+$/.test(v) && /\d{3}/.test(v) && v.replace(/\D/g, "").length < 16 ? "tel:" + (v[0] === "+" ? v.replace(/\(0\)/, "") : v).replace(/[^\d+]/g, "") : ""; }
+  /* 14 digits or more with spaces and no "+", 00 or 011 in front are likely two short numbers: no link */
+  function tel(v) { v = t(v); return !(/^(?!\+|00|011(?!\d\b)).*\s/.test(v) && digits(v) > 13) && /^\+?[\d\s().-]+$/.test(v) && /\d{3}/.test(v) && v.replace(/\D/g, "").length < 16 ? "tel:" + (v[0] === "+" ? v.replace(/\(0\)/, "") : v).replace(/[^\d+]/g, "") : ""; }
 
-  /* Two or more numbers typed with only spaces between them come apart; one number written with spaces stays whole.
-     A cut needs seven digits on each side, and then a "+" or "(" opening the second, or both written the same way. */
+  /* Two or more numbers typed with only spaces between them come apart, but only where one reading is left.
+     A "+" always opens a number. All else stays as typed, and tel() makes no link of a text too long for one number. */
   function phones(v) {
     v = t(v);
-    var w = v.split(/\s+/), digits = function (x) { return x.replace(/\D/g, "").length; }, shape = function (x) { return (x.match(/\d+/g) || []).map(function (g) { return g.length; }).join(); };
-    if (!/^[\d\s().+-]+$/.test(v) || /^(00|011)/.test(v)) return [v];
-    if (w.length > 1 && w.every(function (x) { return digits(x) >= 7; })) return w;
-    for (var i = 1; i < w.length; i++) {
-      var a = w.slice(0, i).join(" "), b = w.slice(i).join(" ");
-      if (digits(a) < 7 || digits(b) < 7) continue;
-      if (/^\+|^\(\d{2,}/.test(b)) return phones(a).concat(phones(b));
-      var rest = w.slice(i), j = 1;
-      while (j <= rest.length && shape(rest.slice(0, j).join(" ")) !== shape(a)) j++;
-      if (j <= rest.length) return [a].concat(phones(rest.join(" ")));
+    var parts = v.split(/\s+(?=\+)/);
+    if (!/^[\d\s().+-]+$/.test(v) || v.split(/\s+/).some(function (x) { return !/\d/.test(x); }) || parts.some(function (x) { return digits(x) < 7; })) return [v];
+    return parts.reduce(function (all, x) { return all.concat(apart(x)); }, []);
+  }
+  function digits(x) { return x.replace(/\D/g, "").length; }
+  function apart(v) {
+    var w = v.split(/\s+/), plus = v[0] === "+", code = /^\+(?!298|299|376)\d{1,3}$/.test(w[0]) ? 1 : 0, reads = [], i;
+    var text = function (a, b) { return w.slice(a, b).join(" "); }, groups = function (x) { return x.match(/\d+/g) || []; };
+    var shape = function (x) { return groups(x).map(function (g) { return g.length; }).join(); };
+    var fits = function (x) { return digits(x) > 6 && digits(x) < 14; };
+    if (digits(v) < (plus ? 16 : 14) || /^(00|011(?!\d\b))/.test(v) || w.length > 60) return [v];    /* one number can be this long */
+    if (w.every(function (x) { return digits(x) > 6; })) return w;
+    for (i = 1; i < w.length; i++) {                                                           /* "555-0134 (615) 555-0199" */
+      if (/^\(\d{2,}/.test(w[i]) && /\d{4}$/.test(w[i - 1]) && digits(text(0, i)) > 6 && digits(text(i)) > 6) return apart(text(0, i)).concat(apart(text(i)));
     }
-    return [v];
+    /* every number grouped as the first one is, or as the first one is after its country code */
+    function read(from, to, zero) {
+      var first = text(from, to), out = [text(0, to)], heads = [groups(first)[0]], cur = "";
+      for (var n = to; n < w.length; n++) {
+        cur = (cur + " " + w[n]).trim();
+        if (shape(zero ? cur.replace(/^\(?0/, "") : cur) !== shape(first) || zero && !/^\(?0/.test(cur)) continue;
+        out.push(cur); heads.push(groups(cur)[0]); cur = "";
+      }
+      if (cur || out.length < 2 || !fits(first) || !out.every(fits)) return;
+      reads.push({ out: out, alike: heads[0].length > 2 && heads.every(function (h) { return h === heads[0] || h[0] === "0" && heads[0][0] === "0"; }) });
+    }
+    for (i = 1; i < w.length; i++) { read(0, i); if (code && i > 1) { read(1, i); read(1, i, true); } }
+    /* the places where a cut leaves two numbers of a likely length */
+    var cuts = w.map(function (x, n) { return n; }).filter(function (n) { return n && fits(text(0, n)) && fits(text(n)) && (!plus || digits(text(0, n)) > 8); });
+    var sizes = groups(text(code)).map(function (g) { return g.length; }), even = sizes.every(function (n) { return n === sizes[0]; });
+    /* groups all of one size show no edge: then the numbers must also open alike, or no other cut may be possible.
+       Very long numbers must open alike too, and none starts with 0. Numbers after +298, +299 and +376 are too
+       short to tell from the next country code. */
+    if (even && (reads.length > 1 || cuts.length !== 1 || sizes[0] > 5) || reads.some(function (r) { return digits(r.out[1]) > 12; })) reads = reads.filter(function (r) { return r.alike && (digits(r.out[1]) < 13 || v[0] !== "0"); });
+    if (reads.length) return reads.length === 1 ? reads[0].out : [v];
+    /* two numbers grouped differently: a leading 0 opens the second, and three numbers would not fit */
+    var three = w.some(function (x, a) {
+      return digits(text(0, a)) > 6 && w.some(function (y, b) { return b > a && digits(text(a, b)) > 6 && digits(text(b)) > 6; });
+    });
+    return cuts.length === 1 && !three && (plus || /^\(?0/.test(v)) && /^\(?0/.test(w[cuts[0]]) ? [text(0, cuts[0]), text(cuts[0])] : [v];
   }
 
   /* ---------- the paper ---------- */
