@@ -2,7 +2,7 @@
 
 > The one-person workshop of Truman Kitos-Lindsey: music operations consulting in Nashville, fitness tools and a sourced training and nutrition reference, music projects and a sourced music rights and royalties reference, and a game. Each link below is a plain-text version of a page on kitesink.com.
 
-The 38 plain-text pages listed in https://kitesink.com/llms.txt, one after another. Each part begins with the address of the file it came from. Text that would repeat is given once: the offers that end every page are at the end of this file, a section that repeats one already given points to it, a field-guide page lists the names of its terms where the glossary part holds their definitions, and each field guide's A-to-Z list of sources keeps only the sources no entry here links, with the address of the full list. Each file at its own address is complete.
+The 42 plain-text pages listed in https://kitesink.com/llms.txt, one after another. Each part begins with the address of the file it came from. Text that would repeat is given once: the offers that end every page are at the end of this file, a section that repeats one already given points to it, a field-guide page lists the names of its terms where the glossary part holds their definitions, and each field guide's A-to-Z list of sources keeps only the sources no entry here links, with the address of the full list. Each file at its own address is complete.
 
 ================================================================
 FILE: https://kitesink.com/index.md
@@ -12056,6 +12056,81 @@ Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).
 General information, not medical advice. Last updated 2026-11-16.
 
 ================================================================
+FILE: https://kitesink.com/fitness/attempt-calculator.md
+================================================================
+
+# Powerlifting attempt calculator: KiteSink
+
+Enter the best single you could lift today on squat, bench and deadlift. You get an opener, second, third and warm-up ladder, rounded for meet plates.
+
+## How the numbers are set
+
+| Style | Opener | Second | Third |
+| --- | --- | --- | --- |
+| First meet | 85% | 90% | 95% |
+| Standard | 91% | 96% | 100% |
+| Chasing PRs | 92% | 97.5% | 102.5% |
+
+Share of your best today. Warm-ups: the empty bar for 8, then 40% × 5, 55% × 3, 70% × 2, 80% × 1 and 90% × 1 of the opener.
+
+These percentages are a common coaching convention, not a rule or a study result: an opener you could lift for a triple, a second that sets up the third, and a third near your best. Meets load in kilograms in 2.5 kg steps, so every attempt is rounded to that. Change a later attempt on the day by how the last one moved.
+
+The calculator itself: https://kitesink.com/fitness/attempt-calculator
+
+---
+
+Source page: https://kitesink.com/fitness/attempt-calculator  
+Every fitness page, as plain text: https://kitesink.com/fitness.md  
+Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
+General information, not medical advice. Last updated 2026-11-16.
+
+================================================================
+FILE: https://kitesink.com/fitness/return-to-lifting.md
+================================================================
+
+# Returning to lifting after a break: KiteSink
+
+Enter how long you have been away. You see what studies found over a similar break, how to restart and, after a long one, starting loads.
+
+## Coming back after a break: what to expect by time away
+
+| Time away | What studies saw | How to restart | Rough time to get back |
+| --- | --- | --- | --- |
+| 3 to 5 days | Lower-body strength kept in trained athletes; upper body held at 3 days | Resume the plan as written | No time lost; technical lifts may need a session |
+| About 2 weeks | Leg press strength unchanged in trained men | Drop loads back a little and build over a few weeks | About twice the time off, by McDonald's rule |
+| About 10 weeks | Strength and size fell in new lifters, then were regained rapidly on retraining | Start lighter with fewer sets; add weekly | Several weeks |
+| Many months or years | Losses grow with duration, more so in older and inactive people | Restart as a beginner at 50 to 60% of old loads or less | Two to three months to approach old loads |
+
+The rows’ edges are KiteSink’s: up to 5 days, 6 days to under a month, 1 to under 4 months, and 4 months or more, with a month counted as 30 days.
+
+## Before you start again
+
+### After an injury, wait a week longer than you think and test one exercise at a time
+
+McDonald's two rules: when it feels healed, give it another week, then bring back one set of one exercise at a time.
+
+- Reintroduce one exercise per session for the injured area and check how it feels the next day.
+- See a clinician if pain persists, returns or limits daily movement.
+
+### Extreme pain after a punishing new session can be a medical emergency
+
+Exertional rhabdomyolysis is rare but can be life-threatening. Dark urine after very hard unaccustomed exercise needs immediate medical care.
+
+- Introduce new exercises and high-rep work with one or two easy sets.
+- Seek urgent medical care for dark urine, severe swelling or pain far beyond normal soreness.
+
+Working notes from someone who trains, not a coach or a dietitian. General information, not medical advice.
+
+The calculator itself: https://kitesink.com/fitness/return-to-lifting
+
+---
+
+Source page: https://kitesink.com/fitness/return-to-lifting  
+Every fitness page, as plain text: https://kitesink.com/fitness.md  
+Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
+General information, not medical advice. Last updated 2026-11-16.
+
+================================================================
 FILE: https://kitesink.com/vantix.md
 ================================================================
 
@@ -14804,7 +14879,7 @@ Publisher roles:
 - Original publisher: The publisher the writer signed their share of this song to. A writer who publishes themselves names their own company.
 - Administrator: A company that registers the song and collects for the writer or their publisher under an admin deal, usually without owning it.
 
-The generator itself: https://kitesink.com/music/producer-royalties#split-sheet
+The generator itself: https://kitesink.com/music/producer-royalties
 
 ---
 
@@ -15358,7 +15433,11 @@ Publisher roles:
 - Original publisher: The publisher the writer signed their share of this song to. A writer who publishes themselves names their own company.
 - Administrator: A company that registers the song and collects for the writer or their publisher under an admin deal, usually without owning it.
 
-The generator itself: https://kitesink.com/music/tools#split-sheet
+The generator itself: https://kitesink.com/music/split-sheet
+
+## Band press kit maker
+
+One clean page for weddings and private events, printed or saved as a PDF: https://kitesink.com/music/band-press-kit.md
 
 ## In preparation
 
@@ -15389,6 +15468,76 @@ AI tools have a directory of their own, with what each one does with your files 
 ---
 
 Source page: https://kitesink.com/music/tools  
+Every music page, as plain text: https://kitesink.com/music.md  
+Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
+
+================================================================
+FILE: https://kitesink.com/music/split-sheet.md
+================================================================
+
+# Split sheet generator: KiteSink
+
+A split sheet records who wrote a song and each writer's share. Fill this one in, check it totals 100%, then print and sign it: free, no account.
+
+A split sheet records what the writers of a song agreed: who wrote it, in what role, and each writer's share. It is not a publishing contract, and this page is not legal advice. For anything beyond recording the split, get a music lawyer.
+
+Fill it in together, check that the shares make exactly 100 percent, then print it and have every writer sign and date it. Give every writer a copy.
+
+A sheet holds the song title, any alternate titles and the date agreed; the ISWC, and the ISRC and artist of the recording, if there are any; and whether the song uses samples or interpolations, and which. Samples and interpolations need clearance from the owners of the work they use. This sheet does not clear them.
+
+For each writer it holds their legal name, role, PRO or society, IPI name number, publisher and the publisher's role, and share, with a line to sign and date. Shares are percentages of the song, to two decimal places, and must add up to exactly 100. Split evenly gives three writers 33.34, 33.33 and 33.33. Pick each writer's role for what they wrote. A producer who co-wrote the song gets the role for their part, with "Also credited as the producer" ticked.
+
+Writer roles: These are the writer roles societies use when a song is registered. Arranger, adaptor and translator are for a new version of a song that already exists. If that song is still in copyright, its owners must agree to the new version.
+
+- Composer: Wrote music for the song, but none of the words.
+- Author (lyricist): Wrote words for the song, but none of the music.
+- Composer and author: Wrote both music and words for the song.
+- Arranger: Made a new arrangement of the music of a song that already existed.
+- Adaptor: Reworked the words of a song that already existed, other than by translating them.
+- Translator: Translated the words of a song that already existed into another language.
+
+Publisher roles:
+
+- Original publisher: The publisher the writer signed their share of this song to. A writer who publishes themselves names their own company.
+- Administrator: A company that registers the song and collects for the writer or their publisher under an admin deal, usually without owning it.
+
+The generator itself: https://kitesink.com/music/split-sheet
+
+---
+
+Source page: https://kitesink.com/music/split-sheet  
+Every music page, as plain text: https://kitesink.com/music.md  
+Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
+General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.
+
+================================================================
+FILE: https://kitesink.com/music/band-press-kit.md
+================================================================
+
+# Band press kit maker: KiteSink
+
+A press kit for weddings and private events is one page: who plays, what you play, where prices start, what you need from the room, and how to reach you.
+
+The maker: https://kitesink.com/music/band-press-kit. Free, no account: what you type stays in this browser and is never sent anywhere.
+
+## What goes on the page
+
+- Band name, one line about you and where you play
+- Each lineup: who plays, the price it starts from, and the space and power it needs
+- Set lengths and songs for the ceremony, drinks, dinner, first dance and dance floor
+- Load-in, what you need outdoors and what you bring
+- Video links, and an email, phone or website to book you
+
+## Before you send it
+
+- Use a real live clip, one for each size of band if you can.
+- Check that every link opens without signing in.
+- Ask each venue about power and sound limits. Your numbers are a request, not a promise.
+
+---
+
+Source page: https://kitesink.com/music/band-press-kit  
 Every music page, as plain text: https://kitesink.com/music.md  
 Maintained by Truman Kitos-Lindsey, KiteSink (https://kitesink.com).  
 General information on how music rights and royalties work, not legal advice. For a contract, a termination notice or a dispute, talk to a music lawyer. Last updated 2026-12-24.

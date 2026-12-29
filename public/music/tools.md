@@ -98,7 +98,11 @@ Publisher roles:
 - Original publisher: The publisher the writer signed their share of this song to. A writer who publishes themselves names their own company.
 - Administrator: A company that registers the song and collects for the writer or their publisher under an admin deal, usually without owning it.
 
-The generator itself: https://kitesink.com/music/tools#split-sheet
+The generator itself: https://kitesink.com/music/split-sheet
+
+## Band press kit maker
+
+One clean page for weddings and private events, printed or saved as a PDF: https://kitesink.com/music/band-press-kit.md
 
 ## In preparation
 

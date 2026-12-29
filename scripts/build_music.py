@@ -58,7 +58,10 @@ from collections import Counter, OrderedDict
 from contextlib import contextmanager
 from pathlib import Path
 
-import article
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import article  # noqa: E402
+import nojs  # noqa: E402
+import tool_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SRC = ROOT / "content" / "music"
@@ -1270,7 +1273,7 @@ def render_sub(template, route, pages, sections, numbers, meta, head=""):
         "head": head, "foot": "",
     }
     if any(hook in fills["body"] for hook in ("data-rate-calc", "data-unclaimed", "data-id-check", "data-split-sheet")):
-        fills["foot"] = '<script src="/music-tools.js?v=2027.31"></script>'
+        fills["foot"] = '<script src="/music-tools.js?v=2027.34"></script>'
 
     def fill(m):
         if m.group(1) not in fills:
@@ -1765,19 +1768,40 @@ SPLIT_ISWC_HELP = ("Only if the song already has one. A song gets its ISWC when 
 SPLIT_ISRC_HELP = "The code of the recording this split is for, if it has one."
 
 
+def split_field(name, label, extra="", typ="text", ph="", help=""):
+    hid = f' aria-describedby="ss-{name}-h"' if help else ""
+    return (f'<div class="k-field ss-f ss-f--{name}"><label class="k-label" for="ss-{name}">{label}</label>'
+            f'<input class="k-input" id="ss-{name}" name="{name}" type="{typ}" autocomplete="off"'
+            + (f' placeholder="{esc(ph)}"' if ph else "") + f'{extra}{hid}>'
+            + (f'<p class="ss-fhelp" id="ss-{name}-h">{esc(help)}</p>' if help else "") + "</div>")
+
+
+def split_dl(rows):
+    return '<dl class="ss-dl">' + "".join(f"<dt>{esc(label)}</dt><dd>{esc(help)}</dd>" for _, label, help in rows) + "</dl>"
+
+
+def split_radios():
+    return "".join(f'<label class="ss-tick" for="ss-samples-{v}"><input type="radio" id="ss-samples-{v}" name="samples" value="{v}">'
+                   f"<span>{label}</span></label>" for v, label in (("no", "No"), ("yes", "Yes")))
+
+
+SPLIT_ROWBTNS = ('<div class="ss-rowbtns"><button type="button" class="k-btn k-btn--ghost k-btn--sm" data-ss="add">Add a writer</button>'
+                 '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-ss="even">Split evenly</button></div>'
+                 '<p class="ss-total" aria-live="polite"></p>')
+SPLIT_ACTIONS = ('<div class="ss-actions"><button type="button" class="k-btn" data-ss="print">Print or save as PDF</button>'
+                 '<button type="button" class="k-btn k-btn--ghost" data-ss="copy">Copy as text</button>'
+                 '<button type="button" class="k-linkbtn ss-clear" data-ss="clear">Clear the form</button>'
+                 '<span class="ss-status" role="status" aria-live="polite"></span></div>'
+                 '<p class="k-small ss-keep">Your draft is kept in this browser only, so you can come back to it. Nothing is sent anywhere.</p>')
+SPLIT_PREVIEW = ('<div class="ss-out" hidden><p class="k-label ss-out-h">The sheet, as it will print</p>'
+                 '<article class="ss-sheet" aria-label="Split sheet preview"></article></div>')
+
+
 def split_html():
     """The split-sheet generator. The form and the preview are hidden until /music-tools.js shows them; without it the
     reader gets what a split sheet holds. The writer rows are drawn by the script."""
-    def field(name, label, extra="", typ="text", ph="", help=""):
-        hid = f' aria-describedby="ss-{name}-h"' if help else ""
-        return (f'<div class="k-field ss-f ss-f--{name}"><label class="k-label" for="ss-{name}">{label}</label>'
-                f'<input class="k-input" id="ss-{name}" name="{name}" type="{typ}" autocomplete="off"'
-                + (f' placeholder="{esc(ph)}"' if ph else "") + f'{extra}{hid}>'
-                + (f'<p class="ss-fhelp" id="ss-{name}-h">{esc(help)}</p>' if help else "") + "</div>")
-    def dl(rows):
-        return '<dl class="ss-dl">' + "".join(f"<dt>{esc(label)}</dt><dd>{esc(help)}</dd>" for _, label, help in rows) + "</dl>"
-    radios = "".join(f'<label class="ss-tick" for="ss-samples-{v}"><input type="radio" id="ss-samples-{v}" name="samples" value="{v}">'
-                     f"<span>{label}</span></label>" for v, label in (("no", "No"), ("yes", "Yes")))
+    field, dl = split_field, split_dl
+    radios = split_radios()
     samples = ('<fieldset class="ss-samples" aria-describedby="ss-samples-h ss-samples-w"><legend class="k-label">Does the song use a sample or an interpolation?</legend>'
                f'<div class="ss-radios">{radios}</div>'
                f'<p class="ss-fhelp" id="ss-samples-h">{esc(SPLIT_SAMPLE_HELP)}</p>'
@@ -1798,28 +1822,130 @@ def split_html():
              + "</details>")
     writers = ('<fieldset class="ss-writers"><legend class="ss-legend">The writers</legend>'
                f'<p class="k-small ss-help">{esc(SPLIT_SHARES)} {esc(SPLIT_PRODUCER)}</p>' + roles
-               + '<ol class="ss-rows"></ol>'
-               '<div class="ss-rowbtns"><button type="button" class="k-btn k-btn--ghost k-btn--sm" data-ss="add">Add a writer</button>'
-               '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-ss="even">Split evenly</button></div>'
-               '<p class="ss-total" aria-live="polite"></p></fieldset>')
-    actions = ('<ul class="ss-issues" hidden></ul>'
-               '<div class="ss-actions"><button type="button" class="k-btn" data-ss="print">Print or save as PDF</button>'
-               '<button type="button" class="k-btn k-btn--ghost" data-ss="copy">Copy as text</button>'
-               '<button type="button" class="k-linkbtn ss-clear" data-ss="clear">Clear the form</button>'
-               '<span class="ss-status" role="status" aria-live="polite"></span></div>'
-               '<p class="k-small ss-keep">Your draft is kept in this browser only, so you can come back to it. Nothing is sent anywhere.</p>')
+               + '<ol class="ss-rows"></ol>' + SPLIT_ROWBTNS + '</fieldset>')
+    actions = '<ul class="ss-issues" hidden></ul>' + SPLIT_ACTIONS
     return ('<div class="ss" id="split-tool" data-split-sheet>'
             f'<div class="ss-note"><p class="ss-note-h">Not a contract</p><p>{esc(SPLIT_NOTE)}</p><p>{esc(SPLIT_HOW)}</p></div>'
             f'<p class="ss-off k-small">{esc(SPLIT_OFF)}</p>'
             '<form class="ss-form" hidden novalidate>' + song + writers + actions + "</form>"
-            '<div class="ss-out" hidden><p class="k-label ss-out-h">The sheet, as it will print</p>'
-            '<article class="ss-sheet" aria-label="Split sheet preview"></article></div></div>')
+            + SPLIT_PREVIEW + "</div>")
 
 
 def split_band():
     aside = "For the co-writers of one song: who wrote it, in what role, and each writer's share, ready to print and sign."
+    own = '<p><a class="tp-own" href="/music/split-sheet">Open on its own page <span aria-hidden="true">→</span></a></p>'
     return ("split-sheet", "Split sheet", None,
-            band("split-sheet", "Split sheet", "Agree the split, <em>then write it down.</em>", aside, split_html()))
+            band("split-sheet", "Split sheet", "Agree the split, <em>then write it down.</em>", aside, own + split_html()))
+
+
+SPLIT_LEAD = ("A split sheet records who wrote a song and each writer's share. Fill this one in, check it totals 100%, then print "
+              "and sign it: free, no account.")
+SPLIT_HOLDS = ["The song title, any other titles and the date agreed",
+               "The ISWC, and the ISRC and artist of the recording, if there are any",
+               "Whether the song uses samples or interpolations, and which",
+               "Each writer’s legal name, role, PRO or society, IPI name number, publisher and share",
+               "A line for each writer to sign and date"]
+
+
+def split_tool():
+    """The generator as /music/split-sheet lays it out: the writers first, the codes folded, the sheet beside."""
+    samples = ('<fieldset class="ss-samples" aria-describedby="ss-samples-w"><legend class="k-label">Does the song use a sample or an interpolation?</legend>'
+               f'<div class="ss-radios">{split_radios()}</div><p class="ss-samplewarn" id="ss-samples-w">{esc(SPLIT_SAMPLE_LINE)}</p>'
+               + split_field("samplesNote", "Which ones, and whose work") + "</fieldset>")
+    codes = ('<details class="tp-fold"><summary>Date, artist and codes</summary><div class="ss-grid ss-grid--song">'
+             + split_field("date", "Date agreed", typ="date") + split_field("alt", "Alternate titles <i>optional</i>")
+             + split_field("artist", "Recording artist <i>optional</i>")
+             + split_field("iswc", "ISWC <i>optional</i>", ' spellcheck="false"', ph="T and 10 digits")
+             + split_field("isrc", "ISRC of the recording <i>optional</i>", ' spellcheck="false"', ph="12 characters") + "</div></details>")
+    return ('<div class="ss tool-grid tp-grid" id="split-tool" data-split-sheet>'
+            f'<p class="ss-off k-small">{esc(SPLIT_OFF)}</p><form class="ss-form" hidden novalidate>'
+            '<div class="ss-songfs">' + split_field("title", "Song title", " required") + "</div>"
+            '<fieldset class="ss-writers"><legend class="k-vh">The writers</legend>'
+            '<div class="tp-colhead k-label" aria-hidden="true"><span>Writer, legal name</span><span class="tp-ch-role">Role</span><span>Share</span></div>'
+            '<ol class="ss-rows"></ol>' + SPLIT_ROWBTNS + '</fieldset><ul class="ss-issues" hidden></ul>' + samples + codes + SPLIT_ACTIONS
+            + '</form><details class="tp-fold tp-preview"><summary>See the sheet as it will print</summary>' + SPLIT_PREVIEW + "</details></div>")
+
+
+def split_pages(meta, data, pages):
+    """{path: text} of /music/split-sheet and its plain-text twin."""
+    path, h1 = "/music/split-sheet", "Split sheet <em>generator.</em>"
+    opened = "{2}-{1:02d}-{0:02d}".format(int(TOOLS_OPENED.split()[0]), article.MONTHS.index(TOOLS_OPENED.split()[1]) + 1,
+                                          int(TOOLS_OPENED.split()[2]))
+    by, ld = tool_page.byline("split-sheet", SITE + path, h1, [opened], [])
+    detail = ('<h2 class="tp-h2">What goes on a split sheet</h2>\n<ul class="tp-list">' + "".join(f"<li>{esc(x)}</li>" for x in SPLIT_HOLDS)
+              + f'</ul>\n<div class="ss-note"><p class="ss-note-h">Not a contract</p><p>{esc(SPLIT_NOTE)}</p><p>{esc(SPLIT_HOW)}</p></div>\n'
+              f'<details class="ss-roles" open><summary>What the roles mean</summary><p class="k-small">{esc(SPLIT_ROLES_NOTE)}</p>'
+              + split_dl(SPLIT_ROLES) + '<p class="k-small">The publisher\'s role, when the writer has a publisher for this song:</p>'
+              + split_dl(SPLIT_PUB_ROLES) + "</details>")
+    tools = f"/music/{pages.slug['tools']}"
+    out = OrderedDict()
+    out[PUBLIC / "music" / "split-sheet.html"] = tool_page.render(
+        area="music", path=path, title="Free Split Sheet Generator and Printable Template",
+        description="Free split sheet generator and printable template: record who wrote a song and each writer's share, check it totals 100%, then print and sign. No account.",
+        h1=h1, crumbs=[("Home", "/"), ("Music", "/music"), ("Tools", tools), ("Split sheet", None)],
+        classes="mr tp tp-a tp-is-split", tool=split_tool(), lead=SPLIT_LEAD, detail=detail, by=by, ld=ld,
+        back=("All music tools", tools),
+        links=[(route_label(r), f"/music/{r['slug']}") for s in ("producer-royalties", "royalty-basics", "metadata-registration")
+               for r in pages.routes if r["slug"] == s],
+        hub=("All music tools", tools), subnav=subnav_html(pages, "split-sheet"), n_pages=len(pages.routes),
+        styles=("/ks.css?v=2027.34", "/fitness.css?v=2027.34", "/music-ref.css?v=2027.34", "/tool-page.css?v=2027.34"),
+        scripts=("/ks.js?v=2027.34", "/music-tools.js?v=2027.34", "/tool-page.js?v=2027.34"))
+    out[PUBLIC / "music" / "split-sheet.md"] = "\n".join(["# Split sheet generator: KiteSink", "", SPLIT_LEAD, ""]
+                                                        + md_split(SITE + path)[2:]) + md_footer(meta, "/split-sheet")
+    return out
+
+
+# ----------------------------------------------------------------- the band press kit
+PRESSKIT_CHECKED = "2026-12-28"
+PRESSKIT_PRIVACY = "Free, no account: what you type stays in this browser and is never sent anywhere."
+PRESSKIT_LEAD = ("A press kit for weddings and private events is one page: who plays, what you play, where prices start, "
+                 "what you need from the room, and how to reach you.")
+PRESSKIT_TIPS = ["Use a real live clip, one for each size of band if you can.",
+                 "Check that every link opens without signing in.",
+                 "Ask each venue about power and sound limits. Your numbers are a request, not a promise."]
+PRESSKIT_HOLDS = ["Band name, one line about you and where you play",
+                  "Each lineup: who plays, the price it starts from, and the space and power it needs",
+                  "Set lengths and songs for the ceremony, drinks, dinner, first dance and dance floor",
+                  "Load-in, what you need outdoors and what you bring",
+                  "Video links, and an email, phone or website to book you"]
+PRESSKIT_OFF = "The press kit maker needs JavaScript. A press kit can also be written by hand, on one page:"
+
+
+def presskit_pages(meta, pages):
+    """{path: text} of /music/band-press-kit and its plain-text twin. /press-kit.js draws the form and the sheet."""
+    path, h1 = "/music/band-press-kit", "Band press kit <em>maker.</em>"
+    items = lambda xs: "".join(f"<li>{esc(x)}</li>" for x in xs)
+    by, ld = tool_page.byline("band-press-kit", SITE + path, h1, [], [], rows=[{"id": "band-press-kit", "as_of": PRESSKIT_CHECKED}])
+    intro = (f'<p class="bpk-sub">{esc(PRESSKIT_PRIVACY)}</p><div class="bpk-headbtns" hidden>'
+             '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-act="example" aria-haspopup="dialog">See an example</button>'
+             '<a class="bpk-text bpk-jump" href="#see"><span>See your sheet <span aria-hidden="true">↓</span></span></a></div>')
+    tool = f'<div id="tool"><noscript><p>{esc(PRESSKIT_OFF)}</p><ul class="tp-list">{items(PRESSKIT_HOLDS)}</ul></noscript></div>'
+    foot = ('<dialog id="example" class="bpk-dialog" aria-labelledby="example-title" aria-describedby="example-note">'
+            '<div class="bpk-dhead"><div><h2 id="example-title">A made-up example</h2><p id="example-note">Not a real band. '
+            'Your form has not changed, and printing still prints your own sheet.</p></div>'
+            '<button type="button" class="k-btn k-btn--ghost k-btn--sm" data-act="close-example" autofocus>Close</button></div>'
+            '<div class="bpk-dbody"><div class="bpk-pages" id="example-pages"></div></div></dialog>\n'
+            '<div id="print-root"></div>')
+    tools = f"/music/{pages.slug['tools']}"
+    out = OrderedDict()
+    out[PUBLIC / "music" / "band-press-kit.html"] = tool_page.render(
+        area="music", path=path, title="Free Band Press Kit Maker for Weddings and Events",
+        description="Free one-page press kit maker for wedding and private-event bands: lineups, songs, prices and contact, printed clean as a PDF. No account.",
+        h1=h1, crumbs=[("Home", "/"), ("Music", "/music"), ("Tools", tools), ("Band press kit", None)],
+        classes="mr tp tp-a bpk", intro=intro, tool=tool, lead=PRESSKIT_LEAD,
+        detail=f'<h2 class="tp-h2">Before you send it</h2>\n<ul class="tp-list">{items(PRESSKIT_TIPS)}</ul>',
+        by=by, ld=ld, back=("All music tools", tools),
+        links=[("Split sheet", "/music/split-sheet")]
+              + [(route_label(r), f"/music/{r['slug']}") for r in pages.routes if r["slug"] == "royalty-basics"],
+        hub=("All music tools", tools), subnav=subnav_html(pages, "band-press-kit"), n_pages=len(pages.routes),
+        styles=("/ks.css?v=2027.34", "/fitness.css?v=2027.34", "/music-ref.css?v=2027.34", "/tool-page.css?v=2027.34",
+                "/press-kit.css?v=2027.34"),
+        foot=foot + "\n", scripts=("/ks.js?v=2027.34", "/press-kit.js?v=2027.34"))
+    out[PUBLIC / "music" / "band-press-kit.md"] = "\n".join(
+        ["# Band press kit maker: KiteSink", "", PRESSKIT_LEAD, "", f"The maker: {SITE}{path}. {PRESSKIT_PRIVACY}", "",
+         "## What goes on the page", ""] + [f"- {x}" for x in PRESSKIT_HOLDS]
+        + ["", "## Before you send it", ""] + [f"- {x}" for x in PRESSKIT_TIPS] + [""]) + md_footer(meta, "/band-press-kit")
+    return out
 
 
 # KiteSink's own tools, as cards at the top of /music/tools: (anchor, name, blurb, data file it needs or None).
@@ -1829,8 +1955,12 @@ KS_TOOLS = [
     ("checklist", "Unclaimed-money checklist", "The places that may hold royalties for you, for who you are and where your music earns, to tick off one by one.", "claimable"),
     ("identifiers", "Identifier checker", "Says whether an ISRC, ISWC, ISNI or IPI number is in the right form, and checks the check digit where there is one.", None),
     ("split-sheet", "Split-sheet generator", "Records who wrote a song, in what role, and each writer's share, checks the shares make 100 percent and the codes are well formed, and prints a sheet to sign.", None),
+    ("band-press-kit", "Band press kit maker", "One clean page for weddings and private events: lineups, songs, prices and contact, printed or saved as a PDF.", None),
     (None, "Society directory", "Collecting societies by territory, and the rights each one collects.", None),
 ]
+
+
+OWN_PAGES = ("split-sheet", "band-press-kit")   # tools with their own page under /music/
 
 
 def ks_tool_live(data, anchor, needs):
@@ -1842,7 +1972,9 @@ def ks_tool_cards(data):
     for anchor, name, blurb, needs in KS_TOOLS:
         live = ks_tool_live(data, anchor, needs)
         inner = f'<span class="kt-t">{esc(name)}</span><span class="kt-b">{esc(blurb)}</span><span class="kt-n">{"Open" if live else "In preparation"}</span>'
-        out.append(f'<li><a class="kt-card" href="#{anchor}">{inner}</a></li>' if live else
+        href = f"/music/{anchor}" if anchor in OWN_PAGES else f"#{anchor}"
+        own = " kt-card--own" if anchor in OWN_PAGES else ""
+        out.append(f'<li><a class="kt-card{own}" href="{href}">{inner}</a></li>' if live else
                    f'<li><div class="kt-card kt-card--soon">{inner}</div></li>')
     return '<ul class="kt-cards" aria-label="KiteSink tools">' + "".join(out) + "</ul>"
 
@@ -2137,7 +2269,7 @@ def md_identifiers(here):
     return out
 
 
-def md_split(here):
+def md_split(link):
     return (["## Split-sheet generator", "", SPLIT_NOTE, "", SPLIT_HOW, "",
              "A sheet holds the song title, any alternate titles and the date agreed; the ISWC, and the ISRC and artist of the "
              "recording, if there are any; and whether the song uses samples or interpolations, and which. " + SPLIT_SAMPLE_LINE, "",
@@ -2146,7 +2278,7 @@ def md_split(here):
              "Writer roles: " + SPLIT_ROLES_NOTE, ""]
             + [f"- {label}: {help}" for _, label, help in SPLIT_ROLES]
             + ["", "Publisher roles:", ""] + [f"- {label}: {help}" for _, label, help in SPLIT_PUB_ROLES]
-            + ["", f"The generator itself: {here}#split-sheet", ""])
+            + ["", f"The generator itself: {link}", ""])
 
 
 def md_tools(lib, meta, data, pages):
@@ -2156,7 +2288,8 @@ def md_tools(lib, meta, data, pages):
            "generator) and a checked directory of other tools.", ""]
     out += md_rates(lib, data["rates"]) if "rates" in data else ["## Mechanical rate calculator", "", "In preparation.", ""]
     out += md_checklist(data, pages) if pages.has("claimable") else ["## Unclaimed-money checklist", "", "In preparation.", ""]
-    out += md_identifiers(here) + md_split(here)
+    out += md_identifiers(here) + md_split(f"{SITE}/music/split-sheet")
+    out += ["## Band press kit maker", "", f"One clean page for weddings and private events, printed or saved as a PDF: {SITE}/music/band-press-kit.md", ""]
     out += ["## In preparation", ""] + [f"- {name}: {blurb}" for anchor, name, blurb, _ in KS_TOOLS if not anchor] + [""]
     out += ["## Other tools worth knowing", ""]
     tools = verified_tools(data)
@@ -2257,7 +2390,7 @@ def hub_tools(meta, pages):
     for t in meta.get("tools", []):
         href = t.get("href")
         if href and href.startswith("/music/"):
-            href = href if href[len("/music/"):].split("#")[0] in written else None   # linked when this build writes the page, else shown as in preparation
+            href = href if href[len("/music/"):].split("#")[0] in written + ["band-press-kit"] else None   # linked when this build writes the page, else shown as in preparation
         elif not t.get("live"):
             href = None
         cards.append(hub_card(href, t["title"], t["blurb"], "Open" if href else "In preparation"))
@@ -2407,6 +2540,9 @@ def build():
     if clash:
         raise SystemExit("routes.json would overwrite: " + ", ".join(clash))
     out.update(sub)
+    if pages.has("tools"):
+        out.update(split_pages(meta, data, pages))
+        out.update(presskit_pages(meta, pages))
     if HUB_LIVE:
         out[PUBLIC / "music.html"] = build_hub(meta, data, numbers, counts, pages, built)
         out[PUBLIC / "music.md"] = md_index(meta, data, numbers, counts, pages)
@@ -2415,6 +2551,8 @@ def build():
 
 def main():
     out, stats = build()
+    for p in [p for p in out if p.suffix == ".html"]:
+        out[p] = nojs.add(out[p], p)
     if "--check" in sys.argv:
         stale = [p.relative_to(PUBLIC).as_posix() for p, text in out.items() if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if stale:

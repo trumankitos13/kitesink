@@ -140,6 +140,12 @@ for (const style of ['first', 'standard', 'bold']) for (const best of [42.5, 60,
   if (!climbing) { fail++; console.log(`FAIL warm-ups to ${a[0]}: ${JSON.stringify(w)}`); }
 }
 console.log('ok   meet attempts and warm-up ladders (21 cases)');
+// /fitness/attempt-calculator prints the shares of today's best as text: they must be what the calculator gives (of 1000 kg, so no rounding)
+const own = fs.readFileSync(require('path').join(__dirname, '..', 'public', 'fitness', 'attempt-calculator.html'), 'utf8');
+[['First meet', 'first'], ['Standard', 'standard'], ['Chasing PRs', 'bold']].forEach(([name, style]) => {
+  const m = own.match(new RegExp('<th scope="row">' + name + '</th><td>([\\d.]+)%</td><td>([\\d.]+)%</td><td>([\\d.]+)%</td>'));
+  F.attempts(1000, style).forEach((kg, i) => eq('printed share ' + name + ' ' + (i + 1), m ? Number(m[i + 1]) * 10 : NaN, kg, 1e-9));
+});
 eq('standard third attempt is the best single', F.attempts(180, 'standard')[2], 180, 1e-9);
 eq('unknown style falls back to standard', F.attempts(180, 'nope')[0], F.attempts(180, 'standard')[0], 1e-9);
 

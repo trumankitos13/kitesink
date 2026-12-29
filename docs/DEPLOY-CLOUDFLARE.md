@@ -1,7 +1,9 @@
 # Deploying KiteSink on Cloudflare
 
 This site deploys as a **Cloudflare Worker with Static Assets** (the modern successor to
-Pages). The repo already contains the Worker config, so deploying is mostly "push to `main`".
+Pages). The repo already contains the Worker config, so deploying is mostly merging a pull
+request: put the change on a branch, push that branch, open a pull request, and Atlas merges
+it. The site redeploys once it is merged.
 
 | What                | Config file           | Serves folder | Domain                  |
 |---------------------|-----------------------|---------------|-------------------------|
@@ -155,8 +157,10 @@ A 404 on a real page means the asset path is wrong; a 404 on a *missing* path co
 
 ## Updating later
 
-Push to `main`. Workers Builds rebuilds and redeploys each connected Worker automatically
-(`kitesink` → `public/`, `kitesink-vantix` → `vantix/`).
+Put the change on a branch (`git switch -c my-change`), commit it, push that branch
+(`git push -u origin HEAD`) and open a pull request. Atlas merges it. Once it is merged, Workers
+Builds rebuilds and redeploys each connected Worker automatically (`kitesink` → `public/`,
+`kitesink-vantix` → `vantix/`).
 
 ## Telling Bing what changed (IndexNow)
 
