@@ -1,0 +1,36 @@
+name: checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      # The hook tests probe zsh, and skip those probes without it.
+      - run: sudo apt-get update && sudo apt-get install -y zsh
+      - run: python3 scripts/check_site.py
+      - run: node scripts/test_fitness.js
+      - run: node scripts/test_music.js
+      - run: node --test tests/hooks/*.test.mjs
+      # Every content file, new areas included: only the files named here are left out.
+      # With nothing selected the validator exits 2, so the step fails.
+      - name: Validate fitness content
+        run: python3 scripts/validate_fitness.py --offline $(ls content/fitness/*.json | grep -vE '/(corrections|hero|meta|routes|tool-data)\.json$')
+      - name: Validate music content
+        run: python3 scripts/validate_music.py --offline $(ls content/music/*.json | grep -vE '/(meta|routes)\.json$')
