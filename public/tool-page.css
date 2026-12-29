@@ -166,6 +166,19 @@
 .tp-preview:has(.ss-out[hidden]) { display: none; }
 .tp-noscript { grid-column: 1 / -1; margin: 0; }
 
+/* Until its script has filled a tool, hold the height it will have, so the answer under it doesn't jump.
+   The empty parts stay out of sight meanwhile, and show after 8 seconds if the script never runs. */
+@media screen and (scripting: enabled) {
+  @keyframes tp-wait { from, to { visibility: hidden; } }
+  #a-out:has(#a-rows:empty) { min-height: 675px; }
+  #a-out:has(#a-rows:empty) > *, #split-tool > .ss-form[hidden] ~ *, #split-tool:has(> .ss-form[hidden]) > .ss-off { animation: tp-wait 8s step-end; }
+  #split-tool:has(> .ss-form[hidden]) { min-height: 1200px; }
+}
+@media screen and (scripting: enabled) and (max-width: 359px) { #a-out:has(#a-rows:empty) { min-height: 747px; } }
+@media screen and (scripting: enabled) and (min-width: 380px) { #a-out:has(#a-rows:empty) { min-height: 687px; } }
+@media screen and (scripting: enabled) and (min-width: 700px) { #a-out:has(#a-rows:empty) { min-height: 616px; } }
+@media screen and (scripting: enabled) and (min-width: 920px) { #split-tool:has(> .ss-form[hidden]) { min-height: 1040px; } #a-out:has(#a-rows:empty) { min-height: 620px; } }
+
 /* Print the split sheet alone (music-ref.css hides the rest of the form's host). */
 @media print {
   html.ss-print main > .tp-wrap { display: block !important; max-width: none; margin: 0; padding: 0; }

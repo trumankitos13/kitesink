@@ -300,6 +300,11 @@ a.kt-card .kt-n::after { content: " \2193"; }
   html.ss-print .ss-sh { padding-bottom: 8px; }
   html.ss-print .ss-table { margin: 10px 0 8px; font-size: 10pt; }
   html.ss-print .ss-table th, html.ss-print .ss-table td { padding: 5px 8px 5px 0; }
+  /* a long name breaks inside its own column, never "Composer" or an IPI number */
+  html.ss-print .ss-table { overflow-wrap: normal; }
+  html.ss-print .ss-table tbody th, html.ss-print .ss-table td[data-l="Publisher"], html.ss-print .ss-table td[data-l="PRO or society"] { overflow-wrap: anywhere; }
+  html.ss-print .ss-table tbody th { width: 24%; }
+  html.ss-print .ss-table td[data-l="Publisher"] { width: 20%; }
   html.ss-print .ss-line { height: 30px; }
   html.ss-print .ss-line--date { height: 24px; }
   html.ss-print .ss-signs--many { grid-template-columns: repeat(3, 1fr); gap: 4px 22px; }

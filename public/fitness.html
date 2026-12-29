@@ -53,7 +53,7 @@
   window.addEventListener("pageswap", function (e) { if (e.viewTransition && root.classList.contains("fwd")) e.viewTransition.skipTransition(); });
 })();
 </script>
-<link rel="stylesheet" href="/ks.css?v=2027.33">
+<link rel="stylesheet" href="/ks.css?v=2027.34">
 <style>
   .tp-own { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 0 8px; font: 600 14px/1.3 var(--k-sans); color: var(--k-green); text-decoration: underline; text-underline-offset: 3px; }
   .hero-note { margin-top: clamp(20px, 3vw, 30px); max-width: 72ch; font: 500 max(11.5px,var(--fs-min,0px))/1.6 var(--k-mono); color: var(--k-mute); }
@@ -66,11 +66,19 @@
   .fx { display: grid; gap: clamp(24px, 3.4vw, 52px); grid-template-areas: "copy" "rig" "find"; }
   .fx > * { min-width: 0; }
   .fx-copy { grid-area: copy; } .fx-rig { grid-area: rig; } .fx-find { grid-area: find; }
-  /* the card holds its room before /fitness.js fills it, so nothing under it jumps */
-  .fx-rig { min-height: 630px; }
-  @media (min-width: 700px) { .fx-rig { min-height: 690px; } }
-  @media (min-width: 900px) { .fx-rig { min-height: 730px; } }
-  @media (min-width: 980px) { .fx-rig { min-height: 620px; } }
+  /* the card holds its room before /fitness.js fills it, so nothing under it jumps. The numbers are the
+     filled card's own height with no goal picked, measured at each width; change them when the card changes. */
+  .fx-rig { min-height: 712px; }
+  @media (min-width: 360px) { .fx-rig { min-height: 688px; } }
+  @media (min-width: 369px) { .fx-rig { min-height: 676px; } }
+  @media (min-width: 404px) { .fx-rig { min-height: calc(488px + 39vw); } }
+  @media (min-width: 480px) { .fx-rig { min-height: 672px; } }
+  @media (min-width: 521px) { .fx-rig { min-height: calc(538px + 25vw); } }
+  @media (min-width: 700px) { .fx-rig { min-height: calc(490px + 31.4vw); } }
+  @media (min-width: 900px) { .fx-rig { min-height: 776px; } }
+  @media (min-width: 980px) { .fx-rig { min-height: 647px; } }
+  /* /fitness.js marks the picker, the card and the search box once they work; if it never ran, they go */
+  html.fx-checked :is(.fx-pick, .fx-rig, .hub-find):not(.is-live) { display: none; }
   .fx-find .hub-find { margin-top: 0; }
   .fx-find .hero-note { margin-top: 22px; }
   /* the headline's last words follow the goal: they slide up and out, the new ones up and in */
@@ -1389,7 +1397,8 @@
 
 <div data-ks="footer"></div>
 
-<script src="/ks.js?v=2027.33"></script>
-<script src="/fitness.js?v=2027.33"></script>
+<script src="/ks.js?v=2027.34"></script>
+<script src="/fitness.js?v=2027.34"></script>
+<script>window.addEventListener("load", function () { document.documentElement.classList.add("fx-checked"); });</script>
 </body>
 </html>

@@ -769,6 +769,7 @@
       }
       // Next frame, not inside the observer: a layout change there makes Safari report a ResizeObserver loop.
       if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(fit); }).observe(sheetEl); else window.addEventListener("resize", fit);
+      sheetEl.addEventListener("ss-fit", fit);   // /tool-page.js, when it opens the preview, so it is drawn fitted the first time
       function load(s) {
         s = M.splitMigrate(s) || M.splitMigrate({ date: today() });
         SONG.forEach(function (k) { if (song[k]) song[k].value = s[k] || ""; });

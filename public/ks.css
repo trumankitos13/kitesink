@@ -45,6 +45,9 @@ html[data-theme="dark"] body.ks-paper::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.93 0 0 0 0 0.89 0 0 0 0 0.72 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
+/* printing a page that holds a tool: its "Open on its own page" link means nothing on paper */
+@media print { .tp-own { display: none !important; } }
+
 /* accessibility: respect reduced-motion + a consistent focus ring */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -63,6 +66,10 @@ html[data-theme="dark"] :focus-visible { outline-color: #82c795; }
 @font-face { font-family: 'Geist Fallback'; font-weight: 100 500; size-adjust: 104%; src: local('Arial'), local('ArialMT'); }
 @font-face { font-family: 'Geist Fallback'; font-weight: 600 700; size-adjust: 104.4%; src: local('Arial Bold'), local('Arial-BoldMT'); }
 @font-face { font-family: 'Geist Fallback'; font-weight: 750 900; size-adjust: 105.2%; src: local('Arial Bold'), local('Arial-BoldMT'); }
+/* The same for a phone with no Arial (Android): Roboto sized to Geist's width. */
+@font-face { font-family: 'Geist Fallback Android'; font-weight: 100 500; size-adjust: 102.5%; src: local('Roboto'), local('Roboto-Regular'); }
+@font-face { font-family: 'Geist Fallback Android'; font-weight: 600 700; size-adjust: 106%; src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto'); }
+@font-face { font-family: 'Geist Fallback Android'; font-weight: 750 900; size-adjust: 110.4%; src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto'); }
 :root {
   --k-paper: #ece2cb;  --k-raised: #f3ecd9;  --k-sunk: #e2d7bb;
   --k-ink: #1d1810;    --k-copy: #5e5238;    --k-mute: #645636;   /* AA on paper, raised, tinted and under the frosted header */
@@ -76,7 +83,7 @@ html[data-theme="dark"] :focus-visible { outline-color: #82c795; }
   --k-tint: rgba(34,28,16,.06);
   --k-shadow: 0 14px 30px rgba(34,28,16,.09);
   --k-shadow-lift: 0 22px 44px rgba(34,28,16,.14);
-  --k-sans: 'Geist', 'Geist Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-sans: 'Geist', 'Geist Fallback', 'Geist Fallback Android', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --k-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --k-gutter: clamp(20px, 4vw, 40px);
   --k-max: 1240px;
@@ -430,7 +437,8 @@ html[data-theme="dark"] .k-range { accent-color: #82c795; }
   font: 600 12.5px/1 var(--k-mono); color: var(--k-copy); white-space: nowrap; transition: background .2s, color .2s; }
 .k-seg button:hover { color: var(--k-ink); }
 .k-seg button:is([aria-selected="true"], [aria-pressed="true"]) { background: var(--k-raised); color: var(--k-ink); box-shadow: 0 1px 3px rgba(34,28,16,.2); }
-:where(html[data-theme="dark"]) .k-seg button:is([aria-selected="true"], [aria-pressed="true"]) { background: #332b1d; }
+:where(html[data-theme="dark"]) .k-seg button:is([aria-selected="true"], [aria-pressed="true"]) { background: var(--k-on-green); color: var(--k-pine); box-shadow: none; }
+html[data-theme="dark"] .k-seg [role="tab"].fx-match[aria-selected="true"] { box-shadow: inset 0 0 0 2px var(--k-green-fill); }
 .k-seg--scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
 .k-seg--scroll::-webkit-scrollbar { display: none; }
 

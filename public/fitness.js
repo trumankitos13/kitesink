@@ -2065,6 +2065,7 @@
     if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; run(); }).observe(rig);
     document.addEventListener("visibilitychange", run);
     setPause(); paint(false); run();
+    $("fx-pick").classList.add("is-live"); rig.classList.add("is-live");   // page.html hides them when this never ran
   });
 
   /* ---------- search the field guide ----------
@@ -2125,6 +2126,7 @@
     });
     clear.addEventListener("click", reset);
     if (q.value) { load(true); render(); }   // a browser can restore the text when you come Back to the page
+    box.classList.add("is-live");
   });
 
   /* ---------- 6. diet planner. It keeps only the shared numbers: sex, age, weight, height and body
