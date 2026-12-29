@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-<link rel="stylesheet" href="/ks.css?v=2027.33">
+<link rel="stylesheet" href="/ks.css?v=2027.34">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://kitesink.com/">
 <link rel="alternate" type="text/markdown" href="https://kitesink.com/index.md" title="Plain-text version">
@@ -201,6 +201,12 @@
   .three { display: grid; gap: clamp(16px, 2.2vw, 24px); }
   @media (min-width: 760px) { .three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (min-width: 1060px) { .three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  /* music: the two tools under the three cards */
+  .music-tools { margin-top: clamp(22px, 3.4vw, 40px); }
+  .music-tools .k-label { margin-bottom: 10px; }
+  @media (min-width: 760px) { .toollist--pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+    .toollist--pair a { height: 100%; border-bottom: 1px solid var(--k-rule); } }
 
   /* consulting: "what keeps getting stuck?" picker */
   .stuck { margin-top: 28px; }
@@ -527,6 +533,8 @@
             <li><a href="/fitness#reps"><b>Effective reps explorer</b><span>What a set is worth at each reps-in-reserve.</span><i aria-hidden="true">→</i></a></li>
             <li><a href="/fitness#loads"><b>1RM &amp; load calculator</b><span>The load for any reps × RIR target.</span><i aria-hidden="true">→</i></a></li>
             <li><a href="/fitness#travel"><b>Travel workout builder</b><span>Your kit, your minutes, a session.</span><i aria-hidden="true">→</i></a></li>
+            <li><a href="/fitness/attempt-calculator"><b>Attempt calculator</b><span>Powerlifting openers, seconds, thirds and warm-ups.</span><i aria-hidden="true">→</i></a></li>
+            <li><a href="/fitness/return-to-lifting"><b>Returning to lifting</b><span>Time away, what studies saw and how to restart.</span><i aria-hidden="true">→</i></a></li>
           </ul>
           <div class="k-actions" style="margin-top:18px"><a class="k-go" href="/fitness#training">Training notes</a><a class="k-go" href="/fitness/nutrition">Nutrition notes</a></div>
         </div>
@@ -585,6 +593,13 @@
           <div class="k-pc-foot"><a class="k-go" href="/listening-club">How it works</a><a class="k-go k-go--out" href="https://discord.gg/Ext66DNAt" target="_blank" rel="noopener">Discord</a></div>
         </article>
 
+      </div>
+      <div class="music-tools k-reveal">
+        <p class="k-label">Free tools</p>
+        <ul class="toollist toollist--pair">
+            <li><a href="/music/split-sheet"><b>Split sheet generator</b><span>Who wrote a song and each writer&#x27;s share, ready to print and sign.</span><i aria-hidden="true">→</i></a></li>
+            <li><a href="/music/band-press-kit"><b>Band press kit maker</b><span>One clean page for weddings and private events.</span><i aria-hidden="true">→</i></a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -647,9 +662,9 @@
 
 <div data-ks="footer"></div>
 
-<script src="/site-index.js?v=2027.33"></script>
+<script src="/site-index.js?v=2027.34"></script>
 <script src="/blog/posts.js"></script>
-<script src="/ks.js?v=2027.33"></script>
+<script src="/ks.js?v=2027.34"></script>
 <script>
 (function () {
   "use strict";

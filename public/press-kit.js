@@ -43,26 +43,45 @@
   /* ---------- state and storage ---------- */
   var store = null;
   try { localStorage.setItem(KEY + ".t", "1"); localStorage.removeItem(KEY + ".t"); store = localStorage; } catch (e) {}
+  /* Keeps every text it can read. bad: something in the draft is not what this page saves. */
   function parse(raw) {
-    if (!raw) return null;
-    try {
-      var o = JSON.parse(raw), d = blank();
-      if (!o || typeof o !== "object" || Array.isArray(o)) return null;
-      Object.keys(d).forEach(function (k) { if (typeof o[k] === "string") d[k] = o[k]; });
-      ["lineups", "videos"].forEach(function (k) {
-        if (Array.isArray(o[k]) && o[k].length) d[k] = o[k].map(function (x) { var y = k === "videos" ? video() : lineup(); Object.keys(y).forEach(function (f) { if (x && typeof x[f] === "string") y[f] = x[f]; }); return y; });
+    var o, d = blank(), bad = false;
+    try { o = JSON.parse(raw); } catch (e) { return null; }
+    if (!o || typeof o !== "object" || Array.isArray(o)) return null;
+    function texts(from, to) {
+      if (!from || typeof from !== "object" || Array.isArray(from)) { bad = true; return to; }
+      Object.keys(from).forEach(function (k) {
+        if (!Object.prototype.hasOwnProperty.call(to, k)) bad = true;
+        else if (typeof to[k] !== "string") return;                  /* the three lists, read below */
+        else if (typeof from[k] === "string") to[k] = from[k];
+        else bad = true;
       });
-      if (Array.isArray(o.moments)) d.moments.forEach(function (m, i) { var x = o.moments[i] || {}; if (typeof x.length === "string") m.length = x.length; if (typeof x.songs === "string") m.songs = x.songs; });
-      return d;
-    } catch (e) { return null; }
+      return to;
+    }
+    texts(o, d);
+    [["lineups", lineup], ["videos", video]].forEach(function (list) {
+      var v = o[list[0]];
+      if (v === undefined) return;
+      if (!Array.isArray(v) || !v.length) { bad = true; return; }
+      d[list[0]] = v.map(function (x) { return texts(x, list[1]()); });
+    });
+    if (o.moments !== undefined) {
+      if (!Array.isArray(o.moments) || o.moments.length !== d.moments.length) bad = true;
+      if (Array.isArray(o.moments)) d.moments.forEach(function (m, i) { if (o.moments[i] !== undefined) texts(o.moments[i], m); });
+    }
+    return { d: d, bad: bad };
   }
-  /* A saved draft this page cannot read is moved aside before anything can write over it. If it cannot be
-     moved, the page stops saving rather than lose it. */
+  /* A saved draft with anything this page cannot read is copied aside before anything can write over it. If it
+     cannot be copied, the page stops saving rather than lose it. An earlier copy is never written over. */
   function load(key) {
     if (!store) return null;
-    var raw = store.getItem(key), d = parse(raw);
-    if (raw && !d) try { store.setItem(DAMAGED + (key === BACK ? ".cleared" : ""), raw); } catch (e) { store = null; }
-    return d;
+    var raw = store.getItem(key), r = raw ? parse(raw) : null;
+    if (raw && (!r || r.bad)) try {
+      var base = DAMAGED + (key === BACK ? ".cleared" : ""), at = base, n = 1;
+      while (store.getItem(at) !== null && store.getItem(at) !== raw) at = base + "." + ++n;
+      store.setItem(at, raw);
+    } catch (e) { store = null; }
+    return r && !(r.bad && isBlank(r.d)) ? r.d : null;
   }
   var S = load(KEY) || blank();
   var backup = load(BACK);
@@ -134,7 +153,54 @@
     return bare === u ? "https://" + u : u;
   }
   function mailto(v) { v = t(v); return /^[^\s@,;:<>()]+@[^\s@,;:<>()]+\.[^\s@,;:<>().]+$/.test(v) ? "mailto:" + v : ""; }
-  function tel(v) { v = t(v); return /^\+?[\d\s().-]+$/.test(v) && /\d{3}/.test(v) && v.replace(/\D/g, "").length < 16 ? "tel:" + (v[0] === "+" ? v.replace(/\(0\)/, "") : v).replace(/[^\d+]/g, "") : ""; }
+  /* 14 digits or more with spaces and no "+", 00 or 011 in front are likely two short numbers: no link */
+  function tel(v) { v = t(v); return !(/^(?!\+|00|011(?!\d\b)).*\s/.test(v) && digits(v) > 13) && /^\+?[\d\s().-]+$/.test(v) && /\d{3}/.test(v) && v.replace(/\D/g, "").length < 16 ? "tel:" + (v[0] === "+" ? v.replace(/\(0\)/, "") : v).replace(/[^\d+]/g, "") : ""; }
+
+  /* Two or more numbers typed with only spaces between them come apart, but only where one reading is left.
+     A "+" always opens a number. All else stays as typed, and tel() makes no link of a text too long for one number. */
+  function phones(v) {
+    v = t(v);
+    var parts = v.split(/\s+(?=\+)/);
+    if (!/^[\d\s().+-]+$/.test(v) || v.split(/\s+/).some(function (x) { return !/\d/.test(x); }) || parts.some(function (x) { return digits(x) < 7; })) return [v];
+    return parts.reduce(function (all, x) { return all.concat(apart(x)); }, []);
+  }
+  function digits(x) { return x.replace(/\D/g, "").length; }
+  function apart(v) {
+    var w = v.split(/\s+/), plus = v[0] === "+", code = /^\+(?!298|299|376)\d{1,3}$/.test(w[0]) ? 1 : 0, reads = [], i;
+    var text = function (a, b) { return w.slice(a, b).join(" "); }, groups = function (x) { return x.match(/\d+/g) || []; };
+    var shape = function (x) { return groups(x).map(function (g) { return g.length; }).join(); };
+    var fits = function (x) { return digits(x) > 6 && digits(x) < 14; };
+    if (digits(v) < (plus ? 16 : 14) || /^(00|011(?!\d\b))/.test(v) || w.length > 60) return [v];    /* one number can be this long */
+    if (w.every(function (x) { return digits(x) > 6; })) return w;
+    for (i = 1; i < w.length; i++) {                                                           /* "555-0134 (615) 555-0199" */
+      if (/^\(\d{2,}/.test(w[i]) && /\d{4}$/.test(w[i - 1]) && digits(text(0, i)) > 6 && digits(text(i)) > 6) return apart(text(0, i)).concat(apart(text(i)));
+    }
+    /* every number grouped as the first one is, or as the first one is after its country code */
+    function read(from, to, zero) {
+      var first = text(from, to), out = [text(0, to)], heads = [groups(first)[0]], cur = "";
+      for (var n = to; n < w.length; n++) {
+        cur = (cur + " " + w[n]).trim();
+        if (shape(zero ? cur.replace(/^\(?0/, "") : cur) !== shape(first) || zero && !/^\(?0/.test(cur)) continue;
+        out.push(cur); heads.push(groups(cur)[0]); cur = "";
+      }
+      if (cur || out.length < 2 || !fits(first) || !out.every(fits)) return;
+      reads.push({ out: out, alike: heads[0].length > 2 && heads.every(function (h) { return h === heads[0] || h[0] === "0" && heads[0][0] === "0"; }) });
+    }
+    for (i = 1; i < w.length; i++) { read(0, i); if (code && i > 1) { read(1, i); read(1, i, true); } }
+    /* the places where a cut leaves two numbers of a likely length */
+    var cuts = w.map(function (x, n) { return n; }).filter(function (n) { return n && fits(text(0, n)) && fits(text(n)) && (!plus || digits(text(0, n)) > 8); });
+    var sizes = groups(text(code)).map(function (g) { return g.length; }), even = sizes.every(function (n) { return n === sizes[0]; });
+    /* groups all of one size show no edge: then the numbers must also open alike, or no other cut may be possible.
+       Very long numbers must open alike too, and none starts with 0. Numbers after +298, +299 and +376 are too
+       short to tell from the next country code. */
+    if (even && (reads.length > 1 || cuts.length !== 1 || sizes[0] > 5) || reads.some(function (r) { return digits(r.out[1]) > 12; })) reads = reads.filter(function (r) { return r.alike && (digits(r.out[1]) < 13 || v[0] !== "0"); });
+    if (reads.length) return reads.length === 1 ? reads[0].out : [v];
+    /* two numbers grouped differently: a leading 0 opens the second, and three numbers would not fit */
+    var three = w.some(function (x, a) {
+      return digits(text(0, a)) > 6 && w.some(function (y, b) { return b > a && digits(text(a, b)) > 6 && digits(text(b)) > 6; });
+    });
+    return cuts.length === 1 && !three && (plus || /^\(?0/.test(v)) && /^\(?0/.test(w[cuts[0]]) ? [text(0, cuts[0]), text(cuts[0])] : [v];
+  }
 
   /* ---------- the paper ---------- */
   /* a first guess, from the letter count, at the largest type the longest of these words fits the 698px measure in;
@@ -148,7 +214,7 @@
   function fitWords(root, force) {
     root.querySelectorAll("h1, .o-p2 h2, .o-lineups h2, .o-book[style]").forEach(function (el) {
       var s = el.style, room = (el.closest(".o-p2") || el).getBoundingClientRect().width, size = parseFloat(getComputedStyle(el).fontSize);
-      var least = Math.min(size, force || el.matches(".o-lineups h2") ? 11 : 18), wide = function () {
+      var least = Math.min(size, force && el.matches("h1") ? 8 : force || el.matches(".o-lineups h2") ? 11 : 18), wide = function () {
         s.overflowWrap = "normal"; s.width = "min-content";
         var w = el.getBoundingClientRect().width;
         s.overflowWrap = s.width = "";
@@ -205,7 +271,7 @@
     var room = [t(d.loadin) && "Load-in: " + d.loadin, t(d.outdoor) && "Outdoors: " + d.outdoor, t(d.bring) && "We bring: " + d.bring].filter(Boolean);
     var V = d.videos.filter(function (v) { return t(v.url); });
     var link = function (text, url) { var shown = /^mailto:/.test(url) ? breakable(text).replace(/\./g, ".<wbr>") : breakable(text); return o.links && url ? '<a href="' + esc(url) + '">' + shown + "</a>" : shown; };
-    var book = [t(d.email) && link(t(d.email), mailto(d.email)), t(d.phone) && link(t(d.phone), tel(d.phone)), t(d.web) && link(shownUrl(d.web), href(d.web))].filter(Boolean);
+    var book = [t(d.email) && link(t(d.email), mailto(d.email)), t(d.phone) && phones(d.phone).map(function (n) { return link(n, tel(n)); }).join(" "), t(d.web) && link(shownUrl(d.web), href(d.web))].filter(Boolean);
     if (!room.length && !V.length && !book.length) return o.ghost ? '<footer class="o-foot"><section class="o-book o-ghost"><h2>Book us</h2><p>Your email, phone or website</p></section></footer>' : "";
     return '<div class="o-spacer"></div><footer class="o-foot' + (!room.length && !V.length ? " o-foot--only" : "") + '">' +
       (room.length ? "<section><h2>For the venue</h2>" + room.map(function (r) { return '<p dir="auto">' + esc(r) + "</p>"; }).join("") + "</section>" : "") +
@@ -251,6 +317,39 @@
     return pages.map(function (sets, i) { return lay(songPageHTML(d, sets, i), "", 1); });
   }
 
+  /* Venue notes too long for page 1 go on in pages of their own. We cut them, so every browser prints the number
+     of pages we say and none is blank. null: page 1 is too long even without them. */
+  var NOTES = [["loadin", "Load-in"], ["outdoor", "Outdoors"], ["bring", "We bring"]];
+  function spill(body, d, o) {
+    var words = [];
+    NOTES.forEach(function (n) { (t(d[n[0]]).match(/\S{1,40}\s*/g) || []).forEach(function (w) { words.push({ k: n[0], w: w }); }); });
+    var cut = function (from, to) {
+      var c = Object.assign({}, d, { loadin: "", outdoor: "", bring: "" });
+      words.slice(from, to).forEach(function (x) { c[x.k] += x.w; });
+      return c;
+    };
+    var first = function (to) { return lay(body + footHTML(cut(0, to), o), "dense", 0.84); };
+    var page = function (from, to) {
+      var c = cut(from, to);
+      return lay('<header class="o-p2"><h2 dir="auto">' + esc(t(d.name) || "Our") + ": for the venue</h2><p>" + esc(t(d.email) || t(d.phone) || shownUrl(d.web)) + "</p></header>" +
+        NOTES.map(function (n) {
+          return t(c[n[0]]) ? '<p class="o-note" dir="auto">' + n[1] + (from && words[from - 1].k === n[0] ? ", continued" : "") + ": " + esc(c[n[0]]) + "</p>" : "";
+        }).join(""), "", 1);
+    };
+    var most = function (from, height) {
+      var lo = from, hi = words.length;
+      while (lo < hi) { var mid = Math.ceil((lo + hi) / 2); if (height(mid) <= LIMIT) lo = mid; else hi = mid - 1; }
+      return lo;
+    };
+    var n = most(0, function (to) { return first(to).h; }), pages = [first(n)];
+    if (pages[0].h > LIMIT) return null;
+    while (n < words.length) {
+      var to = Math.max(n + 1, most(n, function (x) { return page(n, x).h; }));
+      pages.push(page(n, to)); n = to;
+    }
+    return pages;
+  }
+
   /* The whole long-sheet rule lives here:
      1 full size  2 tighter, four song columns  3 shrink down to 84%  4 kit on page 1, songs on page 2+ */
   function plan(d, o) {
@@ -272,11 +371,16 @@
     full = body(4) + footHTML(d, o);
     p = shrink(full, "dense");
     if (p) return { pages: [p], kind: "tight", count: 1 };
-    if (!hasSongs) { p = lay(full, "dense", 0.84); return { pages: [p], kind: "over", count: Math.ceil(p.h / LIMIT) }; }
+    if (!hasSongs) {
+      var kit = spill(body(4), d, o);
+      if (kit) return { pages: kit, kind: kit.length > 1 ? "over" : "tight", count: kit.length };
+      p = lay(full, "dense", 0.84); return { pages: [p], kind: "over", count: Math.ceil(p.h / LIMIT) };
+    }
     var first = body(0) + '<p class="o-more">Song list starts on the next page.</p>' + footHTML(d, o);
     var p1 = shrink(first, "") || shrink(first, "dense") || lay(first, "dense", 0.84);
+    var front = p1.h > LIMIT && spill(body(0) + '<p class="o-more">Song list follows.</p>', d, o);
     var rest = songPages(d, M);
-    return { pages: [p1].concat(rest), kind: "two", count: Math.max(1, Math.ceil(p1.h / LIMIT)) + rest.length };
+    return { pages: (front || [p1]).concat(rest), kind: "two", count: (front ? front.length : Math.max(1, Math.ceil(p1.h / LIMIT))) + rest.length };
   }
   function sheetTag(p, extra) { return '<div class="sheet ' + p.cls + '" style="--fit:' + p.f + ";zoom:" + p.f + ";width:" + (794 / p.f) + "px;min-height:" + (1056 / p.f) + 'px"' + (extra || "") + ">" + p.html + "</div>"; }
   function message(r) {
@@ -300,16 +404,27 @@
       return (r.pages.length > 1 ? '<p class="bpk-pageno">Page ' + (i + 1) + "</p>" : "") + '<div class="bpk-page"><div>' + sheetTag(p) + "</div></div>";
     }).join("");
   }
-  var last;
+  var painting, paintTook = 0;
+  /* After a key press: at once while drawing is quick, else when the typing pauses, so a long song list does not
+     slow the keys. The draft is saved on every key either way. */
+  function paintSoon() {
+    if (paintTook < 30) return paint();
+    clearTimeout(painting); painting = setTimeout(paint, 500);
+  }
   function paint() {
-    var view = plan(S, { ghost: true, links: false });
+    clearTimeout(painting);
+    var began = performance.now();
     var out = plan(S, { ghost: false, links: true });
-    last = out;
+    /* with a name and a contact the preview is the printed sheet without its links: no need to lay it out twice */
+    var view = t(S.name) && (t(S.email) || t(S.phone) || t(S.web))
+      ? { pages: out.pages.map(function (p) { return { cls: p.cls, f: p.f, html: p.html.replace(/<\/?a\b[^>]*>/g, "") }; }) }
+      : plan(S, { ghost: true, links: false });
     document.querySelectorAll("[data-mine]").forEach(function (el) { el.innerHTML = pagesHTML(view); });
     $("print-root").innerHTML = out.pages.map(function (p) { return sheetTag(p); }).join("");
     var msg = message(out);
     document.querySelectorAll(".bpk-fitmsg").forEach(function (e) { e.textContent = msg; e.toggleAttribute("data-long", out.kind === "two" || out.kind === "over"); });
     scalePages();
+    paintTook = performance.now() - began;
   }
 
   /* ---------- the form ---------- */
@@ -446,8 +561,9 @@
     var a = k.split("."), last = a.pop();
     a.reduce(function (x, key) { return x[key]; }, S)[last] = e.target.value;
     unmark();
-    save(); paint(); refresh();
+    save(); paintSoon(); refresh();
   });
+  document.addEventListener("change", function (e) { if (e.target.getAttribute && e.target.getAttribute("data-k")) paint(); });
   document.addEventListener("toggle", function (e) {
     var key = e.target.getAttribute && e.target.getAttribute("data-fold");
     if (key) open[key] = e.target.open;
@@ -471,7 +587,7 @@
     if (act === "print") {
       if (!t(S.name)) return mark("f-name", "Add your band name first.");
       if (!(t(S.email) || t(S.phone) || t(S.web))) return mark("f-email", "Add an email, phone or website first.");
-      window.print(); return;
+      paint(); window.print(); return;
     }
     if (act === "copy") {
       if (isBlank(S)) return say("Nothing to copy yet.");

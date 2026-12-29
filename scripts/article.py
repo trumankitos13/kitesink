@@ -18,14 +18,14 @@ def day(iso):
 def blocks(slug, url, headline, data, corrections, what):
     """(byline, script) for one page. data is the page's content file. A table whose rows carry
     a checked date says "Last checked" with its oldest row; any other page says when its
-    <what> were retrieved. dateModified is the later of that and the page's last correction."""
+    <what> were read. dateModified is the later of that and the page's last correction."""
     rows = data.get("rows")
     if rows:
         label, dates = "Last checked", [min(r["as_of"] for r in rows)]
     else:
         sources = data["sources"].values() if isinstance(data["sources"], dict) else data["sources"]
         dates = sorted(s["retrieved"] for s in sources if s.get("retrieved"))
-        label = f"{what} retrieved"
+        label = f"{what} read"
     if not dates:
         raise SystemExit(f"{slug}: no checked or retrieved date to show")
     first, last = dates[0], dates[-1]

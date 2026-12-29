@@ -145,7 +145,7 @@ def html_pages() -> dict[Path, str]:
     for path in sorted(PUBLIC.rglob("*.html")):
         if path.name.startswith("_") or path.parent.name == "campground-tycoon" or path.stem == "campground-tycoon":
             continue  # Campground Tycoon draws its own menu in the HTML
-        pages[path] = nojs.add(pages.get(path) or path.read_text(encoding="utf-8"))
+        pages[path] = nojs.add(pages.get(path) or path.read_text(encoding="utf-8"), path.relative_to(ROOT))
     return pages
 
 

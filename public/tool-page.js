@@ -9,7 +9,12 @@
   var wide = window.matchMedia("(min-width: 920px)");
   var summary = preview.querySelector("summary");
   // on a wide screen the summary is only a heading: out of the tab order, and it never closes the sheet
-  function openWide() { if (wide.matches) preview.open = true; summary.tabIndex = wide.matches ? -1 : 0; }
+  function openWide() {
+    summary.tabIndex = wide.matches ? -1 : 0;
+    if (!wide.matches) return;
+    preview.open = true;
+    var sheet = preview.querySelector(".ss-sheet"); if (sheet) sheet.dispatchEvent(new Event("ss-fit"));
+  }
   summary.addEventListener("click", function (e) { if (wide.matches) e.preventDefault(); });
   openWide();
   if (wide.addEventListener) wide.addEventListener("change", openWide);

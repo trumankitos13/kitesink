@@ -25,10 +25,11 @@ def menu() -> str:
     return f'{BEGIN}\n<noscript><style>{STYLE}</style><nav class="ks-nojs" aria-label="Site">{items}</nav></noscript>\n{END}\n'
 
 
-def add(page: str) -> str:
-    """Put the menu at the top of <body>, or bring an existing one up to date."""
+def add(page: str, name: object = "a page") -> str:
+    """Put the menu at the top of <body>, or bring an existing one up to date. A page whose <body> line it cannot
+    read stops the build, so no page is left without the menu unnoticed."""
     page = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n", "", page, flags=re.S)
     found = re.search(r'<body[^>]*>\n(?:<a class="k-skip"[^\n]*</a>\n)?', page)
     if not found:
-        return page
+        raise SystemExit(f"{name}: no <body> tag alone on its line, so the scripts-off menu has nowhere to go")
     return page[:found.end()] + menu() + page[found.end():]

@@ -2093,8 +2093,8 @@ def tool_pages(lib, meta, data, pages, hub):
             classes="tp tp-a tp-is-" + ("attempts" if slug == "attempt-calculator" else "return"), tool=tool, lead=lead,
             detail=detail, by=by, ld=ld, back=("All calculators", "/fitness#tools"), links=links,
             hub=("All calculators", "/fitness#tools"), subnav=subnav_html(pages, slug), n_pages=len(pages.routes),
-            styles=("/ks.css?v=2027.33", "/fitness.css?v=2027.33", "/tool-page.css?v=2027.33"), head="\n" + style,
-            foot=blob + "\n", scripts=("/ks.js?v=2027.33", "/fitness.js?v=2027.33"))
+            styles=("/ks.css?v=2027.34", "/fitness.css?v=2027.34", "/tool-page.css?v=2027.34"), head="\n" + style,
+            foot=blob + "\n", scripts=("/ks.js?v=2027.34", "/fitness.js?v=2027.34"))
 
     def twin(title, lead, body, slug):
         return "\n".join([f"# {title}: KiteSink", "", lead, ""] + body + ["", f"The calculator itself: {SITE}/fitness/{slug}", ""]) + md_footer(meta, "/" + slug)
@@ -2216,7 +2216,7 @@ def build():
 def main():
     out, stats = build()
     for p in [p for p in out if p.suffix == ".html"]:
-        out[p] = nojs.add(out[p])
+        out[p] = nojs.add(out[p], p)
     if "--check" in sys.argv:
         stale = [p.relative_to(PUBLIC).as_posix() for p, text in out.items() if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if stale:
