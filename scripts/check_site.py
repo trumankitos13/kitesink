@@ -7,8 +7,10 @@ import json
 import html
 import calendar
 import re
+import subprocess
 import sys
 from collections import Counter
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -565,10 +567,96 @@ def audit_articles() -> list[str]:
     return issues
 
 
+class Content(HTMLParser):
+    """What a page says, for its sitemap date: its text, description, links, pictures and
+    structured data. Styles, scripts, the no-script fallbacks and ?v= numbers are left out."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.skipping = ""
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = {key: value or "" for key, value in attrs}
+        if self.skipping:
+            return
+        if tag in ("style", "noscript") or (tag == "script" and values.get("type") != "application/ld+json"):
+            self.skipping = tag
+        elif tag == "meta" and values.get("name") == "description":
+            self.parts.append(values.get("content", ""))
+        elif tag == "a":
+            self.parts.append(values.get("href", ""))
+        elif tag == "img":
+            self.parts += [values.get("src", ""), values.get("alt", "")]
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == self.skipping:
+            self.skipping = ""
+
+    def handle_data(self, data: str) -> None:
+        if not self.skipping:
+            self.parts.append(data)
+
+
+def content_of(page: str) -> str:
+    parser = Content()
+    parser.feed(page)
+    parser.close()
+    return " ".join(re.sub(r"\?v=[0-9.]+", "", " ".join(parser.parts)).split())
+
+
+def audit_sitemap_dates() -> list[str]:
+    """Each sitemap lastmod is on or after the day the page's content last changed, going by
+    the git history. A change that isn't committed yet counts as today."""
+    def git(*args: str) -> str:
+        return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, check=True, encoding="utf-8").stdout
+
+    try:
+        if git("rev-parse", "--is-shallow-repository").strip() != "false":
+            return ["public/sitemap.xml: dates can't be checked in a shallow clone; run `git fetch --unshallow`"]
+        log = [line.split() for line in git("log", "--format=%H %as %P", "HEAD").splitlines()]
+    except (OSError, subprocess.CalledProcessError):
+        return ["public/sitemap.xml: dates can't be checked without the git history"]
+    commits = {sha: (day, parents) for sha, day, *parents in log}
+
+    issues: list[str] = []
+    routes = page_routes()
+    sitemap = (PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+    with subprocess.Popen(["git", "-C", str(ROOT), "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as batch:
+        def committed(commit: str, name: str) -> str | None:
+            batch.stdin.write(f"{commit}:{name}\n".encode())
+            batch.stdin.flush()
+            header = batch.stdout.readline().split()
+            if header[-1] == b"missing":
+                return None
+            return content_of(batch.stdout.read(int(header[2]) + 1)[:-1].decode("utf-8"))
+
+        for entry in re.findall(r"<url>(.*?)</url>", sitemap, re.S):
+            loc = re.search(r"<loc>([^<]+)</loc>", entry)
+            route = loc and (urlsplit(loc.group(1)).path.rstrip("/") or "/")
+            if route not in routes:
+                continue  # audit_index reports it
+            listed = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", entry)
+            name = routes[route].relative_to(ROOT).as_posix()
+            now = content_of(routes[route].read_text(encoding="utf-8"))
+            commit = log[0][0]
+            if committed(commit, name) != now:
+                changed = date.today().isoformat()
+            else:
+                # Step back while a parent says the same thing (either side of a merge).
+                while same := next((p for p in commits[commit][1] if committed(p, name) == now), None):
+                    commit = same
+                changed = commits[commit][0]
+            if not listed or listed.group(1) < changed:
+                issues.append(f"public/sitemap.xml: {route} changed on {changed}; set its lastmod to that date")
+    return issues
+
+
 def main() -> int:
     pages = sorted(PUBLIC.rglob("*.html"))
     issues = [issue for page in pages for issue in audit(page)]
     issues += audit_index()
+    issues += audit_sitemap_dates()
     issues += audit_asset_versions()
     issues += audit_twins()
     issues += audit_fitness_build()
