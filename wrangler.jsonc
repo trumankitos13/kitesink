@@ -14,6 +14,8 @@
   "compatibility_date": "2026-06-25",
   "observability": { "enabled": true },
   "vars": { "AI_TWINS": "accept" },
+  // Tool-use counts, written by worker/tool-count.js. See docs/ANALYTICS-AND-FORMS.md.
+  "analytics_engine_datasets": [{ "binding": "TOOL_USES", "dataset": "kitesink_tool_uses" }],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",                 // worker

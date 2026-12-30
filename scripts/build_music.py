@@ -1273,7 +1273,7 @@ def render_sub(template, route, pages, sections, numbers, meta, head=""):
         "head": head, "foot": "",
     }
     if any(hook in fills["body"] for hook in ("data-rate-calc", "data-unclaimed", "data-id-check", "data-split-sheet")):
-        fills["foot"] = '<script src="/music-tools.js?v=2027.34"></script>'
+        fills["foot"] = '<script src="/music-tools.js?v=2027.35"></script>'
 
     def fill(m):
         if m.group(1) not in fills:
@@ -1792,7 +1792,7 @@ SPLIT_ACTIONS = ('<div class="ss-actions"><button type="button" class="k-btn" da
                  '<button type="button" class="k-btn k-btn--ghost" data-ss="copy">Copy as text</button>'
                  '<button type="button" class="k-linkbtn ss-clear" data-ss="clear">Clear the form</button>'
                  '<span class="ss-status" role="status" aria-live="polite"></span></div>'
-                 '<p class="k-small ss-keep">Your draft is kept in this browser only, so you can come back to it. Nothing is sent anywhere.</p>')
+                 '<p class="k-small ss-keep">Your draft is kept in this browser only, so you can come back to it. Nothing you type is sent anywhere.</p>')
 SPLIT_PREVIEW = ('<div class="ss-out" hidden><p class="k-label ss-out-h">The sheet, as it will print</p>'
                  '<article class="ss-sheet" aria-label="Split sheet preview"></article></div>')
 
@@ -1888,8 +1888,8 @@ def split_pages(meta, data, pages):
         links=[(route_label(r), f"/music/{r['slug']}") for s in ("producer-royalties", "royalty-basics", "metadata-registration")
                for r in pages.routes if r["slug"] == s],
         hub=("All music tools", tools), subnav=subnav_html(pages, "split-sheet"), n_pages=len(pages.routes),
-        styles=("/ks.css?v=2027.34", "/fitness.css?v=2027.34", "/music-ref.css?v=2027.34", "/tool-page.css?v=2027.34"),
-        scripts=("/ks.js?v=2027.34", "/music-tools.js?v=2027.34", "/tool-page.js?v=2027.34"))
+        styles=("/ks.css?v=2027.35", "/fitness.css?v=2027.35", "/music-ref.css?v=2027.35", "/tool-page.css?v=2027.35"),
+        scripts=("/ks.js?v=2027.35", "/music-tools.js?v=2027.35", "/tool-page.js?v=2027.35"))
     out[PUBLIC / "music" / "split-sheet.md"] = "\n".join(["# Split sheet generator: KiteSink", "", SPLIT_LEAD, ""]
                                                         + md_split(SITE + path)[2:]) + md_footer(meta, "/split-sheet")
     return out
@@ -1938,9 +1938,9 @@ def presskit_pages(meta, pages):
         links=[("Split sheet", "/music/split-sheet")]
               + [(route_label(r), f"/music/{r['slug']}") for r in pages.routes if r["slug"] == "royalty-basics"],
         hub=("All music tools", tools), subnav=subnav_html(pages, "band-press-kit"), n_pages=len(pages.routes),
-        styles=("/ks.css?v=2027.34", "/fitness.css?v=2027.34", "/music-ref.css?v=2027.34", "/tool-page.css?v=2027.34",
-                "/press-kit.css?v=2027.34"),
-        foot=foot + "\n", scripts=("/ks.js?v=2027.34", "/press-kit.js?v=2027.34"))
+        styles=("/ks.css?v=2027.35", "/fitness.css?v=2027.35", "/music-ref.css?v=2027.35", "/tool-page.css?v=2027.35",
+                "/press-kit.css?v=2027.35"),
+        foot=foot + "\n", scripts=("/ks.js?v=2027.35", "/press-kit.js?v=2027.35"))
     out[PUBLIC / "music" / "band-press-kit.md"] = "\n".join(
         ["# Band press kit maker: KiteSink", "", PRESSKIT_LEAD, "", f"The maker: {SITE}{path}. {PRESSKIT_PRIVACY}", "",
          "## What goes on the page", ""] + [f"- {x}" for x in PRESSKIT_HOLDS]
@@ -2006,7 +2006,7 @@ def page_tools(lib, data, pages, route):
     soon = len(KS_TOOLS) - live
     words = ("No", "One", "Two", "Three", "Four", "Five", "Six")
     aside = ((f"{words[live]} tool runs in this page and keeps" if live == 1 else f"{words[live]} tools run in this page and keep")
-             + " nothing outside your browser." + (f" {words[soon]} more {'is' if soon == 1 else 'are'} in preparation." if soon else ""))
+             + " nothing you type outside your browser." + (f" {words[soon]} more {'is' if soon == 1 else 'are'} in preparation." if soon else ""))
     sections = [("kitesink", "KiteSink tools", None, band("kitesink", "Built here", "KiteSink <em>tools.</em>", aside, ks_tool_cards(data)))]
     if "rates" in data:
         sections.append(calculator_band(lib, data["rates"]))

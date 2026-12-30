@@ -1,7 +1,7 @@
 /* ===================== KiteSink — fitness tools =====================
    The calculators on /fitness, its hero, and the search box over the field
-   guide. Plain JS, no dependencies, nothing leaves the browser (inputs
-   are remembered in localStorage only). The pages under /fitness/ use
+   guide. Plain JS, no dependencies, nothing you type leaves the browser
+   (inputs are remembered in localStorage only). The pages under /fitness/ use
    /fitness-ref.js instead.
 
    The maths and the search ranking live in KSFit (pure functions,
