@@ -166,7 +166,7 @@
           col("Elsewhere", [["hello@kitesink.com", "mailto:hello@kitesink.com"], ["GitHub", "https://github.com/trumankitos13", 1], ["YouTube", "https://www.youtube.com/@rummaging13", 1], ["Bluesky", "https://bsky.app/profile/signal-shift.bsky.social", 1], ["Atom feed", "/feed.xml"]]) +
         '</div>' +
       '</div>' +
-      '<div class="ks-ft-base"><span>&copy; 2026 KiteSink — all rights reserved.</span>' + status() +
+      '<div class="ks-ft-base"><span>&copy; 2026 KiteSink — all rights reserved. <span aria-hidden="true">·</span> <a href="/privacy" style="color:#d8b07a">Privacy</a></span>' + status() +
         '<a href="/repost" rel="nofollow" title="New post / repost">✎ compose</a></div>' +
     '</div></footer>';
   }

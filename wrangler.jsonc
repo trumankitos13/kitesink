@@ -12,7 +12,8 @@
   "name": "kitesink",
   "main": "worker/ai-twins.js",
   "compatibility_date": "2026-06-25",
-  "observability": { "enabled": true },
+  // No per-request log: it would keep visitor IP addresses (see public/privacy.html).
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
   "vars": { "AI_TWINS": "accept" },
   // Tool-use counts, written by worker/tool-count.js. See docs/ANALYTICS-AND-FORMS.md.
   "analytics_engine_datasets": [{ "binding": "TOOL_USES", "dataset": "kitesink_tool_uses" }],
