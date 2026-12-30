@@ -28,6 +28,42 @@
   // (automatic setup). Cloudflare adds its own script to each page at the edge, so there is
   // nothing to load from here. Do not add a second snippet: it would count every visit twice.
 
+  // Tool-use counts: ksCount(name) sends one tool's name to the site's own "/", once per page
+  // load. Nothing else is sent and nothing is stored (worker/tool-count.js holds the same list).
+  // No tool waits for it or notices when it fails.
+  var KS_TOOLS = [
+    "split-sheet", "press-kit", "royalty-rate", "unclaimed-checklist", "id-check",
+    "fitness-macros", "fitness-reps", "fitness-sets", "fitness-loads", "fitness-comeback",
+    "fitness-zones", "fitness-travel", "fitness-attempts", "fitness-bodyfat", "fitness-ffmi",
+    "fitness-supplements", "fitness-activity", "fitness-plan"
+  ];
+  var counted = {};
+  function ksCount(name) {
+    try {
+      if (KS_TOOLS.indexOf(name) < 0 || counted[name]) return;
+      counted[name] = true;
+      navigator.sendBeacon("/", name);
+    } catch (e) {}
+  }
+  window.ksCount = ksCount;
+
+  // Calculators and checklists count on the visitor's first change inside their box. Split sheet
+  // and press kit are not boxes here: they count on copy and print, from their own scripts.
+  // Capture phase, so a tool that redraws or stops the event cannot hide it. isTrusted leaves
+  // out the events that scripts make up.
+  function countChange(e) {
+    var el = e.target;
+    if (!e.isTrusted || !el || !el.closest) return;
+    if (e.type === "click" && !el.closest("button")) return;
+    var box = el.closest("[data-rate-calc], [data-unclaimed], [data-id-check], .tool[id], .tool-grid[id]");
+    if (!box) return;
+    ksCount(box.hasAttribute("data-rate-calc") ? "royalty-rate"
+      : box.hasAttribute("data-unclaimed") ? "unclaimed-checklist"
+      : box.hasAttribute("data-id-check") ? "id-check"
+      : "fitness-" + box.id);
+  }
+  ["input", "change", "click"].forEach(function (type) { document.addEventListener(type, countChange, true); });
+
   // Web3Forms access key for the site's forms: the consulting enquiry, the Vantix list,
   // the Listening Club question, the Campground suggestion box and Song of the Day
   // support. Every form emails the inbox the key was registered with at web3forms.com.
@@ -41,7 +77,7 @@
   // The release of the shared files. It must match the ?v= on every page's
   // ks.css / ks.js / site-index.js tags (scripts/check_site.py checks), so a
   // file fetched from here and the same file named by a page are one cache entry.
-  var ASSET_V = "2027.35";
+  var ASSET_V = "2027.36";
 
   // The five sections. Order = nav order. `quiet` renders Library understated:
   // always reachable, never the loudest thing on the page.

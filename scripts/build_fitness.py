@@ -2093,8 +2093,8 @@ def tool_pages(lib, meta, data, pages, hub):
             classes="tp tp-a tp-is-" + ("attempts" if slug == "attempt-calculator" else "return"), tool=tool, lead=lead,
             detail=detail, by=by, ld=ld, back=("All calculators", "/fitness#tools"), links=links,
             hub=("All calculators", "/fitness#tools"), subnav=subnav_html(pages, slug), n_pages=len(pages.routes),
-            styles=("/ks.css?v=2027.35", "/fitness.css?v=2027.35", "/tool-page.css?v=2027.35"), head="\n" + style,
-            foot=blob + "\n", scripts=("/ks.js?v=2027.35", "/fitness.js?v=2027.35"))
+            styles=("/ks.css?v=2027.36", "/fitness.css?v=2027.36", "/tool-page.css?v=2027.36"), head="\n" + style,
+            foot=blob + "\n", scripts=("/ks.js?v=2027.36", "/fitness.js?v=2027.36"))
 
     def twin(title, lead, body, slug):
         return "\n".join([f"# {title}: KiteSink", "", lead, ""] + body + ["", f"The calculator itself: {SITE}/fitness/{slug}", ""]) + md_footer(meta, "/" + slug)
