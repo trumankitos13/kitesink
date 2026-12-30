@@ -295,7 +295,8 @@ so nothing depends on an external runtime anymore.
   with no launch date printed. Every contact address is `hello@kitesink.com`.
   `song-of-the-day/terms.html` names the United States as governing law; a state is usually named
   too, so add one when the company is incorporated.
-- **Song of the Day "Written by humans"** — kept on purpose (owner decision).
+- **Song of the Day writing claims** — the product page says an editor chooses and approves each song,
+  not that people write the words: AI services may help draft a song page (AST-248).
 - **Campground Tycoon demo** — the embedded itch.io build requests `park-map.js` and itch answers
   404. That is in the game's itch upload, not this site.
 - **AI concierge** — `/consulting#concierge` describes the offer (learn the industry, observe the
