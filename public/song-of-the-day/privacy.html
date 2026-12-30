@@ -53,7 +53,7 @@
 <p>Song of the Day ("the App") is operated by KiteSink Industries. This policy explains what information the App collects, why it is used, and the choices available to you.</p>
 
 <h2>Information We Collect</h2>
-<p>The App creates an anonymous account identifier through Supabase so core features such as saved songs can work without requiring your name or email address. If you choose to sign in with Apple or Google, the sign-in provider may supply an email address or provider identifier for account access and cross-device sync. If you sign in with Google, your name may also be stored.</p>
+<p>The App creates an anonymous account identifier through Supabase so core features such as saved songs can work without requiring your name or email address. If you choose to sign in with Apple or Google, the sign-in provider may supply an email address or provider identifier for account access and cross-device sync. If you sign in with Google, your name may also be stored. The App sends your device’s time zone with its requests so it can show the right day’s song.</p>
 
 <p>Depending on the features you use, we may store:</p>
 <ul>
@@ -70,7 +70,7 @@
 <h2>Optional App Analytics</h2>
 <p>App analytics are off by default. If you explicitly enable “Share app analytics,” the App sends limited product-interaction and diagnostic events to our Supabase database. These events may include app sessions, screens and songs viewed, streaming-service buttons opened, save and share actions, widget or notification entry points, app version, and whether a core operation succeeded or failed.</p>
 
-<p>Analytics events are associated with the App's anonymous or signed-in Supabase account identifier. We do not include advertising identifiers, precise location, free-form text, raw error messages, or activity from other apps and websites. Raw analytics events are retained for no more than 90 days.</p>
+<p>Analytics events are associated with the App's anonymous or signed-in Supabase account identifier. We do not include advertising identifiers, precise location, free-form text, raw error messages, or activity from other apps and websites. Raw analytics events are removed by a daily clean-up once they are 90 days old.</p>
 
 <p>You can withdraw consent at any time in Settings → Privacy. Turning analytics off stops future collection and requests deletion of analytics history for the current account. Deleting your account also deletes analytics attached to it.</p>
 
@@ -81,16 +81,17 @@
 <p>If you enable notifications, scheduling and delivery are processed on your device. If optional app analytics are enabled, the App records only that a notification opened the App, not the notification's delivery history or your system notification settings.</p>
 
 <h2>How We Use Information</h2>
-<p>We use collected information only to operate account and library features, respond to submitted suggestions, understand how the App's own features are used, and diagnose reliability problems. We do not sell personal information, display targeted advertising, or track you across other companies' apps or websites.</p>
+<p>We use collected information only to operate account and library features, review submitted suggestions, understand how the App's own features are used, and diagnose reliability problems. We do not sell personal information, display targeted advertising, or track you across other companies' apps or websites. The App shows how many listeners have saved a song, as totals only, never who.</p>
 
 <h2>Third-Party Services</h2>
 <ul>
   <li><strong>Supabase</strong> — authentication, saved songs, submitted suggestions, song content, and optional first-party analytics (<a href="https://supabase.com/privacy">supabase.com/privacy</a>).</li>
   <li><strong>Apple and Google</strong> — optional sign-in providers. Their own privacy policies apply when you choose one of those services.</li>
+  <li><strong>Anthropic and OpenAI</strong> — when our editor drafts a song page from a suggestion, the suggested title, artist, note and link may be sent to one of these AI services. We do not attach your name or account.</li>
 </ul>
 
 <h2>Retention and Deletion</h2>
-<p>Saved songs and account information remain until you remove them or delete your account. Suggestions may be retained as part of the editorial review record. Raw optional analytics events are deleted after 90 days. You can delete your account in Settings → Account; account-linked saved songs and analytics are then deleted.</p>
+<p>Saved songs and account information remain until you remove them or delete your account. Suggestions may be retained as part of the editorial review record. Raw optional analytics events are removed by a daily clean-up once they are 90 days old. You can delete your account in Settings → Account; account-linked saved songs and analytics are then deleted.</p>
 
 <h2>Children's Privacy</h2>
 <p>The App is not directed to children under 13 and does not knowingly collect personal information from children under 13.</p>
