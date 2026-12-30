@@ -54,3 +54,16 @@ in `public/_headers` names explicitly.
 
 **After any deploy that touches `ks.js`,** send one real consulting enquiry from
 `/consulting?via=ai-assistant#contact` and confirm it arrives with that line.
+
+---
+
+## 3. Privacy page and Worker logs
+
+`/privacy` (`public/privacy.html`) says what the site counts and keeps. Change it in the same
+pull request as anything that changes what is true there: a new third-party embed, a new
+form, a new count.
+Whoever embeds a new outside player (such as the club's Spotify playlist) updates `/privacy`
+section 05 in the same change.
+
+`wrangler.jsonc` keeps Workers Logs on with `invocation_logs: false`, so no record of each
+request (which can include the visitor's IP address) is kept. Errors are still logged.

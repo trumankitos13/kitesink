@@ -197,6 +197,8 @@ window.KS_INDEX = [
     d: "What I'm on at the moment.", w: "current status update" },
   { t: "Uses", h: "/uses", s: "about", k: "Page", shelf: "workshop",
     d: "The gear and software behind the workshop.", w: "setup tools hardware apps" },
+  { t: "Privacy", h: "/privacy", s: "about", k: "Legal", shelf: "docs",
+    d: "How kitesink.com handles visits, tool use and the forms you send.", w: "data policy cookies" },
   { t: "Colophon", h: "/colophon", s: "library", k: "Page", shelf: "workshop",
     d: "How this site is built.", w: "stack static html cloudflare" }
 ];

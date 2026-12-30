@@ -12,7 +12,8 @@
   "name": "kitesink",
   "main": "worker/ai-twins.js",
   "compatibility_date": "2026-06-25",
-  "observability": { "enabled": true },
+  // No per-request log: it would keep visitor IP addresses (see public/privacy.html).
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
   "vars": { "AI_TWINS": "accept" },
   "assets": {
     "directory": "./public",
