@@ -3,7 +3,7 @@
    No Kit script, and nothing typed into the tool above is read. */
 (function () {
   // The Kit form address: https://app.kit.com/forms/<number>/subscriptions. Empty means no box.
-  var KIT_FORM_ACTION = "";
+  var KIT_FORM_ACTION = "https://app.kit.com/forms/10412323/subscriptions";
   if (!/^https:\/\/app\.kit\.com\/forms\/\d+\/subscriptions$/.test(KIT_FORM_ACTION)) return;
 
   var after = document.querySelector("section.tp-answer");

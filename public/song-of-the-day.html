@@ -13,7 +13,7 @@
 <link rel="canonical" href="https://kitesink.com/song-of-the-day">
 <meta name="theme-color" content="#ece2cb">
 <script>(function(){try{var t=localStorage.ksTheme;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
-<link rel="stylesheet" href="/ks.css?v=2027.35">
+<link rel="stylesheet" href="/ks.css?v=2027.36">
 <link rel="icon" href="/song-of-the-day/logos/app-icon-terracotta.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -465,9 +465,6 @@ html[data-theme="dark"] .lens { --glass: rgba(246, 241, 233, .74); --glass-edge:
 /* ---------- The Story + For whom ---------- */
 .story-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 56px; }
 .story p.lede { max-width: 40ch; }
-.pull { margin: 28px 0 0; max-width: 460px; padding: 16px 20px 17px; border-left: 2px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--paperD); }
-.pull small { display: block; font: 500 max(11px,var(--fs-min,0px))/1.3 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--ink3t); }
-.pull p { margin: 8px 0 0; font: italic 400 clamp(20px, 2.2vw, 25px)/1.3 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
 .whom { margin-top: 20px; }
 .whom article { padding: 26px 0; border-top: 1px solid var(--rule); }
 .whom article:first-child { border-top: 0; padding-top: 4px; }
@@ -601,12 +598,12 @@ html[data-theme="dark"] .appicon .dk { display: block; }
         <div class="hero-copy">
           <div class="eyebrow">Vol. 412 · No. 31</div>
           <h1>One song a day, read like it matters.</h1>
-          <p class="dek">A single, hand-picked song each morning — the story behind it, the songs it descends from, the ones it made possible. No feed. No shuffle.</p>
+          <p class="dek">A single song each morning, approved by an editor — the story behind it, the songs it descends from, the ones it made possible. No feed. No shuffle.</p>
           <div class="cta">
             <span class="badge"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M16.4 14.9c0-2.8 2.3-4.1 2.4-4.2-1.3-1.9-3.3-2.2-4-2.2-1.7-.2-3.3 1-4.1 1-.9 0-2.2-1-3.6-1-1.8 0-3.6 1.1-4.5 2.7-2 3.4-.5 8.4 1.4 11.1 1 1.3 2 2.8 3.5 2.7 1.4-.1 2-.9 3.6-.9 1.7 0 2.2.9 3.6.9 1.5 0 2.4-1.3 3.4-2.6 1-1.5 1.5-3 1.5-3-.1-.1-2.9-1.1-2.9-4.5zM13.7 6.4c.8-1 1.3-2.3 1.2-3.6-1.1.1-2.4.8-3.2 1.7-.7.8-1.3 2.2-1.2 3.4 1.2.1 2.4-.6 3.2-1.5z"/></svg><span><small>App Store</small><b>Coming soon</b></span></span>
             <a class="more glass" href="#daily">Read what we do <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
-          <ul class="meta"><li>Free</li><li>No ads</li><li>No account needed</li><li>Written by humans</li></ul>
+          <ul class="meta"><li>Free</li><li>No ads</li><li>No account needed</li><li>Chosen by an editor</li></ul>
         </div>
 
         <div class="stage">
@@ -778,9 +775,8 @@ html[data-theme="dark"] .appicon .dk { display: block; }
       <div class="wrap story-grid">
         <div class="rv">
           <div class="eyerow"><span class="eyebrow">The Story</span></div>
-          <h2>Written by humans.</h2>
-          <p class="lede">Real editors who know the records, writing every word themselves. Music as literature, not algorithm.</p>
-          <blockquote class="pull"><small>On the daily</small><p>&ldquo;One considered pick a day beats a thousand the engine guessed at.&rdquo;</p></blockquote>
+          <h2>Chosen by an editor.</h2>
+          <p class="lede">An editor approves every song before it goes out.</p>
         </div>
         <div class="rv">
           <div class="eyerow"><span class="eyebrow">For whom</span></div>
@@ -811,7 +807,7 @@ html[data-theme="dark"] .appicon .dk { display: block; }
             <details name="sotd-faq"><summary>Where does the music play?</summary><p>Wherever you already listen. Each song links out to Spotify, Apple Music, YouTube, or Bandcamp — your choice. We don&rsquo;t host audio; we hand you the story and the door.</p></details>
           </div>
           <div>
-            <details name="sotd-faq"><summary>Who picks the songs?</summary><p>Real human editors who know the records. A person reads, writes, and signs off on every pick before it goes out.</p></details>
+            <details name="sotd-faq"><summary>Who picks the songs?</summary><p>An editor. No song goes out until they approve it.</p></details>
             <details name="sotd-faq"><summary>When does it update?</summary><p>Once a day, timed for your morning. One gentle notification, then it leaves you alone.</p></details>
             <details name="sotd-faq"><summary>What&rsquo;s &ldquo;The Almanac&rdquo;?</summary><p>Your library, reframed as a year-in-review data-portrait — taste spectrum, decades spanned, tempo range, listening streaks. It updates every time you collect a song.</p></details>
           </div>
@@ -856,7 +852,7 @@ html[data-theme="dark"] .appicon .dk { display: block; }
         </div>
       </div>
       <div class="foot-base">
-        <span>© Song of the Day · 2026 · Made by humans</span>
+        <span>© Song of the Day · 2026</span>
         <div class="theme"><span id="theme-label">Theme</span>
           <div id="theme-switch" role="group" aria-labelledby="theme-label">
             <button type="button" data-set="system" aria-pressed="true">System</button><button type="button" data-set="light" aria-pressed="false">Light</button><button type="button" data-set="dark" aria-pressed="false">Dark</button>
@@ -868,7 +864,7 @@ html[data-theme="dark"] .appicon .dk { display: block; }
 </div>
 
 <nav aria-label="KiteSink, bottom of page" style="background:#ece2cb;border-top:1px solid rgba(34,28,16,.18);padding:16px clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;color:#6f6040"><span style="display:flex;align-items:center;gap:8px"><svg width="15" height="15" viewBox="0 0 64 64" fill="none" style="flex-shrink:0" aria-hidden="true"><polygon points="46,3 55,13 46,23 37,13" fill="#b07227"/><path d="M8 40 L44 40 L38 54 Q38 57 34 57 L18 57 Q14 57 14 54 Z" fill="#2f5436"/><ellipse cx="26" cy="40" rx="18" ry="4.6" fill="#3a6b46"/></svg><span style="color:#221c10">&copy; 2026 KiteSink</span></span><span style="display:flex;gap:16px;flex-wrap:wrap"><a href="/" class="ks-link" style="color:#5e5238;text-decoration:none">Home</a><a href="/blog" class="ks-link" style="color:#5e5238;text-decoration:none">Blog</a><a href="/about" class="ks-link" style="color:#5e5238;text-decoration:none">About</a></span></nav>
-<script src="/ks.js?v=2027.35"></script>
+<script src="/ks.js?v=2027.36"></script>
 <script>
 (function () {
   "use strict";

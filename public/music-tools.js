@@ -2,7 +2,7 @@
    The mechanical rate calculator, the unclaimed-money checklist, the identifier checker and the
    split-sheet generator. Loaded by the pages under /music/ that hold one of them (/music/tools,
    and the mechanicals, unclaimed, metadata and producer areas), after /music-ref.js. Plain JS, no
-   dependencies, nothing leaves the browser.
+   dependencies, nothing you type leaves the browser.
 
    The maths lives in KSMusic (pure functions, exported on window so they can be checked from
    the console or from scripts/test_music.js); the bottom half wires them to the page.
@@ -799,14 +799,15 @@
           drawRows(s.writers); update(); say("Shares split evenly.");
         } else if (act === "copy") {
           var text = M.splitText(update());
-          var done = function () { say("Copied as text."); };
+          var count = function () { if (window.ksCount) window.ksCount("split-sheet"); };
+          var done = function () { say("Copied as text."); count(); };
           var fallback = function () {
             var ta = document.createElement("textarea");
             ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
             document.body.appendChild(ta); ta.select();
             var ok = false; try { ok = document.execCommand("copy"); } catch (err) {}
             document.body.removeChild(ta);
-            say(ok ? "Copied as text." : "Copying is blocked in this browser. Use Print, or select the preview and copy it.");
+            if (ok) done(); else say("Copying is blocked in this browser. Use Print, or select the preview and copy it.");
           };
           try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback(); } catch (err) { fallback(); }
         } else if (act === "print") {
@@ -815,6 +816,7 @@
           root.classList.add("ss-print"); host.classList.add("ss-print-host");
           var undo = function () { root.classList.remove("ss-print"); host.classList.remove("ss-print-host"); window.removeEventListener("afterprint", undo); };
           window.addEventListener("afterprint", undo);
+          if (window.ksCount) window.ksCount("split-sheet");
           window.print();
         } else if (act === "clear") {
           if (window.confirm && !window.confirm("Clear the song and every writer from this form?")) return;

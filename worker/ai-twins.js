@@ -11,12 +11,15 @@
    The twin says the same things as the page, so this changes the format, not the facts.
    Anything unexpected falls through to the normal site.
 
+   The one exception: POST / is a tool-use count and goes to worker/tool-count.js.
+
    Cloudflare does not apply public/_headers to responses from a Worker, so this file applies
    the same rules itself (worker/asset-headers.js, generated from public/_headers by
    scripts/build_agent_files.py). Without that, the pages it answers would lose their
    security headers. */
 
 import { RULES } from "./asset-headers.js";
+import { countTool } from "./tool-count.js";
 
 // Names taken from each company's published crawler documentation. Search engines are
 // deliberately absent: showing them different content from people is against their rules.
@@ -81,6 +84,7 @@ export function withSiteHeaders(response, pathname, extra = {}) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (request.method === "POST" && url.pathname === "/") return countTool(request, env);
     const mode = env.AI_TWINS || "accept";
     const vary = mode === "agents" ? "Accept, User-Agent" : "Accept";
     try {

@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://kitesink.com/og-image.png">
 <link rel="canonical" href="https://kitesink.com/song-of-the-day/support">
 <meta name="theme-color" content="#f7f1e6">
-<link rel="stylesheet" href="/ks.css?v=2027.35">
+<link rel="stylesheet" href="/ks.css?v=2027.36">
 <link rel="icon" href="/song-of-the-day/logos/app-icon-terracotta.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,7 +108,7 @@
       <a class="topic" href="#playback">
         <span class="topic-icon">Playback</span>
         <h2>A song won&rsquo;t open?</h2>
-        <p>Choose or change the music service used when you tap play.</p>
+        <p>Where the music buttons are, and what a greyed-out one means.</p>
       </a>
       <a class="topic" href="#notifications">
         <span class="topic-icon">Daily delivery</span>
@@ -128,15 +128,15 @@
       <div class="faq">
         <details id="account">
           <summary>My collected songs aren&rsquo;t showing on another device.</summary>
-          <p>Your library syncs only when you use the same Apple or Google sign-in on both devices. Open Settings → Account on each device and confirm the same sign-in method. Songs collected while signed out stay on that device until you sign in.</p>
+          <p>Your library syncs only when you use the same Apple or Google sign-in on both devices. Open Settings → Account on each device and compare the email shown there. Songs collected while signed out don’t appear on other devices until you sign in.</p>
         </details>
         <details id="playback">
-          <summary>How do I change where songs play?</summary>
-          <p>Open Settings → Listening service, then choose Apple Music, Spotify, or YouTube. Song of the Day does not host audio; the play button opens your chosen service.</p>
+          <summary>How do I open a song in a music service?</summary>
+          <p>On a song’s page, tap Bandcamp, YouTube, Apple (for Apple Music), or Spotify. There is no default to set; you choose each time. A greyed-out button means there is no link for that service yet. Without a direct Bandcamp link, the Bandcamp button searches Bandcamp for the song. Song of the Day does not host audio.</p>
         </details>
         <details id="notifications">
           <summary>The daily notification stopped arriving.</summary>
-          <p>On your iPhone, open Settings → Notifications → Song of the Day and make sure Allow Notifications is on. If it is, check whether a Focus mode or Scheduled Summary is holding it. Reopening the app also refreshes the daily schedule.</p>
+          <p>On your iPhone, open Settings → Notifications → Song of the Day and make sure Allow Notifications is on. In the app, open Settings → Notifications and check that The daily ping is on, the time is right, and today is one of the chosen days. If all of that is right, check whether a Focus mode or Scheduled Summary is holding it. Reopening the app also refreshes the daily schedule, and Background App Refresh (iPhone Settings → General) lets iOS refresh it while the app is closed.</p>
         </details>
         <details>
           <summary>Do I need an account to use the app?</summary>
@@ -177,7 +177,7 @@
         <div class="field"><label for="message">What happened?</label><textarea id="message" name="message" placeholder="A few details go a long way…" required></textarea></div>
         <div class="form-bottom">
           <button class="primary send" type="submit">Send to support <span aria-hidden="true">→</span></button>
-          <span class="form-note">Your message is used only to reply and resolve the issue.</span>
+          <span class="form-note">Your message is used only to reply and resolve the issue. It is sent through Web3Forms (<a href="/privacy">KiteSink privacy policy</a>).</span>
         </div>
         <p class="status" id="form-status" role="status" aria-live="polite"></p>
       </form>
@@ -197,7 +197,7 @@
   </div>
 </footer>
 
-<script src="/ks.js?v=2027.35"></script>
+<script src="/ks.js?v=2027.36"></script>
 <script>
 (function(){
   "use strict";

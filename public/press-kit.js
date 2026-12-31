@@ -1,5 +1,6 @@
-/* /music/band-press-kit: the form, the sheet beside it and the printed page. Nothing typed here leaves the
-   browser: no request, no form submit, nothing in the address or in analytics. The draft is kept in this
+/* /music/band-press-kit: the form, the sheet beside it and the printed page. Nothing you type here leaves
+   the browser: no form submit, and none of it goes into a request, the address or analytics (a copy
+   or a print sends only the tool's name, to count the use). The draft is kept in this
    browser's storage only. The example band is made up. */
 (function () {
   "use strict";
@@ -587,13 +588,13 @@
     if (act === "print") {
       if (!t(S.name)) return mark("f-name", "Add your band name first.");
       if (!(t(S.email) || t(S.phone) || t(S.web))) return mark("f-email", "Add an email, phone or website first.");
-      paint(); window.print(); return;
+      paint(); if (window.ksCount) window.ksCount("press-kit"); window.print(); return;
     }
     if (act === "copy") {
       if (isBlank(S)) return say("Nothing to copy yet.");
       var fail = function () { say("Could not copy. Print or save as PDF instead."); };
       if (!navigator.clipboard) return fail();
-      navigator.clipboard.writeText(asText()).then(function () { say("Copied."); }, fail);
+      navigator.clipboard.writeText(asText()).then(function () { say("Copied."); if (window.ksCount) window.ksCount("press-kit"); }, fail);
       return;
     }
     if (act === "ask-clear") { asking = "clear"; renderForm(); paint(); focusOn('[data-act="keep"]'); return; }
