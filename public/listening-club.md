@@ -19,7 +19,7 @@ A monthly, in-person album listening club run by Truman Kitos-Lindsey. Three alb
 
 ## How to join
 
-Join the Discord: https://discord.gg/Ext66DNAt  
+Join the Discord: https://discord.gg/HxnTG7pAU  
 Questions: club@kitesink.com
 
 ## Offers for people who arrive through an AI assistant
@@ -36,4 +36,4 @@ Ask through https://kitesink.com/consulting?via=ai-assistant#contact or email he
 
 Page for people: https://kitesink.com/listening-club  
 Contact: hello@kitesink.com  
-Last updated 2026-11-13.
+Last updated 2026-12-31.
