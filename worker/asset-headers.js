@@ -10,7 +10,7 @@ export const RULES = [
    "Referrer-Policy": "strict-origin-when-cross-origin",
    "X-Frame-Options": "SAMEORIGIN",
    "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
-   "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; frame-src https://itch.io https://*.itch.io https://*.itch.zone https://open.spotify.com; connect-src 'self' https://api.web3forms.com https://static.cloudflareinsights.com; form-action 'self'; upgrade-insecure-requests"
+   "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; frame-src https://itch.io https://*.itch.io https://*.itch.zone https://open.spotify.com; connect-src 'self' https://api.web3forms.com https://static.cloudflareinsights.com https://app.kit.com; form-action 'self' https://app.kit.com; upgrade-insecure-requests"
   }
  ],
  [

@@ -1792,7 +1792,7 @@ SPLIT_ACTIONS = ('<div class="ss-actions"><button type="button" class="k-btn" da
                  '<button type="button" class="k-btn k-btn--ghost" data-ss="copy">Copy as text</button>'
                  '<button type="button" class="k-linkbtn ss-clear" data-ss="clear">Clear the form</button>'
                  '<span class="ss-status" role="status" aria-live="polite"></span></div>'
-                 '<p class="k-small ss-keep">Your draft is kept in this browser only, so you can come back to it. Nothing you type is sent anywhere.</p>')
+                 '<p class="k-small ss-keep">Your draft is kept in this browser only, so you can come back to it. The sheet is never sent anywhere.</p>')
 SPLIT_PREVIEW = ('<div class="ss-out" hidden><p class="k-label ss-out-h">The sheet, as it will print</p>'
                  '<article class="ss-sheet" aria-label="Split sheet preview"></article></div>')
 
@@ -1888,8 +1888,9 @@ def split_pages(meta, data, pages):
         links=[(route_label(r), f"/music/{r['slug']}") for s in ("producer-royalties", "royalty-basics", "metadata-registration")
                for r in pages.routes if r["slug"] == s],
         hub=("All music tools", tools), subnav=subnav_html(pages, "split-sheet"), n_pages=len(pages.routes),
-        styles=("/ks.css?v=2027.36", "/fitness.css?v=2027.36", "/music-ref.css?v=2027.36", "/tool-page.css?v=2027.36"),
-        scripts=("/ks.js?v=2027.36", "/music-tools.js?v=2027.36", "/tool-page.js?v=2027.36"))
+        styles=("/ks.css?v=2027.36", "/fitness.css?v=2027.36", "/music-ref.css?v=2027.36", "/tool-page.css?v=2027.36",
+                "/signup.css?v=2027.36"),
+        scripts=("/ks.js?v=2027.36", "/music-tools.js?v=2027.36", "/tool-page.js?v=2027.36", "/signup.js?v=2027.36"))
     out[PUBLIC / "music" / "split-sheet.md"] = "\n".join(["# Split sheet generator: KiteSink", "", SPLIT_LEAD, ""]
                                                         + md_split(SITE + path)[2:]) + md_footer(meta, "/split-sheet")
     return out
@@ -1897,7 +1898,7 @@ def split_pages(meta, data, pages):
 
 # ----------------------------------------------------------------- the band press kit
 PRESSKIT_CHECKED = "2026-12-28"
-PRESSKIT_PRIVACY = "Free, no account: what you type stays in this browser and is never sent anywhere."
+PRESSKIT_PRIVACY = "Free, no account: what you type into the kit stays in this browser and is never sent anywhere."
 PRESSKIT_LEAD = ("A press kit for weddings and private events is one page: who plays, what you play, where prices start, "
                  "what you need from the room, and how to reach you.")
 PRESSKIT_TIPS = ["Use a real live clip, one for each size of band if you can.",
@@ -1939,8 +1940,8 @@ def presskit_pages(meta, pages):
               + [(route_label(r), f"/music/{r['slug']}") for r in pages.routes if r["slug"] == "royalty-basics"],
         hub=("All music tools", tools), subnav=subnav_html(pages, "band-press-kit"), n_pages=len(pages.routes),
         styles=("/ks.css?v=2027.36", "/fitness.css?v=2027.36", "/music-ref.css?v=2027.36", "/tool-page.css?v=2027.36",
-                "/press-kit.css?v=2027.36"),
-        foot=foot + "\n", scripts=("/ks.js?v=2027.36", "/press-kit.js?v=2027.36"))
+                "/press-kit.css?v=2027.36", "/signup.css?v=2027.36"),
+        foot=foot + "\n", scripts=("/ks.js?v=2027.36", "/press-kit.js?v=2027.36", "/signup.js?v=2027.36"))
     out[PUBLIC / "music" / "band-press-kit.md"] = "\n".join(
         ["# Band press kit maker: KiteSink", "", PRESSKIT_LEAD, "", f"The maker: {SITE}{path}. {PRESSKIT_PRIVACY}", "",
          "## What goes on the page", ""] + [f"- {x}" for x in PRESSKIT_HOLDS]
